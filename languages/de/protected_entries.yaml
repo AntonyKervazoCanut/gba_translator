@@ -1909,13 +1909,13 @@ entries:
 - offset: '0x1fa0a96'
   name: 'B-597 : nom d’espèce EN canonique'
   issue: B-597
-  expected: Halt! Führen Sie\pillegale\nWare\pmit sich? Slowpoke-Schwänze\noder Rauflaub-\pBlätter?…\pNein, Sie sehen\nsauber aus. Weiterfahren.
+  expected: 'Halt!\pHaben Sie illegale Waren dabei?\pSlowpoke-Ruten oder\nOddish-Blätter?\p...\pNein, bei Ihnen scheint alles in\nOrdnung. Gehen Sie weiter.'
   forbidden:
   - Halt! Führen Sie\pillegale\nWare\pmit sich? Ramoloss-Schwänze\noder Rauflaub-\pBlätter?…\pNein, Sie sehen\nsauber aus. Weiterfahren.
 - offset: '0x1fa0c16'
   name: 'B-597 : nom d’espèce EN canonique'
   issue: B-597
-  expected: Halt! Führen Sie\pillegale\pWare\pmit sich? Slowpoke-Schwänze\noder Rauflaub-\pBlätter?…\pHmm… Sie stinken nach\nRauflaub-Blättern…
+  expected: 'Halt!\pHaben Sie illegale Waren dabei?\pSlowpoke-Ruten oder\nOddish-Blätter?\p...\pHmm...\pSie stinken nach Oddish-Blättern...'
   forbidden:
   - Halt! Führen Sie\pillegale\pWare\pmit sich? Ramoloss-Schwänze\noder Rauflaub-\pBlätter?…\pHmm… Sie stinken nach\nRauflaub-Blättern…
 - offset: '0x1fa4b5d'
@@ -2477,7 +2477,7 @@ entries:
 - offset: '0x1f8fbef'
   name: English toponym canonicalisation 0x1F8FBEF
   issue: DE — English toponyms
-  expected: Der Battle Tower ist ein Ort für\nSolo-, Duo-, Multi- und\lMetronom-Herausforderungen.\pEinmal begonnen, dauert deine Herausforderung\nan, bis du den Turmkönig besiegst,\loder du dich entscheidest, dich auszuruhen.\pDie Multi-Kampfräume des Battle Tower\ndienen für Multi-Kämpfe mit einem\lPartner.\pUm einzutreten, schließe dich einem anderen\nTrainer an und tretet mit zwei oder\ldrei Pokémon pro Person an.\pIm Turm gibt es einen Raum,\nder Kampfsalon genannt wird, wo du\landere Trainer treffen kannst.\pDort kannst du einen Trainer\nfinden, der dein Partner in Multi-\lKämpfen wird.\pDu kannst dich auch mit einem\nFreund über ein Link-Kabel zusammentun.\pSobald du im Duo bist, wirst du\nzu einem Kampfraum gebracht.\pIm Multi-Kampfraum warten\nStaffel-Teams auf dich.\pWenn du jedes Team besiegst,\nerhältst du {COLOR}ÉKampfpunkte{COLOR}Ç ({COLOR}ÉBP{COLOR}Ç).\pWenn du deine Herausforderung\nunterbrechen möchtest, wird dein Fortschritt\lgespeichert, damit du später\lfortfahren kannst.\pWenn du ohne zu speichern gehst,\nwirst du von deiner Herausforderung\ldisqualifiziert.\pAußerdem kannst du, wenn du dich mit\neinem Freund zusammentust, deine\lHerausforderung nicht unterbrechen.\pBitte denk daran!
+  expected: 'Der Battle Tower bietet Einzel-,\nDoppel-, Multi- und\lMetronomkämpfe.\pDeine Herausforderung dauert an,\nbis du den Turmkönig besiegst oder\leine Pause einlegst.\pDie Multi-Kampfräume des Battle Tower sind für Kämpfe mit einem\lPartner gedacht.\pTut euch zu zweit zusammen und\ntretet mit je zwei oder drei\lPokémon an.\pIm Turm gibt es den Battle Salon,\nwo du andere Trainer treffen\lkannst.\pDort kannst du einen Partner für\ndie Multikämpfe finden.\pDu kannst dich auch per Link-Kabel\nmit einem Freund zusammentun.\pHabt ihr euch zusammengetan,\nwerdet ihr in einen Kampfraum\lgeführt.\pDort warten Zweierteams auf eure\nHerausforderung.\pWenn ihr alle Teams besiegt,\nerhaltet ihr\l{COLOR}ÉGewinnpunkte{COLOR}Ç\l({COLOR}ÉBP{COLOR}Ç).\pWenn du eine Pause einlegen\nmöchtest, wird dein Fortschritt für\lspäter gespeichert.\pVerlässt du das Spiel ohne zu\nspeichern, wirst du disqualifiziert.\pSpielst du jedoch mit einem Freund\nim Team, könnt ihr keine Pause\leinlegen.\pBitte beachte das!'
 - offset: '0x1f9000d'
   name: English toponym canonicalisation 0x1F9000D
   issue: DE — English toponyms
@@ -2541,7 +2541,7 @@ entries:
 - offset: '0x1f95397'
   name: English toponym canonicalisation 0x1F95397
   issue: DE — English toponyms
-  expected: Wie du siehst, ist die Battle Frontier ein hervorragender Ort, um\ldeine Fähigkeiten zu testen.\pAnscheinend hat Cube Corp..\nihre eigenen Kampfstätten.
+  expected: 'Wie du siehst, ist die Battle Frontier ideal, um dein Können zu\lerproben.\pAnscheinend hat Cube Corp.\nähnliche Kampfeinrichtungen.'
 - offset: '0x1f96333'
   name: English toponym canonicalisation 0x1F96333
   issue: DE — English toponyms
@@ -2577,7 +2577,7 @@ entries:
 - offset: '0x1f9de57'
   name: English toponym canonicalisation 0x1F9DE57
   issue: DE — English toponyms
-  expected: Das ist ein leistungsstarkes Fahrrad,\ndas jedes Mitglied von\pSchwarzer {PLAYER} besitzt! Du kannst\n{L_BUTTON} drücken, um\lden Turbo zu aktivieren, oder es\pentspannt angehen und treten. Schau bei uns vorbei,\pwenn du nach Antisis City kommst.\nWir heißen dich mit offenen Armen willkommen.
+  expected: 'Das ist ein starkes Motorrad, wie\nes alle Mitglieder der Black\l{PLAYER} haben!\pMit {L_BUTTON} aktivierst du den\nTurbo. Oder du lässt es ruhig\langehen und trittst in die Pedale.\pSchau bei uns vorbei, wenn du mal\nnach Antisis City kommst.\pWir empfangen dich mit offenen\nArmen.'
 - offset: '0x1f9df34'
   name: English toponym canonicalisation 0x1F9DF34
   issue: DE — English toponyms
@@ -2593,7 +2593,7 @@ entries:
 - offset: '0x1fa1088'
   name: English toponym canonicalisation 0x1FA1088
   issue: DE — English toponyms
-  expected: Genial, mein {STR_VAR_1}! Wir werden\punsere Pokémon\nvoll aufpumpen, verstehst\ldu? Auf geht's! Diese\pWissenschaftlerin wohnt\pim Haus gleich neben dem\nPokémon Center.\pIch geh schon mal vor und warte\ndort auf dich, mein {STR_VAR_1}!
+  expected: 'Klasse, {STR_VAR_1}!\pWir machen unsere Pokémon richtig\ngroß und stark, kapiert?\pPacken wir es an!\pDie Wissenschaftlerin wohnt direkt\nneben dem Pokémon Center.\pIch geh vor und treff dich dort,\n{STR_VAR_1}!'
 - offset: '0x1fa2d6a'
   name: English toponym canonicalisation 0x1FA2D6A
   issue: DE — English toponyms
@@ -2649,11 +2649,11 @@ entries:
 - offset: '0x1fa6aea'
   name: English toponym canonicalisation 0x1FA6AEA
   issue: DE — English toponyms
-  expected: Also gut, Jungs\p! Ihr habt alle\nim Cootes Bog gewaltig versagt, aber das hier ist unser großer\pCoup! Hahaha!\pDiese Molunk werden\nuns reich machen! Wir werden sie\pbis zum letzten\nTropfen melken!
+  expected: 'Also gut, Jungs!\pIm Cootes Bog habt ihr mächtig\nversagt, aber das hier ist unser\lgroßer Coup!\pHahaha!\pDiese Miltank machen uns reich!\pWir melken sie bis zum letzten\nTropfen!'
 - offset: '0x1fa6cec'
   name: English toponym canonicalisation 0x1FA6CEC
   issue: DE — English toponyms
-  expected: Wartet! Der Balg kommt mir bekannt vor…\pIch kenn dich…{PAUSE} der Gauner von Route 10,\nder sich eingemischt hat!\pAuch im Cootes Bog gab's Ärger mit meinen\nJungs, was?\pUnd jetzt wieder hier. Was ist dein Problem!?\pJungs, passt auf! Unterschätzt {STR_VAR_2} nicht,\nsonst geht's euch schneller schlecht, als ihr\l„Granbull“ sagen könnt!
+  expected: 'Wartet, Jungs! Der Balg kommt mir\nverdammt bekannt vor...\pMoment, ich kenn dich...{PAUSE} Du\nbist der kleine Rotzlöffel, der\lsich auf Route 10 eingemischt hat!\pWie ich höre, hast du meinen Jungs\nauch im Cootes Bog Ärger gemacht,\lwas?\pUnd jetzt bist du schon wieder\nhier.\pErnsthaft, was ist dein Problem, du\nRotzlöffel!?\pJungs! Nehmt euch vor dem Balg in\nAcht!\pUnterschätzt {STR_VAR_2} nicht,\nsonst kriegt ihr schneller den\lHintern versohlt, als ihr\l„Granbull" sagen könnt!'
 - offset: '0x1fa713b'
   name: English toponym canonicalisation 0x1FA713B
   issue: DE — English toponyms
@@ -2661,19 +2661,19 @@ entries:
 - offset: '0x1fa780d'
   name: English toponym canonicalisation 0x1FA780D
   issue: DE — English toponyms
-  expected: Der reiche Mann ist sicher nach Hause\nzurückgekehrt! Gehen Sie zu ihm nach Seaport City, um eine Belohnung abzuholen.
+  expected: 'Der reiche Mann ist heil daheim!\nHol deine Belohnung bei ihm\nin Seaport City ab.'
 - offset: '0x1fa7872'
   name: English toponym canonicalisation 0x1FA7872
   issue: DE — English toponyms
-  expected: Kehren Sie nach Epidimy Town zurück und teilen Sie\ndem alten Mann mit, dass er die Erlaubnis hat,\nnach Seaport City umzuziehen.
+  expected: 'Zurück nach Epidimy Town! Sag\ndem alten Mann, dass er nach\nSeaport City umziehen darf.'
 - offset: '0x1fa78d0'
   name: English toponym canonicalisation 0x1FA78D0
   issue: DE — English toponyms
-  expected: Gehen Sie nach Seaport City, um\nIhre Belohnung abzuholen.
+  expected: 'Hol deine Belohnung\nin Seaport City ab.'
 - offset: '0x1fa7b48'
   name: English toponym canonicalisation 0x1FA7B48
   issue: DE — English toponyms
-  expected: Dieser Blick in Ihrem Gesicht… Sie haben\pein Haus gefunden,\pnicht wahr? Wo\pliegt es? In Seaport City?\pIch komme sofort dorthin.\pTreffen Sie mich dort, um mich zu\nvergewissern, dass ich mich gut einlebe.
+  expected: 'Dieser Blick auf deinem Gesicht...\pDu hast ein Zuhause gefunden,\noder?\pWo liegt es?\pIn Seaport City?\pIch mache mich sofort auf den\nWeg.\pTriff mich dort und sieh nach, ob\nich mich gut eingelebt habe.'
 - offset: '0x1fa7cc8'
   name: English toponym canonicalisation 0x1FA7CC8
   issue: DE — English toponyms
@@ -2681,15 +2681,15 @@ entries:
 - offset: '0x1fa7f2f'
   name: English toponym canonicalisation 0x1FA7F2F
   issue: DE — English toponyms
-  expected: Wunderbar! Beginnen wir mit der\nSuche. Sie\nmuss irgendwo\pin Seaport City sein. Sie ist\pklein und rosa… Sie können\nsie nicht übersehen!
+  expected: 'Prächtig! Beginnen wir die Suche.\pSie muss irgendwo in Seaport City\nsein.\pSie ist klein und rosa... Sie\nkönnen sie nicht verfehlen!'
 - offset: '0x1fa7fe6'
   name: English toponym canonicalisation 0x1FA7FE6
   issue: DE — English toponyms
-  expected: Meine Königin muss irgendwo in\nSeaport City sein. Wenn Sie etwas\pKleines und Rosafarbenes sehen… nun,\ndann ist das meine Königin!
+  expected: 'Meine Königin muss irgendwo in\nSeaport City sein.\pWenn Sie etwas Kleines und\nRosafarbenes sehen... nun... das\list meine Königin!'
 - offset: '0x1fa8e48'
   name: English toponym canonicalisation 0x1FA8E48
   issue: DE — English toponyms
-  expected: Die Einbrecherbande von Seaport City kontrolliert das Verbrechen in Seaport City.
+  expected: 'Die Seaport Burglar Society lenkt\ndas Verbrechen in Seaport City.'
 - offset: '0x1fa902c'
   name: English toponym canonicalisation 0x1FA902C
   issue: DE — English toponyms
@@ -2717,7 +2717,7 @@ entries:
 - offset: '0x1fab712'
   name: English toponym canonicalisation 0x1FAB712
   issue: DE — English toponyms
-  expected: '{COLOR}ËGrrr… Argh… Ihr habt\nvielleicht Feraligatr besiegt, aber\pohne Sumpex ist der\nSumpf immer noch\lim Chaos.\pAndere Anwärter\nwerden auftauchen, und wir werden die\lStärksten für uns beanspruchen. Bald werden\pwir Polder Town unser\nZuhause nennen können, und es gibt nichts, was ihr\ltun könnt, um uns aufzuhalten!'
+  expected: '{COLOR}ËGrrr... Arr...\pDu hast zwar Feraligatr besiegt,\naber ohne Swampert herrscht im\lSumpf weiter Chaos.\pNeue Anwärter werden auftauchen,\nund die starken schnappen wir uns.\pBald gehört Polder Town uns, und\ndu kannst nichts dagegen tun!'
 - offset: '0x1fabe95'
   name: English toponym canonicalisation 0x1FABE95
   issue: DE — English toponyms
@@ -2757,7 +2757,7 @@ entries:
 - offset: '0x1faca10'
   name: English toponym canonicalisation 0x1FACA10
   issue: DE — English toponyms
-  expected: Es gibt Geschichten von Leuten, die nie\naus der Rift Cave zurückgekehrt sind.\pMan sagt, dass ganze Gruppen, die hinabgestiegen\nsind, nie wieder gesehen wurden.\pEs ist gut, dass du unsere\nTochter gerettet hast, Meister.\pMir läuft es kalt den Rücken runter, wenn ich daran denke, was\nihr hätte passieren können.
+  expected: 'Man erzählt von Leuten, die nie\naus der Rift Cave zurückkehrten.\pGanze Gruppen sollen dort\nhinabgestiegen und nie wieder\laufgetaucht sein.\pZum Glück hast du unsere Tochter\ngerettet, Champ.\pMir graut davor, was ihr hätte\nzustoßen können.'
 - offset: '0x1facbef'
   name: English toponym canonicalisation 0x1FACBEF
   issue: DE — English toponyms
@@ -2809,7 +2809,7 @@ entries:
 - offset: '0x1fae9b4'
   name: English toponym canonicalisation 0x1FAE9B4
   issue: DE — English toponyms
-  expected: Oh, ich erinnere mich an Sie!\pSie sind der {STR_VAR_1}, der uns in\nder Arena von Dresco Town geholfen hat!\pDafür sollen Sie diese\nfünf Wiederbeleber haben.
+  expected: 'Oh, ich erinnere mich an Sie!\p{STR_VAR_1}! Sie haben uns in der\nArena von Dresco Town geholfen!\pDafür bekommen Sie diese fünf\nBeleber.'
 - offset: '0x1faefc0'
   name: English toponym canonicalisation 0x1FAEFC0
   issue: DE — English toponyms
@@ -2821,11 +2821,11 @@ entries:
 - offset: '0x1fafaee'
   name: English toponym canonicalisation 0x1FAFAEE
   issue: DE — English toponyms
-  expected: Gah! Ich fass es nicht, dass ich nie\ndran gedacht hab…\pSeufz… aber trotzdem, gute Arbeit,\n{PLAYER}.\pIch funk meine Kollegen in Seaport City\nan, damit sie ihn am Hafen abfangen.\pMehr können wir hier nicht tun, also\nnehmen Sie bitte dies.\pBetrachten Sie es als Belohnung für\nIhre Hilfe.
+  expected: 'Gah...! Ich fasse es nicht, dass\nich nie darauf gekommen bin...\pSeufz... Trotzdem haben Sie gute\nArbeit geleistet, {PLAYER}.\pIch funke meine Kollegen in\nSeaport City an, damit sie ihn am\lHafen abfangen.\pHier können wir nichts mehr tun.\nNehmen Sie deshalb bitte erst\leinmal dies.\pBetrachten Sie es als Belohnung\nfür Ihren Beitrag zum Wohl der\lGemeinschaft.'
 - offset: '0x1fb052c'
   name: English toponym canonicalisation 0x1FB052C
   issue: DE — English toponyms
-  expected: Was sagten Sie?\pEin Kind in Polder Town fiel wegen zu viel\nFernsehen ins Koma? Schlimmer als befürchtet.\pAus der Region kommen Berichte über Kinder\nim Bann dieses „Fernsehers“.\pUm ihm zu helfen, brauche ich Daten zu allen\nbetroffenen Kindern in Borrius.\pBeschaffen Sie diese Daten - insgesamt\n{STR_VAR_1} Kinder.\pZwei in verschneiten Gebieten, eine in einer\nKüstenstadt, eine in einer trostlosen Stadt.\pSie fanden schon eines, bleiben noch\n{COLOR}É{STR_VAR_2}{COLOR}Ë übrig.\pScannen Sie das nächste mit dem Cube V3 und\nschicken Sie mir die Daten.
+  expected: 'Was sagten Sie?\pEin Kind in Polder Town ist ins\nKoma gefallen, weil es zu viel\lferngesehen hat?\pDann ist es schlimmer, als ich\nbefürchtet habe...\pAus der ganzen Region erreichen\nmich Berichte über Kinder, die\lihren Blick nicht von diesem\lfurchtbaren Gerät abwenden können.\pUm diesem Kind zu helfen, brauche\nich Daten über alle Kinder in\lBorrius, die in diesem Fernseh-Wahn\lgefangen sind.\pTrainer!\pSie müssen diese Daten für mich\nbeschaffen.\pNach meiner Zählung sind es\ninsgesamt {STR_VAR_1} Kinder.\pMeine Scans zeigen: Zwei sind in\nverschneiten Gebieten, eines in\leiner Küstenstadt und eines in\leiner düsteren, traurigen Stadt.\pEines haben Sie schon gefunden. Es\nfehlen also nur noch\l{COLOR}É{STR_VAR_2}{COLOR}Ë.\pWenn Sie ein weiteres finden,\nscannen Sie es mit Ihrem Cube V3\lund schicken Sie mir die Daten.'
 - offset: '0x1fb0ac4'
   name: English toponym canonicalisation 0x1FB0AC4
   issue: DE — English toponyms
@@ -6207,15 +6207,15 @@ entries:
 - offset: '0x1f9fc8c'
   name: English toponym canonicalisation 0x1F9FC8C
   issue: DE — English toponyms
-  expected: '{PLAYER}, mein {STR_VAR_1}! Ich hab\peine Lieferung von äh…{PAUSE}\nRosenweihrauch, die eines dieser\lAbende im {COLOR}ÉAntisis Port{COLOR}Ë\pankommt. Aber es ist zu\nschwer, sie alleine aus dem\pHafen zu schmuggeln. Da kommst\pdu ins Spiel. Du triffst mich\nan den Docks, nimmst die Lieferung\lund bringst sie zur\pBasis. Capisce?'
+  expected: '{PLAYER}, {STR_VAR_1}!\pIn einer der nächsten Nächte kommt\neine Lieferung äh...{PAUSE}\lRosenrauch im {COLOR}ÉAntisis Port{COLOR}Ë an.\pAber allein kann ich die kaum aus\ndem Hafen schmuggeln.\pDa kommst du ins Spiel.\pDu triffst mich an den Docks, holst\ndie Lieferung ab und schmuggelst\lsie zur Basis.\pCapisce?'
 - offset: '0x1fa3ecd'
   name: English toponym canonicalisation 0x1FA3ECD
   issue: DE — English toponyms
-  expected: Diese Wissenschaftlerin sagte, wir brauchen\nden {COLOR}ÉMondflügel{COLOR}Ë von der\l{COLOR}ÉFullmoon Island{COLOR}Ë,\pum meinen Sohn zu heilen. Würdet ihr zur\n{COLOR}ÉFullmoon Island{COLOR}Ë gehen,\pfür mich? Wenn nicht für mich, dann für meinen Sohn?
+  expected: 'Laut der Wissenschaftlerin\nbrauchen wir die\l{COLOR}ÉLunarfeder{COLOR}Ë von\l{COLOR}ÉFullmoon Island{COLOR}Ë,\lum meinen Sohn zu heilen.\pWürdest du für mich nach\n{COLOR}ÉFullmoon Island{COLOR}Ë\lreisen?\pWenn nicht für mich, dann für\nmeinen Sohn?'
 - offset: '0x1fac222'
   name: English toponym canonicalisation 0x1FAC222
   issue: DE — English toponyms
-  expected: Meine Güte! Meine Tochter! Sie ist\nzur {COLOR}ÉRift Cave{COLOR}Ë gerannt! Ich hab ihr\pimmer und immer wieder gesagt, sie soll\nsich von diesem gefährlichen Ort fernhalten, aber\lsie hört mir nie zu! Bitte,\pMeister! Bring sie nach\nHause zurück!
+  expected: 'Meine Güte! Meine Tochter!\pSie ist zur {COLOR}ÉRift Cave{COLOR}Ë gelaufen!\pIch habe ihr immer wieder gesagt,\nsie soll diesen gefährlichen Ort\lmeiden. Aber sie hört nie auf\lmich!\pBitte, Champ! Bring sie nach\nHause!'
 - offset: '0x1fac2e6'
   name: English toponym canonicalisation 0x1FAC2E6
   issue: DE — English toponyms
@@ -6223,7 +6223,7 @@ entries:
 - offset: '0x1fac3ab'
   name: English toponym canonicalisation 0x1FAC3AB
   issue: DE — English toponyms
-  expected: Sei sehr vorsichtig bei der Suche nach\nmeiner Tochter in der {COLOR}ÉRift Cave{COLOR}Ë. Sie ist dafür bekannt,\nnicht immer den natürlichen Gesetzen unserer Welt zu gehorchen…
+  expected: 'Sei vorsichtig, wenn du in der\n{COLOR}ÉRift Cave{COLOR}Ë nach\lmeiner Tochter suchst.\pDort gelten die Naturgesetze\nunserer Welt nicht immer...'
 - offset: '0x1fad067'
   name: English toponym canonicalisation 0x1FAD067
   issue: DE — English toponyms
@@ -6231,7 +6231,7 @@ entries:
 - offset: '0x1fad2a1'
   name: English toponym canonicalisation 0x1FAD2A1
   issue: DE — English toponyms
-  expected: Ob ich eine Ahnung habe, wo\nElevoltek sein könnte?\pIch hab gehört, wie diese Wissenschaftlerin\netwas davon sagte, nach {COLOR}ÉSeaport City{COLOR}Ë zu gehen, um Experimente durchzuführen…\pAber das ist alles, was ich sagen kann.
+  expected: 'Ob ich eine Ahnung habe, wo\nElectivire sein könnte?\pIch habe gehört, wie die\nWissenschaftlerin sagte, sie wolle\lin {COLOR}ÉSeaport City{COLOR}Ë\lExperimente durchführen...\pMehr weiß ich aber nicht.'
 - offset: '0x1fae1ff'
   name: English toponym canonicalisation 0x1FAE1FF
   issue: DE — English toponyms
@@ -6243,7 +6243,7 @@ entries:
 - offset: '0x1faeae2'
   name: English toponym canonicalisation 0x1FAEAE2
   issue: DE — English toponyms
-  expected: Ah, gut, gut.\pBorrius' Kriminalität betrifft vor allem die\nBanden, die einst in {COLOR}ÉAntisis City{COLOR}Ë\leingesperrt waren.\pKürzlich verließ die Bande mit den meisten\nGebieten dort, „Terror Granbull“, ihre Basis.\pZudem versammeln sich Mitglieder und machen\nandernorts Ärger.\pUnsere Polizei ist zu dünn verteilt; wir\nbrauchen einen starken Trainer wie Sie, um\ldiese Ganoven einzusammeln.
+  expected: 'Ah, gut, gut.\pWie Sie wissen, geht die\nKriminalität in Borrius vor allem\lauf die Banden zurück, die\lgemeinsam in {COLOR}ÉAntisis City{COLOR}Ë festgehalten wurden.\pDoch die Bande, die dort die\nmeisten Reviere beherrschte, die\lsogenannten Terror Granbull, hat\lkürzlich ihre alte Basis verlassen.\pAußerdem gibt es Berichte, dass\nsich mehrere Mitglieder der Bande\lan verschiedenen Orten versammeln\lund Ärger machen.\pUnsere Einsatzkräfte reichen kaum\naus. Wir brauchen einen starken\lTrainer wie Sie, der uns hilft,\ldiese Ganoven festzunehmen.'
 - offset: '0x19073f'
   name: English toponym canonicalisation 0x19073F
   issue: DE — English toponyms
@@ -6822,7 +6822,7 @@ entries:
 - offset: '0x1fad816'
   name: English toponym canonicalisation 0x1FAD816
   issue: DE — English toponyms
-  expected: '{COLOR}ÁDynamax ist ein Phänomen, das\nein Pokémon nur an besonderen\lOrten wie Hidden Grottos\lerleben kann.\pFast jedes Pokémon kann dynamaxen,\naber trägt es einen Mega-Stein oder\lZ-Kristall, geht das nicht.\pUm ein Pokémon zu dynamaxen, drück\n{START_BUTTON}, wenn das rote Dynamax-Symbol\lerscheint.\pEntscheidest du dich dafür, hält der\nEffekt drei Runden an.\pDabei werden alle Attacken deines\nPokémon zu besonderen Varianten,\lden {COLOR}ÉMaxi-Attacken{COLOR}Á.\pDiese sind viel stärker als normale\nAttacken.'
+  expected: '{COLOR}ÁDynamax ist ein besonderes\nPhänomen, das Pokémon nur an\lbestimmten Orten wie Hidden Grottos\lerleben können.\pFast jedes Pokémon kann sich\ndynamaximieren. Trägt es aber\leinen Mega-Stein oder Z-Kristall,\list das nicht möglich.\pDrücke {START_BUTTON}, sobald das\nrote Dynamax-Symbol erscheint, um\ldein Pokémon zu dynamaximieren.\pEntscheidest du dich dafür, hält\ndie Wirkung drei Runden lang an.\pIn dieser Zeit werden alle\nAttacken deines Pokémon zu\lbesonderen Varianten verstärkt, den\l{COLOR}ÉDynamax-Attacken{COLOR}Á.\pDiese Dynamax-Attacken sind viel\nstärker als gewöhnliche Attacken.'
 - offset: '0x1fadb4f'
   name: English toponym canonicalisation 0x1FADB4F
   issue: DE — English toponyms
@@ -6894,7 +6894,7 @@ entries:
 - offset: '0x1fa96da'
   name: English toponym canonicalisation 0x1FA96DA
   issue: DE — English toponyms
-  expected: Nun, da wären wir! Der Lost Tunnel… Es ist ziemlich feucht hier… Es\pist auch sehr\ndunkel. Ich glaube nicht\peinmal, dass ein Pokémon\ndas hier erhellen könnte. Na gut, wir sollten\pbesser weitergehen!\pIrgendwo hier gibt es eine Leiter\nnach oben.
+  expected: 'Da wären wir! Im Lost Tunnel...\pHier ist es ziemlich feucht... Und\nwirklich dunkel.\pIch glaube, nicht einmal ein\nPokémon könnte es hier erhellen.\pNa gut, gehen wir weiter!\pIrgendwo hier führt eine Leiter\nnach oben.'
 - offset: '0x4192e2'
   name: English toponym canonicalisation 0x4192E2
   issue: DE — English toponyms
@@ -7112,7 +7112,7 @@ entries:
 - offset: '0x1f8f3d2'
   name: English toponym canonicalisation 0x1F8F3D2
   issue: DE — English toponyms
-  expected: Weißt du, was ich an den Kämpfen und diesem Battle Sands liebe?
+  expected: 'Weißt du, was ich am Kämpfen und\nan diesem Ort liebe?\pWir Trainer wählen aus all den\nPokémon das bestmögliche Team aus\lPokémon, denen wir vertrauen.\pDoch manchmal wählen Pokémon ihre\nTrainer.\pErst wenn ihr einander vollkommen\nvertraut, zeigt sich eure wahre\lKraft.\pEuch muss wirklich ein wunderbares\nBand verbinden, wenn ihr beide\ldieselben Pokémon fehlerlos führen\lkönnt.\pIch habe...{PAUSE} nichts mehr zu\nsagen.\pKämpft weiter hier in den Battle Sands und zeigt allen die Stärke\leurer Verbindung!'
 - offset: '0x1fa3d4b'
   name: English toponym canonicalisation 0x1FA3D4B
   issue: DE — English toponyms
