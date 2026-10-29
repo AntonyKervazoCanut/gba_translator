@@ -1,5 +1,8 @@
 """Budgets de la fenêtre du sac et commande de l'ADM du lot B-676."""
 
+import hashlib
+import json
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -32,3 +35,33 @@ def test_adm_keeps_button_and_both_mining_places() -> None:
     assert text.count("{R_BUTTON}") == 1
     assert "VMs" in text and "unter Wasser" in text and "KBT Expressway" in text
     assert "drücken" in text and "Gräbt" in text
+
+
+def test_qualification_covers_exactly_the_ticket_offsets() -> None:
+    """Le rapport doit couvrir les 300 adresses du ticket, sans ajout ni perte."""
+    report = json.loads((ROOT / "docs/analysis/676_DIALOGUES_04_DE.json").read_text())
+
+    offsets = [row["offset"] for row in report["entries"]]
+    fingerprint = hashlib.sha256("\n".join(offsets).encode()).hexdigest()
+
+    assert len(offsets) == len(set(offsets)) == 300
+    # Empreinte de la liste exclusive fournie dans B-676, dans son ordre original.
+    assert fingerprint == "6180a249617623a20585d2cb2d558d791ecc81af6f252fcb2934ac8da1172703"
+    assert Counter(row["decision"] for row in report["entries"]) == report["counts"]
+    assert all(row["decision"] and row["motif"] for row in report["entries"])
+
+
+def test_qualification_agrees_with_winning_german_sources() -> None:
+    """Une source éditée après qualification ne doit pas garder une preuve périmée."""
+    report = json.loads((ROOT / "docs/analysis/676_DIALOGUES_04_DE.json").read_text())
+    combined, _ = load_last_wins(ROOT / "languages/de/combined_de.txt")
+
+    corrected = {
+        int(row["offset"], 16)
+        for row in report["entries"]
+        if row["decision"] == "corrigé"
+    }
+
+    assert corrected == {0xEB1CB6, 0xEB30BA, 0xEB4122}
+    for row in report["entries"]:
+        assert row["corpus"]["de"]["text"] == combined.get(int(row["offset"], 16))
