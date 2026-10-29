@@ -19,14 +19,15 @@ Les mesures statiques parcourent les octets encodés, espaces compris, en sautan
 
 ## Validation locale
 
-- `make build-pt` réussi après intégration des lots PT-08/09/10 ; les 545 consommateurs des 246 entrées actives livrent les octets exacts. 170 entrées sont relocalisées. Les 35 exceptions restent explicitement exclues du total traduit.
-- Campagne post-rebase : `python3 -m pytest -q tests/e2e/pt tests/unit/pt` : **2 484 tests réussis**, source, protections, ROM, structures, tables et glyphes réels compris. Les scénarios FD élargis utilisent « The opposing » + surnom de dix W, des noms objet/mouvement de treize W et des champs numériques ; budgets de 224 px en combat et 216 px ailleurs.
+- `make build-pt` réussi après intégration des lots PT-08/09/10/12/13/14 ; les 545 consommateurs des 246 entrées actives livrent les octets exacts. 170 entrées sont relocalisées. Les 35 exceptions restent explicitement exclues du total traduit.
+- Campagne post-rebase : `python3 -m pytest -q tests/e2e/pt tests/unit/pt` : **2 511 tests réussis**, source, protections, ROM, structures, tables et glyphes réels compris. Les scénarios FD élargis utilisent « The opposing » + surnom de dix W, des noms objet/mouvement de treize W et des champs numériques ; budgets de 224 px en combat et 216 px ailleurs.
 - Régression visuelle reproduite puis corrigée : « Jogar fora » faisait 57 px et était tronqué ; « Descartar » fait 50 px dans la colonne de 52 px. Les 14 actions sont gardées par un test des cinq polices binaires versionnées. Colonnes de combat : 56 px, commandes FC 13 38 inchangées.
 - `npx playwright test --config tests/e2e-playwright/playwright.pt11.config.ts` : **1 test réussi** sur la ROM intégrée. Trois msgbox lisent les chaînes livrées, dont le prompt 0x41633f avec « Super Potion » placé dans gStringVar1, puis la navigation réelle ouvre le Cube ; OCR vérifie les textes et Usar/Dar/Descartar/Cancelar. Toutes les fenêtres sont hors écran, sauvegarde copiée en répertoire temporaire, aucun appel de sauvegarde en jeu.
 - TypeScript (`tsconfig.playwright.json`), Ruff ciblé et contrôle du diff réussis. Les commits sont soumis aux hooks actifs : Python rapide, 68 Vitest et builds locaux FR/IT/DE. La ROM FR conserve le SHA256 `2c2f602edcbb11e07acad7f078991d22bb742c94388e93b0fd8651259e11c863`.
+- Après le correctif partagé ES-002 : `make test-python` complet, 5 511 réussis et 3 skips préexistants. Rebuilds FR/IT/DE réussis, trois hashes identiques avant/après.
 - Aucun offset antérieur ni traduction d’un autre lot modifié : les sources/protections de la branche intégrée sont un préfixe octet pour octet des fichiers PT de ce ticket. Aucun push ni pipeline distant.
 
-![Messages et menu du Cube vérifiés hors écran](attachment://9e3b167f-a465-46f0-beb5-2690b82ee393)
+![Messages et menu du Cube vérifiés hors écran](attachment://70d3535d-15f9-4c8a-bc3a-0372cc85e666)
 
 ## Bilan offset par offset
 

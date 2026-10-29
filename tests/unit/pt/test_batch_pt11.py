@@ -57,6 +57,9 @@ def test_scope_protections_and_control_order():
     evidence = audit()['summary']
     assert evidence['verified'] == 246 and evidence['exceptions'] == 35
     assert evidence['consumers'] == sum(len(r['pointer_sites']) for r in rows if r['status'] != 'exception')
+    active = [r for r in rows if r['status'] != 'exception']
+    assert evidence['relocated'] == sum(r['delivery'] == 'repointé' for r in active)
+    assert evidence['retained_exactly'] == sum(r['encoded_hex'] == r['source_hex'] for r in active)
     assert len(evidence['rom_sha256']) == 64
 
 
