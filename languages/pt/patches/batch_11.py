@@ -40,8 +40,8 @@ def apply(rom: bytearray, source: bytes, texts: dict[int, str]) -> int:
         if source[offset:offset + len(original)] != original:
             raise ValueError(f'{offset:#x}: préimage PT-11 différente')
         encoded = TextEncoder.encode_pokemon(_normalize_text(texts[offset]), strict=True)
-        if (_extract_control_sequences_from_raw(encoded) != _extract_control_sequences_from_raw(original)
-                or encoded.count(b'\xfe') != original.count(b'\xfe')):
+        if ([_extract_control_sequences_from_raw(line) for line in encoded.split(b'\xfe')]
+                != [_extract_control_sequences_from_raw(line) for line in original.split(b'\xfe')]):
             raise ValueError(f'{offset:#x}: commandes ou sauts différents')
         prefix = row['prefix_bytes']
         if encoded[:prefix] != original[:prefix]:

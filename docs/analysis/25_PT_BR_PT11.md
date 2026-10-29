@@ -259,7 +259,7 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x4162ff` | Traduit/vérifié | 0x109bb4, 0x10e350, 0x13dd70 ; <0xFD><0x02> está\nselecionado. |
 | `0x41630f` | Traduit/vérifié | 0x10a118, 0x10a3c4, 0x10a4bc ; Não pode escrever\nMail aqui. |
 | `0x41632a` | Traduit/vérifié | 0xec534, 0x10a184, 0x10e7d4, 0x13270c, 0x13e288, 0x1eba864 ; Não há\nPokémon. |
-| `0x41633f` | Traduit/vérifié | 0x1094a8, 0x10e0ac ; Onde colocar\n<0xFD><0x02>? |
+| `0x41633f` | Traduit/vérifié | 0x1094a8, 0x10e0ac ; Onde <0xFD><0x02> deve\nficar? |
 | `0x41635e` | Traduit/vérifié | 0x10a1c8, 0x132750 ; Não pode segurar <0xFD><0x02>. |
 | `0x416374` | Traduit/vérifié | 0x13e3d0 ; Não pode segurar <0xFD><0x02>\naqui. |
 | `0x41638f` | Traduit/vérifié | 0x10ab80 ; Quantos\n<0xFD><0x02> depositar? |

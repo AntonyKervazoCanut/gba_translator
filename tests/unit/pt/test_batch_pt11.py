@@ -47,6 +47,8 @@ def test_scope_protections_and_control_order():
         assert encoded.hex() == row['encoded_hex']
         assert _extract_control_sequences_from_raw(encoded) == _extract_control_sequences_from_raw(raw)
         assert encoded.count(b'\xfe') == raw.count(b'\xfe')
+        assert [_extract_control_sequences_from_raw(line) for line in encoded.split(b'\xfe')] == [
+            _extract_control_sequences_from_raw(line) for line in raw.split(b'\xfe')]
         assert row['pointer_sites']
         assert len(row['live_targets']) == len(row['pointer_sites'])
         assert len(row['static_widths_pixels']) == 5
