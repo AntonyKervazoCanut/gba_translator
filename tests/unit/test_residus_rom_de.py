@@ -2,12 +2,14 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import pytest
 
 from scripts.apply_combined_fr import _load_combined, _normalize_text
-from scripts.apply_inline_overrides_fr import _extract_control_sequences_from_raw
+from scripts.apply_inline_overrides_fr import FC_ARG_COUNTS, RAW_ARG_PREFIXES, _extract_control_sequences_from_raw
+from src.core.dialogue_linewrap import GLYPH_WIDTHS, VARIABLE_WIDTH
 from src.core.text_codec import GERMAN_UMLAUT_CHARS, TextEncoder
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -56,3 +58,66 @@ def test_current_rom_pointer_targets():
             if row['decision'] == 'corrigé':
                 assert commands(expected) == commands(original)
                 assert expected != original
+
+
+def rendered_widths(data: bytes) -> list[int]:
+    """Mesure les glyphes, buffers et colonnes absolues de la sortie réelle."""
+    x = 0
+    widths = []
+    i = 0
+    while i < len(data):
+        byte = data[i]
+        if byte == 0xFC:
+            command = data[i + 1]
+            if command == 0x13:
+                assert x <= data[i + 2], 'Chevauchement avant la colonne suivante'
+                x = data[i + 2]
+            i += 2 + FC_ARG_COUNTS.get(command, 0)
+            continue
+        if byte in (0xFA, 0xFB, 0xFE):
+            widths.append(x)
+            x = 0
+            i += 1
+            continue
+        if byte in RAW_ARG_PREFIXES:
+            x += VARIABLE_WIDTH if byte == 0xFD else 8
+            i += 2
+            continue
+        if byte != 0xFF:
+            x += GLYPH_WIDTHS[byte]
+        i += 1
+    return widths + [x]
+
+
+def unwrapped(data: bytes) -> bytes:
+    """Neutralise seulement les sauts de ligne recalculés par le build."""
+    return re.sub(b'\x00+', b'\x00', data.replace(b'\xfe', b'\x00').replace(b'\xfa', b'\x00'))
+
+
+@pytest.mark.parametrize('row', [r for r in ROWS if r['source_modified']], ids=lambda r: r['offset'])
+def test_source_and_final_boxes(row):
+    budget = 172 if row['offset'] == '0x1F4F9BA' else 240 if row['offset'] == '0x1F77BEA' else 160 if 0x1F97D0E <= int(row['offset'], 16) <= 0x1F97FAA else 192
+    source = encode(row['de'])
+    assert max(rendered_widths(source)) <= budget
+    for check in row['rom_checks']:
+        target = bytes.fromhex(check['hex'])
+        assert unwrapped(target) == unwrapped(source), row['offset']
+        assert max(rendered_widths(target)) <= budget, row['offset']
+        if row['offset'] == '0x1F4F9BA':
+            assert target.count(b'\xfe') <= 2
+            assert b'\xfa' not in target
+
+
+@pytest.mark.rom
+def test_croagunk_descriptors_in_the_live_consumer():
+    built = (ROOT / 'output/roms/GenedRom-de.gba').read_bytes()
+    site = 0x1E7F8B1
+    target = int.from_bytes(built[site:site + 4], 'little') - 0x08000000
+    consumer = built[target:built.index(b'\xff', target) + 1]
+    assert b'\xfd\x03' in consumer
+    for row in ROWS:
+        if int(row['offset'], 16) not in (0x1F530F6, 0x1F53106, 0x1F5311B, 0x1F53132):
+            continue
+        descriptor = encode(row['de'])[:-1]
+        expanded = consumer.replace(b'\xfd\x03', descriptor)
+        assert max(rendered_widths(expanded)) <= 192, row['offset']

@@ -24,7 +24,23 @@
     "de": "Du… du…",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E51D1A",
+        "hex": "bee9adadad00d8e9adadadff",
+        "widths": [
+          60
+        ]
+      },
+      {
+        "site": "0x1E51CF3",
+        "hex": "bee9adadad00d8e9adadadff",
+        "widths": [
+          60
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1EEFE4C",
@@ -45,7 +61,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Battle Engine. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Battle Engine. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0DBC",
+        "hex": "fefebcd5e8e8e0d900bfe2dbdde2d9fefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EEFEAE",
@@ -66,7 +88,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Map Design. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Map Design. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0DD4",
+        "hex": "c7d5e400bed9e7dddbe2fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EEFEEA",
@@ -87,7 +115,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Map Design. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Map Design. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0DE0",
+        "hex": "fefec7d5e400bed9e7dddbe2fefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EEFF4F",
@@ -108,7 +142,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Enemy Team Design. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Enemy Team Design. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0DF8",
+        "hex": "febfe2d9e1ed00ced9d5e100bed9e7dddbe2fefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EEFF83",
@@ -129,7 +169,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Attack Animations. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Attack Animations. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E04",
+        "hex": "bbe8e8d5d7df00bbe2dde1d5e8dde3e2e7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF0009",
@@ -150,7 +196,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Music Composition. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Music Composition. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E1C",
+        "hex": "c7e9e7ddd700bde3e1e4e3e7dde8dde3e2fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF0069",
@@ -171,7 +223,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Music Composition. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Music Composition. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E28",
+        "hex": "c7e9e7ddd700bde3e1e4e3e7dde8dde3e2fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF00BC",
@@ -192,7 +250,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Music Composition. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Music Composition. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E34",
+        "hex": "c7e9e7ddd700bde3e1e4e3e7dde8dde3e2fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF010A",
@@ -213,7 +277,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Music Composition. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Music Composition. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E40",
+        "hex": "fec7e9e7ddd700bde3e1e4e3e7dde8dde3e2fefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF0141",
@@ -234,7 +304,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Graphic Design. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Graphic Design. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E4C",
+        "hex": "fec1e6d5e4dcddd700bed9e7dddbe2fefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF017F",
@@ -255,7 +331,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E58",
+        "hex": "cde4d9d7ddd5e000cedcd5e2dfe7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF01BF",
@@ -276,7 +358,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E64",
+        "hex": "cde4d9d7ddd5e000cedcd5e2dfe7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF0222",
@@ -297,7 +385,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E70",
+        "hex": "cde4d9d7ddd5e000cedcd5e2dfe7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF0268",
@@ -318,7 +412,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E7C",
+        "hex": "cde4d9d7ddd5e000cedcd5e2dfe7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF02AF",
@@ -339,7 +439,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Special Thanks. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0E88",
+        "hex": "fecde4d9d7ddd5e000cedcd5e2dfe7fefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF0530",
@@ -360,7 +466,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Pokémon Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Pokémon Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0EE8",
+        "hex": "cae3df1be1e3e200cde4e6dde8d9e7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF05C5",
@@ -381,7 +493,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Pokémon Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Pokémon Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0EF4",
+        "hex": "cae3df1be1e3e200cde4e6dde8d9e7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF060B",
@@ -402,7 +520,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Pokémon Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Pokémon Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F00",
+        "hex": "cae3df1be1e3e200cde4e6dde8d9e7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF065B",
@@ -423,7 +547,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Overworld Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Overworld Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F0C",
+        "hex": "c9ead9e6ebe3e6e0d800cde4e6dde8d9e7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF06AF",
@@ -444,7 +574,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Overworld Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Overworld Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F18",
+        "hex": "c9ead9e6ebe3e6e0d800cde4e6dde8d9e7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF06F7",
@@ -465,7 +601,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Overworld Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Overworld Sprites. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F24",
+        "hex": "c9ead9e6ebe3e6e0d800cde4e6dde8d9e7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF07E3",
@@ -486,7 +628,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Other Music. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Other Music. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F48",
+        "hex": "c9e8dcd9e600c7e9e7ddd7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF0829",
@@ -507,7 +655,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Other Music. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Other Music. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F54",
+        "hex": "c9e8dcd9e600c7e9e7ddd7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF0872",
@@ -528,7 +682,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Other Music. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Other Music. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F60",
+        "hex": "fec9e8dcd9e600c7e9e7ddd7fefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF08A7",
@@ -549,7 +709,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Other Code. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Other Code. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F6C",
+        "hex": "fefec9e8dcd9e600bde3d8d9fefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF08CC",
@@ -570,7 +736,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Battle Graphics. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Battle Graphics. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F78",
+        "hex": "bcd5e8e8e0d900c1e6d5e4dcddd7e7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF0921",
@@ -591,7 +763,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Intitulé du générique original des contributeurs : Battle Graphics. Crédits conservés en anglais, sans incidence sur les instructions de jeu."
+    "motif": "Intitulé du générique original des contributeurs : Battle Graphics. Crédits conservés en anglais, sans incidence sur les instructions de jeu.",
+    "rom_checks": [
+      {
+        "site": "0x1FB0F84",
+        "hex": "bcd5e8e8e0d900c1e6d5e4dcddd7e7fefefefefefeff"
+      }
+    ]
   },
   {
     "offset": "0x1EF1906",
@@ -618,7 +796,23 @@
     "de": "1. UG",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E5BB54",
+        "hex": "a2ad00cfc1ff",
+        "widths": [
+          29
+        ]
+      },
+      {
+        "site": "0x1E5BB64",
+        "hex": "a2ad00cfc1ff",
+        "widths": [
+          29
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F0783F",
@@ -645,7 +839,17 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Nom anglais volontairement conservé de l’espèce et de sa forme Oricorio-Pa’u."
+    "motif": "Nom anglais volontairement conservé de l’espèce et de sa forme Oricorio-Pa’u.",
+    "rom_checks": [
+      {
+        "site": "0x1E6B18C",
+        "hex": "c9e6ddd7e3e6dde3aecad5b4e9ff"
+      },
+      {
+        "site": "0x1E6B19C",
+        "hex": "c9e6ddd7e3e6dde3aecad5b4e9ff"
+      }
+    ]
   },
   {
     "offset": "0x1F0DD50",
@@ -666,7 +870,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "TM : abréviation allemande officielle de Technische Maschine, identique à EN."
+    "motif": "TM : abréviation allemande officielle de Technische Maschine, identique à EN.",
+    "rom_checks": [
+      {
+        "site": "0x1E6EF36",
+        "hex": "cec7ff"
+      }
+    ]
   },
   {
     "offset": "0x1F1A9C6",
@@ -711,7 +921,44 @@
     "de": "Ein",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E74DA8",
+        "hex": "bfdde2ff",
+        "widths": [
+          15
+        ]
+      },
+      {
+        "site": "0x1E74C91",
+        "hex": "bfdde2ff",
+        "widths": [
+          15
+        ]
+      },
+      {
+        "site": "0x1E74E05",
+        "hex": "bfdde2ff",
+        "widths": [
+          15
+        ]
+      },
+      {
+        "site": "0x1E74CEE",
+        "hex": "bfdde2ff",
+        "widths": [
+          15
+        ]
+      },
+      {
+        "site": "0x1E74D4B",
+        "hex": "bfdde2ff",
+        "widths": [
+          15
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F204FA",
@@ -733,7 +980,13 @@
     "source_modified": false,
     "decision": "patch séparé",
     "motif": "Buffer verbal is : consommateur 0x1F1F9DC du lot B-679 omet FD02. Corriger ensemble ist/war, le placeholder et Sandslash ; aucune réédition hors lot ici.",
-    "follow_up": "B-1029"
+    "follow_up": "B-1029",
+    "rom_checks": [
+      {
+        "site": "0x1E76D7B",
+        "hex": "dde7ff"
+      }
+    ]
   },
   {
     "offset": "0x1F204FD",
@@ -755,7 +1008,13 @@
     "source_modified": false,
     "decision": "patch séparé",
     "motif": "Buffer verbal was : consommateur 0x1F1F9DC du lot B-679 omet FD02. Corriger ensemble ist/war, le placeholder et Sandslash ; aucune réédition hors lot ici.",
-    "follow_up": "B-1029"
+    "follow_up": "B-1029",
+    "rom_checks": [
+      {
+        "site": "0x1E76E95",
+        "hex": "ebd5e7ff"
+      }
+    ]
   },
   {
     "offset": "0x1F4847D",
@@ -776,7 +1035,17 @@
     "de": "Also… mehr Zeit konnte ich\\nam Ende nicht gewinnen…",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E5DE77",
+        "hex": "bbe0e7e3adadad00e1d9dce600d4d9dde800dfe3e2e2e8d900ddd7dcfed5e100bfe2d8d900e2ddd7dce800dbd9ebdde2e2d9e2adadadff",
+        "widths": [
+          153,
+          137
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F4B6D0",
@@ -797,7 +1066,21 @@
     "de": "Wow, <0xFD><0x01>…\\pProf. Log hat wohl einen\\nwürdigen Herausforderer gewählt!\\p…aber im Ernst: Glückwunsch!\\pDu bist jetzt der neue Champ\\nvon Borrius!",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E7E9BE",
+        "hex": "d1e3ebb800fd01adadadfbcae6e3daad00c6e3db00dcd5e800ebe3dce000d9dde2d9e200ebf6e6d8dddbd9e2fec2d9e6d5e9e7dae3e6d8d9e6d9e600dbd9ebf4dce0e8abfbadadadd5d6d9e600dde100bfe6e2e7e8f000c1e0f6d7dfebe9e2e7d7dcabfbbee900d6dde7e800ded9e8eee800d8d9e600e2d9e9d900bddcd5e1e400eae3e2febce3e6e6dde9e7abff",
+        "widths": [
+          98,
+          185,
+          130,
+          165,
+          183,
+          43
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F4CAEF",
@@ -818,7 +1101,17 @@
     "de": "Warum… warum konntest du\\nnicht einfach…?",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E8D7A8",
+        "hex": "d1d5e6e9e1adadad00ebd5e6e9e100dfe3e2e2e8d9e7e800d8e900e2ddd7dce8fed9dde2dad5d7dcadadadacff",
+        "widths": [
+          177,
+          59
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F4E26F",
@@ -839,7 +1132,21 @@
     "de": "<0xFC><0x01><0x04>WARNUNG!<0xFC><0x01><0x02>\\pSenkst du die Kampfschwierigkeit,\\nkannst du sie bis zum Spielende\\lnur noch bis Schwierig erhöhen!\\pWillst du die Kampfschwierigkeit\\nWIRKLICH senken?",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1EBD7FC",
+        "hex": "fc0104d1bbccc8cfc8c1abfc0102fbcdd9e2dfe7e800d8e900d8ddd900c5d5e1e4dae7d7dcebddd9e6dddbdfd9dde8b8fedfd5e2e2e7e800d8e900e7ddd900d6dde700eee9e100cde4ddd9e0d9e2d8d9fae2e9e600e2e3d7dc00d6dde700cdd7dcebddd9e6dddb00d9e6dcf5dcd9e2abfbd1dde0e0e7e800d8e900d8ddd900c5d5e1e4dae7d7dcebddd9e6dddbdfd9dde8fed1c3ccc5c6c3bdc200e7d9e2dfd9e2acff",
+        "widths": [
+          48,
+          180,
+          171,
+          173,
+          173,
+          92
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F4E328",
@@ -860,7 +1167,21 @@
     "de": "<0xFC><0x01><0x04>WARNUNG!<0xFC><0x01><0x02>\\pSenkst du die Kampfschwierigkeit,\\nkannst du sie bis zum Spielende\\lnicht mehr erhöhen!\\pWillst du die Kampfschwierigkeit\\nWIRKLICH senken?",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1EBD7F8",
+        "hex": "fc0104d1bbccc8cfc8c1abfc0102fbcdd9e2dfe7e800d8e900d8ddd900c5d5e1e4dae7d7dcebddd9e6dddbdfd9dde8b8fedfd5e2e2e7e800d8e900e7ddd900d6dde700eee9e100cde4ddd9e0d9e2d8d9fae2ddd7dce800e1d9dce600d9e6dcf5dcd9e2abfbd1dde0e0e7e800d8e900d8ddd900c5d5e1e4dae7d7dcebddd9e6dddbdfd9dde8fed1c3ccc5c6c3bdc200e7d9e2dfd9e2acff",
+        "widths": [
+          48,
+          180,
+          171,
+          107,
+          173,
+          92
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F4E3CB",
@@ -881,7 +1202,19 @@
     "de": "HINWEIS!\\pDamit die neue Rätselstufe gilt,\\nmusst du das Gebiet\\l<0xFC><0x01><0x06>vielleicht<0xFC><0x01><0x02> verlassen\\lund erneut betreten.<0xFC><0x09>",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1EBDAFC",
+        "hex": "c2c3c8d1bfc3cdabfbbed5e1dde800d8ddd900e2d9e9d900ccf4e8e7d9e0e7e8e9dad900dbdde0e8b8fee1e9e7e7e800d8e900d8d5e700c1d9d6ddd9e800fc0106eaddd9e0e0d9ddd7dce8fc0102faead9e6e0d5e7e7d9e200e9e2d800d9e6e2d9e9e800d6d9e8e6d9e8d9e2adfc09ff",
+        "widths": [
+          48,
+          175,
+          166,
+          166
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F4E454",
@@ -902,7 +1235,21 @@
     "de": "HINWEIS!\\pIm Cube Space gilt die neue\\nRätselstufe anders als sonst\\l<0xFC><0x01><0x06>sofort<0xFC><0x01><0x02>.\\pDu musst das Gebiet NICHT\\nneu laden.<0xFC><0x09>",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1EBDAF8",
+        "hex": "c2c3c8d1bfc3cdabfbc3e100bde9d6d900cde4d5d7d900dbdde0e800d8ddd900e2d9e9d9feccf4e8e7d9e0e7e8e9dad900d5e2d8d9e6e700d5e0e700e7e3e2e7e8fafc0106e7e3dae3e6e8fc0102adfbbee900e1e9e7e7e800d8d5e700c1d9d6ddd9e800c8c3bdc2ce00e2d9e9fee0d5d8d9e2adfc09ff",
+        "widths": [
+          48,
+          155,
+          153,
+          37,
+          166,
+          33
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F4F9BA",
@@ -923,7 +1270,18 @@
     "de": "Bindungen geben Kraft! Gewinne\\ndie Pokémon-Liga mit nur einem\\nPokémon! Beweise eure Bindung!",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E7E164",
+        "hex": "bcdde2d8e9e2dbd9e200dbd9d6d9e200c5e6d5dae8ab00c1d9ebdde2e2d9fed8ddd900cae3df1be1e3e2aec6dddbd500e1dde800e2e9e600d9dde2d9e1fecae3df1be1e3e2ab00bcd9ebd9dde7d900d9e9e6d900bcdde2d8e9e2dbabff",
+        "widths": [
+          167,
+          166,
+          170
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F4FECD",
@@ -944,7 +1302,22 @@
     "de": "Ich, die Verkörperung der Erde…\\nvon einem Oberflächenbewohner\\lbesiegt?\\pDoch ich, der Maulwurfmann,\\nwerde eines Tages Rache nehmen!\\pDas schwöre ich im Namen\\naller Maulwurfmenschen!",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E7E4D0",
+        "hex": "c3d7dcb800d8ddd900d0d9e6dff5e6e4d9e6e9e2db00d8d9e600bfe6d8d9adadadfeeae3e200d9dde2d9e100c9d6d9e6dae0f4d7dcd9e2d6d9ebe3dce2d9e6fad6d9e7ddd9dbe8acfbbee3d7dc00ddd7dcb800d8d9e600c7d5e9e0ebe9e6dae1d5e2e2b800ebd9e6d8d9fed9dde2d9e700ced5dbd9e700ccd5d7dcd900e2d9dce1d9e2abfbbed5e700e7d7dcebf5e6d900ddd7dc00dde100c8d5e1d9e200d5e0e0d9e6fec7d5e9e0ebe9e6dae1d9e2e7d7dcd9e2abff",
+        "widths": [
+          185,
+          164,
+          44,
+          187,
+          143,
+          169,
+          96
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F519F1",
@@ -965,7 +1338,21 @@
     "de": "Was? Nach all dem…\\nhab ich einfach verloren?\\pTss… Papa wird mir das\\nnoch ewig vorhalten…\\pDu gewinnst… aber nächstes Mal\\nläuft es anders, versprochen!",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E7EBB5",
+        "hex": "d1d5e7ac00c8d5d7dc00d5e0e000d8d9e1adadad00dcd5d600ddd7dcfed9dde2dad5d7dc00ead9e6e0e3e6d9e2acfbcee7e7adadad00cad5e4d500ebdde6d800e1dde600d8d5e700e2e3d7dc00d9ebdddbfeeae3e6dcd5e0e8d9e2adadadfbbee900dbd9ebdde2e2e7e8adadad00d5d6d9e600e2f4d7dce7e8d9e700c7d5e0fee0f4e9dae800d9e700d5e2d8d9e6e7b800ead9e6e7e4e6e3d7dcd9e2abff",
+        "widths": [
+          160,
+          94,
+          189,
+          65,
+          177,
+          162
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F5297C",
@@ -986,7 +1373,19 @@
     "de": "Du bist noch immer super stark,\\n<0xFD><0x01>!\\pDas hat so viel Spaß gemacht!\\nGut, dass ich so weit gereist bin!",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E7EEE4",
+        "hex": "bee900d6dde7e800e2e3d7dc00dde1e1d9e6fee7e9e4d9e600e7e8d5e6dfb800fd01abfbbed5e700dcd5e800e7e300eaddd9e000cde4d51500dbd9e1d5d7dce8abfec1e9e8b800d8d5e7e700ddd7dc00e7e300ebd9dde800dbd9e6d9dde7e800d6dde2abff",
+        "widths": [
+          100,
+          131,
+          167,
+          186
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F52A48",
@@ -1007,7 +1406,16 @@
     "de": "Ach… Mist…",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1E7EF87",
+        "hex": "bbd7dcadadad00c7dde7e8adadadff",
+        "widths": [
+          74
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F530F6",
@@ -1028,7 +1436,16 @@
     "de": "Paar süßer runder Augen",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris."
+    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris.",
+    "rom_checks": [
+      {
+        "site": "0x1FE67C4",
+        "hex": "cad5d5e600e7f615d9e600e6e9e2d8d9e600bbe9dbd9e2ff",
+        "widths": [
+          131
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F53106",
@@ -1046,10 +1463,19 @@
       }
     ],
     "persistant": true,
-    "de": "Paar leuchtend oranger Wangen",
+    "de": "Paar knalloranger Wangen",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris."
+    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris. La ligne finale inclut aussi « mit dem » : 185 pixels après expansion, pas seulement la largeur du buffer isolé.",
+    "rom_checks": [
+      {
+        "site": "0x1FE67C8",
+        "hex": "cad5d5e600dfe2d5e0e0e3e6d5e2dbd9e600d1d5e2dbd9e2ff",
+        "widths": [
+          134
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F5311B",
@@ -1070,7 +1496,16 @@
     "de": "gelangweilten Blick",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris."
+    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris.",
+    "rom_checks": [
+      {
+        "site": "0x1FE67CC",
+        "hex": "dbd9e0d5e2dbebd9dde0e8d9e200bce0ddd7dfff",
+        "widths": [
+          103
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F53132",
@@ -1091,7 +1526,16 @@
     "de": "breitesten Lächeln",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris."
+    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris.",
+    "rom_checks": [
+      {
+        "site": "0x1FE67D0",
+        "hex": "d6e6d9dde8d9e7e8d9e200c6f4d7dcd9e0e2ff",
+        "widths": [
+          99
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F5604A",
@@ -1112,7 +1556,13 @@
     "de": null,
     "source_modified": false,
     "decision": "exclu",
-    "motif": "A-Z : ordre alphabétique identique en allemand ; espace initial structurel conservé."
+    "motif": "A-Z : ordre alphabétique identique en allemand ; espace initial structurel conservé.",
+    "rom_checks": [
+      {
+        "site": "0x1EBE990",
+        "hex": "00bbaed4ff"
+      }
+    ]
   },
   {
     "offset": "0x1F57F4B",
@@ -1139,7 +1589,17 @@
     "de": "{COLOR}ÉOoh ooh ahh!",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Cri/onomatopée sans contenu lexical anglais ; couleur intacte, aucune traduction requise."
+    "motif": "Cri/onomatopée sans contenu lexical anglais ; couleur intacte, aucune traduction requise.",
+    "rom_checks": [
+      {
+        "site": "0x1E81503",
+        "hex": "fc0106c9e3dc00e3e3dc00d5dcdcabff"
+      },
+      {
+        "site": "0x1E81523",
+        "hex": "fc0106c9e3dc00e3e3dc00d5dcdcabff"
+      }
+    ]
   },
   {
     "offset": "0x1F62908",
@@ -1176,6 +1636,16 @@
         "site": "0x1E7A6F4",
         "reason": "Faux pointeur aligné : séquence 29 E2 08 29 F6 09 (setflag 0x08E2, setflag 0x09F6), aucun opérande de pointeur."
       }
+    ],
+    "rom_checks": [
+      {
+        "site": "0x1E873B4",
+        "hex": "c3d7dc00d6dde200dbd9e7d7dcebe3e1e1d9e2b800e2d5e8f6e6e0ddd7dcabff"
+      },
+      {
+        "site": "0x1E8738D",
+        "hex": "c3d7dc00d6dde200dbd9e7d7dcebe3e1e1d9e2b800e2d5e8f6e6e0ddd7dcabff"
+      }
     ]
   },
   {
@@ -1197,7 +1667,13 @@
     "de": "{COLOR}ÉKyu! Kyu!",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Cri/onomatopée sans contenu lexical anglais ; couleur intacte, aucune traduction requise."
+    "motif": "Cri/onomatopée sans contenu lexical anglais ; couleur intacte, aucune traduction requise.",
+    "rom_checks": [
+      {
+        "site": "0x1E8FD22",
+        "hex": "fc0106c5ede9ab00c5ede9abff"
+      }
+    ]
   },
   {
     "offset": "0x1F70D64",
@@ -1218,7 +1694,13 @@
     "de": "Grim Woods<0xFB><0x7B> Cinder Volcano\n<0x7C> Dresco Town",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E93109",
+        "hex": "c1e6dde100d1e3e3d8e7fb7b00bddde2d8d9e600d0e3e0d7d5e2e3fe7c00bee6d9e7d7e300cee3ebe2ff"
+      }
+    ]
   },
   {
     "offset": "0x1F70DB2",
@@ -1239,7 +1721,13 @@
     "de": "Route 5\n\"Wet Valley\"<0xFB><0x79> Route 4, Cinder Volcano\n<0x7B> Crater Town, Pokémon Day Care",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E93124",
+        "hex": "cce3e9e8d900a6feb1d1d9e800d0d5e0e0d9edb2fb7900cce3e9e8d900a5b800bddde2d8d9e600d0e3e0d7d5e2e3fe7b00bde6d5e8d9e600cee3ebe2b800cae3df1be1e3e200bed5ed00bdd5e6d9ff"
+      }
+    ]
   },
   {
     "offset": "0x1F70E01",
@@ -1260,7 +1748,13 @@
     "de": "Route 5\n\"Wet Valley\"<0xFB><0x79> Pokémon Day Care\n<0x7A> Crater Town<0xFA><0x7C> Route 4",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E9312D",
+        "hex": "cce3e9e8d900a6feb1d1d9e800d0d5e0e0d9edb2fb7900cae3df1be1e3e200bed5ed00bdd5e6d9fe7a00bde6d5e8d9e600cee3ebe2fa7c00cce3e9e8d900a5ff"
+      }
+    ]
   },
   {
     "offset": "0x1F70FA9",
@@ -1281,7 +1775,13 @@
     "de": "Route 6\n\"Potato Path\"<0xFB><0x79> Valley Cave\n<0x7A> Auburn Waterway<0xFA><0x7B> Route 7, Frost Mountain<0xFA><0x7C> Route 14",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E9317E",
+        "hex": "cce3e9e8d900a7feb1cae3e8d5e8e300cad5e8dcb2fb7900d0d5e0e0d9ed00bdd5ead9fe7a00bbe9d6e9e6e200d1d5e8d9e6ebd5edfa7b00cce3e9e8d900a8b800c0e6e3e7e800c7e3e9e2e8d5dde2fa7c00cce3e9e8d900a2a5ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71004",
@@ -1302,7 +1802,13 @@
     "de": "Route 7\n\"Island's End\"<0xFB><0x79> Frost Mountain, Route 8\n<0x7A> Route 9<0xFA><0x7C> Route 6",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E93187",
+        "hex": "cce3e9e8d900a8feb1c3e7e0d5e2d8b4e700bfe2d8b2fb7900c0e6e3e7e800c7e3e9e2e8d5dde2b800cce3e9e8d900a9fe7a00cce3e9e8d900aafa7c00cce3e9e8d900a7ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71049",
@@ -1323,7 +1829,13 @@
     "de": "Route 7\n\"Island's End\"<0xFB><0x7A> Route 9\n<0x7B> Frost Mountain, Route 8<0xFA><0x7C> Route 6",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E93190",
+        "hex": "cce3e9e8d900a8feb1c3e7e0d5e2d8b4e700bfe2d8b2fb7a00cce3e9e8d900aafe7b00c0e6e3e7e800c7e3e9e2e8d5dde2b800cce3e9e8d900a9fa7c00cce3e9e8d900a7ff"
+      }
+    ]
   },
   {
     "offset": "0x1F7109D",
@@ -1344,7 +1856,13 @@
     "de": "Route 8\n\"Frost Mountain Peak\"<0xFB><0x79> Blizzard City\n<0x7A> Frost Mountain, Route 7",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E931A2",
+        "hex": "cce3e9e8d900a9feb1c0e6e3e7e800c7e3e9e2e8d5dde200cad9d5dfb2fb7900bce0ddeeeed5e6d800bddde8edfe7a00c0e6e3e7e800c7e3e9e2e8d5dde2b800cce3e9e8d900a8ff"
+      }
+    ]
   },
   {
     "offset": "0x1F7114F",
@@ -1365,7 +1883,13 @@
     "de": "Route 9\n\"Autl Woods\"<0xFB><0x79> Route 7, Frost Mountain\n<0x7A> Tehl Town",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E931BD",
+        "hex": "cce3e9e8d900aafeb1bbe9e8e000d1e3e3d8e7b2fb7900cce3e9e8d900a8b800c0e6e3e7e800c7e3e9e2e8d5dde2fe7a00ced9dce000cee3ebe2ff"
+      }
+    ]
   },
   {
     "offset": "0x1F7118A",
@@ -1386,7 +1910,13 @@
     "de": "Route 9\n\"Autl Woods\"<0xFB><0x79> Route 7, Frost Mountain\n<0x7C> Tehl Town, Route 10",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E931C6",
+        "hex": "cce3e9e8d900aafeb1bbe9e8e000d1e3e3d8e7b2fb7900cce3e9e8d900a8b800c0e6e3e7e800c7e3e9e2e8d5dde2fe7c00ced9dce000cee3ebe2b800cce3e9e8d900a2a1ff"
+      }
+    ]
   },
   {
     "offset": "0x1F711FF",
@@ -1407,7 +1937,13 @@
     "de": "Route 10\n\"Autumn River\"<0xFB><0x7B> Tehl Town\n<0x79> Auburn Waterway<0xFA><0x7C> Fallshore City",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E931D8",
+        "hex": "cce3e9e8d900a2a1feb1bbe9e8e9e1e200ccddead9e6b2fb7b00ced9dce000cee3ebe2fe7900bbe9d6e9e6e200d1d5e8d9e6ebd5edfa7c00c0d5e0e0e7dce3e6d900bddde8edff"
+      }
+    ]
   },
   {
     "offset": "0x1F71246",
@@ -1428,7 +1964,13 @@
     "de": "Route 10\n\"Autumn River\"<0xFB><0x7B> Tehl Town, Auburn Waterway\n<0x7C> Fallshore City",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E931E1",
+        "hex": "cce3e9e8d900a2a1feb1bbe9e8e9e1e200ccddead9e6b2fb7b00ced9dce000cee3ebe2b800bbe9d6e9e6e200d1d5e8d9e6ebd5edfe7c00c0d5e0e0e7dce3e6d900bddde8edff"
+      }
+    ]
   },
   {
     "offset": "0x1F7129E",
@@ -1449,7 +1991,13 @@
     "de": "Auburn Waterway<0xFB><0x79> Route 6, Valley Cave\n<0x7A> Route 10",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E931F3",
+        "hex": "bbe9d6e9e6e200d1d5e8d9e6ebd5edfb7900cce3e9e8d900a7b800d0d5e0e0d9ed00bdd5ead9fe7a00cce3e9e8d900a2a1ff"
+      }
+    ]
   },
   {
     "offset": "0x1F7139B",
@@ -1470,7 +2018,13 @@
     "de": "Route 11\n\"The Cliff Caves\"<0xFB><0x7B> Fallshore City\n<0x7C> Epidimy Town<0xFA><0x79> Tarmigan Town",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E93220",
+        "hex": "cce3e9e8d900a2a2feb1cedcd900bde0dddada00bdd5ead9e7b2fb7b00c0d5e0e0e7dce3e6d900bddde8edfe7c00bfe4ddd8dde1ed00cee3ebe2fa7900ced5e6e1dddbd5e200cee3ebe2ff"
+      }
+    ]
   },
   {
     "offset": "0x1F714DE",
@@ -1491,7 +2045,13 @@
     "de": "Thundercap Mt.<0xFB><0x7B> Epidimy Town\n<0x7C> Antisis City",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E93244",
+        "hex": "cedce9e2d8d9e6d7d5e400c7e8adfb7b00bfe4ddd8dde1ed00cee3ebe2fe7c00bbe2e8dde7dde700bddde8edff"
+      }
+    ]
   },
   {
     "offset": "0x1F71685",
@@ -1512,7 +2072,13 @@
     "de": "Route 12\n\"West Thundercap Steps\"<0xFB><0x79> Dehara City\n<0x7A> Tarmigan Town<0xFA><0x7B> Route 14",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E93268",
+        "hex": "cce3e9e8d900a2a3feb1d1d9e7e800cedce9e2d8d9e6d7d5e400cde8d9e4e7b2fb7900bed9dcd5e6d500bddde8edfe7a00ced5e6e1dddbd5e200cee3ebe2fa7b00cce3e9e8d900a2a5ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71962",
@@ -1533,7 +2099,13 @@
     "de": "Route 13\n\"The Borrius Channel\"<0xFB><0x79> Route 4, Cinder Volcano,\nGrim Woods<0xFA><0x7A> Route 14<0xFA><0x7C> Dehara City",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E932E6",
+        "hex": "cce3e9e8d900a2a4feb1cedcd900bce3e6e6dde9e700bddcd5e2e2d9e0b2fb7900cce3e9e8d900a5b800bddde2d8d9e600d0e3e0d7d5e2e3b8fec1e6dde100d1e3e3d8e7fa7a00cce3e9e8d900a2a5fa7c00bed9dcd5e6d500bddde8edff"
+      }
+    ]
   },
   {
     "offset": "0x1F719C0",
@@ -1554,7 +2126,13 @@
     "de": "Route 13\n\"The Borrius Channel\"<0xFB><0x79> Route 4, Cinder Volcano,\nGrim Woods<0xFA><0x7A> Route 14",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E932EF",
+        "hex": "cce3e9e8d900a2a4feb1cedcd900bce3e6e6dde9e700bddcd5e2e2d9e0b2fb7900cce3e9e8d900a5b800bddde2d8d9e600d0e3e0d7d5e2e3b8fec1e6dde100d1e3e3d8e7fa7a00cce3e9e8d900a2a5ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71A10",
@@ -1575,7 +2153,13 @@
     "de": "Route 14\n\"The Borrius Channel\"<0xFB><0x79> Route 13\n<0x7B> Route 6, Ruins of Void<0xFA><0x7C> Route 12",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E932F8",
+        "hex": "cce3e9e8d900a2a5feb1cedcd900bce3e6e6dde9e700bddcd5e2e2d9e0b2fb7900cce3e9e8d900a2a4fe7b00cce3e9e8d900a7b800cce9dde2e700e3da00d0e3ddd8fa7c00cce3e9e8d900a2a3ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71A5E",
@@ -1596,7 +2180,13 @@
     "de": "Route 14\n\"The Borrius Channel\"<0xFB><0x7B> Route 6\n<0x7C> Ruins of Void, Route 12",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E93301",
+        "hex": "cce3e9e8d900a2a5feb1cedcd900bce3e6e6dde9e700bddcd5e2e2d9e0b2fb7b00cce3e9e8d900a7fe7c00cce9dde2e700e3da00d0e3ddd8b800cce3e9e8d900a2a3ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71AA1",
@@ -1617,7 +2207,13 @@
     "de": "Great Desert<0xFB><0x7B> Dehara City\n<0x7C> Gurun Town",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E9330A",
+        "hex": "c1e6d9d5e800bed9e7d9e6e8fb7b00bed9dcd5e6d500bddde8edfe7c00c1e9e6e9e200cee3ebe2ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71BE6",
@@ -1638,7 +2234,13 @@
     "de": "Vivill Woods<0xFB><0x79> Vivill Town\n<0x7A> Gurun Town",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E9332E",
+        "hex": "d0ddeadde0e000d1e3e3d8e7fb7900d0ddeadde0e000cee3ebe2fe7a00c1e9e6e9e200cee3ebe2ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71CC3",
@@ -1659,7 +2261,13 @@
     "de": "Route 15\n\"Northsea Stretch\"<0xFB><0x7B> Route 2, Icicle Cave\n<0x7C> Vivill Town",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E93376",
+        "hex": "cce3e9e8d900a2a6feb1c8e3e6e8dce7d9d500cde8e6d9e8d7dcb2fb7b00cce3e9e8d900a3b800c3d7ddd7e0d900bdd5ead9fe7c00d0ddeadde0e000cee3ebe2ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71D04",
@@ -1680,7 +2288,13 @@
     "de": "Route 16\n\"Barren Canyon\"<0xFB><0x79> Gurun Town\n<0x7A> Antisis City<0xFA><0x7C> Route 17",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E9337F",
+        "hex": "cce3e9e8d900a2a7feb1bcd5e6e6d9e200bdd5e2ede3e2b2fb7900c1e9e6e9e200cee3ebe2fe7a00bbe2e8dde7dde700bddde8edfa7c00cce3e9e8d900a2a8ff"
+      }
+    ]
   },
   {
     "offset": "0x1F71F45",
@@ -1701,7 +2315,13 @@
     "de": "Antisis City Port<0xFB><0x7B> Antisis City",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E933BE",
+        "hex": "bbe2e8dde7dde700bddde8ed00cae3e6e8fb7b00bbe2e8dde7dde700bddde8edff"
+      }
+    ]
   },
   {
     "offset": "0x1F71F92",
@@ -1722,7 +2342,13 @@
     "de": "Route 17\n\"Eastern Bluffs\"<0xFB><0x7B> Route 16\n<0x7C> Seaport City",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E933D0",
+        "hex": "cce3e9e8d900a2a8feb1bfd5e7e8d9e6e200bce0e9dadae7b2fb7b00cce3e9e8d900a2a7fe7c00cdd9d5e4e3e6e800bddde8edff"
+      }
+    ]
   },
   {
     "offset": "0x1F71FC6",
@@ -1743,7 +2369,13 @@
     "de": "Battle Frontier<0xFB><0x79> Battle Tower, Battle Sands\n<0x7B> Battle Mine<0xFA><0x7C> Battle Circus",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E933D9",
+        "hex": "bcd5e8e8e0d900c0e6e3e2e8ddd9e6fb7900bcd5e8e8e0d900cee3ebd9e6b800bcd5e8e8e0d900cdd5e2d8e7fe7b00bcd5e8e8e0d900c7dde2d9fa7c00bcd5e8e8e0d900bddde6d7e9e7ff"
+      }
+    ]
   },
   {
     "offset": "0x1F723F8",
@@ -1764,7 +2396,13 @@
     "de": "Magnolia Fields<0xFB><0x7B> Magnolia Town\n<0x7C> Redwood Village",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire."
+    "motif": "Panneau directionnel composé exclusivement de toponymes EN volontairement conservés, de numéros de route et de flèches ; y compris le nom propre Pokémon Day Care et les surnoms des routes. Aucun dialogue commun à traduire.",
+    "rom_checks": [
+      {
+        "site": "0x1E934BA",
+        "hex": "c7d5dbe2e3e0ddd500c0ddd9e0d8e7fb7b00c7d5dbe2e3e0ddd500cee3ebe2fe7c00ccd9d8ebe3e3d800d0dde0e0d5dbd9ff"
+      }
+    ]
   },
   {
     "offset": "0x1F77BEA",
@@ -1785,7 +2423,16 @@
     "de": "<0xF8><0x0C>Wahl <0xF8><0x00>Änd. <0xF8><0x01>OK <0xF8><0x02><0xF8><0x03>Wesen <0xF8><0x04><0xFC><0x01><0x05><0xFC><0x03><0x04>Entw.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1ED2C8C",
+        "hex": "f80cd1d5dce000f800f1e2d8ad00f801c9c500f802f803d1d9e7d9e200f804fc0105fc0304bfe2e8ebadff",
+        "widths": [
+          184
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F77CC5",
@@ -1806,7 +2453,16 @@
     "de": "k.A.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1ED2F74",
+        "hex": "dfadbbadff",
+        "widths": [
+          21
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F77CED",
@@ -1827,7 +2483,16 @@
     "de": "TMs/VMs",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FB6AFC",
+        "hex": "cec7e7bad0c7e7ff",
+        "widths": [
+          40
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F94416",
@@ -1854,7 +2519,23 @@
     "de": "AN",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1EB782C",
+        "hex": "bbc8ff",
+        "widths": [
+          12
+        ]
+      },
+      {
+        "site": "0x1EB7878",
+        "hex": "bbc8ff",
+        "widths": [
+          12
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97D0E",
@@ -1875,7 +2556,16 @@
     "de": "Solo:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Angr.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Vert.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Solo ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Solo ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE6590",
+        "hex": "cde3e0e3f0fc1330fc01072ebbe2dbe6adfc1368fc0108aed0d9e6e8adff",
+        "widths": [
+          137
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97D31",
@@ -1896,7 +2586,16 @@
     "de": "Mutig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Angr.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Init.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Mutig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Mutig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE6594",
+        "hex": "c7e9e8dddbf0fc1330fc01072ebbe2dbe6adfc1368fc0108aec3e2dde8adff",
+        "widths": [
+          135
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97D51",
@@ -1917,7 +2616,16 @@
     "de": "Hart:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Angr.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.A.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Hart ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Hart ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE6598",
+        "hex": "c2d5e6e8f0fc1330fc01072ebbe2dbe6adfc1368fc0108aecde4adbbadff",
+        "widths": [
+          138
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97D75",
@@ -1938,7 +2646,16 @@
     "de": "Frech:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Angr.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.V.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Frech ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Frech ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE659C",
+        "hex": "c0e6d9d7dcf0fc1330fc01072ebbe2dbe6adfc1368fc0108aecde4add0adff",
+        "widths": [
+          138
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97D99",
@@ -1959,7 +2676,16 @@
     "de": "Kühn:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Vert.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Angr.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Kühn ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Kühn ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65A0",
+        "hex": "c5f6dce2f0fc1330fc01072ed0d9e6e8adfc1368fc0108aebbe2dbe6adff",
+        "widths": [
+          137
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97DC1",
@@ -1980,7 +2706,16 @@
     "de": "Locker:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Vert.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Init.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Locker ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Locker ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65A8",
+        "hex": "c6e3d7dfd9e6f0fc1330fc01072ed0d9e6e8adfc1368fc0108aec3e2dde8adff",
+        "widths": [
+          135
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97DE4",
@@ -2001,7 +2736,16 @@
     "de": "Pfiffig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Vert.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.A.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Pfiffig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Pfiffig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65AC",
+        "hex": "cadadddadadddbf0fc1330fc01072ed0d9e6e8adfc1368fc0108aecde4adbbadff",
+        "widths": [
+          138
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97E08",
@@ -2022,7 +2766,16 @@
     "de": "Lasch:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Vert.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.V.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Lasch ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Lasch ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65B0",
+        "hex": "c6d5e7d7dcf0fc1330fc01072ed0d9e6e8adfc1368fc0108aecde4add0adff",
+        "widths": [
+          138
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97E29",
@@ -2043,7 +2796,16 @@
     "de": "Scheu:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Init.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Angr.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Scheu ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Scheu ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65B4",
+        "hex": "cdd7dcd9e9f0fc1330fc01072ec3e2dde8adfc1368fc0108aebbe2dbe6adff",
+        "widths": [
+          137
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97E49",
@@ -2064,7 +2826,16 @@
     "de": "Hastig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Init.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Vert.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Hastig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Hastig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65B8",
+        "hex": "c2d5e7e8dddbf0fc1330fc01072ec3e2dde8adfc1368fc0108aed0d9e6e8adff",
+        "widths": [
+          137
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97E72",
@@ -2085,7 +2856,16 @@
     "de": "Froh:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Init.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.A.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Froh ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Froh ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65C0",
+        "hex": "c0e6e3dcf0fc1330fc01072ec3e2dde8adfc1368fc0108aecde4adbbadff",
+        "widths": [
+          138
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97E93",
@@ -2106,7 +2886,16 @@
     "de": "Naiv:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Init.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.V.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Naiv ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Naiv ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65C4",
+        "hex": "c8d5ddeaf0fc1330fc01072ec3e2dde8adfc1368fc0108aecde4add0adff",
+        "widths": [
+          138
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97EB4",
@@ -2127,7 +2916,16 @@
     "de": "Mäßig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.A.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Angr.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Mäßig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Mäßig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65C8",
+        "hex": "c7f415dddbf0fc1330fc01072ecde4adbbadfc1368fc0108aebbe2dbe6adff",
+        "widths": [
+          137
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97ED7",
@@ -2148,7 +2946,16 @@
     "de": "Mild:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.A.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Vert.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Mild ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Mild ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65CC",
+        "hex": "c7dde0d8f0fc1330fc01072ecde4adbbadfc1368fc0108aed0d9e6e8adff",
+        "widths": [
+          137
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97EF9",
@@ -2169,7 +2976,16 @@
     "de": "Ruhig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.A.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Init.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Ruhig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Ruhig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65D0",
+        "hex": "cce9dcdddbf0fc1330fc01072ecde4adbbadfc1368fc0108aec3e2dde8adff",
+        "widths": [
+          135
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97F44",
@@ -2190,7 +3006,16 @@
     "de": "Still:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.V.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Angr.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Still ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Still ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65DC",
+        "hex": "cde8dde0e0f0fc1330fc01072ecde4add0adfc1368fc0108aebbe2dbe6adff",
+        "widths": [
+          137
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97F65",
@@ -2211,7 +3036,16 @@
     "de": "Zart:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.V.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Vert.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Zart ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Zart ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65E0",
+        "hex": "d4d5e6e8f0fc1330fc01072ecde4add0adfc1368fc0108aed0d9e6e8adff",
+        "widths": [
+          137
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97F89",
@@ -2232,7 +3066,16 @@
     "de": "Forsch:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.V.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Init.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Forsch ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Forsch ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65E4",
+        "hex": "c0e3e6e7d7dcf0fc1330fc01072ecde4add0adfc1368fc0108aec3e2dde8adff",
+        "widths": [
+          135
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F97FAA",
@@ -2253,7 +3096,16 @@
     "de": "Sacht:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.V.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.A.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Wesen officiel Sacht ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
+    "motif": "Wesen officiel Sacht ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés.",
+    "rom_checks": [
+      {
+        "site": "0x1FE65E8",
+        "hex": "cdd5d7dce8f0fc1330fc01072ecde4add0adfc1368fc0108aecde4adbbadff",
+        "widths": [
+          138
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F99AF7",
@@ -2274,7 +3126,13 @@
     "de": "Protein{CLEAR_TO} {FONT_SMALL}2 BP",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Nom officiel DE identique à EN : Protein. BP conservé comme unité compétitive du build ; alignement FC13 et petite police inchangés."
+    "motif": "Nom officiel DE identique à EN : Protein. BP conservé comme unité compétitive du build ; alignement FC13 et petite police inchangés.",
+    "rom_checks": [
+      {
+        "site": "0x1FB2828",
+        "hex": "cae6e3e8d9dde2fc136300fc0600a300bccaff"
+      }
+    ]
   },
   {
     "offset": "0x1F99B1A",
@@ -2295,7 +3153,16 @@
     "de": "Kalzium<0xFC><0x13><0x63> <0xFC><0x06><0x00>2 BP",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Nom officiel DE Kalzium, confirmé par la cellule 0x876D84 ; conserve FC13 63, FC06 00 et le prix 2 BP."
+    "motif": "Nom officiel DE Kalzium, confirmé par la cellule 0x876D84 ; conserve FC13 63, FC06 00 et le prix 2 BP.",
+    "rom_checks": [
+      {
+        "site": "0x1FB2830",
+        "hex": "c5d5e0eedde9e1fc136300fc0600a300bccaff",
+        "widths": [
+          129
+        ]
+      }
+    ]
   },
   {
     "offset": "0x1F99C8D",
@@ -2316,7 +3183,13 @@
     "de": "Up-Grade{CLEAR_TO} {FONT_SMALL}32 BP",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Nom officiel DE identique à EN : Up-Grade. BP conservé comme unité compétitive du build ; alignement FC13 et petite police inchangés."
+    "motif": "Nom officiel DE identique à EN : Up-Grade. BP conservé comme unité compétitive du build ; alignement FC13 et petite police inchangés.",
+    "rom_checks": [
+      {
+        "site": "0x1FB2870",
+        "hex": "cfe4aec1e6d5d8d9fc135e00fc0600a4a300bccaff"
+      }
+    ]
   },
   {
     "offset": "0x1F9A500",
@@ -2337,7 +3210,13 @@
     "de": "Whirlpool{CLEAR_TO} {FONT_SMALL}4 BP",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Nom officiel DE identique à EN : Whirlpool. BP conservé comme unité compétitive du build ; alignement FC13 et petite police inchangés."
+    "motif": "Nom officiel DE identique à EN : Whirlpool. BP conservé comme unité compétitive du build ; alignement FC13 et petite police inchangés.",
+    "rom_checks": [
+      {
+        "site": "0x1FB2540",
+        "hex": "d1dcdde6e0e4e3e3e0fc136300fc0600a500bccaff"
+      }
+    ]
   },
   {
     "offset": "0x1F9ABE9",
@@ -2358,6 +3237,12 @@
     "de": "Coaching{CLEAR_TO} {FONT_SMALL}8 BP",
     "source_modified": false,
     "decision": "exclu",
-    "motif": "Nom officiel DE identique à EN : Coaching. BP conservé comme unité compétitive du build ; alignement FC13 et petite police inchangés."
+    "motif": "Nom officiel DE identique à EN : Coaching. BP conservé comme unité compétitive du build ; alignement FC13 et petite police inchangés.",
+    "rom_checks": [
+      {
+        "site": "0x1FB2464",
+        "hex": "bde3d5d7dcdde2dbfc136300fc0600a900bccaff"
+      }
+    ]
   }
 ]

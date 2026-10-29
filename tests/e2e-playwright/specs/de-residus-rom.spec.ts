@@ -14,7 +14,7 @@ test('les résidus corrigés sont imprimés en allemand par le moteur GBA', asyn
   fs.copyFileSync(path.join(root, 'output/roms/GenedRom-de.gba'), romPath);
   fs.copyFileSync(path.join(root, 'tests/fixtures/saves/party_hp_bar_fr.sav'), path.join(temp, 'game.sav'));
   const rom = fs.readFileSync(romPath);
-  const offsets = [0x1ebd7fc, 0x1ebdaf8, 0x1e7e164, 0x1fe6590].map(site => {
+  const offsets = [0x1ebd7fc, 0x1ebdaf8, 0x1e7e164, 0x1fe6594, 0x1e7f8b1].map(site => {
     const target = rom.readUInt32LE(site) - 0x08000000;
     expect(target).toBeGreaterThan(0);
     expect(target).toBeLessThan(rom.length);
@@ -29,9 +29,18 @@ test('les résidus corrigés sont imprimés en allemand par le moteur GBA', asyn
   rom.set([0x09, 6, 2], scriptBase + 6);
   // Seule la copie temporaire reçoit les scripts de déclenchement.
   fs.writeFileSync(romPath, rom);
-  for (let scene = 0; scene < 4; scene++) {
+  for (let scene = 0; scene < 5; scene++) {
     fs.copyFileSync(path.join(root, 'tests/fixtures/saves/party_hp_bar_fr.sav'), path.join(temp, 'game.sav'));
     rom.writeUInt32LE(offsets[scene] + 0x08000000, scriptBase + 2);
+    if (scene === 4) {
+      // Le vrai bufferstring prépare FD03 depuis l’entrée de table reconstruite.
+      const descriptor = rom.readUInt32LE(0x1fe67c8);
+      rom.set([0x85, 1], scriptBase);
+      rom.writeUInt32LE(descriptor, scriptBase + 2);
+      rom.set([0x0f, 0], scriptBase + 6);
+      rom.writeUInt32LE(offsets[scene] + 0x08000000, scriptBase + 8);
+      rom.set([0x09, 6, 2], scriptBase + 12);
+    }
     fs.writeFileSync(romPath, rom);
     const lua = path.join(temp, `probe${scene}.lua`);
     fs.writeFileSync(lua, `
@@ -49,7 +58,7 @@ callbacks:add('frame', function()
    emu:write8(0x03000EA8,0); emu:write8(0x03000EB1,1)
    emu:write32(0x03000EB8,${scriptBase + 0x08000000})
   end
-  if f==start+300 then emu:screenshot(${JSON.stringify(temp)}..'/page'..n..'.png') end
+  if f==start+${scene === 1 ? 550 : 300} then emu:screenshot(${JSON.stringify(temp)}..'/page'..n..'.png') end
   for k=0,6 do
    if f==start+380+k*170 then emu:addKey(0) end
    if f==start+384+k*170 then emu:clearKey(0) end
@@ -98,13 +107,13 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
 `);
   const ocr = path.join(temp, 'ocr');
   execFileSync('swiftc', [swift, '-o', ocr], { timeout: 60_000 });
-  const pictures = Array.from({ length: 4 }, (_, n) =>
+  const pictures = Array.from({ length: 5 }, (_, n) =>
     `<img alt="Dialogue DE ${n + 1}" src="data:image/png;base64,${fs.readFileSync(path.join(temp, `page${n}.png`)).toString('base64')}">`);
   await page.setContent(`<style>body{margin:0;background:#222}main{display:grid;grid-template-columns:repeat(2,720px);gap:8px;padding:8px;width:max-content}img{width:720px;height:480px;image-rendering:pixelated}</style><main>${pictures.join('')}</main>`);
-  await expect(page.getByRole('img')).toHaveCount(4);
+  await expect(page.getByRole('img')).toHaveCount(5);
   await page.getByRole('img').evaluateAll(images => Promise.all(images.map(image => (image as HTMLImageElement).decode())));
   const texts: string[] = [];
-  for (let n = 0; n < 4; n++) {
+  for (let n = 0; n < 5; n++) {
     const enlarged = path.join(temp, `readable${n}.png`);
     await page.getByRole('img').nth(n).screenshot({ path: enlarged });
     texts.push(execFileSync(ocr, [enlarged], { encoding: 'utf8', timeout: 60_000 }));
@@ -112,13 +121,17 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
   console.log(texts);
   expect(texts[0]).toContain('Kampfschwierigkeit');
   expect(texts[0]).toContain('Spielende');
-  expect(texts[1]).toContain('Cube Space');
+  expect(texts[1]).toContain('Rätselstufe');
   expect(texts[1]).toMatch(/sofort/i);
   expect(texts[2]).toContain('Bindungen');
-  expect(texts[2]).toContain('Pokémon');
-  expect(texts[3]).toContain('Solo');
+  expect(texts[2]).toMatch(/Pok[eéê]mon/);
+  expect(texts[3]).toContain('Mutig');
   expect(texts[3]).toMatch(/Angr/);
-  expect(texts[3]).toMatch(/Vert/);
+  expect(texts[3]).toMatch(/Init/);
+  expect(texts[4]).toContain('Croagunk');
+  expect(texts[4]).toContain('Paar');
+  expect(texts[4]).toContain('Wangen');
+  expect(texts[4]).toMatch(/knalloranger/);
   expect(texts.join('\n')).not.toMatch(/WARNING|Once your|Lonely/);
   const proof = path.join(os.tmpdir(), 'b687-residus-rom.png');
   await page.locator('main').screenshot({ path: proof });
