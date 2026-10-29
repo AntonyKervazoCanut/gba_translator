@@ -6,27 +6,27 @@ Le manifeste PT-11 contient exactement 281 offsets. Les prérequis F-758 et F-75
 
 - 246 entrées traduites ou conservées selon la politique de noms F-759, avec protection exacte ; aucune traduction existante supprimée.
 - 35 exceptions documentées ci-dessous et dans `languages/pt/data/pt11_audit.json` (source, pointeurs et préimages). Les exceptions ne sont pas comptées comme traduites.
-- Les espaces liminaires et finaux sont explicites en `<0x00>`, y compris les suffixes Berry. Les commandes FC/FD/F8/F9 et les pages FA/FB restent strictement dans leur ordre initial ; le nombre de sauts FE est préservé pour chaque entrée.
+- Les espaces liminaires et finaux sont explicites en `<0x00>`, y compris les suffixes Berry. Les commandes FC/FD/F8/F9 et les pages FA/FB restent strictement dans leur ordre initial, y compris par rapport aux sauts FE. Le validateur rejette atomiquement un FD déplacé sur une autre ligne ; le prompt 0x41633f est également exercé avec un vrai buffer objet.
 - `languages/pt/patches/batch_11.py` utilise les consommateurs EN validés et l’allocateur partagé. Cette passe finale rétablit tous les pointeurs des tables compactes et ceux visant après le padding ; aucune cellule fixe indexée n’est déplacée. Les offsets du lot ne sont pas dans les régions de noms à stride fixe recensées par `in_fixed_table`.
 - Le mot non aligné 0x11283a3, dans du code Thumb, ressemble au pointeur de PÓ : il est explicitement exclu et ses octets restent intacts.
-- L’anglais de 0x415fad est absent du corpus EN. La ROM donne F8 04 + Cry, confirmé par le FR « Cri » : traduction Grito avec l’icône Select intacte.
+- L’anglais de 0x415fad est absent du corpus EN. La ROM donne F8 04 + Cry, confirmé par le FR « Cri » : traduction Grito avec l’icône F8 04 intacte.
 
 ## Limites
 
 Le suffixe grammatical vivant 0x3fe88f ne peut pas être certifié en traduisant un mot isolé. B-1033 doit qualifier les phrases construites par la routine Thumb 0x0d86c8 et adapter le runtime PT-BR. Ses alias voisins sont également signalés. Les anciennes copies d’étages 0x3fe9a9–0x3fe9be ne sont pas les libellés réellement affichés (table vivante à 0x41803a, hors lot).
 
-Les mesures de largeur statique ne représentent pas la taille des buffers FD à l’exécution. La preuve visuelle couvre des messages livrés et le menu réel du Cube ; elle ne certifie pas tous les parcours, combats, adaptateurs Link ni les écrans de panne de sauvegarde. Cette certification globale reste à T-848.
+Les mesures statiques parcourent les octets encodés, espaces compris, en sautant les arguments des commandes ; elles ne représentent pas la taille des buffers FD à l’exécution. La preuve visuelle couvre des messages livrés et le menu réel du Cube ; elle ne certifie pas tous les parcours, combats, adaptateurs Link ni les écrans de panne de sauvegarde. Cette certification globale reste à T-848.
 
 ## Validation locale
 
-- `make build-pt` réussi après intégration des lots PT-08/09/10 ; les 545 consommateurs des 246 entrées actives livrent les octets exacts. 169 entrées sont relocalisées. Les 35 exceptions restent explicitement exclues du total traduit.
+- `make build-pt` réussi après intégration des lots PT-08/09/10 ; les 545 consommateurs des 246 entrées actives livrent les octets exacts. 170 entrées sont relocalisées. Les 35 exceptions restent explicitement exclues du total traduit.
 - Campagne post-rebase : `python3 -m pytest -q tests/e2e/pt tests/unit/pt` : **2 484 tests réussis**, source, protections, ROM, structures, tables et glyphes réels compris. Les scénarios FD élargis utilisent « The opposing » + surnom de dix W, des noms objet/mouvement de treize W et des champs numériques ; budgets de 224 px en combat et 216 px ailleurs.
 - Régression visuelle reproduite puis corrigée : « Jogar fora » faisait 57 px et était tronqué ; « Descartar » fait 50 px dans la colonne de 52 px. Les 14 actions sont gardées par un test des cinq polices binaires versionnées. Colonnes de combat : 56 px, commandes FC 13 38 inchangées.
-- `npx playwright test --config tests/e2e-playwright/playwright.pt11.config.ts` : **1 test réussi** sur la ROM intégrée. Deux msgbox lisent les chaînes livrées, puis la navigation réelle ouvre le Cube ; OCR vérifie les textes et Usar/Dar/Descartar/Cancelar. Toutes les fenêtres sont hors écran, sauvegarde copiée en répertoire temporaire, aucun appel de sauvegarde en jeu.
+- `npx playwright test --config tests/e2e-playwright/playwright.pt11.config.ts` : **1 test réussi** sur la ROM intégrée. Trois msgbox lisent les chaînes livrées, dont le prompt 0x41633f avec « Super Potion » placé dans gStringVar1, puis la navigation réelle ouvre le Cube ; OCR vérifie les textes et Usar/Dar/Descartar/Cancelar. Toutes les fenêtres sont hors écran, sauvegarde copiée en répertoire temporaire, aucun appel de sauvegarde en jeu.
 - TypeScript (`tsconfig.playwright.json`), Ruff ciblé et contrôle du diff réussis. Les commits sont soumis aux hooks actifs : Python rapide, 68 Vitest et builds locaux FR/IT/DE. La ROM FR conserve le SHA256 `2c2f602edcbb11e07acad7f078991d22bb742c94388e93b0fd8651259e11c863`.
 - Aucun offset antérieur ni traduction d’un autre lot modifié : les sources/protections de la branche intégrée sont un préfixe octet pour octet des fichiers PT de ce ticket. Aucun push ni pipeline distant.
 
-![Messages et menu du Cube vérifiés hors écran](attachment://97f7c884-5c7d-4e35-b80b-a9725bbd0fa8)
+![Messages et menu du Cube vérifiés hors écran](attachment://9e3b167f-a465-46f0-beb5-2690b82ee393)
 
 ## Bilan offset par offset
 

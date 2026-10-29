@@ -6,13 +6,37 @@ from pathlib import Path
 
 import pytest
 
-from scripts.apply_inline_overrides_fr import _normalize_text
+from scripts.apply_inline_overrides_fr import (
+    FC_ARG_COUNTS,
+    RAW_ARG_PREFIXES,
+    _normalize_text,
+)
 from src.core.fixed_tables import in_fixed_table
 from src.core.font_glyphs import LATIN_FONTS
 from src.core.text_codec import TextEncoder
 
 ROOT = Path(__file__).resolve().parents[3]
 pytestmark = pytest.mark.rom
+
+
+def literal_lines(encoded: bytes) -> list[list[int]]:
+    """Isole les glyphes, espaces compris, sans lire les arguments comme du texte."""
+    lines = [[]]
+    index = 0
+    while index < len(encoded) and encoded[index] != 0xFF:
+        byte = encoded[index]
+        if byte == 0xFC:
+            index += 2 + FC_ARG_COUNTS.get(encoded[index + 1], 0)
+            continue
+        if byte in RAW_ARG_PREFIXES:
+            index += 1 + RAW_ARG_PREFIXES[byte]
+            continue
+        if byte in (0xFA, 0xFB, 0xFE):
+            lines.append([])
+        else:
+            lines[-1].append(byte)
+        index += 1
+    return lines
 
 
 def test_every_consumer_and_fixed_pointer_table_delivers_pt11():
@@ -44,12 +68,10 @@ def test_every_consumer_and_fixed_pointer_table_delivers_pt11():
             assert built[pos:pos + 4] == source[pos:pos + 4]
         # La largeur statique est mesurée dans les cinq vraies polices livrées.
         # Les buffers FD sont variables : cette mesure n'est pas leur budget.
-        plain = re.sub(r'<0x[\da-fA-F]{2}>', '', row['portuguese'])
         for font in LATIN_FONTS:
             _, widths = font.offsets(built)
-            for line in re.split(r'\\[npl]', plain):
-                raw = TextEncoder.encode_pokemon(line, strict=True)[:-1]
-                assert sum(built[widths + byte] for byte in raw) <= 224, (row['offset'], hex(font.glyph_pointer), line)
+            for line in literal_lines(expected):
+                assert sum(built[widths + byte] for byte in line) <= 224, (row['offset'], hex(font.glyph_pointer), line)
     assert not failures, failures
 
 
@@ -99,7 +121,9 @@ def test_expanded_buffers_and_footer_icons_fit_real_fonts():
                 return '999'  # quantité achetée, pas un deuxième nom d'objet
             return 'W' * 13
         expanded = re.sub(r'<0xFD><0x([\dA-F]{2})>', expand, row['portuguese'])
-        # Enveloppe de 12 pixels pour chaque icône de bouton/footer.
+        # Les boutons larges 04/05 ont une enveloppe de 24 pixels ;
+        # les autres icônes présentes dans ce lot sont couvertes par 12 px.
+        expanded = re.sub(r'<0xF8><0x0[45]>', 'WWWW', expanded)
         expanded = re.sub(r'<0xF[89]><0x[\dA-F]{2}>', 'WW', expanded)
         expanded = expanded.replace('<0x00>', ' ')
         expanded = re.sub(r'<0x[\dA-F]{2}>', '', expanded)

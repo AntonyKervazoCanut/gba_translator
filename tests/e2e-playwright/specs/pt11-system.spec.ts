@@ -15,7 +15,12 @@ test('PT-11 : le moteur affiche les messages livrés et le menu réel du Cube', 
     { site: 0xa12b8, mode: 'message', matches: [/Nao pode descer da Bike aqui/i] },
     { site: 0x13f378, mode: 'message', matches: [/O Dowser esta reagindo/i] },
     { site: 0x452eb8, mode: 'menu', matches: [/Usar/i, /Dar/i, /Descartar/i, /Cancelar/i] },
+    // Vision confond O/U dans cette police ; les octets exacts sont testés en ROM.
+    { site: 0x1094a8, mode: 'message', matches: [/[OU]nde Super Potion deve/i, /ficar\?/i] },
   ];
+  const item = Buffer.from(execFileSync('python3', ['-c',
+    'from src.core.text_codec import TextEncoder; import sys; sys.stdout.buffer.write(TextEncoder.encode_pokemon("Super Potion", strict=True))'], { cwd: root }));
+  expect(original.includes(item)).toBe(true);
   for (let n = 0; n < scenes.length; n++) {
     const scene = scenes[n];
     const rom = Buffer.from(original);
@@ -47,6 +52,7 @@ callbacks:add('frame', function()
  if keys[f-4] then emu:clearKey(keys[f-4]) end
  if f==2020 and ${scene.mode === 'message'} then
   assert(emu:read8(0x03000EA8)==2, 'Script actif')
+  ${[...item].map((byte, index) => `emu:write8(${0x02021cd0 + index},${byte})`).join('\n  ')}
   emu:write8(0x03000EA8,0); emu:write8(0x03000EB1,1)
   emu:write32(0x03000EB8,${script + 0x08000000})
  end
@@ -90,8 +96,8 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
   const ocr = path.join(temp, 'ocr');
   execFileSync('swiftc', [swift, '-o', ocr], { timeout: 60_000 });
   const images = scenes.map((_, n) => `<figure><figcaption>PT-11 — ${n === 2 ? 'Cube, menu réel' : 'Sonde msgbox, texte livré'}</figcaption><img alt="Sonde PT-11 ${n}" src="data:image/png;base64,${fs.readFileSync(path.join(temp, `scene${n}.png`)).toString('base64')}"></figure>`);
-  await page.setContent(`<style>body{margin:0;background:#222;color:white;font:18px sans-serif}main{display:grid;grid-template-columns:repeat(3,720px);gap:8px;padding:8px;width:max-content}figure{margin:0}img{width:720px;height:480px;image-rendering:pixelated}</style><main>${images.join('')}</main>`);
-  await expect(page.getByRole('img')).toHaveCount(3);
+  await page.setContent(`<style>body{margin:0;background:#222;color:white;font:18px sans-serif}main{display:grid;grid-template-columns:repeat(2,720px);gap:8px;padding:8px;width:max-content}figure{margin:0}img{width:720px;height:480px;image-rendering:pixelated}</style><main>${images.join('')}</main>`);
+  await expect(page.getByRole('img')).toHaveCount(4);
   await page.getByRole('img').evaluateAll(images => Promise.all(images.map(image => (image as HTMLImageElement).decode())));
   for (let n = 0; n < scenes.length; n++) {
     const readable = path.join(temp, `readable${n}.png`);

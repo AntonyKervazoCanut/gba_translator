@@ -93,6 +93,12 @@ def test_patch_restores_all_consumers_and_is_idempotent():
     with pytest.raises(ValueError, match='commandes'):
         apply(rom, source, bad)
     assert rom == before
+    # Même nombre de FE et mêmes FD, mais FD02 déplacé après le saut : rejet.
+    bad = translations()
+    bad[0x41633F] = 'Onde colocar\\n<0xFD><0x02>?'
+    with pytest.raises(ValueError, match='commandes'):
+        apply(rom, source, bad)
+    assert rom == before
 
 
 test_patch_restores_all_consumers_and_is_idempotent = pytest.mark.rom(
