@@ -165,6 +165,10 @@ def test_combat_ui_06_live_cells_and_budgets() -> None:
         assert len(encoded) <= budget
         assert all(line_width(line) <= pixels for line in text.splitlines())
         assert german[target:target + len(encoded)] == encoded
+        if "\n" in text:
+            box = german[target:target + len(encoded)]
+            assert box.count(b"\xfe") == 1
+            assert b"\xfa" not in box and b"\xfb" not in box
 
 
 def test_combat_ui_06_qualification_covers_the_exclusive_ticket_scope() -> None:

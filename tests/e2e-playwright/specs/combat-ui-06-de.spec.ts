@@ -13,7 +13,10 @@ test('les trois textes vivants B-672 passent dans la vraie imprimante GBA', asyn
   const rom = fs.readFileSync(process.env.ROM_PATH ?? path.join(root, 'output/roms/GenedRom-de.gba'));
   const pointers = [rom.readUInt32LE(0x9FA42C), rom.readUInt32LE(0x9F3190), rom.readUInt32LE(0xA6FF20)];
   const expected = ['Gen:', 'Name', 'Möchten Sie die Rechnung\nbezahlen?'];
-  const encoded = expected.map(text => [...encodePokemonText(text)].slice(0, -1));
+  // Le helper historique encode \n en FA ; ici le contrat exige FE,
+  // une nouvelle ligne dans la même boîte, sans défilement.
+  const encoded = expected.map(text => [...text].flatMap(char =>
+    char === '\n' ? [0xFE] : [...encodePokemonText(char)].slice(0, -1)));
   for (let n = 0; n < pointers.length; n++) {
     const offset = pointers[n] - 0x08000000;
     expect(offset).toBeGreaterThan(0);
