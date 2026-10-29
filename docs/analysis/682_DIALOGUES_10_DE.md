@@ -105,5 +105,7 @@ n'est modifié. La ROM FR du checkout principal est vérifiée inchangée.
 Pas de parcours narratif complet des 226 scènes, ni de validation de toutes les
 expansions possibles des noms saisis par le joueur. Les sondes Playwright utilisent
 les pages réellement injectées via leurs consommateurs dans une copie temporaire,
-sans sauvegarde en jeu. Les fragments sans référence directe ne sont pas présentés
+sans sauvegarde en jeu. La sonde termine la page sélectionnée dans cette copie,
+afin de ne pas développer les variables non initialisées des pages suivantes ;
+la ROM livrée reste intacte. Les fragments sans référence directe ne sont pas présentés
 comme des preuves d'inaccessibilité absolue.

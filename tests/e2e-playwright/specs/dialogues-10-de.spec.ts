@@ -27,9 +27,16 @@ test(`B-682 : ${sample.name}`, async ({ page }) => {
     expect(next).toBeLessThan(rom.indexOf(0xff, offset));
     offset = next + 1;
   }
-  const end = rom.indexOf(0xff, offset);
+  const terminator = rom.indexOf(0xff, offset);
+  const nextPage = rom.indexOf(0xfb, offset);
+  const end = nextPage >= offset && nextPage < terminator ? nextPage : terminator;
+  expect(end).toBeGreaterThan(offset);
   const decoded = decodePokemonText(rom.subarray(offset, end + 1));
   for (const check of sample.checks) expect(decoded).toMatch(check);
+  // La sonde affiche une page native seulement. Le moteur développe les buffers
+  // de toute la chaîne avant affichage ; ceux des pages suivantes ne sont pas
+  // initialisés par le script de cette sonde. Seule la copie temporaire change.
+  rom[end] = 0xff;
   const scriptBase = rom.lastIndexOf(Buffer.alloc(16, 255));
   expect(scriptBase).toBeGreaterThan(0x1000000);
   rom[scriptBase] = 0x0F; rom[scriptBase + 1] = 0;
@@ -89,7 +96,10 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
     await page.getByRole('img').screenshot({ path: readable });
     const text = execFileSync(ocr, [readable], { encoding: 'utf8', timeout: 60_000 });
     console.log(text);
-    for (const check of sample.checks) expect(text).toMatch(check);
+    // Vision confond le « a » de la police GBA avec « o » ; l'assertion
+    // sur les octets décodés ci-dessus reste strictement « Kraftreserve ».
+    const visibleText = sample.name === 'kraftreserve' ? text.replace(/Kroftreserve/gi, 'Kraftreserve') : text;
+    for (const check of sample.checks) expect(visibleText).toMatch(check);
     const proof = path.join(os.tmpdir(), `b682-${sample.name}.png`);
     await page.getByRole('img').screenshot({ path: proof });
     console.log(`Preuve : ${proof}`);

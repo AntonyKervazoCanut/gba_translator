@@ -1,6 +1,7 @@
 """B-682 : qualification exhaustive et validation des consommateurs du lot."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -58,12 +59,21 @@ def test_qualification_et_valeurs_protegees() -> None:
             assert combined[int(row["offset"], 16)] == _normalize_text(row["proposed"])
 
 
+@pytest.fixture(scope="module")
+def rom_pair() -> tuple[bytes, bytes]:
+    """Charge une seule fois les ROMs et authentifie la référence canonique."""
+    english = (ROOT / "input/roms/englishrom.gba").read_bytes()
+    assert hashlib.sha256(english).hexdigest() == (
+        "7aa25bbf568f7cfcf6ee1cf2e9e6ff637350b3d0705c2375cabb6baa7d9739f7"
+    )
+    return english, (ROOT / "output/roms/GenedRom-de.gba").read_bytes()
+
+
 @pytest.mark.rom
 @pytest.mark.parametrize("row", ROWS, ids=lambda r: r["offset"])
-def test_octets_commandes_boites_et_pointeurs(row: dict) -> None:
+def test_octets_commandes_boites_et_pointeurs(row: dict, rom_pair: tuple[bytes, bytes]) -> None:
     """Résout chaque consommateur EN dans la ROM DE réellement reconstruite."""
-    english = (ROOT / "input/roms/englishrom.gba").read_bytes()
-    german = (ROOT / "output/roms/GenedRom-de.gba").read_bytes()
+    english, german = rom_pair
     combined, _ = _load_combined(ROOT / "languages/de/combined_de.txt")
     offset = int(row["offset"], 16)
     original = _read_raw_entry(english, offset, "pokemon")
