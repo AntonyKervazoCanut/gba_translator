@@ -74,3 +74,38 @@ def test_battle_menu_column_geometry_and_false_text_exceptions():
             pos = int(site, 16)
             if 0xA6BA64 <= pos <= 0xA6BAB4 or 0xA6CA1C <= pos <= 0xA6CAA4:
                 assert built[pos + 4:pos + 8] == source[pos + 4:pos + 8], site
+
+
+def test_expanded_buffers_and_footer_icons_fit_real_fonts():
+    built = (ROOT / 'output/roms/GenedRom-pt.gba').read_bytes()
+    rows = json.loads((ROOT / 'languages/pt/data/pt11_audit.json').read_text())['entries']
+    for row in rows:
+        if row['status'] == 'exception':
+            continue
+        offset = int(row['offset'], 16)
+        # Dix lettres de surnom + préfixe conservé hors lot ; treize glyphes
+        # larges pour les noms d'objets/mouvements et sept pour le joueur.
+        def expand(match: re.Match, offset: int = offset) -> str:
+            code = int(match[1], 16)
+            if offset == 0x3FE998:
+                return '999'  # champs numériques du chronomètre
+            if code in (0x0F, 0x10, 0x11, 0x13):
+                return 'The opposing ' + 'W' * 10
+            if code in (0x01, 0x19):
+                return 'W' * 7
+            if code == 0x04:
+                return '999999'
+            if offset == 0x41678E and code == 0x03:
+                return '999'  # quantité achetée, pas un deuxième nom d'objet
+            return 'W' * 13
+        expanded = re.sub(r'<0xFD><0x([\dA-F]{2})>', expand, row['portuguese'])
+        # Enveloppe de 12 pixels pour chaque icône de bouton/footer.
+        expanded = re.sub(r'<0xF[89]><0x[\dA-F]{2}>', 'WW', expanded)
+        expanded = expanded.replace('<0x00>', ' ')
+        expanded = re.sub(r'<0x[\dA-F]{2}>', '', expanded)
+        for font in LATIN_FONTS:
+            _, widths = font.offsets(built)
+            for line in re.split(r'\\[npl]', expanded):
+                raw = TextEncoder.encode_pokemon(line, strict=True)[:-1]
+                budget = 224 if offset < 0x400000 else 216
+                assert sum(built[widths + byte] for byte in raw) <= budget, (row['offset'], line)

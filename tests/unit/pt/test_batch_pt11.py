@@ -48,6 +48,14 @@ def test_scope_protections_and_control_order():
         assert _extract_control_sequences_from_raw(encoded) == _extract_control_sequences_from_raw(raw)
         assert encoded.count(b'\xfe') == raw.count(b'\xfe')
         assert row['pointer_sites']
+        assert len(row['live_targets']) == len(row['pointer_sites'])
+        assert len(row['static_widths_pixels']) == 5
+        assert row['source_bytes'] == len(raw)
+        assert all(0 <= int(target, 16) < 0x2000000 for target in row['live_targets'])
+    evidence = audit()['summary']
+    assert evidence['verified'] == 246 and evidence['exceptions'] == 35
+    assert evidence['consumers'] == sum(len(r['pointer_sites']) for r in rows if r['status'] != 'exception')
+    assert len(evidence['rom_sha256']) == 64
 
 
 def test_domain_meaning_and_retained_names():

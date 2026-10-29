@@ -1,6 +1,6 @@
 # PT-BR — PT-11 : combat, menus et systèmes (F-770)
 
-Le manifeste PT-11 contient exactement 281 offsets. Les prérequis F-758 et F-759 sont intégrés. Le domaine réel couvre le combat et le tutoriel de Log, les évolutions, la Pokédex, le sac/Cube, les menus d’équipe, la sauvegarde et le Hall de la Fama.
+Le manifeste PT-11 contient exactement 281 offsets. Les prérequis F-758 et F-759 sont intégrés. Le domaine réel couvre le combat et le tutoriel de Log, les évolutions, la Pokédex, le sac/Cube, les menus d’équipe, la sauvegarde et le Hall da Fama.
 
 ## Livraison
 
@@ -19,7 +19,14 @@ Les mesures de largeur statique ne représentent pas la taille des buffers FD à
 
 ## Validation locale
 
-À compléter après le build final et le test Playwright.
+- `make build-pt` réussi après intégration des lots PT-08/09/10 ; les 545 consommateurs des 246 entrées actives livrent les octets exacts. 169 entrées sont relocalisées. Les 35 exceptions restent explicitement exclues du total traduit.
+- Campagne post-rebase : `python3 -m pytest -q tests/e2e/pt tests/unit/pt` : **2 484 tests réussis**, source, protections, ROM, structures, tables et glyphes réels compris. Les scénarios FD élargis utilisent « The opposing » + surnom de dix W, des noms objet/mouvement de treize W et des champs numériques ; budgets de 224 px en combat et 216 px ailleurs.
+- Régression visuelle reproduite puis corrigée : « Jogar fora » faisait 57 px et était tronqué ; « Descartar » fait 50 px dans la colonne de 52 px. Les 14 actions sont gardées par un test des cinq polices binaires versionnées. Colonnes de combat : 56 px, commandes FC 13 38 inchangées.
+- `npx playwright test --config tests/e2e-playwright/playwright.pt11.config.ts` : **1 test réussi** sur la ROM intégrée. Deux msgbox lisent les chaînes livrées, puis la navigation réelle ouvre le Cube ; OCR vérifie les textes et Usar/Dar/Descartar/Cancelar. Toutes les fenêtres sont hors écran, sauvegarde copiée en répertoire temporaire, aucun appel de sauvegarde en jeu.
+- TypeScript (`tsconfig.playwright.json`), Ruff ciblé et contrôle du diff réussis. Les commits sont soumis aux hooks actifs : Python rapide, 68 Vitest et builds locaux FR/IT/DE. La ROM FR conserve le SHA256 `2c2f602edcbb11e07acad7f078991d22bb742c94388e93b0fd8651259e11c863`.
+- Aucun offset antérieur ni traduction d’un autre lot modifié : les sources/protections de la branche intégrée sont un préfixe octet pour octet des fichiers PT de ce ticket. Aucun push ni pipeline distant.
+
+![Messages et menu du Cube vérifiés hors écran](attachment://97f7c884-5c7d-4e35-b80b-a9725bbd0fa8)
 
 ## Bilan offset par offset
 
@@ -29,7 +36,7 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 |---|---|---|
 | `0x3fd876` | Traduit/vérifié | 0x3fe46c ; A Box está cheia!\nNão pode capturar mais!\p |
 | `0x3fd8a2` | Conservé/vérifié | 0xd7f94, 0xd8698 ; Enigma Berry |
-| `0x3fd8af` | Traduit/vérifié | 0xd7f8c, 0xd8688 ; <0x00>Berry |
+| `0x3fd8af` | Conservé/vérifié | 0xd7f8c, 0xd8688 ; <0x00>Berry |
 | `0x3fd8b0` | Exception | aucun pointeur direct ; Suffixe intérieur du texte précédent, sans pointeur propre ; traduire écraserait la chaîne vivante. |
 | `0x3fd8b9` | Traduit/vérifié | 0x3fe398 ; <0xFD><0x13>: <0xFD><0x16>\ncurou a paralisia! |
 | `0x3fd8d2` | Traduit/vérifié | 0x3fe39c ; <0xFD><0x13>: <0xFD><0x16>\ncurou o envenenamento! |
@@ -70,9 +77,9 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x3fe714` | Traduit/vérifié | 0x30b8c ; <0xFC><0x08><0x10>Aguardando conexão... |
 | `0x3fe725` | Traduit/vérifié | 0x32c38, 0x158bcc ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Lutar<0xFC><0x13><0x38>Bolsa\nPokémon<0xFC><0x13><0x38>Fugir |
 | `0x3fe747` | Traduit/vérifié | 0xddcdc ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Ball<0xFC><0x13><0x38>Isca\nPedra<0xFC><0x13><0x38>Fugir |
-| `0x3fe766` | Traduit/vérifié | 0x308c8 ; PP<0x00> |
+| `0x3fe766` | Conservé/vérifié | 0x308c8 ; PP<0x00> |
 | `0x3fe76a` | Traduit/vérifié | 0x309b8 ; Tipo/ |
-| `0x3fe770` | Traduit/vérifié | 0x308a0, 0x309bc ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F> |
+| `0x3fe770` | Conservé/vérifié | 0x308a0, 0x309bc ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F> |
 | `0x3fe791` | Traduit/vérifié | 0x253f0, 0x25720, 0x25f08, 0x2dda0, 0xcf1b4, 0x9b8ad0 ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Sim\nNão |
 | `0x3fe7a0` | Traduit/vérifié | 0x2edcc, 0x9f9c4c ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Trocar\nqual? |
 | `0x3fe7b6` | Exception | aucun pointeur direct ; Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction. |
@@ -195,7 +202,7 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x415f4a` | Traduit/vérifié | 0x103510 ; Buscar |
 | `0x415f51` | Traduit/vérifié | 0x103234, 0x103514, 0x1423a8 ; <0xF8><0x0A>Escolher <0xF8><0x00> OK <0xF8><0x01>Cancelar |
 | `0x415f6c` | Traduit/vérifié | 0x10504c ; <0xF8><0x0B>Escolher<0xF9><0x04>Página <0xF8><0x00> Ver <0xF8><0x01>Cancelar |
-| `0x415f8f` | Traduit/vérifié | 0x1058c0 ; <0x00>Pokémon |
+| `0x415f8f` | Conservé/vérifié | 0x1058c0 ; <0x00>Pokémon |
 | `0x415fad` | Traduit/vérifié | 0x105fe4, 0x1067b8 ; <0xF8><0x04>Grito |
 | `0x415fb3` | Traduit/vérifié | 0x105fe8 ; <0xF8><0x00> Próx. dados <0xF8><0x01>Cancelar |
 | `0x415fc8` | Traduit/vérifié | 0x106010 ; <0xF8><0x00> Avançar |
@@ -237,12 +244,12 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x416262` | Traduit/vérifié | 0xeb6f4, 0xeb744, 0xeb8dc ; O que deseja fazer? |
 | `0x41627d` | Conservé/vérifié | 0x3a7344, 0xa6d164 ; Pokédex |
 | `0x416285` | Traduit/vérifié | 0x120674 ; Bolsa |
-| `0x41628e` | Traduit/vérifié | 0x3a735c, 0x3a7384, 0xa6d1d4, 0xa6d1e4 ; <0xFD><0x01> |
+| `0x41628e` | Conservé/vérifié | 0x3a735c, 0x3a7384, 0xa6d1d4, 0xa6d1e4 ; <0xFD><0x01> |
 | `0x416291` | Traduit/vérifié | 0x3a7364 ; Salvar |
 | `0x416296` | Traduit/vérifié | 0x3a736c ; Opções |
 | `0x41629d` | Traduit/vérifié | 0x3a7374, 0xa6d214 ; Sair |
 | `0x4162a2` | Traduit/vérifié | 0x3a737c, 0xa6d204 ; Desistir |
-| `0x4162bd` | Traduit/vérifié | 0x99eb4 ; <0x00>Berry |
+| `0x4162bd` | Conservé/vérifié | 0x99eb4 ; <0x00>Berry |
 | `0x4162c7` | Exception | aucun pointeur direct ; Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction. |
 | `0x4162cd` | Traduit/vérifié | 0x452cfc ; Itens |
 | `0x4162d3` | Conservé/vérifié | 0x452d04 ; Poké Balls |
