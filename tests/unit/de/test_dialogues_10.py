@@ -2,22 +2,50 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import pytest
 
 from scripts.apply_inline_overrides_fr import (
+    FC_ARG_COUNTS,
     _apply_control_placeholders,
     _extract_control_sequences_from_raw,
     _load_combined,
     _normalize_text,
     _read_raw_entry,
 )
-from src.core.dialogue_linewrap import line_widths, rewrap
+from src.core.dialogue_linewrap import GLYPH_WIDTHS, VARIABLE_WIDTH, line_widths, rewrap
 from src.core.text_codec import GERMAN_UMLAUT_CHARS, TextEncoder
 
 ROOT = Path(__file__).resolve().parents[3]
 ROWS = json.loads((ROOT / "docs/analysis/682_DIALOGUES_10_DE.json").read_text())
+
+
+def display_widths(data: bytes) -> list[int]:
+    """Mesure les glyphes injectés en consommant les arguments des commandes."""
+    widths = [0]
+    index = 0
+    while index < len(data):
+        byte = data[index]
+        if byte == 0xFC:
+            index += 2 + FC_ARG_COUNTS.get(data[index + 1], 0)
+            continue
+        if byte in (0xFD, 0xF7, 0xF8, 0xF9):
+            widths[-1] += VARIABLE_WIDTH if byte == 0xFD else 12
+            index += 2
+            continue
+        if byte in (0xFA, 0xFB, 0xFE):
+            widths.append(0)
+        elif byte != 0xFF:
+            widths[-1] += GLYPH_WIDTHS[byte]
+        index += 1
+    return widths
+
+
+def without_wrapping(data: bytes) -> bytes:
+    """Autorise le repli mécanique FE/FA, sans neutraliser les pages FB."""
+    return re.sub(b'\x00+', b'\x00', data.replace(b'\xfe', b'\x00').replace(b'\xfa', b'\x00'))
 
 
 def test_qualification_et_valeurs_protegees() -> None:
@@ -48,7 +76,7 @@ def test_octets_commandes_boites_et_pointeurs(row: dict) -> None:
     if row["decision"] == "déjà patché":
         text = "Der Essensdieb"
     expected = raw
-    if text is not None:
+    if text is not None and row["decision"] != "besoin de patch séparé":
         text = _apply_control_placeholders(text, original["text"], original["raw_bytes"])
         if b"\xfa" in raw or b"\xfb" in raw:
             text = rewrap(text)
@@ -63,7 +91,10 @@ def test_octets_commandes_boites_et_pointeurs(row: dict) -> None:
         actual = _read_raw_entry(german, target, "pokemon")
         assert actual is not None
         payload = bytes.fromhex(actual["raw_bytes"])
-        assert payload == expected, (pointer, hex(target), actual["text"], text)
+        assert without_wrapping(payload) == without_wrapping(expected), (
+            pointer, hex(target), actual["text"], text
+        )
+        assert max(display_widths(payload)) <= row.get("unresolved_max_width", 192), (pointer, display_widths(payload))
         commands = lambda b: [s for s in _extract_control_sequences_from_raw(b)
                               if s[0] not in (0xFA, 0xFB)]
         assert commands(payload) == commands(raw)

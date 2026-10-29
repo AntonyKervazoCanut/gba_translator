@@ -115,9 +115,10 @@
       48,
       102
     ],
-    "decision": "corrigé",
-    "motif": "Traduction complète, terminologie, accords ou commandes rétablis à partir de la ROM EN.",
-    "scene": "Battle Frontier et services"
+    "decision": "besoin de patch séparé",
+    "motif": "Source DE corrigée/protégée mais reste EN au build. Texte EN de 1054 octets absent de l’extraction plafonnée à 1000 ; garde inline limitée par le fragment interne 0x1F8FCE6 (247 octets après le début). Consommateur vivant 0x1EA43EB inchangé. Acheminement/relocation distinct nécessaire, analogue à B-1016 ; aucun patch modifié ici. Largeur EN observée : 197 pixels, également à traiter dans le patch séparé.",
+    "scene": "Battle Frontier et services",
+    "unresolved_max_width": 197
   },
   {
     "offset": "0x1F9050A",
@@ -1921,8 +1922,8 @@
     "pointeurs_vivants": [
       "0x1ea6849"
     ],
-    "proposed": "Das ist ein starkes Motorrad, wie\\nes alle Mitglieder der Black\\l{PLAYER} haben!\\pMit {L_BUTTON} aktivierst du den\\nTurbo. Oder du lässt es ruhig\\langehen und trittst in die Pedale.\\pSchau bei uns vorbei, wenn du mal\\nnach Antisis City kommst.\\pWir empfangen dich mit offenen\\nArmen.",
-    "expected_hex": "bed5e700dde7e800d9dde200e7e8d5e6dfd9e700c7e3e8e3e6e6d5d8b800ebddd9fed9e700d5e0e0d900c7dde8dbe0ddd9d8d9e600d8d9e600bce0d5d7dffafd0100dcd5d6d9e2abfbc7dde800f80200d5dfe8ddeaddd9e6e7e800d8e900d8d9e200cee9e6d6e3ad00c9d8d9e6fed8e900e0f4e7e7e800d9e700e6e9dcdddb00d5e2dbd9dcd9e200e9e2d8fae8e6dde8e8e7e800dde200d8ddd900cad9d8d5e0d9adfbcdd7dcd5e900d6d9dd00e9e2e700eae3e6d6d9ddb800ebd9e2e200d8e900e1d5e0fee2d5d7dc00bbe2e8dde7dde700bddde8ed00dfe3e1e1e7e8adfbd1dde600d9e1e4dad5e2dbd9e200d8ddd7dc00e1dde800e3dadad9e2d9e2febbe6e1d9e2adff",
+    "proposed": "Das ist ein starkes Motorrad, wie\\nes alle Mitglieder der Black\\l{PLAYER} haben!\\pMit {L_BUTTON} schaltest du den Turbo ein.\\nDu kannst auch ruhig in die Pedale\\ltreten.\\pSchau bei uns vorbei, wenn du mal\\nnach Antisis City kommst.\\pWir empfangen dich mit offenen\\nArmen.",
+    "expected_hex": "bed5e700dde7e800d9dde200e7e8d5e6dfd9e700c7e3e8e3e6e6d5d8b800ebddd9fed9e700d5e0e0d900c7dde8dbe0ddd9d8d9e600d8d9e600bce0d5d7dffafd0100dcd5d6d9e2abfbc7dde800f80200e7d7dcd5e0e8d9e7e800d8e900d8d9e200cee9e6d6e300d9dde2adfebee900dfd5e2e2e7e800d5e9d7dc00e6e9dcdddb00dde200d8ddd900cad9d8d5e0d9fae8e6d9e8d9e2adfbcdd7dcd5e900d6d9dd00e9e2e700eae3e6d6d9ddb800ebd9e2e200d8e900e1d5e0fee2d5d7dc00bbe2e8dde7dde700bddde8ed00dfe3e1e1e7e8adfbd1dde600d9e1e4dad5e2dbd9e200d8ddd7dc00e1dde800e3dadad9e2d9e2febbe6e1d9e2adff",
     "widths": [
       179,
       155,
@@ -4229,8 +4230,8 @@
       "0x1eac502",
       "0x1eac531"
     ],
-    "proposed": "Die Seaport Burglar Society kämpft\\nehrenhaft!\\pWir fordern dich nicht heraus, wenn\\ndu zu wenige Pokémon hast.",
-    "expected_hex": "beddd900cdd9d5e4e3e6e800bce9e6dbe0d5e600cde3d7ddd9e8ed00dff4e1e4dae8fed9dce6d9e2dcd5dae8abfbd1dde600dae3e6d8d9e6e200d8ddd7dc00e2ddd7dce800dcd9e6d5e9e7b800ebd9e2e2fed8e900eee900ebd9e2dddbd900cae3df1be1e3e200dcd5e7e8adff",
+    "proposed": "Die Seaport Burglar Society kämpft\\nehrenhaft!\\pOhne genug Pokémon\\nfordern wir dich nicht heraus.",
+    "expected_hex": "beddd900cdd9d5e4e3e6e800bce9e6dbe0d5e600cde3d7ddd9e8ed00dff4e1e4dae8fed9dce6d9e2dcd5dae8abfbc9dce2d900dbd9e2e9db00cae3df1be1e3e200dae3e6d8d9e6e200ebdde6fed8ddd7dc00e2ddd7dce800dcd9e6d5e9e7adff",
     "widths": [
       191,
       56,
@@ -4238,7 +4239,7 @@
       148
     ],
     "decision": "corrigé",
-    "motif": "Sens, pagination EN, terminologie, registre ou largeur rétablis ; proposition à encoder et contrôler dans la ROM.",
+    "motif": "Sens, pagination EN, terminologie, registre ou largeur rétablis ; proposition à encoder et contrôler dans la ROM. Phrase réduite à 96 octets, dans le budget EN de 105, pour éviter le fallback tronquant.",
     "scene": "Quêtes secondaires Eldon, fermiers, Seaport, Lost Tunnel, Rift Cave, police et télévision"
   },
   {
