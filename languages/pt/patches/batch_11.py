@@ -18,7 +18,10 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT))
 
 from languages.fr.patches.meteorite_dialogue import load_combined
-from scripts.apply_inline_overrides_fr import _extract_control_sequences_from_raw, _normalize_text
+from scripts.apply_inline_overrides_fr import (
+    _extract_control_sequences_from_raw,
+    _normalize_text,
+)
 from src.core.text_codec import TextEncoder
 from src.core.text_reinserter import FreeSpaceAllocator
 

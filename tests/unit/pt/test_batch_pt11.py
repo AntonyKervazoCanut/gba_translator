@@ -7,7 +7,10 @@ from pathlib import Path
 import pytest
 import yaml
 
-from scripts.apply_inline_overrides_fr import _extract_control_sequences_from_raw, _normalize_text
+from scripts.apply_inline_overrides_fr import (
+    _extract_control_sequences_from_raw,
+    _normalize_text,
+)
 from src.core.text_codec import TextEncoder
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -84,3 +87,36 @@ def test_patch_restores_all_consumers_and_is_idempotent():
 
 test_patch_restores_all_consumers_and_is_idempotent = pytest.mark.rom(
     test_patch_restores_all_consumers_and_is_idempotent)
+
+
+def test_menu_columns_and_complete_offset_report():
+    from src.core.dialogue_linewrap import line_width
+    text = translations()
+    for offset in (0x3FE725, 0x3FE747):
+        words = re.split(r'<0xFC><0x13><0x38>|\\n', text[offset])
+        assert len(words) == 4
+        assert all(line_width(re.sub(r'<0x[\dA-F]{2}>', '', word)) <= 56 for word in words)
+    for offset in (0x4161A0, 0x4161A4, 0x4161A9, 0x4161B2, 0x4161BC, 0x4161C1,
+                   0x41697E, 0x416984, 0x41698D, 0x416994, 0x4169A3, 0x4169A9):
+        assert line_width(text[offset]) <= 72, hex(offset)
+    report = (ROOT / 'docs/analysis/25_PT_BR_PT11.md').read_text()
+    offsets = re.findall(r'^\| `(0x[\da-f]+)` \|', report, re.MULTILINE)
+    assert len(offsets) == 281
+    assert set(offsets) == {row['offset'] for row in audit()['entries']}
+
+
+def test_cube_action_labels_fit_the_real_52_pixel_column():
+    from src.core.font_glyphs import LATIN_FONTS
+    texts = translations()
+    assert texts[0x4161A4] == 'Descartar'
+    for index, font in enumerate(LATIN_FONTS):
+        fixture = (ROOT / f'tests/unit/fixtures/pt_fonts/latin_{index}.bin').read_bytes()
+        widths = fixture[font.stride * 256:]
+        old = TextEncoder.encode_pokemon('Jogar fora', strict=True)[:-1]
+        if index:
+            assert sum(widths[byte] for byte in old) > 52
+        for offset in (0x4161A0, 0x4161A4, 0x4161A9, 0x4161B2, 0x4161BC,
+                       0x4161C1, 0x4161D4, 0x4161D9, 0x4161DE, 0x4161E3,
+                       0x4161E9, 0x4161EF, 0x4161F4, 0x4161F9):
+            raw = TextEncoder.encode_pokemon(texts[offset], strict=True)[:-1]
+            assert sum(widths[byte] for byte in raw) <= 52, (hex(offset), index)

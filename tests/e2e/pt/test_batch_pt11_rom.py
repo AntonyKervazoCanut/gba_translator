@@ -1,0 +1,76 @@
+"""PT-11 : chaque consommateur reçoit les octets exacts dans la ROM finale."""
+import json
+import re
+import struct
+from pathlib import Path
+
+import pytest
+
+from scripts.apply_inline_overrides_fr import _normalize_text
+from src.core.fixed_tables import in_fixed_table
+from src.core.font_glyphs import LATIN_FONTS
+from src.core.text_codec import TextEncoder
+
+ROOT = Path(__file__).resolve().parents[3]
+pytestmark = pytest.mark.rom
+
+
+def test_every_consumer_and_fixed_pointer_table_delivers_pt11():
+    source = (ROOT / 'input/roms/englishrom.gba').read_bytes()
+    built = (ROOT / 'output/roms/GenedRom-pt.gba').read_bytes()
+    audit = json.loads((ROOT / 'languages/pt/data/pt11_audit.json').read_text())
+    failures = []
+    for row in audit['entries']:
+        if row['status'] == 'exception':
+            continue
+        offset = int(row['offset'], 16)
+        assert not in_fixed_table(offset), hex(offset)
+        canonical = offset + row['prefix_bytes']
+        found = {hex(m.start()) for m in re.finditer(
+            re.escape(struct.pack('<I', canonical + 0x08000000)), source)}
+        assert found == set(row['pointer_sites']) | set(row.get('excluded_pointer_sites', {}))
+        expected = bytes.fromhex(row['encoded_hex'])[row['prefix_bytes']:]
+        assert expected == TextEncoder.encode_pokemon(
+            _normalize_text(row['portuguese']), strict=True)[row['prefix_bytes']:]
+        for site in row['pointer_sites']:
+            pos = int(site, 16)
+            assert struct.unpack_from('<I', source, pos)[0] == offset + row['prefix_bytes'] + 0x08000000
+            target = struct.unpack_from('<I', built, pos)[0] - 0x08000000
+            assert 0 <= target < len(built), (row['offset'], site)
+            if built[target:target + len(expected)] != expected:
+                failures.append((row['offset'], site, hex(target)))
+        for site in row.get('excluded_pointer_sites', {}):
+            pos = int(site, 16)
+            assert built[pos:pos + 4] == source[pos:pos + 4]
+        # La largeur statique est mesurée dans les cinq vraies polices livrées.
+        # Les buffers FD sont variables : cette mesure n'est pas leur budget.
+        plain = re.sub(r'<0x[\da-fA-F]{2}>', '', row['portuguese'])
+        for font in LATIN_FONTS:
+            _, widths = font.offsets(built)
+            for line in re.split(r'\\[npl]', plain):
+                raw = TextEncoder.encode_pokemon(line, strict=True)[:-1]
+                assert sum(built[widths + byte] for byte in raw) <= 224, (row['offset'], hex(font.glyph_pointer), line)
+    assert not failures, failures
+
+
+def test_battle_menu_column_geometry_and_false_text_exceptions():
+    source = (ROOT / 'input/roms/englishrom.gba').read_bytes()
+    built = (ROOT / 'output/roms/GenedRom-pt.gba').read_bytes()
+    audit = json.loads((ROOT / 'languages/pt/data/pt11_audit.json').read_text())
+    for row in audit['entries']:
+        offset = int(row['offset'], 16)
+        if offset in (0x3FE725, 0x3FE747):
+            assert row['encoded_hex'].count('fc1338') == 2
+        if row['status'] == 'exception' and (0x3FE9A9 <= offset <= 0x3FE9BE
+                or 0x3FEFAA <= offset <= 0x3FF4F6 or offset == 0x3FE88F):
+            raw = bytes.fromhex(row['source_hex'])
+            assert built[offset:offset + len(raw)] == raw
+    # Les tables compactes de menus restent aux mêmes adresses : chaque callback
+    # suivant le pointeur texte conserve ses quatre octets d'origine.
+    for row in audit['entries']:
+        if row['status'] == 'exception':
+            continue
+        for site in row['pointer_sites']:
+            pos = int(site, 16)
+            if 0xA6BA64 <= pos <= 0xA6BAB4 or 0xA6CA1C <= pos <= 0xA6CAA4:
+                assert built[pos + 4:pos + 8] == source[pos + 4:pos + 8], site
