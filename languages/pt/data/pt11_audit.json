@@ -1,0 +1,5491 @@
+{
+  "batch": "PT-11",
+  "source_sha256": "7aa25bbf568f7cfcf6ee1cf2e9e6ff637350b3d0705c2375cabb6baa7d9739f7",
+  "entries": [
+    {
+      "offset": "0x3fd876",
+      "english": "The Box is full!\\nYou can't catch any more!<0xFB>",
+      "french_comparison": "La Boîte est pleine!\\nTu ne peux plus rien capturer!\\p",
+      "source_hex": "cedcd900bce3ec00dde700dae9e0e0abfed3e3e900d7d5e2b4e800d7d5e8d7dc00d5e2ed00e1e3e6d9abfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe46c"
+      ],
+      "source_target": "0x3fd876",
+      "status": "traduit/vérifié",
+      "portuguese": "A Box está cheia!\\nNão pode capturar mais!\\p",
+      "encoded_hex": "bb00bce3ec00d9e7e81700d7dcd9ddd5abfec860e300e4e3d8d900d7d5e4e8e9e6d5e600e1d5dde7abfbff",
+      "bytes": 43,
+      "static_widths": [
+        98,
+        132,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd8a2",
+      "english": "Enigma Berry",
+      "french_comparison": "Baie Enigma",
+      "source_hex": "bfe2dddbe1d500bcd9e6e6edff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xd7f94",
+        "0xd8698"
+      ],
+      "source_target": "0x3fd8a2",
+      "status": "traduit/vérifié",
+      "portuguese": "Enigma Berry",
+      "encoded_hex": "bfe2dddbe1d500bcd9e6e6edff",
+      "bytes": 13,
+      "static_widths": [
+        67
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x3fd8af",
+      "english": " Berry",
+      "french_comparison": "Baie",
+      "source_hex": "00bcd9e6e6edff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xd7f8c",
+        "0xd8688"
+      ],
+      "source_target": "0x3fd8af",
+      "status": "traduit/vérifié",
+      "portuguese": "Berry",
+      "encoded_hex": "bcd9e6e6edff",
+      "bytes": 6,
+      "static_widths": [
+        28
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd8b0",
+      "english": "Berry",
+      "french_comparison": "Berry",
+      "source_hex": "bcd9e6e6edff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fd8b0",
+      "status": "exception",
+      "reason": "Suffixe intérieur du texte précédent, sans pointeur propre ; traduire écraserait la chaîne vivante."
+    },
+    {
+      "offset": "0x3fd8b9",
+      "english": "<0xFD>Û's <0xFD>à\\ncured paralysis!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}:\\n{B_LAST_ITEM} guérit la paralysie !",
+      "source_hex": "fd13b4e700fd16fed7e9e6d9d800e4d5e6d5e0ede7dde7abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe398"
+      ],
+      "source_target": "0x3fd8b9",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\ncurou a paralisia!",
+      "encoded_hex": "fd13f000fd16fed7e9e6e3e900d500e4d5e6d5e0dde7ddd5abff",
+      "bytes": 26,
+      "static_widths": [
+        5,
+        100
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd8d2",
+      "english": "<0xFD>Û's <0xFD>à\\ncured poison!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}:\\n{B_LAST_ITEM} soigne le poison !",
+      "source_hex": "fd13b4e700fd16fed7e9e6d9d800e4e3dde7e3e2abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe39c"
+      ],
+      "source_target": "0x3fd8d2",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\ncurou o envenenamento!",
+      "encoded_hex": "fd13f000fd16fed7e9e6e3e900e300d9e2ead9e2d9e2d5e1d9e2e8e3abff",
+      "bytes": 30,
+      "static_widths": [
+        5,
+        126
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd8e8",
+      "english": "<0xFD>Û's <0xFD>à\\nhealed its burn!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}:\\n{B_LAST_ITEM} soigne la brûlure !",
+      "source_hex": "fd13b4e700fd16fedcd9d5e0d9d800dde8e700d6e9e6e2abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3a0"
+      ],
+      "source_target": "0x3fd8e8",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\ncurou a queimadura!",
+      "encoded_hex": "fd13f000fd16fed7e9e6e3e900d500e5e9d9dde1d5d8e9e6d5abff",
+      "bytes": 27,
+      "static_widths": [
+        5,
+        110
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd901",
+      "english": "<0xFD>Û's <0xFD>à\\ndefrosted it!",
+      "french_comparison": "Les {B_LAST_ITEM} de {B_SCR_ACTIVE_NAME_WITH_PREFIX}\\nl'ont dégivré !",
+      "source_hex": "fd13b4e700fd16fed8d9dae6e3e7e8d9d800dde8abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fd901",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x3fd917",
+      "english": "<0xFD>Û's <0xFD>à\\nwoke it from its sleep!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}:\\n{B_LAST_ITEM} le réveille !",
+      "source_hex": "fd13b4e700fd16feebe3dfd900dde800dae6e3e100dde8e700e7e0d9d9e4abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3a8"
+      ],
+      "source_target": "0x3fd917",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\nacordou o Pokémon!",
+      "encoded_hex": "fd13f000fd16fed5d7e3e6d8e3e900e300cae3df1be1e3e2abff",
+      "bytes": 26,
+      "static_widths": [
+        5,
+        105
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd937",
+      "english": "<0xFD>Û's <0xFD>à\\nsnapped it out of confusion!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}:\\n{B_LAST_ITEM} ôte la confusion !",
+      "source_hex": "fd13b4e700fd16fee7e2d5e4e4d9d800dde800e3e9e800e3da00d7e3e2dae9e7dde3e2abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3ac"
+      ],
+      "source_target": "0x3fd937",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\ncurou a confusão!",
+      "encoded_hex": "fd13f000fd16fed7e9e6e3e900d500d7e3e2dae9e760e3abff",
+      "bytes": 25,
+      "static_widths": [
+        5,
+        98
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd95c",
+      "english": "<0xFD>Û's <0xFD>à\\ncured its <0xFD>  problem!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}: {B_LAST_ITEM} soigne\\nsouci {UNKNOWN_STR} !",
+      "source_hex": "fd13b4e700fd16fed7e9e6d9d800dde8e700fd0000e4e6e3d6e0d9e1abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3b0"
+      ],
+      "source_target": "0x3fd95c",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\ncurou o problema de <0xFD><0x00>!",
+      "encoded_hex": "fd13f000fd16fed7e9e6e3e900e300e4e6e3d6e0d9e1d500d8d900fd00abff",
+      "bytes": 31,
+      "static_widths": [
+        5,
+        123
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd97a",
+      "english": "<0xFD>Û's <0xFD>à\\nnormalized its status!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}:\\n{B_LAST_ITEM} normalise le statut !",
+      "source_hex": "fd13b4e700fd16fee2e3e6e1d5e0ddeed9d800dde8e700e7e8d5e8e9e7abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe464"
+      ],
+      "source_target": "0x3fd97a",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\nnormalizou seu estado!",
+      "encoded_hex": "fd13f000fd16fee2e3e6e1d5e0ddeee3e900e7d9e900d9e7e8d5d8e3abff",
+      "bytes": 30,
+      "static_widths": [
+        5,
+        124
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd999",
+      "english": "<0xFD>Û's <0xFD>à\\nrestored health!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}:\\n{B_LAST_ITEM} rend des PV !",
+      "source_hex": "fd13b4e700fd16fee6d9e7e8e3e6d9d800dcd9d5e0e8dcabff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3b4"
+      ],
+      "source_target": "0x3fd999",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\nrecuperou PS!",
+      "encoded_hex": "fd13f000fd16fee6d9d7e9e4d9e6e3e900cacdabff",
+      "bytes": 21,
+      "static_widths": [
+        5,
+        76
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd9b2",
+      "english": "<0xFD>Û's <0xFD>à\\nrestored <0xFD> 's PP!",
+      "french_comparison": "{FD16} de {FD13}\\na restauré les PP de {FD00}!",
+      "source_hex": "fd13b4e700fd16fee6d9e7e8e3e6d9d800fd00b4e700cacaabff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3b8"
+      ],
+      "source_target": "0x3fd9b2",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\nrestaurou os PP de <0xFD><0x00>!",
+      "encoded_hex": "fd13f000fd16fee6d9e7e8d5e9e6e3e900e3e700caca00d8d900fd00abff",
+      "bytes": 30,
+      "static_widths": [
+        5,
+        115
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd9cc",
+      "english": "<0xFD>Û's <0xFD>à\\nrestored its status!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}:\\n{B_LAST_ITEM} rétablit le statut !",
+      "source_hex": "fd13b4e700fd16fee6d9e7e8e3e6d9d800dde8e700e7e8d5e8e9e7abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3bc"
+      ],
+      "source_target": "0x3fd9cc",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\ncurou seu estado!",
+      "encoded_hex": "fd13f000fd16fed7e9e6e3e900e7d9e900d9e7e8d5d8e3abff",
+      "bytes": 25,
+      "static_widths": [
+        5,
+        98
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fd9e9",
+      "english": "<0xFD>Û's <0xFD>à\\nrestored its HP!",
+      "french_comparison": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}:\\n{B_LAST_ITEM} rend ses PV !",
+      "source_hex": "fd13b4e700fd16fee6d9e7e8e3e6d9d800dde8e700c2caabff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3c0"
+      ],
+      "source_target": "0x3fd9e9",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x13>: <0xFD><0x16>\\nrestaurou seus PS!",
+      "encoded_hex": "fd13f000fd16fee6d9e7e8d5e9e6e3e900e7d9e9e700cacdabff",
+      "bytes": 26,
+      "static_widths": [
+        5,
+        102
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fda02",
+      "english": " little!",
+      "french_comparison": "un peu !",
+      "source_hex": "00e0dde8e8e0d9abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fda02",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x3fda0b",
+      "english": "<0xFD>à's effect allows only\\n<0xFD>Ñ to be used!<0xFB>",
+      "french_comparison": "Effet de {B_LAST_ITEM} : seule {B_CURRENT_MOVE} peut\\nêtre utilisée !\\p",
+      "source_hex": "fd16b4e700d9dadad9d7e800d5e0e0e3ebe700e3e2e0edfefd1400e8e300d6d900e9e7d9d8abfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3c4"
+      ],
+      "source_target": "0x3fda0b",
+      "status": "traduit/vérifié",
+      "portuguese": "O efeito de <0xFD><0x16> só permite\\nusar <0xFD><0x14>!\\p",
+      "encoded_hex": "c900d9dad9dde8e300d8d900fd1600e72300e4d9e6e1dde8d9fee9e7d5e600fd14abfbff",
+      "bytes": 36,
+      "static_widths": [
+        123,
+        34,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fda33",
+      "english": "<0xFD>Œ hung on\\nusing its <0xFD>à!",
+      "french_comparison": "{B_DEF_NAME_WITH_PREFIX} tient bon\\navec {B_LAST_ITEM} !",
+      "source_hex": "fd1000dce9e2db00e3e2fee9e7dde2db00dde8e700fd16abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe3c8"
+      ],
+      "source_target": "0x3fda33",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x10> resistiu\\ncom seu <0xFD><0x16>!",
+      "encoded_hex": "fd1000e6d9e7dde7e8dde9fed7e3e100e7d9e900fd16abff",
+      "bytes": 24,
+      "static_widths": [
+        40,
+        53
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fda4d",
+      "english": "<0xFD>ó played the <0xFD>à.<0xFB>Now, that's a catchy tune!",
+      "french_comparison": "{B_PLAYER_NAME} joue {B_LAST_ITEM}.\\pVoilà un air entraînant !",
+      "source_hex": "fd2300e4e0d5edd9d800e8dcd900fd16adfbc8e3ebb800e8dcd5e8b4e700d500d7d5e8d7dced00e8e9e2d9abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe4dc"
+      ],
+      "source_target": "0x3fda4d",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x23> tocou <0xFD><0x16>.\\pQue melodia cativante!",
+      "encoded_hex": "fd2300e8e3d7e3e900fd16adfbcbe9d900e1d9e0e3d8ddd500d7d5e8ddead5e2e8d9abff",
+      "bytes": 36,
+      "static_widths": [
+        40,
+        124
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fda7a",
+      "english": "<0xFD>ó played the\\n<0xFD>à.",
+      "french_comparison": "{B_PLAYER_NAME} joue la\\n{B_LAST_ITEM}.",
+      "source_hex": "fd2300e4e0d5edd9d800e8dcd9fefd16adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe4e0"
+      ],
+      "source_target": "0x3fda7a",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x23> tocou\\n<0xFD><0x16>.",
+      "encoded_hex": "fd2300e8e3d7e3e9fefd16adff",
+      "bytes": 13,
+      "static_widths": [
+        29,
+        5
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fda8c",
+      "english": "The Pokémon hearing the Flute\\nawoke!",
+      "french_comparison": "Les Pokémon entendant la Flûte\\nse réveillent !",
+      "source_hex": "cedcd900cae3df1be1e3e200dcd9d5e6dde2db00e8dcd900c0e0e9e8d9fed5ebe3dfd9abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe4e4"
+      ],
+      "source_target": "0x3fda8c",
+      "status": "traduit/vérifié",
+      "portuguese": "Os Pokémon que ouviram a flauta\\nacordaram!",
+      "encoded_hex": "c9e700cae3df1be1e3e200e5e9d900e3e9eadde6d5e100d500dae0d5e9e8d5fed5d7e3e6d8d5e6d5e1abff",
+      "bytes": 43,
+      "static_widths": [
+        177,
+        58
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fdab1",
+      "english": "You throw a Ball now, right?\\nI\" I'll do my best!",
+      "french_comparison": "Tu lances une Ball, hein ?\\nJe… je vais faire de mon mieux !",
+      "source_hex": "d3e3e900e8dce6e3eb00d500bcd5e0e000e2e3ebb800e6dddbdce8acfec3b000c3b4e0e000d8e300e1ed00d6d9e7e8abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe440"
+      ],
+      "source_target": "0x3fdab1",
+      "status": "traduit/vérifié",
+      "portuguese": "Vai lançar uma Ball agora, né?\\nEu... farei o possível!",
+      "encoded_hex": "d0d5dd00e0d5e219d5e600e9e1d500bcd5e0e000d5dbe3e6d5b800e21bacfebfe9adadad00dad5e6d9dd00e300e4e3e7e76fead9e0abff",
+      "bytes": 55,
+      "static_widths": [
+        170,
+        128
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fdae2",
+      "english": "Log: Oh, for Pete's sake\"\\nSo pushy, as always.<0xFB><0xFD>ó.<0xFB>You've never had a Pokémon battle\\nbefore, have you?<0xFB>A Pokémon battle is when Trainers\\npit their Pokémon against each<0xFA>other.<0xFB>",
+      "french_comparison": "Journal : Oh, bon sang…\\nToujours pressé.\\p{B_PLAYER_NAME}.\\pTu n'as jamais fait de combat\\nPokémon, hein ?\\pUn combat oppose les Pokémon\\ndes Dresseurs entre eux.\\l\\p",
+      "source_hex": "c6e3dbf000c9dcb800dae3e600cad9e8d9b4e700e7d5dfd9b0fecde300e4e9e7dcedb800d5e700d5e0ebd5ede7adfbfd23adfbd3e3e9b4ead900e2d9ead9e600dcd5d800d500cae3df1be1e3e200d6d5e8e8e0d9fed6d9dae3e6d9b800dcd5ead900ede3e9acfbbb00cae3df1be1e3e200d6d5e8e8e0d900dde700ebdcd9e200cee6d5dde2d9e6e7fee4dde800e8dcd9dde600cae3df1be1e3e200d5dbd5dde2e7e800d9d5d7dcfae3e8dcd9e6adfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe8418"
+      ],
+      "source_target": "0x3fdae2",
+      "status": "traduit/vérifié",
+      "portuguese": "Log: Ah, tenha paciência...\\nSempre apressado.\\p<0xFD><0x23>.\\pNunca participou de uma batalha\\nPokémon antes, não é?\\pNuma batalha Pokémon, Treinadores\\npõem seus Pokémon para lutar\\lentre si.\\p",
+      "encoded_hex": "c6e3dbf000bbdcb800e8d9e2dcd500e4d5d7dd1ce2d7ddd5adadadfecdd9e1e4e6d900d5e4e6d9e7e7d5d8e3adfbfd23adfbc8e9e2d7d500e4d5e6e8ddd7dde4e3e900d8d900e9e1d500d6d5e8d5e0dcd5fecae3df1be1e3e200d5e2e8d9e7b800e260e3001bacfbc8e9e1d500d6d5e8d5e0dcd500cae3df1be1e3e2b800cee6d9dde2d5d8e3e6d9e7fee461d9e100e7d9e9e700cae3df1be1e3e200e4d5e6d500e0e9e8d5e6fad9e2e8e6d900e7ddadfbff",
+      "bytes": 178,
+      "static_widths": [
+        150,
+        97,
+        5,
+        177,
+        119,
+        187,
+        160,
+        47,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fdb92",
+      "english": "The Trainer that makes the other\\nTrainer's Pokémon faint by lowering<0xFA>their HP to “0,” wins.<0xFB>",
+      "french_comparison": "Le Dresseur qui met K.O. les\\nPokémon adverses en baissant\\lleurs PV à «0» gagne.\\p",
+      "source_hex": "cedcd900cee6d5dde2d9e600e8dcd5e800e1d5dfd9e700e8dcd900e3e8dcd9e6fecee6d5dde2d9e6b4e700cae3df1be1e3e200dad5dde2e800d6ed00e0e3ebd9e6dde2dbfae8dcd9dde600c2ca00e8e300b1a1b8b200ebdde2e7adfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe8488"
+      ],
+      "source_target": "0x3fdb92",
+      "status": "traduit/vérifié",
+      "portuguese": "Vence o Treinador que nocauteia\\nos Pokémon rivais reduzindo\\lseus PS a 0.\\p",
+      "encoded_hex": "d0d9e2d7d900e300cee6d9dde2d5d8e3e600e5e9d900e2e3d7d5e9e8d9ddd5fee3e700cae3df1be1e3e200e6ddead5dde700e6d9d8e9eedde2d8e3fae7d9e9e700cacd00d500a1adfbff",
+      "bytes": 74,
+      "static_widths": [
+        176,
+        149,
+        69,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fdbef",
+      "english": "But rather than talking about it,\\nyou'll learn more from experience.<0xFB>Try battling and see for yourself.<0xFB>",
+      "french_comparison": "Mais plutôt qu'en parler, tu\\napprendras mieux par l'expérience.\\pEssaye de combattre pour voir.\\p",
+      "source_hex": "bce9e800e6d5e8dcd9e600e8dcd5e200e8d5e0dfdde2db00d5d6e3e9e800dde8b8feede3e9b4e0e000e0d9d5e6e200e1e3e6d900dae6e3e100d9ece4d9e6ddd9e2d7d9adfbcee6ed00d6d5e8e8e0dde2db00d5e2d800e7d9d900dae3e600ede3e9e6e7d9e0daadfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe84f8"
+      ],
+      "source_target": "0x3fdbef",
+      "status": "traduit/vérifié",
+      "portuguese": "Em vez de só falar,\\nvocê aprenderá na prática.\\pTente batalhar e veja por si.\\p",
+      "encoded_hex": "bfe100ead9ee00d8d900e72300dad5e0d5e6b8feeae3d71c00d5e4e6d9e2d8d9e61700e2d500e4e617e8ddd7d5adfbced9e2e8d900d6d5e8d5e0dcd5e600d900ead9ded500e4e3e600e7ddadfbff",
+      "bytes": 78,
+      "static_widths": [
+        109,
+        147,
+        164,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fdc58",
+      "english": "Log: Inflicting damage on the foe\\nis the key to any battle.<0xFB>",
+      "french_comparison": "Infliger des dégâts à l'ennemi\\nest la clé de tout combat.\\p",
+      "source_hex": "c6e3dbf000c3e2dae0ddd7e8dde2db00d8d5e1d5dbd900e3e200e8dcd900dae3d9fedde700e8dcd900dfd9ed00e8e300d5e2ed00d6d5e8e8e0d9adfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe8580"
+      ],
+      "source_target": "0x3fdc58",
+      "status": "traduit/vérifié",
+      "portuguese": "Log: Causar dano ao adversário\\né a chave de toda batalha.\\p",
+      "encoded_hex": "c6e3dbf000bdd5e9e7d5e600d8d5e2e300d5e300d5d8ead9e6e717e6dde3fe1b00d500d7dcd5ead900d8d900e8e3d8d500d6d5e8d5e0dcd5adfbff",
+      "bytes": 59,
+      "static_widths": [
+        171,
+        152,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fdc95",
+      "english": "Log: Lowering the foe's stats\\nwill put you at an advantage.<0xFB>",
+      "french_comparison": "Baisser les stats de l'ennemi\\nt'avantage.\\p",
+      "source_hex": "c6e3dbf000c6e3ebd9e6dde2db00e8dcd900dae3d9b4e700e7e8d5e8e7feebdde0e000e4e9e800ede3e900d5e800d5e200d5d8ead5e2e8d5dbd9adfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe8594"
+      ],
+      "source_target": "0x3fdc95",
+      "status": "traduit/vérifié",
+      "portuguese": "Log: Reduzir as estatísticas\\ndo adversário dá vantagem.\\p",
+      "encoded_hex": "c6e3dbf000ccd9d8e9eedde600d5e700d9e7e8d5e86fe7e8ddd7d5e7fed8e300d5d8ead9e6e717e6dde300d81700ead5e2e8d5dbd9e1adfbff",
+      "bytes": 57,
+      "static_widths": [
+        155,
+        148,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fdcd2",
+      "english": "Log: Keep your eyes on your\\nPokémon's HP.<0xFB>It will faint if the HP drops to\\n“0.”<0xFB>",
+      "french_comparison": "Garde un œil sur les PV\\nde ton Pokémon.\\pIl tombera K.O. si ses PV\\natteignent «0».\\p",
+      "source_hex": "c6e3dbf000c5d9d9e400ede3e9e600d9edd9e700e3e200ede3e9e6fecae3df1be1e3e2b4e700c2caadfbc3e800ebdde0e000dad5dde2e800ddda00e8dcd900c2ca00d8e6e3e4e700e8e3feb1a1adb2fbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe87f8"
+      ],
+      "source_target": "0x3fdcd2",
+      "status": "traduit/vérifié",
+      "portuguese": "Log: Fique de olho nos PS\\ndo seu Pokémon.\\pEle será nocauteado se os PS\\nchegarem a 0.\\p",
+      "encoded_hex": "c6e3dbf000c0dde5e9d900d8d900e3e0dce300e2e3e700cacdfed8e300e7d9e900cae3df1be1e3e2adfbbfe0d900e7d9e61700e2e3d7d5e9e8d9d5d8e300e7d900e3e700cacdfed7dcd9dbd5e6d9e100d500a1adfbff",
+      "bytes": 86,
+      "static_widths": [
+        144,
+        86,
+        161,
+        76,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fdd23",
+      "english": "Log: No! There's no running away\\nfrom a Trainer Pokémon battle!<0xFB>",
+      "french_comparison": "Non ! Pas de fuite d'un combat\\ncontre un Dresseur !\\p",
+      "source_hex": "c6e3dbf000c8e3ab00cedcd9e6d9b4e700e2e300e6e9e2e2dde2db00d5ebd5edfedae6e3e100d500cee6d5dde2d9e600cae3df1be1e3e200d6d5e8e8e0d9abfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe85a8"
+      ],
+      "source_target": "0x3fdd23",
+      "status": "traduit/vérifié",
+      "portuguese": "Log: Não! Não pode fugir de uma\\nbatalha contra um Treinador!\\p",
+      "encoded_hex": "c6e3dbf000c860e3ab00c860e300e4e3d8d900dae9dbdde600d8d900e9e1d5fed6d5e8d5e0dcd500d7e3e2e8e6d500e9e100cee6d9dde2d5d8e3e6abfbff",
+      "bytes": 62,
+      "static_widths": [
+        181,
+        158,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fdd64",
+      "english": "Log: Hm! Excellent!<0xFB>If you win, you earn prize money,\\nand your Pokémon will grow!<0xFB>Battle other Trainers and make\\nyour Pokémon strong!<0xFB>",
+      "french_comparison": "Hm ! Excellent !\\pSi tu gagnes, tu as de l'argent,\\net ton Pokémon grandit !\\pAffronte d'autres Dresseurs\\npour les rendre forts !\\p",
+      "source_hex": "c6e3dbf000c2e1ab00bfecd7d9e0e0d9e2e8abfbc3da00ede3e900ebdde2b800ede3e900d9d5e6e200e4e6ddeed900e1e3e2d9edb8fed5e2d800ede3e9e600cae3df1be1e3e200ebdde0e000dbe6e3ebabfbbcd5e8e8e0d900e3e8dcd9e600cee6d5dde2d9e6e700d5e2d800e1d5dfd9feede3e9e600cae3df1be1e3e200e7e8e6e3e2dbabfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe85bc",
+        "0x3fe4b8"
+      ],
+      "source_target": "0x3fdd64",
+      "status": "traduit/vérifié",
+      "portuguese": "Log: Hum! Excelente!\\pVencer rende dinheiro\\ne faz seu Pokémon crescer!\\pEnfrente outros Treinadores\\ne fortaleça seus Pokémon!\\p",
+      "encoded_hex": "c6e3dbf000c2e9e1ab00bfecd7d9e0d9e2e8d9abfbd0d9e2d7d9e600e6d9e2d8d900d8dde2dcd9dde6e3fed900dad5ee00e7d9e900cae3df1be1e3e200d7e6d9e7d7d9e6abfbbfe2dae6d9e2e8d900e3e9e8e6e3e700cee6d9dde2d5d8e3e6d9e7fed900dae3e6e8d5e0d919d500e7d9e9e700cae3df1be1e3e2abfbff",
+      "bytes": 125,
+      "static_widths": [
+        116,
+        116,
+        149,
+        148,
+        142,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fddeb",
+      "english": "Log: Hm\"\\nHow disappointing\"<0xFB>If you win, you earn prize money,\\nand your Pokémon grow.<0xFB>But if you lose, <0xFD>ó, you end\\nup paying prize money\"<0xFB>However, since you had no warning\\nthis time, I'll pay for you.<0xFB>But things won't be this way once\\nyou step outside these doors.<0xFB>That's why you must strengthen your\\nPokémon by battling wild Pokémon.<0xFB>",
+      "french_comparison": "Hm…\\nQuelle déception…\\pSi tu gagnes, tu as de l'argent,\\net tes Pokémon grandissent.\\pSi tu perds, {B_PLAYER_NAME},\\ntu paies.\\pComme tu n'étais pas prévenu,\\nje paie cette fois.\\pMais dehors,\\nce sera différent.\\pRenforce tes Pokémon en battant\\ndes Pokémon sauvages.\\p",
+      "source_hex": "c6e3dbf000c2e1b0fec2e3eb00d8dde7d5e4e4e3dde2e8dde2dbb0fbc3da00ede3e900ebdde2b800ede3e900d9d5e6e200e4e6ddeed900e1e3e2d9edb8fed5e2d800ede3e9e600cae3df1be1e3e200dbe6e3ebadfbbce9e800ddda00ede3e900e0e3e7d9b800fd23b800ede3e900d9e2d8fee9e400e4d5eddde2db00e4e6ddeed900e1e3e2d9edb0fbc2e3ebd9ead9e6b800e7dde2d7d900ede3e900dcd5d800e2e300ebd5e6e2dde2dbfee8dcdde700e8dde1d9b800c3b4e0e000e4d5ed00dae3e600ede3e9adfbbce9e800e8dcdde2dbe700ebe3e2b4e800d6d900e8dcdde700ebd5ed00e3e2d7d9feede3e900e7e8d9e400e3e9e8e7ddd8d900e8dcd9e7d900d8e3e3e6e7adfbcedcd5e8b4e700ebdced00ede3e900e1e9e7e800e7e8e6d9e2dbe8dcd9e200ede3e9e6fecae3df1be1e3e200d6ed00d6d5e8e8e0dde2db00ebdde0d800cae3df1be1e3e2adfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe85d0",
+        "0x3fe4bc"
+      ],
+      "source_target": "0x3fddeb",
+      "status": "traduit/vérifié",
+      "portuguese": "Log: Hum...\\nQue decepção...\\pVencer rende dinheiro\\ne faz seus Pokémon crescerem.\\pMas, se perder, <0xFD><0x23>,\\nvocê terá que pagar...\\pComo não avisei desta vez,\\neu pago por você.\\pMas será diferente quando\\nvocê sair por essas portas.\\pPor isso, fortaleça seus Pokémon\\nlutando com Pokémon selvagens.\\p",
+      "encoded_hex": "c6e3dbf000c2e9e1adadadfecbe9d900d8d9d7d9e41960e3adadadfbd0d9e2d7d9e600e6d9e2d8d900d8dde2dcd9dde6e3fed900dad5ee00e7d9e9e700cae3df1be1e3e200d7e6d9e7d7d9e6d9e1adfbc7d5e7b800e7d900e4d9e6d8d9e6b800fd23b8feeae3d71c00e8d9e61700e5e9d900e4d5dbd5e6adadadfbbde3e1e300e260e300d5eadde7d9dd00d8d9e7e8d500ead9eeb8fed9e900e4d5dbe300e4e3e600eae3d71cadfbc7d5e700e7d9e61700d8dddad9e6d9e2e8d900e5e9d5e2d8e3feeae3d71c00e7d5dde600e4e3e600d9e7e7d5e700e4e3e6e8d5e7adfbcae3e600dde7e7e3b800dae3e6e8d5e0d919d500e7d9e9e700cae3df1be1e3e2fee0e9e8d5e2d8e300d7e3e100cae3df1be1e3e200e7d9e0ead5dbd9e2e7adfbff",
+      "bytes": 287,
+      "static_widths": [
+        62,
+        87,
+        116,
+        165,
+        95,
+        126,
+        147,
+        100,
+        140,
+        150,
+        178,
+        170,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe672",
+      "english": "What?\\n<0xFD>Á is evolving!",
+      "french_comparison": "Quoi ?\\n{STR_VAR_1} évolue!",
+      "source_hex": "d1dcd5e8acfefd0200dde700d9eae3e0eadde2dbabff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xceac8",
+        "0xcf644"
+      ],
+      "source_target": "0x3fe672",
+      "status": "traduit/vérifié",
+      "portuguese": "O quê?\\n<0xFD><0x02> está evoluindo!",
+      "encoded_hex": "c900e5e91cacfefd0200d9e7e81700d9eae3e0e9dde2d8e3abff",
+      "bytes": 26,
+      "static_widths": [
+        36,
+        84
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe673",
+      "english": "hat?\\n<0xFD>Á is evolving!",
+      "french_comparison": null,
+      "source_hex": "dcd5e8acfefd0200dde700d9eae3e0eadde2dbabff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe673",
+      "status": "exception",
+      "reason": "Suffixe intérieur du texte précédent, sans pointeur propre ; traduire écraserait la chaîne vivante."
+    },
+    {
+      "offset": "0x3fe688",
+      "english": "Congratulations! Your <0xFD>Á\\nevolved into <0xFD>Â!<0xFC><0x0A><0xFB>",
+      "french_comparison": "Félicitations ! Ton {STR_VAR_1}\\na évolué en {STR_VAR_2}!\\p {WAIT_SE}",
+      "source_hex": "bde3e2dbe6d5e8e9e0d5e8dde3e2e7ab00d3e3e9e600fd02fed9eae3e0ead9d800dde2e8e300fd03abfc0afbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xcedac",
+        "0xcf918"
+      ],
+      "source_target": "0x3fe688",
+      "status": "traduit/vérifié",
+      "portuguese": "Parabéns! Seu <0xFD><0x02>\\nevoluiu para <0xFD><0x03>!<0xFC><0x0A>\\p",
+      "encoded_hex": "cad5e6d5d61be2e7ab00cdd9e900fd02fed9eae3e0e9dde900e4d5e6d500fd03abfc0afbff",
+      "bytes": 37,
+      "static_widths": [
+        75,
+        80,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe6b5",
+      "english": "Huh? <0xFD>Á\\nstopped evolving!<0xFB>",
+      "french_comparison": "Hein ? {STR_VAR_1}\\nn'évolue plus!\\p",
+      "source_hex": "c2e9dcac00fd02fee7e8e3e4e4d9d800d9eae3e0eadde2dbabfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xcef94"
+      ],
+      "source_target": "0x3fe6b5",
+      "status": "traduit/vérifié",
+      "portuguese": "Hã? <0xFD><0x02>\\nparou de evoluir!\\p",
+      "encoded_hex": "c260ac00fd02fee4d5e6e3e900d8d900d9eae3e0e9dde6abfbff",
+      "bytes": 26,
+      "static_widths": [
+        18,
+        97,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe6d0",
+      "english": "\"\"?<0xFB>",
+      "french_comparison": "…?\\l",
+      "source_hex": "b0b0acfbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xcef6c",
+        "0xcfad0"
+      ],
+      "source_target": "0x3fe6d0",
+      "status": "traduit/vérifié",
+      "portuguese": "...?\\p",
+      "encoded_hex": "adadadacfbff",
+      "bytes": 6,
+      "static_widths": [
+        21,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe6d5",
+      "english": "What will\\n<0xFD>Ú do?",
+      "french_comparison": "Que doit faire\\n{B_ACTIVE_NAME_WITH_PREFIX} ?",
+      "source_hex": "d1dcd5e800ebdde0e0fefd1200d8e3acff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x32c40",
+        "0xea76c",
+        "0x158bd4",
+        "0x9faff8"
+      ],
+      "source_target": "0x3fe6d5",
+      "status": "traduit/vérifié",
+      "portuguese": "O que\\n<0xFD><0x12> fará?",
+      "encoded_hex": "c900e5e9d9fefd1200dad5e617acff",
+      "bytes": 15,
+      "static_widths": [
+        30,
+        28
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe6e6",
+      "english": "What will <0xFD>ó\\nthrow?",
+      "french_comparison": "Qu'est-ce que {B_PLAYER_NAME}\\nva lancer ?",
+      "source_hex": "d1dcd5e800ebdde0e000fd23fee8dce6e3ebacff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xddce4"
+      ],
+      "source_target": "0x3fe6e6",
+      "status": "traduit/vérifié",
+      "portuguese": "O que <0xFD><0x23>\\nvai lançar?",
+      "encoded_hex": "c900e5e9d900fd23feead5dd00e0d5e219d5e6acff",
+      "bytes": 21,
+      "static_widths": [
+        30,
+        61
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe6fa",
+      "english": "What will the\\nold man do?",
+      "french_comparison": "Que va faire\\nle vieil homme ?",
+      "source_hex": "d1dcd5e800ebdde0e000e8dcd9fee3e0d800e1d5e200d8e3acff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xea784"
+      ],
+      "source_target": "0x3fe6fa",
+      "status": "traduit/vérifié",
+      "portuguese": "O que o\\nvelhinho fará?",
+      "encoded_hex": "c900e5e9d900e3feead9e0dcdde2dce300dad5e617acff",
+      "bytes": 23,
+      "static_widths": [
+        42,
+        78
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe714",
+      "english": "<0xFC>ËŒLink standby\"",
+      "french_comparison": "{PAUSE}ŒAttente de liaison…",
+      "source_hex": "fc0810c6dde2df00e7e8d5e2d8d6edb0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x30b8c"
+      ],
+      "source_target": "0x3fe714",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x08><0x10>Aguardando conexão...",
+      "encoded_hex": "fc0810bbdbe9d5e6d8d5e2d8e300d7e3e2d9ec60e3adadadff",
+      "bytes": 25,
+      "static_widths": [
+        120
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe725",
+      "english": "<0xFC>ÈÈ<0xFC>ÇÒÓÔFight<0xFC>Û<0x38>Bag\\nPokémon<0xFC>Û<0x38>Run",
+      "french_comparison": "{FC05}{FC04}Attaque{FC13}Sac\\nPokémon{FC13}Fuite",
+      "source_hex": "fc0505fc040d0e0fc0dddbdce8fc1338bcd5dbfecae3df1be1e3e2fc1338cce9e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x32c38",
+        "0x158bcc"
+      ],
+      "source_target": "0x3fe725",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Lutar<0xFC><0x13><0x38>Bolsa\\nPokémon<0xFC><0x13><0x38>Fugir",
+      "encoded_hex": "fc0505fc040d0e0fc6e9e8d5e6fc1338bce3e0e7d5fecae3df1be1e3e2fc1338c0e9dbdde6ff",
+      "bytes": 38,
+      "static_widths": [
+        56,
+        67
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe747",
+      "english": "<0xFC>ÈÈ<0xFC>ÇÒÓÔBall<0xFC>Û<0x38>Bait\\nRock<0xFC>Û<0x38>Run",
+      "french_comparison": "{FC05}{FC04}Ball{FC13}Appât\\nRocher{FC13}Fuite",
+      "source_hex": "fc0505fc040d0e0fbcd5e0e0fc1338bcd5dde8fecce3d7dffc1338cce9e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xddcdc"
+      ],
+      "source_target": "0x3fe747",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Ball<0xFC><0x13><0x38>Isca\\nPedra<0xFC><0x13><0x38>Fugir",
+      "encoded_hex": "fc0505fc040d0e0fbcd5e0e0fc1338c3e7d7d5fecad9d8e6d5fc1338c0e9dbdde6ff",
+      "bytes": 34,
+      "static_widths": [
+        45,
+        56
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe766",
+      "english": "PP ",
+      "french_comparison": "PP",
+      "source_hex": "caca00ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x308c8"
+      ],
+      "source_target": "0x3fe766",
+      "status": "traduit/vérifié",
+      "portuguese": "PP",
+      "encoded_hex": "cacaff",
+      "bytes": 3,
+      "static_widths": [
+        12
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe76a",
+      "english": "Type/",
+      "french_comparison": "Type/",
+      "source_hex": "ceede4d9baff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x309b8"
+      ],
+      "source_target": "0x3fe76a",
+      "status": "traduit/vérifié",
+      "portuguese": "Tipo/",
+      "encoded_hex": "cedde4e3baff",
+      "bytes": 6,
+      "static_widths": [
+        28
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe770",
+      "english": "<0xFC>ÈÈ<0xFC>ÇÒÓÔ",
+      "french_comparison": "{FC05}{FC04}",
+      "source_hex": "fc0505fc040d0e0fff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x308a0",
+        "0x309bc"
+      ],
+      "source_target": "0x3fe770",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>",
+      "encoded_hex": "fc0505fc040d0e0fff",
+      "bytes": 9,
+      "static_widths": [
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe791",
+      "english": "<0xFC>ÈÈ<0xFC>ÇÒÓÔYes\\nNo",
+      "french_comparison": "<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Oui\\nNon",
+      "source_hex": "fc0505fc040d0e0fd3d9e7fec8e3ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x253f0",
+        "0x25720",
+        "0x25f08",
+        "0x2dda0",
+        "0xcf1b4",
+        "0x9b8ad0"
+      ],
+      "source_target": "0x3fe791",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Sim\\nNão",
+      "encoded_hex": "fc0505fc040d0e0fcddde1fec860e3ff",
+      "bytes": 16,
+      "static_widths": [
+        16,
+        18
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe7a0",
+      "english": "<0xFC>ÈÈ<0xFC>ÇÒÓÔSwitch\\nwhich?",
+      "french_comparison": "<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Déplacer\\noù ?",
+      "source_hex": "fc0505fc040d0e0fcdebdde8d7dcfeebdcddd7dcacff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x2edcc",
+        "0x9f9c4c"
+      ],
+      "source_target": "0x3fe7a0",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Trocar\\nqual?",
+      "encoded_hex": "fc0505fc040d0e0fcee6e3d7d5e6fee5e9d5e0acff",
+      "bytes": 21,
+      "static_widths": [
+        34,
+        29
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe7b6",
+      "english": "<0xFC>ÈÈ<0xFC>ÇÒÓÔ",
+      "french_comparison": "{FC05}{FC04}",
+      "source_hex": "fc0505fc040d0e0fff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe7b6",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x3fe7c5",
+      "english": "-",
+      "french_comparison": "-",
+      "source_hex": "aeff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe7c5",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x3fe7c7",
+      "english": "<0xFC>É Max<0xFC>ÉÁ HP",
+      "french_comparison": "PV <0xFC><0x06><0x00>Max.",
+      "source_hex": "fc0600c7d5ecfc060200c2caff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe7f4"
+      ],
+      "source_target": "0x3fe7c7",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x06><0x00>Máx.<0xFC><0x06><0x02> PS",
+      "encoded_hex": "fc0600c717ecadfc060200cacdff",
+      "bytes": 14,
+      "static_widths": [
+        41
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe7d4",
+      "english": "Attack ",
+      "french_comparison": "Attaque",
+      "source_hex": "bbe8e8d5d7df00ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe7fc"
+      ],
+      "source_target": "0x3fe7d4",
+      "status": "traduit/vérifié",
+      "portuguese": "Ataque",
+      "encoded_hex": "bbe8d5e5e9d9ff",
+      "bytes": 7,
+      "static_widths": [
+        35
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe7d5",
+      "english": "ttack ",
+      "french_comparison": "ttack",
+      "source_hex": "e8e8d5d7df00ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe7d5",
+      "status": "exception",
+      "reason": "Suffixe intérieur du texte précédent, sans pointeur propre ; traduire écraserait la chaîne vivante."
+    },
+    {
+      "offset": "0x3fe7dc",
+      "english": "Defense",
+      "french_comparison": "Défense",
+      "source_hex": "bed9dad9e2e7d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe804"
+      ],
+      "source_target": "0x3fe7dc",
+      "status": "traduit/vérifié",
+      "portuguese": "Defesa",
+      "encoded_hex": "bed9dad9e7d5ff",
+      "bytes": 7,
+      "static_widths": [
+        34
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe7e4",
+      "english": "Sp. Atk",
+      "french_comparison": "Att. Spé",
+      "source_hex": "cde4ad00bbe8dfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe7f8"
+      ],
+      "source_target": "0x3fe7e4",
+      "status": "traduit/vérifié",
+      "portuguese": "Atq. Esp.",
+      "encoded_hex": "bbe8e5ad00bfe7e4adff",
+      "bytes": 10,
+      "static_widths": [
+        50
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe7ec",
+      "english": "Sp. Def",
+      "french_comparison": "Déf. Spé",
+      "source_hex": "cde4ad00bed9daff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fe800"
+      ],
+      "source_target": "0x3fe7ec",
+      "status": "traduit/vérifié",
+      "portuguese": "Def. Esp.",
+      "encoded_hex": "bed9daad00bfe7e4adff",
+      "bytes": 10,
+      "static_widths": [
+        50
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe826",
+      "english": "<0xFC>ÁÁ",
+      "french_comparison": "{FC02}",
+      "source_hex": "fc0202ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe826",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x3fe82a",
+      "english": "sleep",
+      "french_comparison": "sommeil",
+      "source_hex": "e7e0d9d9e4ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x2500d8",
+        "0xa5026c"
+      ],
+      "source_target": "0x3fe82a",
+      "status": "traduit/vérifié",
+      "portuguese": "sono",
+      "encoded_hex": "e7e3e2e3ff",
+      "bytes": 5,
+      "static_widths": [
+        22
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe830",
+      "english": "poison",
+      "french_comparison": "poison",
+      "source_hex": "e4e3dde7e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x2500d0",
+        "0xa50264"
+      ],
+      "source_target": "0x3fe830",
+      "status": "traduit/vérifié",
+      "portuguese": "veneno",
+      "encoded_hex": "ead9e2d9e2e3ff",
+      "bytes": 7,
+      "static_widths": [
+        34
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe837",
+      "english": "burn",
+      "french_comparison": "brûlure",
+      "source_hex": "d6e9e6e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x2500e8",
+        "0xa5027c"
+      ],
+      "source_target": "0x3fe837",
+      "status": "traduit/vérifié",
+      "portuguese": "queimadura",
+      "encoded_hex": "e5e9d9dde1d5d8e9e6d5ff",
+      "bytes": 11,
+      "static_widths": [
+        57
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe83c",
+      "english": "paralysis",
+      "french_comparison": "paralysie",
+      "source_hex": "e4d5e6d5e0ede7dde7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x2500e0",
+        "0xa50274"
+      ],
+      "source_target": "0x3fe83c",
+      "status": "traduit/vérifié",
+      "portuguese": "paralisia",
+      "encoded_hex": "e4d5e6d5e0dde7ddd5ff",
+      "bytes": 10,
+      "static_widths": [
+        47
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe846",
+      "english": "ice",
+      "french_comparison": "ice",
+      "source_hex": "ddd7d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x2500f0"
+      ],
+      "source_target": "0x3fe846",
+      "status": "traduit/vérifié",
+      "portuguese": "gelo",
+      "encoded_hex": "dbd9e0e3ff",
+      "bytes": 5,
+      "static_widths": [
+        23
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe84a",
+      "english": "confusion",
+      "french_comparison": "confusion",
+      "source_hex": "d7e3e2dae9e7dde3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x2500f8",
+        "0xa5028c"
+      ],
+      "source_target": "0x3fe84a",
+      "status": "traduit/vérifié",
+      "portuguese": "confusão",
+      "encoded_hex": "d7e3e2dae9e760e3ff",
+      "bytes": 9,
+      "static_widths": [
+        45
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe854",
+      "english": "love",
+      "french_comparison": "amour",
+      "source_hex": "e0e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x250100",
+        "0xa50294"
+      ],
+      "source_target": "0x3fe854",
+      "status": "traduit/vérifié",
+      "portuguese": "amor",
+      "encoded_hex": "d5e1e3e6ff",
+      "bytes": 5,
+      "static_widths": [
+        23
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe865",
+      "english": "is",
+      "french_comparison": "est",
+      "source_hex": "dde7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe865",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x3fe868",
+      "english": "Bad EGG",
+      "french_comparison": "Mauvais Œuf",
+      "source_hex": "bcd5d800bfc1c1ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3ff68"
+      ],
+      "source_target": "0x3fe868",
+      "status": "traduit/vérifié",
+      "portuguese": "Ovo ruim",
+      "encoded_hex": "c9eae300e6e9dde1ff",
+      "bytes": 9,
+      "static_widths": [
+        45
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe874",
+      "english": "<0xFC>Á Win",
+      "french_comparison": "{FC02} Win",
+      "source_hex": "fc0200d1dde2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xf69c",
+        "0xf6d8",
+        "0xf6f4"
+      ],
+      "source_target": "0x3fe874",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x02><0x00> Vitória",
+      "encoded_hex": "fc020000d0dde823e6ddd5ff",
+      "bytes": 12,
+      "static_widths": [
+        36
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe87b",
+      "english": "<0xFC>Á Loss",
+      "french_comparison": "{HIGHLIGHT} Défaite",
+      "source_hex": "fc0200c6e3e7e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xf6a0",
+        "0xf6dc",
+        "0xf6f8"
+      ],
+      "source_target": "0x3fe87b",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x02><0x00> Derrota",
+      "encoded_hex": "fc020000bed9e6e6e3e8d5ff",
+      "bytes": 12,
+      "static_widths": [
+        39
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe883",
+      "english": "<0xFC>Á Draw",
+      "french_comparison": "{HIGHLIGHT} Nul",
+      "source_hex": "fc0200bee6d5ebff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xf5e4"
+      ],
+      "source_target": "0x3fe883",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x02><0x00> Empate",
+      "encoded_hex": "fc020000bfe1e4d5e8d9ff",
+      "bytes": 11,
+      "static_widths": [
+        35
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe88c",
+      "english": "is",
+      "french_comparison": "est",
+      "source_hex": "dde7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe88c",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x3fe88f",
+      "english": "'s",
+      "french_comparison": "",
+      "source_hex": "b4e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xd871c"
+      ],
+      "source_target": "0x3fe88f",
+      "status": "exception",
+      "reason": "Suffixe grammatical anglais vivant, non traduisible isolément : le code Thumb 0x0d86c8 sélectionne ' is' (littéral 0x0d8704 -> 0x3fe88b) ou apostrophe-s (0x0d871c -> 0x3fe88f), puis les concatène au buffer via StringAppend (0x008d84). Remplacer par 'de' inverserait la syntaxe PT-BR ; adaptation du constructeur runtime nécessaire, sans prétendre ce suffixe traduit."
+    },
+    {
+      "offset": "0x3fe892",
+      "english": "a NORMAL move",
+      "french_comparison": "une capacité NORMAL",
+      "source_hex": "d500c8c9ccc7bbc600e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea28"
+      ],
+      "source_target": "0x3fe892",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento NORMAL",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c8c9ccc7bbc6ff",
+      "bytes": 20,
+      "static_widths": [
+        110
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe8a0",
+      "english": "a FIGHTING move",
+      "french_comparison": "une capacité COMBAT",
+      "source_hex": "d500c0c3c1c2cec3c8c100e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea2c"
+      ],
+      "source_target": "0x3fe8a0",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento LUTADOR",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c6cfcebbbec9ccff",
+      "bytes": 21,
+      "static_widths": [
+        116
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe8b0",
+      "english": "a FLYING move",
+      "french_comparison": "une capacité VOL",
+      "source_hex": "d500c0c6d3c3c8c100e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea30"
+      ],
+      "source_target": "0x3fe8b0",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento VOADOR",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300d0c9bbbec9ccff",
+      "bytes": 20,
+      "static_widths": [
+        110
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe8be",
+      "english": "a POISON move",
+      "french_comparison": "une capacité POISON",
+      "source_hex": "d500cac9c3cdc9c800e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea34"
+      ],
+      "source_target": "0x3fe8be",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento VENENOSO",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300d0bfc8bfc8c9cdc9ff",
+      "bytes": 22,
+      "static_widths": [
+        122
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe8cc",
+      "english": "a GROUND move",
+      "french_comparison": "une capacité SOL",
+      "source_hex": "d500c1ccc9cfc8be00e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea38"
+      ],
+      "source_target": "0x3fe8cc",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento TERRESTRE",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cebfccccbfcdceccbfff",
+      "bytes": 23,
+      "static_widths": [
+        128
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe8da",
+      "english": "a ROCK move",
+      "french_comparison": "une capacité ROCHE",
+      "source_hex": "d500ccc9bdc500e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea3c"
+      ],
+      "source_target": "0x3fe8da",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento PEDRA",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cabfbeccbbff",
+      "bytes": 19,
+      "static_widths": [
+        104
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe8e6",
+      "english": "a BUG move",
+      "french_comparison": "une capacité INSECTE",
+      "source_hex": "d500bccfc100e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea40"
+      ],
+      "source_target": "0x3fe8e6",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento INSETO",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c3c8cdbfcec9ff",
+      "bytes": 20,
+      "static_widths": [
+        110
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe8f1",
+      "english": "a GHOST move",
+      "french_comparison": "une capacité SPECTRE",
+      "source_hex": "d500c1c2c9cdce00e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea44"
+      ],
+      "source_target": "0x3fe8f1",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento FANTASMA",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c0bbc8cebbcdc7bbff",
+      "bytes": 22,
+      "static_widths": [
+        122
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe8fe",
+      "english": "a STEEL move",
+      "french_comparison": "une capacité ACIER",
+      "source_hex": "d500cdcebfbfc600e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea48"
+      ],
+      "source_target": "0x3fe8fe",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento AÇO",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300bb04c9ff",
+      "bytes": 17,
+      "static_widths": [
+        92
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe90b",
+      "english": "a ??? move",
+      "french_comparison": "une capacité ???",
+      "source_hex": "d500acacac00e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea4c"
+      ],
+      "source_target": "0x3fe90b",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento ???",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300acacacff",
+      "bytes": 17,
+      "static_widths": [
+        92
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe916",
+      "english": "a FIRE move",
+      "french_comparison": "une capacité FEU",
+      "source_hex": "d500c0c3ccbf00e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea50"
+      ],
+      "source_target": "0x3fe916",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento FOGO",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c0c9c1c9ff",
+      "bytes": 18,
+      "static_widths": [
+        98
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe922",
+      "english": "a WATER move",
+      "french_comparison": "une capacité EAU",
+      "source_hex": "d500d1bbcebfcc00e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea54"
+      ],
+      "source_target": "0x3fe922",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento ÁGUA",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e30002c1cfbbff",
+      "bytes": 18,
+      "static_widths": [
+        98
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe92f",
+      "english": "a GRASS move",
+      "french_comparison": "une capacité PLANTE",
+      "source_hex": "d500c1ccbbcdcd00e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea58"
+      ],
+      "source_target": "0x3fe92f",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento PLANTA",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cac6bbc8cebbff",
+      "bytes": 20,
+      "static_widths": [
+        110
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe93c",
+      "english": "an ELECTRIC move",
+      "french_comparison": "une capacité ÉLECTRIK",
+      "source_hex": "d5e200bfc6bfbdceccc3bd00e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea5c"
+      ],
+      "source_target": "0x3fe93c",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento ELÉTRICO",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300bfc606ceccc3bdc9ff",
+      "bytes": 22,
+      "static_widths": [
+        122
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe94d",
+      "english": "a PSYCHIC move",
+      "french_comparison": "une capacité PSY",
+      "source_hex": "d500cacdd3bdc2c3bd00e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea60"
+      ],
+      "source_target": "0x3fe94d",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento PSÍQUICO",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cacd5acbcfc3bdc9ff",
+      "bytes": 22,
+      "static_widths": [
+        122
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe95c",
+      "english": "an ICE move",
+      "french_comparison": "une capacité GLACE",
+      "source_hex": "d5e200c3bdbf00e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea64"
+      ],
+      "source_target": "0x3fe95c",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento GELO",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c1bfc6c9ff",
+      "bytes": 18,
+      "static_widths": [
+        98
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe968",
+      "english": "a DRAGON move",
+      "french_comparison": "une capacité DRAGON",
+      "source_hex": "d500beccbbc1c9c800e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea68"
+      ],
+      "source_target": "0x3fe968",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento DRAGÃO",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300beccbbc162c9ff",
+      "bytes": 20,
+      "static_widths": [
+        110
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe976",
+      "english": "a DARK move",
+      "french_comparison": "une capacité TÉNÈBRES",
+      "source_hex": "d500bebbccc500e1e3ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3fea6c"
+      ],
+      "source_target": "0x3fe976",
+      "status": "traduit/vérifié",
+      "portuguese": "um movimento SOMBRIO",
+      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cdc9c7bcccc3c9ff",
+      "bytes": 21,
+      "static_widths": [
+        116
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe982",
+      "english": "TIME BOARD",
+      "french_comparison": "TABLEAU TEMPS",
+      "source_hex": "cec3c7bf00bcc9bbccbeff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x15e860",
+        "0x15edb8"
+      ],
+      "source_target": "0x3fe982",
+      "status": "traduit/vérifié",
+      "portuguese": "TEMPOS",
+      "encoded_hex": "cebfc7cac9cdff",
+      "bytes": 7,
+      "static_widths": [
+        36
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe98d",
+      "english": "CLEAR TIME",
+      "french_comparison": "TEMPS CLAIR",
+      "source_hex": "bdc6bfbbcc00cec3c7bfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe98d",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x3fe998",
+      "english": "<0xFD>ÁMIN. <0xFD>Â.<0xFD>ÇSEC.",
+      "french_comparison": "{STR_VAR_1}M {STR_VAR_2}{STR_VAR_3}S",
+      "source_hex": "fd02c7c3c8ad00fd03adfd04cdbfbdadff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x15e880",
+        "0x15edd4"
+      ],
+      "source_target": "0x3fe998",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x02>MIN. <0xFD><0x03>.<0xFD><0x04>S.",
+      "encoded_hex": "fd02c7c3c8ad00fd03adfd04cdadff",
+      "bytes": 15,
+      "static_widths": [
+        45
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe9a9",
+      "english": "1F",
+      "french_comparison": "RDC",
+      "source_hex": "a2c0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe9a9",
+      "status": "exception",
+      "reason": "Ancienne table étages morte ; vraie table affichée à 0x41803a, hors PT-11 (voir mémoire étages #100)."
+    },
+    {
+      "offset": "0x3fe9ac",
+      "english": "2F",
+      "french_comparison": "1E",
+      "source_hex": "a3c0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe9ac",
+      "status": "exception",
+      "reason": "Ancienne table étages morte ; vraie table affichée à 0x41803a, hors PT-11 (voir mémoire étages #100)."
+    },
+    {
+      "offset": "0x3fe9af",
+      "english": "3F",
+      "french_comparison": "2E",
+      "source_hex": "a4c0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe9af",
+      "status": "exception",
+      "reason": "Ancienne table étages morte ; vraie table affichée à 0x41803a, hors PT-11 (voir mémoire étages #100)."
+    },
+    {
+      "offset": "0x3fe9b2",
+      "english": "4F",
+      "french_comparison": "3E",
+      "source_hex": "a5c0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe9b2",
+      "status": "exception",
+      "reason": "Ancienne table étages morte ; vraie table affichée à 0x41803a, hors PT-11 (voir mémoire étages #100)."
+    },
+    {
+      "offset": "0x3fe9b5",
+      "english": "5F",
+      "french_comparison": "4E",
+      "source_hex": "a6c0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe9b5",
+      "status": "exception",
+      "reason": "Ancienne table étages morte ; vraie table affichée à 0x41803a, hors PT-11 (voir mémoire étages #100)."
+    },
+    {
+      "offset": "0x3fe9b8",
+      "english": "6F",
+      "french_comparison": "5E",
+      "source_hex": "a7c0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe9b8",
+      "status": "exception",
+      "reason": "Ancienne table étages morte ; vraie table affichée à 0x41803a, hors PT-11 (voir mémoire étages #100)."
+    },
+    {
+      "offset": "0x3fe9bb",
+      "english": "7F",
+      "french_comparison": "6E",
+      "source_hex": "a8c0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe9bb",
+      "status": "exception",
+      "reason": "Ancienne table étages morte ; vraie table affichée à 0x41803a, hors PT-11 (voir mémoire étages #100)."
+    },
+    {
+      "offset": "0x3fe9be",
+      "english": "8F",
+      "french_comparison": "7E",
+      "source_hex": "a9c0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fe9be",
+      "status": "exception",
+      "reason": "Ancienne table étages morte ; vraie table affichée à 0x41803a, hors PT-11 (voir mémoire étages #100)."
+    },
+    {
+      "offset": "0x3fe9e4",
+      "english": "Player lost against\\n<0xFD>ê <0xFD>ë!",
+      "french_comparison": "Joueur a perdu {B_TRAINER1_CLASS}\\n{B_TRAINER1_NAME}!",
+      "source_hex": "cae0d5edd9e600e0e3e7e800d5dbd5dde2e7e8fefd1c00fd1dabff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xd7774",
+        "0x9be108"
+      ],
+      "source_target": "0x3fe9e4",
+      "status": "traduit/vérifié",
+      "portuguese": "Jogador perdeu para\\n<0xFD><0x1C> <0xFD><0x1D>!",
+      "encoded_hex": "c4e3dbd5d8e3e600e4d9e6d8d9e900e4d5e6d5fefd1c00fd1dabff",
+      "bytes": 27,
+      "static_widths": [
+        111,
+        6
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fe9ff",
+      "english": "Player battled to a draw against\\n<0xFD>ê <0xFD>ë!",
+      "french_comparison": "Match nul {B_TRAINER1_CLASS}\\n{B_TRAINER1_NAME}!",
+      "source_hex": "cae0d5edd9e600d6d5e8e8e0d9d800e8e300d500d8e6d5eb00d5dbd5dde2e7e8fefd1c00fd1dabff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xd777c",
+        "0x9be10c"
+      ],
+      "source_target": "0x3fe9ff",
+      "status": "traduit/vérifié",
+      "portuguese": "Jogador empatou com\\n<0xFD><0x1C> <0xFD><0x1D>!",
+      "encoded_hex": "c4e3dbd5d8e3e600d9e1e4d5e8e3e900d7e3e1fefd1c00fd1dabff",
+      "bytes": 27,
+      "static_widths": [
+        112,
+        6
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x3fefaa",
+      "english": "l",
+      "french_comparison": "l",
+      "source_hex": "e0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3fefaa",
+      "status": "exception",
+      "reason": "Faux texte extrait de structures binaires (octets isolés/valeurs de masque), sans consommateur textuel."
+    },
+    {
+      "offset": "0x3ff1da",
+      "english": "z",
+      "french_comparison": "z",
+      "source_hex": "eeff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3ff1da",
+      "status": "exception",
+      "reason": "Faux texte extrait de structures binaires (octets isolés/valeurs de masque), sans consommateur textuel."
+    },
+    {
+      "offset": "0x3ff48e",
+      "english": "<0xFA>",
+      "french_comparison": "\\p",
+      "source_hex": "faff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3ff48e",
+      "status": "exception",
+      "reason": "Faux texte extrait de structures binaires (octets isolés/valeurs de masque), sans consommateur textuel."
+    },
+    {
+      "offset": "0x3ff4b6",
+      "english": "<0xFA>",
+      "french_comparison": "\\p",
+      "source_hex": "faff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3ff4b6",
+      "status": "exception",
+      "reason": "Faux texte extrait de structures binaires (octets isolés/valeurs de masque), sans consommateur textuel."
+    },
+    {
+      "offset": "0x3ff4d6",
+      "english": "<0xFA>",
+      "french_comparison": "\\p",
+      "source_hex": "faff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3ff4d6",
+      "status": "exception",
+      "reason": "Faux texte extrait de structures binaires (octets isolés/valeurs de masque), sans consommateur textuel."
+    },
+    {
+      "offset": "0x3ff4f6",
+      "english": "<0xF6>",
+      "french_comparison": "ü",
+      "source_hex": "f6ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x3ff4f6",
+      "status": "exception",
+      "reason": "Faux texte extrait de structures binaires (octets isolés/valeurs de masque), sans consommateur textuel."
+    },
+    {
+      "offset": "0x3ff990",
+      "english": "PP/",
+      "french_comparison": "PP/",
+      "source_hex": "cacabaff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3ff9bc"
+      ],
+      "source_target": "0x3ff990",
+      "status": "traduit/vérifié",
+      "portuguese": "PP/",
+      "encoded_hex": "cacabaff",
+      "bytes": 4,
+      "static_widths": [
+        18
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a23",
+      "english": "SAPPHIRE",
+      "french_comparison": "SAPHIR",
+      "source_hex": "cdbbcacac2c3ccbfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x415a23",
+      "status": "exception",
+      "reason": "Nom SAPPHIRE conservé en anglais (F-759) ; pointeurs voisins vers FF à -1/-2, pas vers cette chaîne."
+    },
+    {
+      "offset": "0x415a2c",
+      "english": "RUBY",
+      "french_comparison": "RUBIS",
+      "source_hex": "cccfbcd3ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x91ac"
+      ],
+      "source_target": "0x415a2c",
+      "status": "traduit/vérifié",
+      "portuguese": "RUBY",
+      "encoded_hex": "cccfbcd3ff",
+      "bytes": 5,
+      "static_widths": [
+        24
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a31",
+      "english": "AQUA",
+      "french_comparison": "AQUA",
+      "source_hex": "bbcbcfbbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x91bc"
+      ],
+      "source_target": "0x415a31",
+      "status": "traduit/vérifié",
+      "portuguese": "AQUA",
+      "encoded_hex": "bbcbcfbbff",
+      "bytes": 5,
+      "static_widths": [
+        24
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a36",
+      "english": "MAGMA",
+      "french_comparison": "MAGMA",
+      "source_hex": "c7bbc1c7bbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x91b4"
+      ],
+      "source_target": "0x415a36",
+      "status": "traduit/vérifié",
+      "portuguese": "MAGMA",
+      "encoded_hex": "c7bbc1c7bbff",
+      "bytes": 6,
+      "static_widths": [
+        30
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a3c",
+      "english": "ARCHIE",
+      "french_comparison": "ARCHIE",
+      "source_hex": "bbccbdc2c3bfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x91cc"
+      ],
+      "source_target": "0x415a3c",
+      "status": "traduit/vérifié",
+      "portuguese": "ARCHIE",
+      "encoded_hex": "bbccbdc2c3bfff",
+      "bytes": 7,
+      "static_widths": [
+        36
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a43",
+      "english": "MAXIE",
+      "french_comparison": "MAX",
+      "source_hex": "c7bbd2c3bfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x91c4"
+      ],
+      "source_target": "0x415a43",
+      "status": "traduit/vérifié",
+      "portuguese": "MAXIE",
+      "encoded_hex": "c7bbd2c3bfff",
+      "bytes": 6,
+      "static_widths": [
+        30
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a49",
+      "english": "KYOGRE",
+      "french_comparison": "KYOGRE",
+      "source_hex": "c5d3c9c1ccbfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x91dc"
+      ],
+      "source_target": "0x415a49",
+      "status": "traduit/vérifié",
+      "portuguese": "KYOGRE",
+      "encoded_hex": "c5d3c9c1ccbfff",
+      "bytes": 7,
+      "static_widths": [
+        36
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a50",
+      "english": "GROUDON",
+      "french_comparison": "GROUDON",
+      "source_hex": "c1ccc9cfbec9c8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x91d4"
+      ],
+      "source_target": "0x415a50",
+      "status": "traduit/vérifié",
+      "portuguese": "GROUDON",
+      "encoded_hex": "c1ccc9cfbec9c8ff",
+      "bytes": 8,
+      "static_widths": [
+        42
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a5c",
+      "english": "GREEN",
+      "french_comparison": "VERT",
+      "source_hex": "c1ccbfbfc8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x9194"
+      ],
+      "source_target": "0x415a5c",
+      "status": "traduit/vérifié",
+      "portuguese": "GREEN",
+      "encoded_hex": "c1ccbfbfc8ff",
+      "bytes": 6,
+      "static_widths": [
+        30
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a66",
+      "english": "Pokémon",
+      "french_comparison": "Pokémon",
+      "source_hex": "cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xdabf4",
+        "0x3a734c"
+      ],
+      "source_target": "0x415a66",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon",
+      "encoded_hex": "cae3df1be1e3e2ff",
+      "bytes": 8,
+      "static_widths": [
+        40
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x415a6e",
+      "english": "New Game",
+      "french_comparison": "Nouvelle Partie",
+      "source_hex": "c8d9eb00c1d5e1d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xc868",
+        "0xc8e8",
+        "0xc9b8"
+      ],
+      "source_target": "0x415a6e",
+      "status": "traduit/vérifié",
+      "portuguese": "Novo Jogo",
+      "encoded_hex": "c8e3eae300c4e3dbe3ff",
+      "bytes": 10,
+      "static_widths": [
+        54
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415a77",
+      "english": "Continue",
+      "french_comparison": "Continuer",
+      "source_hex": "bde3e2e8dde2e9d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xc8e4",
+        "0xc9b4"
+      ],
+      "source_target": "0x415a77",
+      "status": "traduit/vérifié",
+      "portuguese": "Continuar",
+      "encoded_hex": "bde3e2e8dde2e9d5e6ff",
+      "bytes": 10,
+      "static_widths": [
+        48
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415a8a",
+      "english": "MYSTERY GIFT",
+      "french_comparison": "CADEAU MYSTÈRE",
+      "source_hex": "c7d3cdcebfccd300c1c3c0ceff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x415a8a",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x415a97",
+      "english": "MYSTERY GIFT",
+      "french_comparison": "CADEAU MYSTÈRE",
+      "source_hex": "c7d3cdcebfccd300c1c3c0ceff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xc9bc"
+      ],
+      "source_target": "0x415a97",
+      "status": "traduit/vérifié",
+      "portuguese": "PRESENTE MISTERIOSO",
+      "encoded_hex": "caccbfcdbfc8cebf00c7c3cdcebfccc3c9cdc9ff",
+      "bytes": 20,
+      "static_widths": [
+        114
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415aa4",
+      "english": "The Wireless Adapter is not\\nconnected.",
+      "french_comparison": "Adapt. Sans Fil\\nn'est pas connecté.",
+      "source_hex": "cedcd900d1dde6d9e0d9e7e700bbd8d5e4e8d9e600dde700e2e3e8fed7e3e2e2d9d7e8d9d8adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xcbe8"
+      ],
+      "source_target": "0x415aa4",
+      "status": "traduit/vérifié",
+      "portuguese": "O adaptador sem fio não\\nestá conectado.",
+      "encoded_hex": "c900d5d8d5e4e8d5d8e3e600e7d9e100dadde300e260e3fed9e7e81700d7e3e2d9d7e8d5d8e3adff",
+      "bytes": 40,
+      "static_widths": [
+        131,
+        85
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415acb",
+      "english": "MYSTERY GIFT can't be used while\\nthe Wireless Adapter is attached.",
+      "french_comparison": "CADEAU MYSTÈRE inutilisable\\navec l'Adapt. Sans Fil.",
+      "source_hex": "c7d3cdcebfccd300c1c3c0ce00d7d5e2b4e800d6d900e9e7d9d800ebdcdde0d9fee8dcd900d1dde6d9e0d9e7e700bbd8d5e4e8d9e600dde700d5e8e8d5d7dcd9d8adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xcc04"
+      ],
+      "source_target": "0x415acb",
+      "status": "traduit/vérifié",
+      "portuguese": "PRESENTE MISTERIOSO indisponível\\ncom o adaptador sem fio conectado.",
+      "encoded_hex": "caccbfcdbfc8cebf00c7c3cdcebfccc3c9cdc900dde2d8dde7e4e3e26fead9e0fed7e3e100e300d5d8d5e4e8d5d8e3e600e7d9e100dadde300d7e3e2d9d7e8d5d8e3adff",
+      "bytes": 68,
+      "static_widths": [
+        184,
+        195
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415bff",
+      "english": "The save file is corrupted.<0xFB>The previous save file will be\\nloaded.",
+      "french_comparison": "Fichier de sauvegarde corrompu.\\pChargement de l'ancienne sauvegarde.\\n",
+      "source_hex": "cedcd900e7d5ead900dadde0d900dde700d7e3e6e6e9e4e8d9d8adfbcedcd900e4e6d9eadde3e9e700e7d5ead900dadde0d900ebdde0e000d6d9fee0e3d5d8d9d8adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xc5e0"
+      ],
+      "source_target": "0x415bff",
+      "status": "traduit/vérifié",
+      "portuguese": "O arquivo salvo está corrompido.\\pO arquivo salvo anterior será\\ncarregado.",
+      "encoded_hex": "c900d5e6e5e9ddeae300e7d5e0eae300d9e7e81700d7e3e6e6e3e1e4ddd8e3adfbc900d5e6e5e9ddeae300e7d5e0eae300d5e2e8d9e6dde3e600e7d9e617fed7d5e6e6d9dbd5d8e3adff",
+      "bytes": 74,
+      "static_widths": [
+        180,
+        161,
+        57
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415c42",
+      "english": "The save file has been\\ndeleted...",
+      "french_comparison": "Le fichier de sauvegarde\\na été supprimé…",
+      "source_hex": "cedcd900e7d5ead900dadde0d900dcd5e700d6d9d9e2fed8d9e0d9e8d9d8adadadff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xc5ac"
+      ],
+      "source_target": "0x415c42",
+      "status": "traduit/vérifié",
+      "portuguese": "O arquivo salvo\\nfoi excluído...",
+      "encoded_hex": "c900d5e6e5e9ddeae300e7d5e0eae3fedae3dd00d9ecd7e0e96fd8e3adadadff",
+      "bytes": 32,
+      "static_widths": [
+        85,
+        83
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415c64",
+      "english": "The 1M sub-circuit board is\\nnot installed.",
+      "french_comparison": "Le sous-circuit 1M\\nn'est pas installé.",
+      "source_hex": "cedcd900a2c700e7e9d6aed7dde6d7e9dde800d6e3d5e6d800dde7fee2e3e800dde2e7e8d5e0e0d9d8adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xc630"
+      ],
+      "source_target": "0x415c64",
+      "status": "traduit/vérifié",
+      "portuguese": "A placa de subcircuito 1M\\nnão está instalada.",
+      "encoded_hex": "bb00e4e0d5d7d500d8d900e7e9d6d7dde6d7e9dde8e300a2c7fee260e300d9e7e81700dde2e7e8d5e0d5d8d5adff",
+      "bytes": 46,
+      "static_widths": [
+        142,
+        104
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415ce8",
+      "english": "TIME",
+      "french_comparison": "TEMPS",
+      "source_hex": "cec3c7bfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xf360c"
+      ],
+      "source_target": "0x415ce8",
+      "status": "traduit/vérifié",
+      "portuguese": "TEMPO",
+      "encoded_hex": "cebfc7cac9ff",
+      "bytes": 6,
+      "static_widths": [
+        30
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415d2c",
+      "english": "Controls",
+      "french_comparison": "Commandes",
+      "source_hex": "bde3e2e8e6e3e0e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x12ef38"
+      ],
+      "source_target": "0x415d2c",
+      "status": "traduit/vérifié",
+      "portuguese": "Controles",
+      "encoded_hex": "bde3e2e8e6e3e0d9e7ff",
+      "bytes": 10,
+      "static_widths": [
+        49
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415d45",
+      "english": "   <0xF8> Next",
+      "french_comparison": "{SE_SHOP}Suivant",
+      "source_hex": "000000f800c8d9ece8ff",
+      "prefix_bytes": 3,
+      "pointer_sites": [
+        "0x12ef3c",
+        "0x12f484",
+        "0x12f62c"
+      ],
+      "source_target": "0x415d48",
+      "status": "traduit/vérifié",
+      "portuguese": "<0x00><0x00><0x00><0xF8><0x00> Avançar",
+      "encoded_hex": "000000f80000bbead5e219d5e6ff",
+      "bytes": 14,
+      "static_widths": [
+        40
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415d4f",
+      "english": " <0xF8> Next <0xF8>ÀBack",
+      "french_comparison": "{SE_SHOP}Suivant {B_BUTTON}Retour",
+      "source_hex": "00f800c8d9ece800f801bcd5d7dfff",
+      "prefix_bytes": 1,
+      "pointer_sites": [
+        "0x12f038",
+        "0x12f640"
+      ],
+      "source_target": "0x415d50",
+      "status": "traduit/vérifié",
+      "portuguese": "<0x00><0xF8><0x00> Avançar <0xF8><0x01>Voltar",
+      "encoded_hex": "00f80000bbead5e219d5e600f801d0e3e0e8d5e6ff",
+      "bytes": 21,
+      "static_widths": [
+        79
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415d5e",
+      "english": "  <0xF8><0x0A>Pick <0xF8> Next <0xF8>ÀCancel",
+      "french_comparison": "{DPAD_UPDOWN}Choisir\\n{SE_SHOP}Suivant {B_BUTTON}Annuler",
+      "source_hex": "0000f80acaddd7df00f800c8d9ece800f801bdd5e2d7d9e0ff",
+      "prefix_bytes": 2,
+      "pointer_sites": [
+        "0xf2d54",
+        "0x9f2868"
+      ],
+      "source_target": "0x415d60",
+      "status": "traduit/vérifié",
+      "portuguese": "<0x00><0x00><0xF8><0x0A>Escolher <0xF8><0x00> Avançar <0xF8><0x01>Cancelar",
+      "encoded_hex": "0000f80abfe7d7e3e0dcd9e600f80000bbead5e219d5e600f801bdd5e2d7d9e0d5e6ff",
+      "bytes": 35,
+      "static_widths": [
+        142
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415d77",
+      "english": " <0xF8><0x0A>Pick <0xF8> <0xF8>ÀCancel",
+      "french_comparison": "{DPAD_UPDOWN}Choix {B_BUTTON}Quit",
+      "source_hex": "00f80acaddd7df00f800f801bdd5e2d7d9e0ff",
+      "prefix_bytes": 1,
+      "pointer_sites": [
+        "0xf2d20",
+        "0x9f285c"
+      ],
+      "source_target": "0x415d78",
+      "status": "traduit/vérifié",
+      "portuguese": "<0x00><0xF8><0x0A>Escolher <0xF8><0x00> <0xF8><0x01>Cancelar",
+      "encoded_hex": "00f80abfe7d7e3e0dcd9e600f80000f801bdd5e2d7d9e0d5e6ff",
+      "bytes": 26,
+      "static_widths": [
+        96
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415d8a",
+      "english": "  <0xF8> Exit",
+      "french_comparison": "{SE_SHOP}Quitter",
+      "source_hex": "0000f800bfecdde8ff",
+      "prefix_bytes": 2,
+      "pointer_sites": [
+        "0xf30fc"
+      ],
+      "source_target": "0x415d8c",
+      "status": "traduit/vérifié",
+      "portuguese": "<0x00><0x00><0xF8><0x00> Sair",
+      "encoded_hex": "0000f80000cdd5dde6ff",
+      "bytes": 10,
+      "static_widths": [
+        21
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415d93",
+      "english": "Boy",
+      "french_comparison": "Garçon",
+      "source_hex": "bce3edff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x12ff98"
+      ],
+      "source_target": "0x415d93",
+      "status": "traduit/vérifié",
+      "portuguese": "Menino",
+      "encoded_hex": "c7d9e2dde2e3ff",
+      "bytes": 7,
+      "static_widths": [
+        32
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415d97",
+      "english": "Girl",
+      "french_comparison": "Fille",
+      "source_hex": "c1dde6e0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x12ff9c"
+      ],
+      "source_target": "0x415d97",
+      "status": "traduit/vérifié",
+      "portuguese": "Menina",
+      "encoded_hex": "c7d9e2dde2d5ff",
+      "bytes": 7,
+      "static_widths": [
+        32
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415d9c",
+      "english": "Pokédex   Table of Contents",
+      "french_comparison": "Pokédex   Sommaire",
+      "source_hex": "cae3df1bd8d9ec000000ced5d6e0d900e3da00bde3e2e8d9e2e8e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x102eb4"
+      ],
+      "source_target": "0x415d9c",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokédex   Índice",
+      "encoded_hex": "cae3df1bd8d9ec0000005ae2d8ddd7d9ff",
+      "bytes": 17,
+      "static_widths": [
+        80
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415db8",
+      "english": "<0xF8><0x0A>Pick <0xF8> OK",
+      "french_comparison": "{DPAD_UPDOWN}Choix {SE_SHOP}OK",
+      "source_hex": "f80acaddd7df00f800c9c5ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x102eb8"
+      ],
+      "source_target": "0x415db8",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xF8><0x0A>Escolher <0xF8><0x00> OK",
+      "encoded_hex": "f80abfe7d7e3e0dcd9e600f80000c9c5ff",
+      "bytes": 17,
+      "static_widths": [
+        63
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415dc4",
+      "english": "Seen:",
+      "french_comparison": "Vu :",
+      "source_hex": "cdd9d9e2f0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x102db8",
+        "0x102eac"
+      ],
+      "source_target": "0x415dc4",
+      "status": "traduit/vérifié",
+      "portuguese": "Vistos:",
+      "encoded_hex": "d0dde7e8e3e7f0ff",
+      "bytes": 8,
+      "static_widths": [
+        36
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415dca",
+      "english": "Owned:",
+      "french_comparison": "Pris :",
+      "source_hex": "c9ebe2d9d8f0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x102dc4",
+        "0x102eb0"
+      ],
+      "source_target": "0x415dca",
+      "status": "traduit/vérifié",
+      "portuguese": "Obtidos:",
+      "encoded_hex": "c9d6e8ddd8e3e7f0ff",
+      "bytes": 9,
+      "static_widths": [
+        43
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415dd1",
+      "english": "Kanto",
+      "french_comparison": "Kanto",
+      "source_hex": "c5d5e2e8e3ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x415dd1",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x415dd7",
+      "english": "National",
+      "french_comparison": "National",
+      "source_hex": "c8d5e8dde3e2d5e0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x102dc0"
+      ],
+      "source_target": "0x415dd7",
+      "status": "traduit/vérifié",
+      "portuguese": "Nacional",
+      "encoded_hex": "c8d5d7dde3e2d5e0ff",
+      "bytes": 9,
+      "static_widths": [
+        44
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415de0",
+      "english": "<0xFC>ÀÔ<0xFC>ÂÓPokémon Habitats",
+      "french_comparison": "{COLOR}Ô{SHADOW}Habitats Pokémon",
+      "source_hex": "fc010ffc030ecae3df1be1e3e200c2d5d6dde8d5e8e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451f7c",
+        "0x452034"
+      ],
+      "source_target": "0x415de0",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Habitats Pokémon",
+      "encoded_hex": "fc010ffc030ec2d5d6dde8d5e8e700cae3df1be1e3e2ff",
+      "bytes": 23,
+      "static_widths": [
+        89
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415df7",
+      "english": "Grassland Pokémon",
+      "french_comparison": "Pokémon de plaine",
+      "source_hex": "c1e6d5e7e7e0d5e2d800cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451f84",
+        "0x45203c",
+        "0x452344"
+      ],
+      "source_target": "0x415df7",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon de campos",
+      "encoded_hex": "cae3df1be1e3e200d8d900d7d5e1e4e3e7ff",
+      "bytes": 18,
+      "static_widths": [
+        99
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e09",
+      "english": "Forest Pokémon",
+      "french_comparison": "Pokémon de forêt",
+      "source_hex": "c0e3e6d9e7e800cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451f8c",
+        "0x452044",
+        "0x452348"
+      ],
+      "source_target": "0x415e09",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon de florestas",
+      "encoded_hex": "cae3df1be1e3e200d8d900dae0e3e6d9e7e8d5e7ff",
+      "bytes": 21,
+      "static_widths": [
+        112
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e18",
+      "english": "Water's-edge Pokémon",
+      "french_comparison": "Pokémon de rivage",
+      "source_hex": "d1d5e8d9e6b4e7aed9d8dbd900cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451f94",
+        "0x45204c",
+        "0x45234c"
+      ],
+      "source_target": "0x415e18",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon de margens",
+      "encoded_hex": "cae3df1be1e3e200d8d900e1d5e6dbd9e2e7ff",
+      "bytes": 19,
+      "static_widths": [
+        103
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e2d",
+      "english": "Sea Pokémon",
+      "french_comparison": "Pokémon de mer",
+      "source_hex": "cdd9d500cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451f9c",
+        "0x452054",
+        "0x452350"
+      ],
+      "source_target": "0x415e2d",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon do mar",
+      "encoded_hex": "cae3df1be1e3e200d8e300e1d5e6ff",
+      "bytes": 15,
+      "static_widths": [
+        81
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e39",
+      "english": "Cave Pokémon",
+      "french_comparison": "Pokémon de grotte",
+      "source_hex": "bdd5ead900cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fa4",
+        "0x45205c",
+        "0x452354"
+      ],
+      "source_target": "0x415e39",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon de cavernas",
+      "encoded_hex": "cae3df1be1e3e200d8d900d7d5ead9e6e2d5e7ff",
+      "bytes": 20,
+      "static_widths": [
+        109
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e46",
+      "english": "Mountain Pokémon",
+      "french_comparison": "Pokémon de montagne",
+      "source_hex": "c7e3e9e2e8d5dde200cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fac",
+        "0x452064",
+        "0x452358",
+        "0x10c5188"
+      ],
+      "source_target": "0x415e46",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon de montanhas",
+      "encoded_hex": "cae3df1be1e3e200d8d900e1e3e2e8d5e2dcd5e7ff",
+      "bytes": 21,
+      "static_widths": [
+        114
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e57",
+      "english": "Rough-terrain Pokémon",
+      "french_comparison": "Pokémon terrain rugueux",
+      "source_hex": "cce3e9dbdcaee8d9e6e6d5dde200cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fb4",
+        "0x45206c",
+        "0x45235c"
+      ],
+      "source_target": "0x415e57",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon de terrenos áridos",
+      "encoded_hex": "cae3df1be1e3e200d8d900e8d9e6e6d9e2e3e70017e6ddd8e3e7ff",
+      "bytes": 27,
+      "static_widths": [
+        145
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e6d",
+      "english": "Urban Pokémon",
+      "french_comparison": "Pokémon urbain",
+      "source_hex": "cfe6d6d5e200cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fbc",
+        "0x452074",
+        "0x452360"
+      ],
+      "source_target": "0x415e6d",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon urbanos",
+      "encoded_hex": "cae3df1be1e3e200e9e6d6d5e2e3e7ff",
+      "bytes": 16,
+      "static_widths": [
+        85
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e7b",
+      "english": "Rare Pokémon",
+      "french_comparison": "Pokémon rares",
+      "source_hex": "ccd5e6d900cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fc4",
+        "0x45207c",
+        "0x452364"
+      ],
+      "source_target": "0x415e7b",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon raros",
+      "encoded_hex": "cae3df1be1e3e200e6d5e6e3e7ff",
+      "bytes": 14,
+      "static_widths": [
+        73
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e88",
+      "english": "<0xFC>ÀÔ<0xFC>ÂÓSearch",
+      "french_comparison": "<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Recherche",
+      "source_hex": "fc010ffc030ecdd9d5e6d7dcff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fcc",
+        "0x452084"
+      ],
+      "source_target": "0x415e88",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Busca",
+      "encoded_hex": "fc010ffc030ebce9e7d7d5ff",
+      "bytes": 12,
+      "static_widths": [
+        29
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415e95",
+      "english": "Numerical Mode",
+      "french_comparison": "Mode Numérique",
+      "source_hex": "c8e9e1d9e6ddd7d5e000c7e3d8d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451f74"
+      ],
+      "source_target": "0x415e95",
+      "status": "traduit/vérifié",
+      "portuguese": "Modo Numérico",
+      "encoded_hex": "c7e3d8e300c8e9e11be6ddd7e3ff",
+      "bytes": 14,
+      "static_widths": [
+        75
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415ea4",
+      "english": "A To Z Mode",
+      "french_comparison": "Mode A à Z",
+      "source_hex": "bb00cee300d400c7e3d8d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fd4",
+        "0x45208c"
+      ],
+      "source_target": "0x415ea4",
+      "status": "traduit/vérifié",
+      "portuguese": "Modo A a Z",
+      "encoded_hex": "c7e3d8e300bb00d500d4ff",
+      "bytes": 11,
+      "static_widths": [
+        60
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415eb0",
+      "english": "<0xFC>ÀÔ<0xFC>ÂÓOther",
+      "french_comparison": "<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Autre",
+      "source_hex": "fc010ffc030ec9e8dcd9e6ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451ff4",
+        "0x4520ac"
+      ],
+      "source_target": "0x415eb0",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Outros",
+      "encoded_hex": "fc010ffc030ec9e9e8e6e3e7ff",
+      "bytes": 13,
+      "static_widths": [
+        33
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415ec7",
+      "english": "Close Pokédex",
+      "french_comparison": "Fermer le Pokédex",
+      "source_hex": "bde0e3e7d900cae3df1bd8d9ecff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451ffc",
+        "0x4520b4"
+      ],
+      "source_target": "0x415ec7",
+      "status": "traduit/vérifié",
+      "portuguese": "Fechar Pokédex",
+      "encoded_hex": "c0d9d7dcd5e600cae3df1bd8d9ecff",
+      "bytes": 15,
+      "static_widths": [
+        82
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415ed5",
+      "english": "Type Mode",
+      "french_comparison": "Mode Type",
+      "source_hex": "ceede4d900c7e3d8d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fdc",
+        "0x452094"
+      ],
+      "source_target": "0x415ed5",
+      "status": "traduit/vérifié",
+      "portuguese": "Modo Tipo",
+      "encoded_hex": "c7e3d8e300cedde4e3ff",
+      "bytes": 10,
+      "static_widths": [
+        52
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415edf",
+      "english": "Lightest Mode",
+      "french_comparison": "Mode plus léger",
+      "source_hex": "c6dddbdce8d9e7e800c7e3d8d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fe4",
+        "0x45209c"
+      ],
+      "source_target": "0x415edf",
+      "status": "traduit/vérifié",
+      "portuguese": "Mais Leves",
+      "encoded_hex": "c7d5dde700c6d9ead9e7ff",
+      "bytes": 11,
+      "static_widths": [
+        56
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415eed",
+      "english": "Smallest Mode",
+      "french_comparison": "Mode plus petit",
+      "source_hex": "cde1d5e0e0d9e7e800c7e3d8d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451fec",
+        "0x4520a4"
+      ],
+      "source_target": "0x415eed",
+      "status": "traduit/vérifié",
+      "portuguese": "Menores",
+      "encoded_hex": "c7d9e2e3e6d9e7ff",
+      "bytes": 8,
+      "static_widths": [
+        39
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415efb",
+      "english": "<0xFC>ÀÔ<0xFC>ÂÓPokémon List",
+      "french_comparison": "<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Liste Pokémon",
+      "source_hex": "fc010ffc030ecae3df1be1e3e200c6dde7e8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x451f6c",
+        "0x45201c"
+      ],
+      "source_target": "0x415efb",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Lista Pokémon",
+      "encoded_hex": "fc010ffc030ec6dde7e8d500cae3df1be1e3e2ff",
+      "bytes": 20,
+      "static_widths": [
+        72
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415f0e",
+      "english": "Numerical Mode: Kanto",
+      "french_comparison": "Mode numérique : Kanto",
+      "source_hex": "c8e9e1d9e6ddd7d5e000c7e3d8d9f000c5d5e2e8e3ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x415f0e",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x415f24",
+      "english": "Numerical Mode: National",
+      "french_comparison": "Mode Numérique : National",
+      "source_hex": "c8e9e1d9e6ddd7d5e000c7e3d8d9f000c8d5e8dde3e2d5e0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45202c"
+      ],
+      "source_target": "0x415f24",
+      "status": "traduit/vérifié",
+      "portuguese": "Modo Numérico: Nacional",
+      "encoded_hex": "c7e3d8e300c8e9e11be6ddd7e3f000c8d5d7dde3e2d5e0ff",
+      "bytes": 24,
+      "static_widths": [
+        130
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415f3d",
+      "english": "Pokémon List",
+      "french_comparison": "Liste Pokémon",
+      "source_hex": "cae3df1be1e3e200c6dde7e8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x103230"
+      ],
+      "source_target": "0x415f3d",
+      "status": "traduit/vérifié",
+      "portuguese": "Lista Pokémon",
+      "encoded_hex": "c6dde7e8d500cae3df1be1e3e2ff",
+      "bytes": 14,
+      "static_widths": [
+        72
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415f4a",
+      "english": "Search",
+      "french_comparison": "Rechercher",
+      "source_hex": "cdd9d5e6d7dcff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x103510"
+      ],
+      "source_target": "0x415f4a",
+      "status": "traduit/vérifié",
+      "portuguese": "Buscar",
+      "encoded_hex": "bce9e7d7d5e6ff",
+      "bytes": 7,
+      "static_widths": [
+        34
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415f51",
+      "english": "<0xF8><0x0A>Pick <0xF8> OK <0xF8>ÀCancel",
+      "french_comparison": "{DPAD_UPDOWN}Choix {SE_SHOP}OK {B_BUTTON}Annul.",
+      "source_hex": "f80acaddd7df00f800c9c500f801bdd5e2d7d9e0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x103234",
+        "0x103514",
+        "0x1423a8"
+      ],
+      "source_target": "0x415f51",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xF8><0x0A>Escolher <0xF8><0x00> OK <0xF8><0x01>Cancelar",
+      "encoded_hex": "f80abfe7d7e3e0dcd9e600f80000c9c500f801bdd5e2d7d9e0d5e6ff",
+      "bytes": 28,
+      "static_widths": [
+        114
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415f6c",
+      "english": "<0xF8>ÎPick<0xF9>ÇFlip Page <0xF8> Check <0xF8>ÀCancel",
+      "french_comparison": "{DPAD_LEFTRIGHT}Page {PLUS}",
+      "source_hex": "f80bcaddd7dff904c0e0dde400cad5dbd900f800bddcd9d7df00f801bdd5e2d7d9e0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10504c"
+      ],
+      "source_target": "0x415f6c",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xF8><0x0B>Escolher<0xF9><0x04>Página <0xF8><0x00> Ver <0xF8><0x01>Cancelar",
+      "encoded_hex": "f80bbfe7d7e3e0dcd9e6f904ca17dbdde2d500f80000d0d9e600f801bdd5e2d7d9e0d5e6ff",
+      "bytes": 37,
+      "static_widths": [
+        152
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415f8f",
+      "english": " Pokémon",
+      "french_comparison": "Pokémon",
+      "source_hex": "00cae3df1be1e3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x1058c0"
+      ],
+      "source_target": "0x415f8f",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokémon",
+      "encoded_hex": "cae3df1be1e3e2ff",
+      "bytes": 8,
+      "static_widths": [
+        40
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415fad",
+      "english": "?ÇCry",
+      "french_comparison": "<0xF8><0x04>Cri",
+      "source_hex": "f804bde6edff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x105fe4",
+        "0x1067b8"
+      ],
+      "source_target": "0x415fad",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xF8><0x04>Grito",
+      "encoded_hex": "f804c1e6dde8e3ff",
+      "bytes": 8,
+      "static_widths": [
+        26
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415fb3",
+      "english": "<0xF8> Next Data <0xF8>ÀCancel",
+      "french_comparison": "{SE_SHOP}Données suiv.",
+      "source_hex": "f800c8d9ece800bed5e8d500f801bdd5e2d7d9e0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x105fe8"
+      ],
+      "source_target": "0x415fb3",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xF8><0x00> Próx. dados <0xF8><0x01>Cancelar",
+      "encoded_hex": "f80000cae623ecad00d8d5d8e3e700f801bdd5e2d7d9e0d5e6ff",
+      "bytes": 26,
+      "static_widths": [
+        114
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415fc8",
+      "english": "<0xF8> Next",
+      "french_comparison": "{SE_SHOP}Suivant",
+      "source_hex": "f800c8d9ece8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x106010"
+      ],
+      "source_target": "0x415fc8",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xF8><0x00> Avançar",
+      "encoded_hex": "f80000bbead5e219d5e6ff",
+      "bytes": 11,
+      "static_widths": [
+        40
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415fcf",
+      "english": "<0xF8> Cancel <0xF8>ÀPrevious Data",
+      "french_comparison": "{SE_SHOP}Annul. {B_BUTTON}Préc.",
+      "source_hex": "f800bdd5e2d7d9e000f801cae6d9eadde3e9e700bed5e8d5ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x1067bc"
+      ],
+      "source_target": "0x415fcf",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xF8><0x00> Cancelar <0xF8><0x01>Dados ant.",
+      "encoded_hex": "f80000bdd5e2d7d9e0d5e600f801bed5d8e3e700d5e2e8adff",
+      "bytes": 25,
+      "static_widths": [
+        107
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415fe8",
+      "english": "Area",
+      "french_comparison": "Zone",
+      "source_hex": "bbe6d9d5ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x106474"
+      ],
+      "source_target": "0x415fe8",
+      "status": "traduit/vérifié",
+      "portuguese": "Área",
+      "encoded_hex": "02e6d9d5ff",
+      "bytes": 5,
+      "static_widths": [
+        23
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415fed",
+      "english": "Size",
+      "french_comparison": "Taille",
+      "source_hex": "cdddeed9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x106470"
+      ],
+      "source_target": "0x415fed",
+      "status": "traduit/vérifié",
+      "portuguese": "Tamanho",
+      "encoded_hex": "ced5e1d5e2dce3ff",
+      "bytes": 8,
+      "static_widths": [
+        41
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x415ff2",
+      "english": "Area Unknown",
+      "french_comparison": "Zone inconnue",
+      "source_hex": "bbe6d9d500cfe2dfe2e3ebe2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x1067b4"
+      ],
+      "source_target": "0x415ff2",
+      "status": "traduit/vérifié",
+      "portuguese": "Área desconhecida",
+      "encoded_hex": "02e6d9d500d8d9e7d7e3e2dcd9d7ddd8d5ff",
+      "bytes": 18,
+      "static_widths": [
+        97
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416002",
+      "english": "Page",
+      "french_comparison": "Page",
+      "source_hex": "cad5dbd9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x104f08"
+      ],
+      "source_target": "0x416002",
+      "status": "traduit/vérifié",
+      "portuguese": "Página",
+      "encoded_hex": "ca17dbdde2d5ff",
+      "bytes": 7,
+      "static_widths": [
+        33
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416007",
+      "english": " Welcome to the Hall of Fame!",
+      "french_comparison": "Bienvenue au Panthéon !",
+      "source_hex": "00d1d9e0d7e3e1d900e8e300e8dcd900c2d5e0e000e3da00c0d5e1d9abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x416007",
+      "status": "exception",
+      "reason": "Alias incluant un octet de padding : seul offset suivant (+1), référencé, est traduit."
+    },
+    {
+      "offset": "0x416008",
+      "english": "Welcome to the Hall of Fame!",
+      "french_comparison": "Bienvenue au Panthéon !",
+      "source_hex": "d1d9e0d7e3e1d900e8e300e8dcd900c2d5e0e000e3da00c0d5e1d9abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xf318c",
+        "0xa134e0"
+      ],
+      "source_target": "0x416008",
+      "status": "traduit/vérifié",
+      "portuguese": "Boas-vindas ao Hall da Fama!",
+      "encoded_hex": "bce3d5e7aeeadde2d8d5e700d5e300c2d5e0e000d8d500c0d5e1d5abff",
+      "bytes": 29,
+      "static_widths": [
+        161
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41608f",
+      "english": " The Hall of Fame data is\\ncorrupted.",
+      "french_comparison": "Données du Panthéon\\ncorrompues.",
+      "source_hex": "00cedcd900c2d5e0e000e3da00c0d5e1d900d8d5e8d500dde7fed7e3e6e6e9e4e8d9d8adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x41608f",
+      "status": "exception",
+      "reason": "Alias incluant un octet de padding : seul offset suivant (+1), référencé, est traduit."
+    },
+    {
+      "offset": "0x416090",
+      "english": "The Hall of Fame data is\\ncorrupted.",
+      "french_comparison": "Données du Panthéon\\ncorrompues.",
+      "source_hex": "cedcd900c2d5e0e000e3da00c0d5e1d900d8d5e8d500dde7fed7e3e6e6e9e4e8d9d8adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xf3100"
+      ],
+      "source_target": "0x416090",
+      "status": "traduit/vérifié",
+      "portuguese": "Os dados do Hall da Fama\\nestão corrompidos.",
+      "encoded_hex": "c9e700d8d5d8e3e700d8e300c2d5e0e000d8d500c0d5e1d5fed9e7e860e300d7e3e6e6e3e1e4ddd8e3e7adff",
+      "bytes": 44,
+      "static_widths": [
+        140,
+        100
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4160b4",
+      "english": "Hall of Fame No. <0xFD>Á",
+      "french_comparison": "Panthéon No. {STR_VAR_1}",
+      "source_hex": "c2d5e0e000e3da00c0d5e1d900c8e3ad00fd02ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xf2d1c",
+        "0x9f2854"
+      ],
+      "source_target": "0x4160b4",
+      "status": "traduit/vérifié",
+      "portuguese": "Hall da Fama Nº <0xFD><0x02>",
+      "encoded_hex": "c2d5e0e000d8d500c0d5e1d500c82a00fd02ff",
+      "bytes": 19,
+      "static_widths": [
+        88
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4160c8",
+      "english": "League Champion!\\nCONGRATULATIONS!",
+      "french_comparison": "Champion de la Ligue !\\nFÉLICITATIONS !",
+      "source_hex": "c6d9d5dbe9d900bddcd5e1e4dde3e2abfebdc9c8c1ccbbcecfc6bbcec3c9c8cdabff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xf27fc"
+      ],
+      "source_target": "0x4160c8",
+      "status": "traduit/vérifié",
+      "portuguese": "Campeão da Liga!\\nPARABÉNS!",
+      "encoded_hex": "bdd5e1e4d960e300d8d500c6dddbd5abfecabbccbbbc06c8cdabff",
+      "bytes": 27,
+      "static_widths": [
+        94,
+        54
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4160f9",
+      "english": "   Name",
+      "french_comparison": "Nom",
+      "source_hex": "000000c8d5e1d9ff",
+      "prefix_bytes": 3,
+      "pointer_sites": [
+        "0xf35f8"
+      ],
+      "source_target": "0x4160fc",
+      "status": "traduit/vérifié",
+      "portuguese": "<0x00><0x00><0x00>Nome",
+      "encoded_hex": "000000c8e3e1d9ff",
+      "bytes": 8,
+      "static_widths": [
+        24
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416101",
+      "english": "   IDNo.",
+      "french_comparison": "IDNo.",
+      "source_hex": "000000c3bec8e3adff",
+      "prefix_bytes": 3,
+      "pointer_sites": [
+        "0xf33d8",
+        "0xf3600",
+        "0x9f2b98"
+      ],
+      "source_target": "0x416104",
+      "status": "traduit/vérifié",
+      "portuguese": "<0x00><0x00><0x00>Nº ID",
+      "encoded_hex": "000000c82a00c3beff",
+      "bytes": 9,
+      "static_widths": [
+        30
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41614b",
+      "english": "Save error.<0xFB>Please exchange the\\nbackup memory.",
+      "french_comparison": "Erreur de sauvegarde.\\pVeuillez remplacer la\\nmémoire de secours.",
+      "source_hex": "cdd5ead900d9e6e6e3e6adfbcae0d9d5e7d900d9ecd7dcd5e2dbd900e8dcd9fed6d5d7dfe9e400e1d9e1e3e6edadff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x6f9b0"
+      ],
+      "source_target": "0x41614b",
+      "status": "traduit/vérifié",
+      "portuguese": "Erro ao salvar.\\pTroque a memória\\nde backup.",
+      "encoded_hex": "bfe6e6e300d5e300e7d5e0ead5e6adfbcee6e3e5e9d900d500e1d9e123e6ddd5fed8d900d6d5d7dfe9e4adff",
+      "bytes": 44,
+      "static_widths": [
+        84,
+        92,
+        58
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41617a",
+      "english": "Player",
+      "french_comparison": "Joueur",
+      "source_hex": "cae0d5edd9e6ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x6fe6c",
+        "0x1eb6204"
+      ],
+      "source_target": "0x41617a",
+      "status": "traduit/vérifié",
+      "portuguese": "Jogador",
+      "encoded_hex": "c4e3dbd5d8e3e6ff",
+      "bytes": 8,
+      "static_widths": [
+        41
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416181",
+      "english": "Badges",
+      "french_comparison": "Badges",
+      "source_hex": "bcd5d8dbd9e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x6fe70",
+        "0x1eb620c"
+      ],
+      "source_target": "0x416181",
+      "status": "traduit/vérifié",
+      "portuguese": "Insígnias",
+      "encoded_hex": "c3e2e76fdbe2ddd5e7ff",
+      "bytes": 10,
+      "static_widths": [
+        48
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416188",
+      "english": "Pokédex",
+      "french_comparison": "Pokédex",
+      "source_hex": "cae3df1bd8d9ecff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x6fe7c",
+        "0x1eb621c"
+      ],
+      "source_target": "0x416188",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokédex",
+      "encoded_hex": "cae3df1bd8d9ecff",
+      "bytes": 8,
+      "static_widths": [
+        41
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x416190",
+      "english": "Time",
+      "french_comparison": "Temps",
+      "source_hex": "cedde1d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x6fe80",
+        "0x1eb6220"
+      ],
+      "source_target": "0x416190",
+      "status": "traduit/vérifié",
+      "portuguese": "Tempo",
+      "encoded_hex": "ced9e1e4e3ff",
+      "bytes": 6,
+      "static_widths": [
+        30
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161a0",
+      "english": "Use",
+      "french_comparison": null,
+      "source_hex": "cfe7d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452eb8",
+        "0x452ee0",
+        "0x463150",
+        "0x46437c",
+        "0xa6ba64",
+        "0xa6ba8c"
+      ],
+      "source_target": "0x4161a0",
+      "status": "traduit/vérifié",
+      "portuguese": "Usar",
+      "encoded_hex": "cfe7d5e6ff",
+      "bytes": 5,
+      "static_widths": [
+        22
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161a4",
+      "english": "Toss",
+      "french_comparison": "Jeter",
+      "source_hex": "cee3e7e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452ec0",
+        "0x464384",
+        "0xa6ba6c"
+      ],
+      "source_target": "0x4161a4",
+      "status": "traduit/vérifié",
+      "portuguese": "Jogar fora",
+      "encoded_hex": "c4e3dbd5e600dae3e6d5ff",
+      "bytes": 11,
+      "static_widths": [
+        57
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161a9",
+      "english": "Register",
+      "french_comparison": "Enregis.",
+      "source_hex": "ccd9dbdde7e8d9e6ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452ec8",
+        "0xa6ba74"
+      ],
+      "source_target": "0x4161a9",
+      "status": "traduit/vérifié",
+      "portuguese": "Registrar",
+      "encoded_hex": "ccd9dbdde7e8e6d5e6ff",
+      "bytes": 10,
+      "static_widths": [
+        48
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161b2",
+      "english": "Give",
+      "french_comparison": "Donner",
+      "source_hex": "c1ddead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452ed0",
+        "0x453f7c",
+        "0x45a638",
+        "0x463158",
+        "0x46438c",
+        "0x820710",
+        "0xa6ba7c",
+        "0xa6ca3c"
+      ],
+      "source_target": "0x4161b2",
+      "status": "traduit/vérifié",
+      "portuguese": "Dar",
+      "encoded_hex": "bed5e6ff",
+      "bytes": 4,
+      "static_widths": [
+        17
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161bc",
+      "english": "Walk",
+      "french_comparison": "Marcher",
+      "source_hex": "d1d5e0dfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452f00",
+        "0xa6baac"
+      ],
+      "source_target": "0x4161bc",
+      "status": "traduit/vérifié",
+      "portuguese": "Andar",
+      "encoded_hex": "bbe2d8d5e6ff",
+      "bytes": 6,
+      "static_widths": [
+        28
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161c1",
+      "english": "Cancel",
+      "french_comparison": "Annuler",
+      "source_hex": "bdd5e2d7d9e0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x9b2cc",
+        "0xe51f8",
+        "0x108550",
+        "0x10d944",
+        "0x10ed54",
+        "0x1211e8",
+        "0x12dfcc",
+        "0x1372e0",
+        "0x402218",
+        "0x452ed8",
+        "0x453f84",
+        "0x45a628",
+        "0x45a660",
+        "0x466df8",
+        "0x466e30",
+        "0x466e48",
+        "0x466e60",
+        "0x466e70",
+        "0x820700",
+        "0x820738",
+        "0x9f4b88",
+        "0x9f73b4",
+        "0xa0fe3c",
+        "0xa6ba84",
+        "0xa6ca2c",
+        "0xa6ca64",
+        "0x1ec9364",
+        "0x1fb1df4",
+        "0x1fb1ec4",
+        "0x1fb1ee8",
+        "0x1fb2270",
+        "0x1fb22c4",
+        "0x1fb2354",
+        "0x1fb2e64",
+        "0x1fb31ec",
+        "0x1fb3208",
+        "0x1fb3244",
+        "0x1fb3268",
+        "0x1fb328c",
+        "0x1fe65f0",
+        "0x1fe6658"
+      ],
+      "source_target": "0x4161c1",
+      "status": "traduit/vérifié",
+      "portuguese": "Cancelar",
+      "encoded_hex": "bdd5e2d7d9e0d5e6ff",
+      "bytes": 9,
+      "static_widths": [
+        45
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161c8",
+      "english": "Exit",
+      "french_comparison": "Quitter",
+      "source_hex": "bfecdde8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x46830",
+        "0x9d8bc",
+        "0x121240",
+        "0x25f80c",
+        "0x3dfe40",
+        "0x3dfe80",
+        "0x3dfeb0",
+        "0x3dfec8",
+        "0x3dfed8",
+        "0x3dfee8",
+        "0x3dfef8",
+        "0x3dff10",
+        "0x3dff28",
+        "0x3dff48",
+        "0x3dffc0",
+        "0x3e0010",
+        "0x3e0020",
+        "0x3e0030",
+        "0x3e0048",
+        "0x3e0058",
+        "0x3e0070",
+        "0x3e0088",
+        "0x3e00a8",
+        "0x3e00b8",
+        "0x3e00d0",
+        "0x3e00e8",
+        "0x3e0108",
+        "0x3e0120",
+        "0x3e0140",
+        "0x3e0160",
+        "0x3e0188",
+        "0x3e0208",
+        "0x3e0220",
+        "0x3e0240",
+        "0x3e0278",
+        "0x3e0290",
+        "0x3e02a8",
+        "0x3e02c8",
+        "0x3e02e0",
+        "0x3e02f8",
+        "0x3e0310",
+        "0x3e0348",
+        "0x3e0368",
+        "0x3e0380",
+        "0x3e0398",
+        "0x3e03b8",
+        "0x3e03d8",
+        "0x3e03f8",
+        "0x3e0418",
+        "0x3e0438",
+        "0x3e0448",
+        "0x3e0460",
+        "0x3e0478",
+        "0x3e04a0",
+        "0x3e04a8",
+        "0x3f5bec",
+        "0x3f5c28",
+        "0x3f5c38",
+        "0x3f5c70",
+        "0x3f5ce8",
+        "0x3f5cf4",
+        "0x402240",
+        "0x463160",
+        "0x464394"
+      ],
+      "source_target": "0x4161c8",
+      "status": "traduit/vérifié",
+      "portuguese": "Sair",
+      "encoded_hex": "cdd5dde6ff",
+      "bytes": 5,
+      "static_widths": [
+        21
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161d4",
+      "english": "Item",
+      "french_comparison": "Objet",
+      "source_hex": "c3e8d9e1ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a630",
+        "0x820708",
+        "0xa6ca34"
+      ],
+      "source_target": "0x4161d4",
+      "status": "traduit/vérifié",
+      "portuguese": "Item",
+      "encoded_hex": "c3e8d9e1ff",
+      "bytes": 5,
+      "static_widths": [
+        23
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x4161d9",
+      "english": "Mail",
+      "french_comparison": "Courrier",
+      "source_hex": "c7d5dde0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a648",
+        "0x820720",
+        "0xa6ca4c"
+      ],
+      "source_target": "0x4161d9",
+      "status": "traduit/vérifié",
+      "portuguese": "Mail",
+      "encoded_hex": "c7d5dde0ff",
+      "bytes": 5,
+      "static_widths": [
+        21
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x4161de",
+      "english": "Take",
+      "french_comparison": "Prendre",
+      "source_hex": "ced5dfd9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a640",
+        "0x820718",
+        "0xa6ca44"
+      ],
+      "source_target": "0x4161de",
+      "status": "traduit/vérifié",
+      "portuguese": "Pegar",
+      "encoded_hex": "cad9dbd5e6ff",
+      "bytes": 6,
+      "static_widths": [
+        29
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161e3",
+      "english": "Store",
+      "french_comparison": "Ranger",
+      "source_hex": "cde8e3e6d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a688",
+        "0x820760",
+        "0xa6ca8c"
+      ],
+      "source_target": "0x4161e3",
+      "status": "traduit/vérifié",
+      "portuguese": "Guardar",
+      "encoded_hex": "c1e9d5e6d8d5e6ff",
+      "bytes": 8,
+      "static_widths": [
+        40
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161e9",
+      "english": "Check",
+      "french_comparison": "Vérifier",
+      "source_hex": "bddcd9d7dfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452ee8",
+        "0xa6ba94"
+      ],
+      "source_target": "0x4161e9",
+      "status": "traduit/vérifié",
+      "portuguese": "Ver",
+      "encoded_hex": "d0d9e6ff",
+      "bytes": 4,
+      "static_widths": [
+        17
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161ef",
+      "english": "None",
+      "french_comparison": "Aucun",
+      "source_hex": "c8e3e2d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x136334"
+      ],
+      "source_target": "0x4161ef",
+      "status": "traduit/vérifié",
+      "portuguese": "Nenhum",
+      "encoded_hex": "c8d9e2dce9e1ff",
+      "bytes": 7,
+      "static_widths": [
+        35
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161f4",
+      "english": "Open",
+      "french_comparison": "Ouvrir",
+      "source_hex": "c9e4d9e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452ef0",
+        "0x452ef8",
+        "0xa6ba9c",
+        "0xa6baa4"
+      ],
+      "source_target": "0x4161f4",
+      "status": "traduit/vérifié",
+      "portuguese": "Abrir",
+      "encoded_hex": "bbd6e6dde6ff",
+      "bytes": 6,
+      "static_widths": [
+        26
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4161f9",
+      "english": "Deselect",
+      "french_comparison": "Désélec.",
+      "source_hex": "bed9e7d9e0d9d7e8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452f08",
+        "0xa6bab4"
+      ],
+      "source_target": "0x4161f9",
+      "status": "traduit/vérifié",
+      "portuguese": "Desmarcar",
+      "encoded_hex": "bed9e7e1d5e6d7d5e6ff",
+      "bytes": 10,
+      "static_widths": [
+        51
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41623d",
+      "english": "Yes\\nNo",
+      "french_comparison": "Oui\\nNon",
+      "source_hex": "d3d9e7fec8e3ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x1100a0"
+      ],
+      "source_target": "0x41623d",
+      "status": "traduit/vérifié",
+      "portuguese": "Sim\\nNão",
+      "encoded_hex": "cddde1fec860e3ff",
+      "bytes": 8,
+      "static_widths": [
+        16,
+        18
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416244",
+      "english": "Go back to the\\nprevious menu.",
+      "french_comparison": "Va au menu\\nprécédent.",
+      "source_hex": "c1e300d6d5d7df00e8e300e8dcd9fee4e6d9eadde3e9e700e1d9e2e9adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x4021e4"
+      ],
+      "source_target": "0x416244",
+      "status": "traduit/vérifié",
+      "portuguese": "Voltar ao\\nmenu anterior.",
+      "encoded_hex": "d0e3e0e8d5e600d5e3fee1d9e2e900d5e2e8d9e6dde3e6adff",
+      "bytes": 25,
+      "static_widths": [
+        51,
+        76
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416262",
+      "english": "What would you like to do?",
+      "french_comparison": "Que veux-tu faire ?",
+      "source_hex": "d1dcd5e800ebe3e9e0d800ede3e900e0dddfd900e8e300d8e3acff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xeb6f4",
+        "0xeb744",
+        "0xeb8dc"
+      ],
+      "source_target": "0x416262",
+      "status": "traduit/vérifié",
+      "portuguese": "O que deseja fazer?",
+      "encoded_hex": "c900e5e9d900d8d9e7d9ded500dad5eed9e6acff",
+      "bytes": 20,
+      "static_widths": [
+        111
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41627d",
+      "english": "Pokédex",
+      "french_comparison": "Pokédex",
+      "source_hex": "cae3df1bd8d9ecff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3a7344",
+        "0xa6d164"
+      ],
+      "source_target": "0x41627d",
+      "status": "traduit/vérifié",
+      "portuguese": "Pokédex",
+      "encoded_hex": "cae3df1bd8d9ecff",
+      "bytes": 8,
+      "static_widths": [
+        41
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x416285",
+      "english": "Bag",
+      "french_comparison": null,
+      "source_hex": "bcd5dbff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x120674"
+      ],
+      "source_target": "0x416285",
+      "status": "traduit/vérifié",
+      "portuguese": "Bolsa",
+      "encoded_hex": "bce3e0e7d5ff",
+      "bytes": 6,
+      "static_widths": [
+        28
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41628e",
+      "english": "<0xFD>À",
+      "french_comparison": null,
+      "source_hex": "fd01ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3a735c",
+        "0x3a7384",
+        "0xa6d1d4",
+        "0xa6d1e4"
+      ],
+      "source_target": "0x41628e",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x01>",
+      "encoded_hex": "fd01ff",
+      "bytes": 3,
+      "static_widths": [
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416291",
+      "english": "Save",
+      "french_comparison": "Sauvegarde",
+      "source_hex": "cdd5ead9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3a7364"
+      ],
+      "source_target": "0x416291",
+      "status": "traduit/vérifié",
+      "portuguese": "Salvar",
+      "encoded_hex": "cdd5e0ead5e6ff",
+      "bytes": 7,
+      "static_widths": [
+        34
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416296",
+      "english": "Option",
+      "french_comparison": "Option",
+      "source_hex": "c9e4e8dde3e2ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3a736c"
+      ],
+      "source_target": "0x416296",
+      "status": "traduit/vérifié",
+      "portuguese": "Opções",
+      "encoded_hex": "c9e41961d9e7ff",
+      "bytes": 7,
+      "static_widths": [
+        35
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41629d",
+      "english": "Exit",
+      "french_comparison": "Quitter",
+      "source_hex": "bfecdde8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3a7374",
+        "0xa6d214"
+      ],
+      "source_target": "0x41629d",
+      "status": "traduit/vérifié",
+      "portuguese": "Sair",
+      "encoded_hex": "cdd5dde6ff",
+      "bytes": 5,
+      "static_widths": [
+        21
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4162a2",
+      "english": "Retire",
+      "french_comparison": "Retraite",
+      "source_hex": "ccd9e8dde6d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3a737c",
+        "0xa6d204"
+      ],
+      "source_target": "0x4162a2",
+      "status": "traduit/vérifié",
+      "portuguese": "Desistir",
+      "encoded_hex": "bed9e7dde7e8dde6ff",
+      "bytes": 9,
+      "static_widths": [
+        40
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4162bd",
+      "english": " Berry",
+      "french_comparison": "Baie",
+      "source_hex": "00bcd9e6e6edff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x99eb4"
+      ],
+      "source_target": "0x4162bd",
+      "status": "traduit/vérifié",
+      "portuguese": "Berry",
+      "encoded_hex": "bcd9e6e6edff",
+      "bytes": 6,
+      "static_widths": [
+        28
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4162c7",
+      "english": "Coins",
+      "french_comparison": "Jeton",
+      "source_hex": "bde3dde2e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x4162c7",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x4162cd",
+      "english": "Items",
+      "french_comparison": "Objets",
+      "source_hex": "c3e8d9e1e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452cfc"
+      ],
+      "source_target": "0x4162cd",
+      "status": "traduit/vérifié",
+      "portuguese": "Itens",
+      "encoded_hex": "c3e8d9e2e7ff",
+      "bytes": 6,
+      "static_widths": [
+        27
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4162d3",
+      "english": "Poké Balls",
+      "french_comparison": "Poké Balls",
+      "source_hex": "cae3df1b00bcd5e0e0e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452d04"
+      ],
+      "source_target": "0x4162d3",
+      "status": "traduit/vérifié",
+      "portuguese": "Poké Balls",
+      "encoded_hex": "cae3df1b00bcd5e0e0e7ff",
+      "bytes": 11,
+      "static_widths": [
+        56
+      ],
+      "decision": "Nom ou sigle anglais conservé conformément au glossaire F-759."
+    },
+    {
+      "offset": "0x4162de",
+      "english": "Key Items",
+      "french_comparison": "Objets rares",
+      "source_hex": "c5d9ed00c3e8d9e1e7ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x452d00"
+      ],
+      "source_target": "0x4162de",
+      "status": "traduit/vérifié",
+      "portuguese": "Itens-chave",
+      "encoded_hex": "c3e8d9e2e7aed7dcd5ead9ff",
+      "bytes": 12,
+      "static_widths": [
+        63
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4162e8",
+      "english": "Deposit Item",
+      "french_comparison": "Déposer objet",
+      "source_hex": "bed9e4e3e7dde800c3e8d9e1ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10b9d8"
+      ],
+      "source_target": "0x4162e8",
+      "status": "traduit/vérifié",
+      "portuguese": "Depositar item",
+      "encoded_hex": "bed9e4e3e7dde8d5e600dde8d9e1ff",
+      "bytes": 15,
+      "static_widths": [
+        76
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4162f5",
+      "english": "Shut Cube",
+      "french_comparison": "Fermer Cube",
+      "source_hex": "cddce9e800bde9d6d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x108884",
+        "0x9f49b0"
+      ],
+      "source_target": "0x4162f5",
+      "status": "traduit/vérifié",
+      "portuguese": "Fechar Cube",
+      "encoded_hex": "c0d9d7dcd5e600bde9d6d9ff",
+      "bytes": 12,
+      "static_widths": [
+        65
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4162ff",
+      "english": "<0xFD>Á is\\nselected.",
+      "french_comparison": "{STR_VAR_1} est\\nsélectionné.",
+      "source_hex": "fd0200dde7fee7d9e0d9d7e8d9d8adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x109bb4",
+        "0x10e350",
+        "0x13dd70"
+      ],
+      "source_target": "0x4162ff",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x02> está\\nselecionado.",
+      "encoded_hex": "fd0200d9e7e817fee7d9e0d9d7dde3e2d5d8e3adff",
+      "bytes": 21,
+      "static_widths": [
+        22,
+        66
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41630f",
+      "english": "You can't write\\nMail here.",
+      "french_comparison": "On ne peut pas écrire\\ndu courrier ici.",
+      "source_hex": "d3e3e900d7d5e2b4e800ebe6dde8d9fec7d5dde000dcd9e6d9adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10a118",
+        "0x10a3c4",
+        "0x10a4bc"
+      ],
+      "source_target": "0x41630f",
+      "status": "traduit/vérifié",
+      "portuguese": "Não pode escrever\\nMail aqui.",
+      "encoded_hex": "c860e300e4e3d8d900d9e7d7e6d9ead9e6fec7d5dde000d5e5e9ddadff",
+      "bytes": 29,
+      "static_widths": [
+        99,
+        54
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41632a",
+      "english": "There is no\\nPokémon.",
+      "french_comparison": "Il n'y a pas de\\nPokémon.",
+      "source_hex": "cedcd9e6d900dde700e2e3fecae3df1be1e3e2adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xec534",
+        "0x10a184",
+        "0x10e7d4",
+        "0x13270c",
+        "0x13e288",
+        "0x1eba864"
+      ],
+      "source_target": "0x41632a",
+      "status": "traduit/vérifié",
+      "portuguese": "Não há\\nPokémon.",
+      "encoded_hex": "c860e300dc17fecae3df1be1e3e2adff",
+      "bytes": 16,
+      "static_widths": [
+        36,
+        45
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41633f",
+      "english": "Where should the <0xFD>Á\\nbe placed?",
+      "french_comparison": "Où placer le {STR_VAR_1} ?\\n",
+      "source_hex": "d1dcd9e6d900e7dce3e9e0d800e8dcd900fd02fed6d900e4e0d5d7d9d8acff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x1094a8",
+        "0x10e0ac"
+      ],
+      "source_target": "0x41633f",
+      "status": "traduit/vérifié",
+      "portuguese": "Onde colocar\\n<0xFD><0x02>?",
+      "encoded_hex": "c9e2d8d900d7e3e0e3d7d5e6fefd02acff",
+      "bytes": 17,
+      "static_widths": [
+        69,
+        6
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41635e",
+      "english": "The <0xFD>Á can't be held.",
+      "french_comparison": "{STR_VAR_1} ne peut pas être tenu.",
+      "source_hex": "cedcd900fd0200d7d5e2b4e800d6d900dcd9e0d8adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10a1c8",
+        "0x132750"
+      ],
+      "source_target": "0x41635e",
+      "status": "traduit/vérifié",
+      "portuguese": "Não pode segurar <0xFD><0x02>.",
+      "encoded_hex": "c860e300e4e3d8d900e7d9dbe9e6d5e600fd02adff",
+      "bytes": 21,
+      "static_widths": [
+        104
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416374",
+      "english": "The <0xFD>Á can't be held\\nhere.",
+      "french_comparison": "Le {STR_VAR_1} ne peut pas être tenu\\nici.",
+      "source_hex": "cedcd900fd0200d7d5e2b4e800d6d900dcd9e0d8fedcd9e6d9adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x13e3d0"
+      ],
+      "source_target": "0x416374",
+      "status": "traduit/vérifié",
+      "portuguese": "Não pode segurar <0xFD><0x02>\\naqui.",
+      "encoded_hex": "c860e300e4e3d8d900e7d9dbe9e6d5e600fd02fed5e5e9ddadff",
+      "bytes": 26,
+      "static_widths": [
+        93,
+        27
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41638f",
+      "english": "Deposit how many\\n<0xFD>Á(s)?",
+      "french_comparison": "Combien de {STR_VAR_1}(s)\\ndéposer ?",
+      "source_hex": "bed9e4e3e7dde800dce3eb00e1d5e2edfefd025ce75dacff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10ab80"
+      ],
+      "source_target": "0x41638f",
+      "status": "traduit/vérifié",
+      "portuguese": "Quantos\\n<0xFD><0x02> depositar?",
+      "encoded_hex": "cbe9d5e2e8e3e7fefd0200d8d9e4e3e7dde8d5e6acff",
+      "bytes": 22,
+      "static_widths": [
+        39,
+        55
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4163a7",
+      "english": "Deposited <0xFD>Â\\n<0xFD>Á(s).",
+      "french_comparison": "Dépôt de <0xFD><0x03>\\n×<0xFD><0x02>.",
+      "source_hex": "bed9e4e3e7dde8d9d800fd03fefd025ce75dadff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10ace4",
+        "0x1eba664"
+      ],
+      "source_target": "0x4163a7",
+      "status": "traduit/vérifié",
+      "portuguese": "Depositou <0xFD><0x03>\\n<0xFD><0x02>.",
+      "encoded_hex": "bed9e4e3e7dde8e3e900fd03fefd02adff",
+      "bytes": 17,
+      "static_widths": [
+        50,
+        5
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4163bb",
+      "english": "There's no room to\\nstore items.",
+      "french_comparison": "Plus de place pour\\nstocker des objets.",
+      "source_hex": "cedcd9e6d9b4e700e2e300e6e3e3e100e8e3fee7e8e3e6d900dde8d9e1e7adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10ad08",
+        "0x1eba678"
+      ],
+      "source_target": "0x4163bb",
+      "status": "traduit/vérifié",
+      "portuguese": "Não há espaço para\\nguardar itens.",
+      "encoded_hex": "c860e300dc1700d9e7e4d519e300e4d5e6d5fedbe9d5e6d8d5e600dde8d9e2e7adff",
+      "bytes": 34,
+      "static_widths": [
+        106,
+        76
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4163db",
+      "english": "Toss out how many\\n<0xFD>Á(s)?",
+      "french_comparison": "Combien de {STR_VAR_1}(s)\\njeter ?",
+      "source_hex": "cee3e7e700e3e9e800dce3eb00e1d5e2edfefd025ce75dacff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x109d30",
+        "0x13df4c"
+      ],
+      "source_target": "0x4163db",
+      "status": "traduit/vérifié",
+      "portuguese": "Quantos\\n<0xFD><0x02> jogar fora?",
+      "encoded_hex": "cbe9d5e2e8e3e7fefd0200dee3dbd5e600dae3e6d5acff",
+      "bytes": 23,
+      "static_widths": [
+        39,
+        63
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416409",
+      "english": "Throw away <0xFD>Â of\\nthis item?",
+      "french_comparison": "Jeter {STR_VAR_2} de\\ncet objet ?",
+      "source_hex": "cedce6e3eb00d5ebd5ed00fd0300e3dafee8dcdde700dde8d9e1acff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x109da8",
+        "0x13dfc0"
+      ],
+      "source_target": "0x416409",
+      "status": "traduit/vérifié",
+      "portuguese": "Jogar fora <0xFD><0x03>\\ndeste item?",
+      "encoded_hex": "c4e3dbd5e600dae3e6d500fd03fed8d9e7e8d900dde8d9e1acff",
+      "bytes": 26,
+      "static_widths": [
+        57,
+        61
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416425",
+      "english": "Log: <0xFD>À!\\nThis isn't the time to use that!<0xFC>Ì",
+      "french_comparison": "Journal : {PLAYER} !\\nCe n'est pas le moment pour ça !{PAUSE_UNTIL_PRESS}",
+      "source_hex": "c6e3dbf000fd01abfecedcdde700dde7e2b4e800e8dcd900e8dde1d900e8e300e9e7d900e8dcd5e8abfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa1128",
+        "0xa2270",
+        "0x1eb26f4",
+        "0x1eba4d0",
+        "0x1ed6a24",
+        "0x1edac68"
+      ],
+      "source_target": "0x416425",
+      "status": "traduit/vérifié",
+      "portuguese": "Log: <0xFD><0x01>!\\nNão é hora de usar isso!<0xFC><0x09>",
+      "encoded_hex": "c6e3dbf000fd01abfec860e3001b00dce3e6d500d8d900e9e7d5e600dde7e7e3abfc09ff",
+      "bytes": 36,
+      "static_widths": [
+        35,
+        137
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416451",
+      "english": "You can't dismount your Bike here.<0xFC>Ì",
+      "french_comparison": "Pas de Vélo ici.{PAUSE_UNTIL_PRESS}",
+      "source_hex": "d3e3e900d7d5e2b4e800d8dde7e1e3e9e2e800ede3e9e600bcdddfd900dcd9e6d9adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa12b8"
+      ],
+      "source_target": "0x416451",
+      "status": "traduit/vérifié",
+      "portuguese": "Não pode descer da Bike aqui.<0xFC><0x09>",
+      "encoded_hex": "c860e300e4e3d8d900d8d9e7d7d9e600d8d500bcdddfd900d5e5e9ddadfc09ff",
+      "bytes": 32,
+      "static_widths": [
+        166
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41647e",
+      "english": "Huh?\\nThe Dowser's responding!<0xFB>There's an item buried around here!<0xFC>Ì",
+      "french_comparison": "Hein ?\\nCherche-Objet réagit !\\pObjet enterré !{PAUSE_UNTIL_PRESS}",
+      "source_hex": "c2e9dcacfecedcd900bee3ebe7d9e6b4e700e6d9e7e4e3e2d8dde2dbabfbcedcd9e6d9b4e700d5e200dde8d9e100d6e9e6ddd9d800d5e6e3e9e2d800dcd9e6d9abfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x13f378"
+      ],
+      "source_target": "0x41647e",
+      "status": "traduit/vérifié",
+      "portuguese": "Hã?\\nO Dowser está reagindo!\\pHá um item enterrado por aqui!<0xFC><0x09>",
+      "encoded_hex": "c260acfec900bee3ebe7d9e600d9e7e81700e6d9d5dbdde2d8e3abfbc21700e9e100dde8d9e100d9e2e8d9e6e6d5d8e300e4e3e600d5e5e9ddabfc09ff",
+      "bytes": 61,
+      "static_widths": [
+        18,
+        130,
+        170
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4164c2",
+      "english": "Oh!\\nThe Dowser's shaking wildly!<0xFB>There's an item buried underfoot!<0xFB>\" \" \" \" \" \"<0xFC>Ì",
+      "french_comparison": "Oh !\\nCherche-Objet bouge !\\pObjet sous tes pieds !\\p…{PAUSE_UNTIL_PRESS}",
+      "source_hex": "c9dcabfecedcd900bee3ebe7d9e6b4e700e7dcd5dfdde2db00ebdde0d8e0edabfbcedcd9e6d9b4e700d5e200dde8d9e100d6e9e6ddd9d800e9e2d8d9e6dae3e3e8abfbb000b000b000b000b000b0fc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x13f3bc"
+      ],
+      "source_target": "0x4164c2",
+      "status": "traduit/vérifié",
+      "portuguese": "Oh!\\nO Dowser está tremendo muito!\\pHá um item debaixo de você!\\p... ... ... ... ... ...<0xFC><0x09>",
+      "encoded_hex": "c9dcabfec900bee3ebe7d9e600d9e7e81700e8e6d9e1d9e2d8e300e1e9dde8e3abfbc21700e9e100dde8d9e100d8d9d6d5ddece300d8d900eae3d71cabfbadadad00adadad00adadad00adadad00adadad00adadadfc09ff",
+      "bytes": 88,
+      "static_widths": [
+        18,
+        164,
+        157,
+        120
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416513",
+      "english": "\" \" \" \"Nope!\\nThere's no response.<0xFC>Ì",
+      "french_comparison": "…Rien !\\nAucune réaction.{PAUSE_UNTIL_PRESS}",
+      "source_hex": "b000b000b000b0c8e3e4d9abfecedcd9e6d9b4e700e2e300e6d9e7e4e3e2e7d9adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x13ed10"
+      ],
+      "source_target": "0x416513",
+      "status": "traduit/vérifié",
+      "portuguese": "... ... ... ...Nada!\\nNão há reação.<0xFC><0x09>",
+      "encoded_hex": "adadad00adadad00adadad00adadadc8d5d8d5abfec860e300dc1700e6d9d51960e3adfc09ff",
+      "bytes": 38,
+      "static_widths": [
+        108,
+        82
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416537",
+      "english": "Your Coins:\\n<0xFD>Á<0xFC>Ì",
+      "french_comparison": "Jetons :\\n<0xFD><0x02><0xFC><0x09>",
+      "source_hex": "d3e3e9e600bde3dde2e7f0fefd02fc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa14bc"
+      ],
+      "source_target": "0x416537",
+      "status": "traduit/vérifié",
+      "portuguese": "Suas fichas:\\n<0xFD><0x02><0xFC><0x09>",
+      "encoded_hex": "cde9d5e700daddd7dcd5e7f0fefd02fc09ff",
+      "bytes": 18,
+      "static_widths": [
+        66,
+        0
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41658c",
+      "english": "<0xFD>À used the\\n<0xFD>Â.<0xFC>Ì",
+      "french_comparison": "<0xFD><0x01> utilise le\\n<0xFD><0x03>.<0xFC><0x09>",
+      "source_hex": "fd0100e9e7d9d800e8dcd9fefd03adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa1a90"
+      ],
+      "source_target": "0x41658c",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x01> usou\\n<0xFD><0x03>.<0xFC><0x09>",
+      "encoded_hex": "fd0100e9e7e3e9fefd03adfc09ff",
+      "bytes": 14,
+      "static_widths": [
+        23,
+        5
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41659e",
+      "english": "But the effects of a Repel\\nlingered from earlier.<0xFC>Ì",
+      "french_comparison": "Mais l'effet d'un Repousse\\npersiste.{PAUSE_UNTIL_PRESS}",
+      "source_hex": "bce9e800e8dcd900d9dadad9d7e8e700e3da00d500ccd9e4d9e0fee0dde2dbd9e6d9d800dae6e3e100d9d5e6e0ddd9e6adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa19e0"
+      ],
+      "source_target": "0x41659e",
+      "status": "traduit/vérifié",
+      "portuguese": "Mas o efeito de um Repel\\nainda persiste.<0xFC><0x09>",
+      "encoded_hex": "c7d5e700e300d9dad9dde8e300d8d900e9e100ccd9e4d9e0fed5dde2d8d500e4d9e6e7dde7e8d9adfc09ff",
+      "bytes": 43,
+      "static_widths": [
+        138,
+        80
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4165d2",
+      "english": "<0xFD>À used the\\n<0xFD>Â.<0xFB>Wild Pokémon will be lured.<0xFC>Ì",
+      "french_comparison": "{PLAYER} a utilisé le\\n{STR_VAR_2}.\\pLes Pokémon sauvages seront\\nattirés.{PAUSE_UNTIL_PRESS}",
+      "source_hex": "fd0100e9e7d9d800e8dcd9fefd03adfbd1dde0d800cae3df1be1e3e200ebdde0e000d6d900e0e9e6d9d8adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x4165d2",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x416600",
+      "english": "<0xFD>À used the\\n<0xFD>Â.<0xFB>Wild Pokémon will be repelled.<0xFC>Ì",
+      "french_comparison": "{PLAYER} a utilisé le\\n{STR_VAR_2}.\\pLes Pokémon\\nrepoussés.{PAUSE_UNTIL_PRESS}",
+      "source_hex": "fd0100e9e7d9d800e8dcd9fefd03adfbd1dde0d800cae3df1be1e3e200ebdde0e000d6d900e6d9e4d9e0e0d9d8adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [],
+      "source_target": "0x416600",
+      "status": "exception",
+      "reason": "Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction."
+    },
+    {
+      "offset": "0x416631",
+      "english": "The Box is full.<0xFC>Ì",
+      "french_comparison": "La Boîte est pleine. {PAUSE_UNTIL_PRESS}",
+      "source_hex": "cedcd900bce3ec00dde700dae9e0e0adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa1e5c"
+      ],
+      "source_target": "0x416631",
+      "status": "traduit/vérifié",
+      "portuguese": "A Box está cheia.<0xFC><0x09>",
+      "encoded_hex": "bb00bce3ec00d9e7e81700d7dcd9ddd5adfc09ff",
+      "bytes": 20,
+      "static_widths": [
+        97
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416644",
+      "english": "POWDER QTY: <0xFD>Á<0xFC>Ì",
+      "french_comparison": "QUANT. POUDRE: {STR_VAR_1} {PAUSE_UNTIL_PRESS}",
+      "source_hex": "cac9d1bebfcc00cbced3f000fd02fc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa1540"
+      ],
+      "source_target": "0x416644",
+      "status": "traduit/vérifié",
+      "portuguese": "QTD. DE PÓ: <0xFD><0x02><0xFC><0x09>",
+      "encoded_hex": "cbcebead00bebf00ca0ef000fd02fc09ff",
+      "bytes": 17,
+      "static_widths": [
+        64
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416655",
+      "english": "POWDER",
+      "french_comparison": "POUDRE",
+      "source_hex": "cac9d1bebfccff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x15f06c"
+      ],
+      "source_target": "0x416655",
+      "status": "traduit/vérifié",
+      "portuguese": "PÓ",
+      "encoded_hex": "ca0eff",
+      "bytes": 3,
+      "static_widths": [
+        12
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "excluded_pointer_sites": {
+        "0x11283a3": "Mot non aligné dans le code Thumb CFRU, coïncidence binaire ; seul littéral 0x15f06c utilise cette chaîne."
+      }
+    },
+    {
+      "offset": "0x41665c",
+      "english": "Played the POKé FLUTE.<0xFB>Now, that's a catchy tune!<0xFC>Ì",
+      "french_comparison": "Tu joues de la FLÛTE POKé.\\pQuelle mélodie entraînante !{PAUSE_UNTIL_PRESS}",
+      "source_hex": "cae0d5edd9d800e8dcd900cac9c51b00c0c6cfcebfadfbc8e3ebb800e8dcd5e8b4e700d500d7d5e8d7dced00e8e9e2d9abfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa1624",
+        "0xa1640"
+      ],
+      "source_target": "0x41665c",
+      "status": "traduit/vérifié",
+      "portuguese": "Tocou a POKé FLUTE.\\pQue melodia cativante!<0xFC><0x09>",
+      "encoded_hex": "cee3d7e3e900d500cac9c51b00c0c6cfcebfadfbcbe9d900e1d9e0e3d8ddd500d7d5e8ddead5e2e8d9abfc09ff",
+      "bytes": 45,
+      "static_widths": [
+        113,
+        124
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416690",
+      "english": "Played the POKé FLUTE.",
+      "french_comparison": "Tu joues de la FLÛTE POKé.",
+      "source_hex": "cae0d5edd9d800e8dcd900cac9c51b00c0c6cfcebfadff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa15e0",
+        "0xa15f8"
+      ],
+      "source_target": "0x416690",
+      "status": "traduit/vérifié",
+      "portuguese": "Tocou a POKé FLUTE.",
+      "encoded_hex": "cee3d7e3e900d500cac9c51b00c0c6cfcebfadff",
+      "bytes": 20,
+      "static_widths": [
+        113
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4166a7",
+      "english": "The POKé FLUTE awakened sleeping\\nPokémon.<0xFC>Ì",
+      "french_comparison": "La FLÛTE POKé réveille les Pokémon\\nendormis.{PAUSE_UNTIL_PRESS}",
+      "source_hex": "cedcd900cac9c51b00c0c6cfcebf00d5ebd5dfd9e2d9d800e7e0d9d9e4dde2dbfecae3df1be1e3e2adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa16ac",
+        "0xa16c8"
+      ],
+      "source_target": "0x4166a7",
+      "status": "traduit/vérifié",
+      "portuguese": "A POKé FLUTE acordou os Pokémon\\nadormecidos.<0xFC><0x09>",
+      "encoded_hex": "bb00cac9c51b00c0c6cfcebf00d5d7e3e6d8e3e900e3e700cae3df1be1e3e2fed5d8e3e6e1d9d7ddd8e3e7adfc09ff",
+      "bytes": 47,
+      "static_widths": [
+        182,
+        67
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4166d3",
+      "english": "TM Case",
+      "french_comparison": "Boîte CT",
+      "source_hex": "cec700bdd5e7d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x1333fc"
+      ],
+      "source_target": "0x4166d3",
+      "status": "traduit/vérifié",
+      "portuguese": "Estojo TM",
+      "encoded_hex": "bfe7e8e3dee300cec7ff",
+      "bytes": 10,
+      "static_widths": [
+        52
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4166db",
+      "english": "Close",
+      "french_comparison": "Fermer",
+      "source_hex": "bde0e3e7d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x131d38",
+        "0x13d290"
+      ],
+      "source_target": "0x4166db",
+      "status": "traduit/vérifié",
+      "portuguese": "Fechar",
+      "encoded_hex": "c0d9d7dcd5e6ff",
+      "bytes": 7,
+      "static_widths": [
+        35
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4166e1",
+      "english": "The TM Case will be\\nput away.",
+      "french_comparison": "La Boîte CT sera\\nrangée.",
+      "source_hex": "cedcd900cec700bdd5e7d900ebdde0e000d6d9fee4e9e800d5ebd5edadff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x131f60"
+      ],
+      "source_target": "0x4166e1",
+      "status": "traduit/vérifié",
+      "portuguese": "O Estojo TM será\\nguardado.",
+      "encoded_hex": "c900bfe7e8e3dee300cec700e7d9e617fedbe9d5e6d8d5d8e3adff",
+      "bytes": 27,
+      "static_widths": [
+        92,
+        52
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41670a",
+      "english": "Berry Pouch",
+      "french_comparison": "Sac à Baies",
+      "source_hex": "bcd9e6e6ed00cae3e9d7dcff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x13d6e0"
+      ],
+      "source_target": "0x41670a",
+      "status": "traduit/vérifié",
+      "portuguese": "Bolsa de Berries",
+      "encoded_hex": "bce3e0e7d500d8d900bcd9e6e6ddd9e7ff",
+      "bytes": 17,
+      "static_widths": [
+        89
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416716",
+      "english": "The Berry Pouch will be\\nput away.",
+      "french_comparison": "Le Sac à Baies sera\\nrangé.",
+      "source_hex": "cedcd900bcd9e6e6ed00cae3e9d7dc00ebdde0e000d6d9fee4e9e800d5ebd5edadff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x13d590"
+      ],
+      "source_target": "0x416716",
+      "status": "traduit/vérifié",
+      "portuguese": "A Bolsa de Berries será\\nguardada.",
+      "encoded_hex": "bb00bce3e0e7d500d8d900bcd9e6e6ddd9e700e7d9e617fedbe9d5e6d8d5d8d5adff",
+      "bytes": 34,
+      "static_widths": [
+        129,
+        52
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41673c",
+      "english": "Sell",
+      "french_comparison": "Vendre",
+      "source_hex": "cdd9e0e0ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3df0a4"
+      ],
+      "source_target": "0x41673c",
+      "status": "traduit/vérifié",
+      "portuguese": "Vender",
+      "encoded_hex": "d0d9e2d8d9e6ff",
+      "bytes": 7,
+      "static_widths": [
+        34
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416741",
+      "english": "See Ya!",
+      "french_comparison": "À plus !",
+      "source_hex": "cdd9d900d3d5abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x3df0ac"
+      ],
+      "source_target": "0x416741",
+      "status": "traduit/vérifié",
+      "portuguese": "Até mais!",
+      "encoded_hex": "bbe81b00e1d5dde7abff",
+      "bytes": 10,
+      "static_widths": [
+        50
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416757",
+      "english": "Quit shopping.",
+      "french_comparison": "Quitter les achats.",
+      "source_hex": "cbe9dde800e7dce3e4e4dde2dbadff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x9b384"
+      ],
+      "source_target": "0x416757",
+      "status": "traduit/vérifié",
+      "portuguese": "Encerrar compras.",
+      "encoded_hex": "bfe2d7d9e6e6d5e600d7e3e1e4e6d5e7adff",
+      "bytes": 18,
+      "static_widths": [
+        95
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416766",
+      "english": "<0xFD>Á? Certainly.\\nHow many would you like?",
+      "french_comparison": "{STR_VAR_1}? Bien sûr.\\nCombien en veux-tu ?",
+      "source_hex": "fd02ac00bdd9e6e8d5dde2e0edadfec2e3eb00e1d5e2ed00ebe3e9e0d800ede3e900e0dddfd9acff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x9bc98",
+        "0x9f3d14"
+      ],
+      "source_target": "0x416766",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x02>? Claro.\\nQuantos deseja?",
+      "encoded_hex": "fd02ac00bde0d5e6e3adfecbe9d5e2e8e3e700d8d9e7d9ded5acff",
+      "bytes": 27,
+      "static_widths": [
+        45,
+        86
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41678e",
+      "english": "<0xFD>Á, and you want <0xFD>Â.\\nThat will be ¥<0xFD>Ç. Okay?",
+      "french_comparison": "{STR_VAR_1}, et tu en veux {STR_VAR_2}. Cela fera\\n{STR_VAR_3}¥. OK ?",
+      "source_hex": "fd02b800d5e2d800ede3e900ebd5e2e800fd03adfecedcd5e800ebdde0e000d6d900b7fd04ad00c9dfd5edacff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x9be4c"
+      ],
+      "source_target": "0x41678e",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x02>, e você quer <0xFD><0x03>.\\nSão ¥<0xFD><0x04>. Tudo bem?",
+      "encoded_hex": "fd02b800d900eae3d71c00e5e9d9e600fd03adfecd60e300b7fd04ad00cee9d8e300d6d9e1acff",
+      "bytes": 39,
+      "static_widths": [
+        87,
+        97
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4167e7",
+      "english": "Here you are!\\nThank you!",
+      "french_comparison": "Voilà !\\nMerci !",
+      "source_hex": "c2d9e6d900ede3e900d5e6d9abfecedcd5e2df00ede3e9abff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x9beec",
+        "0x9f4010"
+      ],
+      "source_target": "0x4167e7",
+      "status": "traduit/vérifié",
+      "portuguese": "Aqui está!\\nObrigado!",
+      "encoded_hex": "bbe5e9dd00d9e7e817abfec9d6e6dddbd5d8e3abff",
+      "bytes": 21,
+      "static_widths": [
+        56,
+        51
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416842",
+      "english": "You don't have enough money.<0xFC>Ì",
+      "french_comparison": "Tu n'as pas assez d'argent. {PAUSE_UNTIL_PRESS}",
+      "source_hex": "d3e3e900d8e3e2b4e800dcd5ead900d9e2e3e9dbdc00e1e3e2d9edadfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x9bc74",
+        "0x9f3d98"
+      ],
+      "source_target": "0x416842",
+      "status": "traduit/vérifié",
+      "portuguese": "Você não tem dinheiro suficiente.<0xFC><0x09>",
+      "encoded_hex": "d0e3d71c00e260e300e8d9e100d8dde2dcd9dde6e300e7e9daddd7ddd9e2e8d9adfc09ff",
+      "bytes": 36,
+      "static_widths": [
+        181
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416861",
+      "english": "You have no more room for this\\nitem.<0xFC>Ì",
+      "french_comparison": "Plus de place pour cet\\nobjet.{PAUSE_UNTIL_PRESS}",
+      "source_hex": "d3e3e900dcd5ead900e2e300e1e3e6d900e6e3e3e100dae3e600e8dcdde7fedde8d9e1adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x9bf04"
+      ],
+      "source_target": "0x416861",
+      "status": "traduit/vérifié",
+      "portuguese": "Não há mais espaço\\npara este item.<0xFC><0x09>",
+      "encoded_hex": "c860e300dc1700e1d5dde700d9e7e4d519e3fee4d5e6d500d9e7e8d900dde8d9e1adfc09ff",
+      "bytes": 37,
+      "static_widths": [
+        104,
+        83
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41689e",
+      "english": "Is there anything else I can do?",
+      "french_comparison": "Puis-je faire autre chose ?",
+      "source_hex": "c3e700e8dcd9e6d900d5e2ede8dcdde2db00d9e0e7d900c300d7d5e200d8e3acff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x9adb8"
+      ],
+      "source_target": "0x41689e",
+      "status": "traduit/vérifié",
+      "portuguese": "Posso ajudar em algo mais?",
+      "encoded_hex": "cae3e7e7e300d5dee9d8d5e600d9e100d5e0dbe300e1d5dde7acff",
+      "bytes": 27,
+      "static_widths": [
+        149
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4168f1",
+      "english": "<0xFD>Á? Oh, no.\\nI can't buy that.<0xFC>Ì",
+      "french_comparison": "{STR_VAR_1}? Oh, non. Je ne peux pas\\nacheter ça.{PAUSE_UNTIL_PRESS}",
+      "source_hex": "fd02ac00c9dcb800e2e3adfec300d7d5e2b4e800d6e9ed00e8dcd5e8adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10a5f0",
+        "0x132960",
+        "0x13e480"
+      ],
+      "source_target": "0x4168f1",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x02>? Ah, não.\\nNão posso comprar isso.<0xFC><0x09>",
+      "encoded_hex": "fd02ac00bbdcb800e260e3adfec860e300e4e3e7e7e300d7e3e1e4e6d5e600dde7e7e3adfc09ff",
+      "bytes": 39,
+      "static_widths": [
+        57,
+        129
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416911",
+      "english": "<0xFD>Á?\\nHow many would you like to sell?",
+      "french_comparison": "{STR_VAR_1}?\\nCombien veux-tu vendre ?",
+      "source_hex": "fd02acfec2e3eb00e1d5e2ed00ebe3e9e0d800ede3e900e0dddfd900e8e300e7d9e0e0acff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10a64c",
+        "0x1329bc",
+        "0x13e4dc"
+      ],
+      "source_target": "0x416911",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x02>?\\nQuantos deseja vender?",
+      "encoded_hex": "fd02acfecbe9d5e2e8e3e700d8d9e7d9ded500ead9e2d8d9e6acff",
+      "bytes": 27,
+      "static_widths": [
+        6,
+        126
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416936",
+      "english": "I can pay ¥<0xFD>Ç.\\nWould that be okay?",
+      "french_comparison": "Je peux payer {STR_VAR_3}¥.\\nÇa te va ?",
+      "source_hex": "c300d7d5e200e4d5ed00b7fd04adfed1e3e9e0d800e8dcd5e800d6d900e3dfd5edacff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10a704",
+        "0x132a2c",
+        "0x13e54c"
+      ],
+      "source_target": "0x416936",
+      "status": "traduit/vérifié",
+      "portuguese": "Posso pagar ¥<0xFD><0x04>.\\nTudo bem?",
+      "encoded_hex": "cae3e7e7e300e4d5dbd5e600b7fd04adfecee9d8e300d6d9e1acff",
+      "bytes": 27,
+      "static_widths": [
+        82,
+        54
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416959",
+      "english": "Turned over the <0xFD>Á(s)\\nworth ¥<0xFD>Ç.",
+      "french_comparison": "Tu as remis {STR_VAR_1}(s)\\npour {STR_VAR_3}¥.",
+      "source_hex": "cee9e6e2d9d800e3ead9e600e8dcd900fd025ce75dfeebe3e6e8dc00b7fd04adff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x10a9cc",
+        "0x132d2c",
+        "0x13e7e8"
+      ],
+      "source_target": "0x416959",
+      "status": "traduit/vérifié",
+      "portuguese": "Entregou <0xFD><0x02>\\npor ¥<0xFD><0x04>.",
+      "encoded_hex": "bfe2e8e6d9dbe3e900fd02fee4e3e600b7fd04adff",
+      "bytes": 21,
+      "static_widths": [
+        45,
+        36
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41697e",
+      "english": "Shift",
+      "french_comparison": "Changer",
+      "source_hex": "cddcdddae8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a668",
+        "0x820740",
+        "0xa6ca6c"
+      ],
+      "source_target": "0x41697e",
+      "status": "traduit/vérifié",
+      "portuguese": "Trocar",
+      "encoded_hex": "cee6e3d7d5e6ff",
+      "bytes": 7,
+      "static_widths": [
+        34
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416984",
+      "english": "Send Out",
+      "french_comparison": "Envoyer",
+      "source_hex": "cdd9e2d800c9e9e8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a670",
+        "0x820748",
+        "0xa6ca74"
+      ],
+      "source_target": "0x416984",
+      "status": "traduit/vérifié",
+      "portuguese": "Enviar",
+      "encoded_hex": "bfe2eaddd5e6ff",
+      "bytes": 7,
+      "static_widths": [
+        32
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x41698d",
+      "english": "Switch",
+      "french_comparison": "Ordre",
+      "source_hex": "cdebdde8d7dcff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a620",
+        "0x8206f8",
+        "0xa6ca24"
+      ],
+      "source_target": "0x41698d",
+      "status": "traduit/vérifié",
+      "portuguese": "Mover",
+      "encoded_hex": "c7e3ead9e6ff",
+      "bytes": 6,
+      "static_widths": [
+        29
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416994",
+      "english": "Summary",
+      "french_comparison": "Résumé",
+      "source_hex": "cde9e1e1d5e6edff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a618",
+        "0x8206f0",
+        "0xa6ca1c"
+      ],
+      "source_target": "0x416994",
+      "status": "traduit/vérifié",
+      "portuguese": "Resumo",
+      "encoded_hex": "ccd9e7e9e1e3ff",
+      "bytes": 7,
+      "static_widths": [
+        35
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4169a3",
+      "english": "Enter",
+      "french_comparison": "Inscrire",
+      "source_hex": "bfe2e8d9e6ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a678",
+        "0x820750",
+        "0xa6ca7c"
+      ],
+      "source_target": "0x4169a3",
+      "status": "traduit/vérifié",
+      "portuguese": "Entrar",
+      "encoded_hex": "bfe2e8e6d5e6ff",
+      "bytes": 7,
+      "static_widths": [
+        32
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4169a9",
+      "english": "No Entry",
+      "french_comparison": "Pas d'entrée",
+      "source_hex": "c8e300bfe2e8e6edff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a680",
+        "0x820758",
+        "0xa6ca84"
+      ],
+      "source_target": "0x4169a9",
+      "status": "traduit/vérifié",
+      "portuguese": "Não entrar",
+      "encoded_hex": "c860e300d9e2e8e6d5e6ff",
+      "bytes": 11,
+      "static_widths": [
+        56
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4169b2",
+      "english": "Take",
+      "french_comparison": "Prendre",
+      "source_hex": "ced5dfd9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a650",
+        "0x820728",
+        "0xa6ca54"
+      ],
+      "source_target": "0x4169b2",
+      "status": "traduit/vérifié",
+      "portuguese": "Pegar",
+      "encoded_hex": "cad9dbd5e6ff",
+      "bytes": 6,
+      "static_widths": [
+        29
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4169b7",
+      "english": "Read",
+      "french_comparison": "Lire",
+      "source_hex": "ccd9d5d8ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a658",
+        "0x820730",
+        "0xa6ca5c"
+      ],
+      "source_target": "0x4169b7",
+      "status": "traduit/vérifié",
+      "portuguese": "Ler",
+      "encoded_hex": "c6d9e6ff",
+      "bytes": 4,
+      "static_widths": [
+        17
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4169bc",
+      "english": "Trade",
+      "french_comparison": "Échanger",
+      "source_hex": "cee6d5d8d9ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x45a698",
+        "0x45a6a0",
+        "0x820770",
+        "0x820778",
+        "0xa6ca9c",
+        "0xa6caa4"
+      ],
+      "source_target": "0x4169bc",
+      "status": "traduit/vérifié",
+      "portuguese": "Trocar",
+      "encoded_hex": "cee6e3d7d5e6ff",
+      "bytes": 7,
+      "static_widths": [
+        34
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4169c5",
+      "english": "Sp. Atk",
+      "french_comparison": "Att. Spé",
+      "source_hex": "cde4ad00bbe8dfff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x1251b4"
+      ],
+      "source_target": "0x4169c5",
+      "status": "traduit/vérifié",
+      "portuguese": "Atq. Esp.",
+      "encoded_hex": "bbe8e5ad00bfe7e4adff",
+      "bytes": 10,
+      "static_widths": [
+        50
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4169cd",
+      "english": "Sp. Def",
+      "french_comparison": "Déf. Spé",
+      "source_hex": "cde4ad00bed9daff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x1251d0"
+      ],
+      "source_target": "0x4169cd",
+      "status": "traduit/vérifié",
+      "portuguese": "Def. Esp.",
+      "encoded_hex": "bed9daad00bfe7e4adff",
+      "bytes": 10,
+      "static_widths": [
+        50
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4169dc",
+      "english": "It won't have any effect.<0xFC>Ì",
+      "french_comparison": "Cela n'aura aucun effet. {PAUSE_UNTIL_PRESS}",
+      "source_hex": "c3e800ebe3e2b4e800dcd5ead900d5e2ed00d9dadad9d7e8adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xa1ecc",
+        "0x125214",
+        "0x125378",
+        "0x125448",
+        "0x125870",
+        "0x12599c",
+        "0x126328",
+        "0x126a90",
+        "0x126bc0",
+        "0x8aa4aa",
+        "0x8aa9f6",
+        "0x8aaa36",
+        "0x8c113e",
+        "0x8c99dc",
+        "0xa01ff0",
+        "0xa026d4",
+        "0xa027dc",
+        "0xa03a98",
+        "0xa03cf0",
+        "0xa044a0",
+        "0xa04698"
+      ],
+      "source_target": "0x4169dc",
+      "status": "traduit/vérifié",
+      "portuguese": "Não terá efeito.<0xFC><0x09>",
+      "encoded_hex": "c860e300e8d9e61700d9dad9dde8e3adfc09ff",
+      "bytes": 19,
+      "static_widths": [
+        89
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x4169f8",
+      "english": "This can't be used on\\nthat Pokémon.<0xFC>Ì",
+      "french_comparison": "Inutilisable sur ce Pokémon.\\n{PAUSE_UNTIL_PRESS}",
+      "source_hex": "cedcdde700d7d5e2b4e800d6d900e9e7d9d800e3e2fee8dcd5e800cae3df1be1e3e2adfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0xe5964"
+      ],
+      "source_target": "0x4169f8",
+      "status": "traduit/vérifié",
+      "portuguese": "Não pode usar\\nnesse Pokémon.<0xFC><0x09>",
+      "encoded_hex": "c860e300e4e3d8d900e9e7d5e6fee2d9e7e7d900cae3df1be1e3e2adfc09ff",
+      "bytes": 31,
+      "static_widths": [
+        76,
+        78
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    },
+    {
+      "offset": "0x416a1e",
+      "english": "<0xFD>Á can't be switched\\nout!<0xFC>Ì",
+      "french_comparison": "Impossible de changer\\n{STR_VAR_1}!{PAUSE_UNTIL_PRESS}",
+      "source_hex": "fd0200d7d5e2b4e800d6d900e7ebdde8d7dcd9d8fee3e9e8abfc09ff",
+      "prefix_bytes": 0,
+      "pointer_sites": [
+        "0x127ca8"
+      ],
+      "source_target": "0x416a1e",
+      "status": "traduit/vérifié",
+      "portuguese": "<0xFD><0x02> não pode\\nser trocado!<0xFC><0x09>",
+      "encoded_hex": "fd0200e260e300e4e3d8d9fee7d9e600e8e6e3d7d5d8e3abfc09ff",
+      "bytes": 27,
+      "static_widths": [
+        47,
+        68
+      ],
+      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées."
+    }
+  ]
+}
