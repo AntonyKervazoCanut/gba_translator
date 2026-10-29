@@ -708,7 +708,7 @@
       }
     ],
     "persistant": true,
-    "de": "ein",
+    "de": "Ein",
     "source_modified": true,
     "decision": "corrigé",
     "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
@@ -732,7 +732,8 @@
     "de": null,
     "source_modified": false,
     "decision": "patch séparé",
-    "motif": "Buffer verbal is : consommateur 0x1F1F9DC du lot B-679 omet FD02. Corriger ensemble ist/war, le placeholder et Sandslash ; aucune réédition hors lot ici."
+    "motif": "Buffer verbal is : consommateur 0x1F1F9DC du lot B-679 omet FD02. Corriger ensemble ist/war, le placeholder et Sandslash ; aucune réédition hors lot ici.",
+    "follow_up": "B-1029"
   },
   {
     "offset": "0x1F204FD",
@@ -753,7 +754,8 @@
     "de": null,
     "source_modified": false,
     "decision": "patch séparé",
-    "motif": "Buffer verbal was : consommateur 0x1F1F9DC du lot B-679 omet FD02. Corriger ensemble ist/war, le placeholder et Sandslash ; aucune réédition hors lot ici."
+    "motif": "Buffer verbal was : consommateur 0x1F1F9DC du lot B-679 omet FD02. Corriger ensemble ist/war, le placeholder et Sandslash ; aucune réédition hors lot ici.",
+    "follow_up": "B-1029"
   },
   {
     "offset": "0x1F4847D",
@@ -918,7 +920,7 @@
       }
     ],
     "persistant": true,
-    "de": "Bindungen geben Kraft! Besiege\\ndie Pokémon-Liga mit nur einem\\nPokémon und beweise eure Bindung!",
+    "de": "Bindungen geben Kraft! Gewinne\\ndie Pokémon-Liga mit nur einem\\nPokémon! Beweise eure Bindung!",
     "source_modified": true,
     "decision": "corrigé",
     "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
@@ -1023,10 +1025,10 @@
       }
     ],
     "persistant": true,
-    "de": "süße runde Augen",
+    "de": "Paar süßer runder Augen",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris."
   },
   {
     "offset": "0x1F53106",
@@ -1044,10 +1046,10 @@
       }
     ],
     "persistant": true,
-    "de": "leuchtend orange Wangen",
+    "de": "Paar leuchtend oranger Wangen",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris."
   },
   {
     "offset": "0x1F5311B",
@@ -1065,10 +1067,10 @@
       }
     ],
     "persistant": true,
-    "de": "einen gelangweilten Blick",
+    "de": "gelangweilten Blick",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris."
   },
   {
     "offset": "0x1F53132",
@@ -1086,10 +1088,10 @@
       }
     ],
     "persistant": true,
-    "de": "das breiteste Lächeln",
+    "de": "breitesten Lächeln",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Indice du jeu Croagunk : accord avec le consommateur inchangé 0x1F530B3, « mit dem FD03 ». Paar + génitif pour les yeux/joues pluriels ; datif pour Blick/Lächeln. Buffer complet inférieur à 192 pixels, point d’exclamation compris."
   },
   {
     "offset": "0x1F5604A",
@@ -1144,23 +1146,11 @@
     "source_hex": "c300e7ebd5e1b800e3da00d7e3e9e6e7d9abff",
     "text": "I swam, of course!",
     "refs": [
-      "0x1E5DB34",
-      "0x1E7A6F4",
       "0x1E873B4",
       "0x1E8738D"
     ],
     "de_before": "Ich bin geschwommen, natürlich!",
     "baseline": [
-      {
-        "site": "0x1E5DB34",
-        "target": "0x1f62908",
-        "hex": "c300e7ebd5e1b800e3da00d7e3e9e6e7d9abff"
-      },
-      {
-        "site": "0x1E7A6F4",
-        "target": "0x1f62908",
-        "hex": "c300e7ebd5e1b800e3da00d7e3e9e6e7d9abff"
-      },
       {
         "site": "0x1E873B4",
         "target": "0xc588ed",
@@ -1172,11 +1162,21 @@
         "hex": "c3d7dc00d6dde200dbd9e7d7dcebe3e1e1d9e2b800e2d5e8f6e6e0ddd7dcabff"
       }
     ],
-    "persistant": true,
+    "persistant": false,
     "de": "Ich bin geschwommen, natürlich!",
     "source_modified": false,
     "decision": "déjà corrigé",
-    "motif": "Les quatre références plausibles atteignent déjà Ich bin geschwommen, natürlich! ; les hits restants du scan brut ne sont pas des pointeurs de texte acceptés par le moteur."
+    "motif": "Les deux entrées trainerbattle à 0x1E8738D/0x1E873B4 atteignent déjà Ich bin geschwommen, natürlich! ; les deux hits alignés supplémentaires sont des commandes setflag, documentées dans rejected_refs.",
+    "rejected_refs": [
+      {
+        "site": "0x1E5DB34",
+        "reason": "Faux pointeur aligné : séquence 29 E2 08 29 F6 09 (setflag 0x08E2, setflag 0x09F6), aucun opérande de pointeur."
+      },
+      {
+        "site": "0x1E7A6F4",
+        "reason": "Faux pointeur aligné : séquence 29 E2 08 29 F6 09 (setflag 0x08E2, setflag 0x09F6), aucun opérande de pointeur."
+      }
+    ]
   },
   {
     "offset": "0x1F6F164",
@@ -1782,7 +1782,7 @@
       }
     ],
     "persistant": true,
-    "de": "<0xF8><0x0C>Wahl <0xF8><0x00>Edit <0xF8><0x01>OK <0xF8><0x02><0xF8><0x03>Wesen <0xF8><0x04><0xFC><0x01><0x05><0xFC><0x03><0x04>Entw.",
+    "de": "<0xF8><0x0C>Wahl <0xF8><0x00>Änd. <0xF8><0x01>OK <0xF8><0x02><0xF8><0x03>Wesen <0xF8><0x04><0xFC><0x01><0x05><0xFC><0x03><0x04>Entw.",
     "source_modified": true,
     "decision": "corrigé",
     "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
@@ -1875,7 +1875,7 @@
     "de": "Solo:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Angr.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Vert.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Solo ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97D31",
@@ -1896,7 +1896,7 @@
     "de": "Mutig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Angr.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Init.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Mutig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97D51",
@@ -1917,7 +1917,7 @@
     "de": "Hart:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Angr.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.A.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Hart ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97D75",
@@ -1938,7 +1938,7 @@
     "de": "Frech:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Angr.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.V.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Frech ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97D99",
@@ -1959,7 +1959,7 @@
     "de": "Kühn:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Vert.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Angr.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Kühn ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97DC1",
@@ -1980,7 +1980,7 @@
     "de": "Locker:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Vert.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Init.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Locker ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97DE4",
@@ -2001,7 +2001,7 @@
     "de": "Pfiffig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Vert.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.A.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Pfiffig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97E08",
@@ -2022,7 +2022,7 @@
     "de": "Lasch:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Vert.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.V.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Lasch ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97E29",
@@ -2043,7 +2043,7 @@
     "de": "Scheu:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Init.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Angr.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Scheu ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97E49",
@@ -2064,7 +2064,7 @@
     "de": "Hastig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Init.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Vert.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Hastig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97E72",
@@ -2085,7 +2085,7 @@
     "de": "Froh:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Init.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.A.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Froh ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97E93",
@@ -2106,7 +2106,7 @@
     "de": "Naiv:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Init.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.V.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Naiv ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97EB4",
@@ -2127,7 +2127,7 @@
     "de": "Mäßig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.A.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Angr.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Mäßig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97ED7",
@@ -2148,7 +2148,7 @@
     "de": "Mild:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.A.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Vert.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Mild ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97EF9",
@@ -2169,7 +2169,7 @@
     "de": "Ruhig:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.A.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Init.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Ruhig ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97F44",
@@ -2190,7 +2190,7 @@
     "de": "Still:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.V.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Angr.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Still ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97F65",
@@ -2211,7 +2211,7 @@
     "de": "Zart:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.V.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Vert.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Zart ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97F89",
@@ -2232,7 +2232,7 @@
     "de": "Forsch:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.V.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Init.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Forsch ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F97FAA",
@@ -2253,7 +2253,7 @@
     "de": "Sacht:<0xFC><0x13><0x30><0xFC><0x01><0x07>+Sp.V.<0xFC><0x13><0x68><0xFC><0x01><0x08>-Sp.A.",
     "source_modified": true,
     "decision": "corrigé",
-    "motif": "Texte utilisateur anglais vivant ; traduction DE, commandes atomiques et pointeurs conservés."
+    "motif": "Wesen officiel Sacht ; statistiques DE abrégées pour les colonnes absolues FC13 30/68, couleurs et signes conservés."
   },
   {
     "offset": "0x1F99AF7",
@@ -2292,10 +2292,10 @@
       }
     ],
     "persistant": true,
-    "de": "Calcium{CLEAR_TO} {FONT_SMALL}2 BP",
-    "source_modified": false,
-    "decision": "exclu",
-    "motif": "Nom officiel DE identique à EN : Calcium. BP conservé comme unité compétitive du build ; alignement FC13 et petite police inchangés."
+    "de": "Kalzium<0xFC><0x13><0x63> <0xFC><0x06><0x00>2 BP",
+    "source_modified": true,
+    "decision": "corrigé",
+    "motif": "Nom officiel DE Kalzium, confirmé par la cellule 0x876D84 ; conserve FC13 63, FC06 00 et le prix 2 BP."
   },
   {
     "offset": "0x1F99C8D",
