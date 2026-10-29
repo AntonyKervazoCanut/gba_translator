@@ -120,3 +120,13 @@ def test_cube_action_labels_fit_the_real_52_pixel_column():
                        0x4161E9, 0x4161EF, 0x4161F4, 0x4161F9):
             raw = TextEncoder.encode_pokemon(texts[offset], strict=True)[:-1]
             assert sum(widths[byte] for byte in raw) <= 52, (hex(offset), index)
+
+
+def test_leading_and_trailing_spaces_survive_extractor_trimming():
+    for row in audit()['entries']:
+        if row['status'] == 'exception':
+            continue
+        source = bytes.fromhex(row['source_hex'])[:-1]
+        translated = bytes.fromhex(row['encoded_hex'])[:-1]
+        assert len(source) - len(source.lstrip(b'\0')) == len(translated) - len(translated.lstrip(b'\0'))
+        assert len(source) - len(source.rstrip(b'\0')) == len(translated) - len(translated.rstrip(b'\0'))

@@ -6,7 +6,7 @@ Le manifeste PT-11 contient exactement 281 offsets. Les prérequis F-758 et F-75
 
 - 246 entrées traduites ou conservées selon la politique de noms F-759, avec protection exacte ; aucune traduction existante supprimée.
 - 35 exceptions documentées ci-dessous et dans `languages/pt/data/pt11_audit.json` (source, pointeurs et préimages). Les exceptions ne sont pas comptées comme traduites.
-- Les commandes FC/FD/F8/F9 et les pages FA/FB restent strictement dans leur ordre initial ; le nombre de sauts FE est préservé pour chaque entrée.
+- Les espaces liminaires et finaux sont explicites en `<0x00>`, y compris les suffixes Berry. Les commandes FC/FD/F8/F9 et les pages FA/FB restent strictement dans leur ordre initial ; le nombre de sauts FE est préservé pour chaque entrée.
 - `languages/pt/patches/batch_11.py` utilise les consommateurs EN validés et l’allocateur partagé. Cette passe finale rétablit tous les pointeurs des tables compactes et ceux visant après le padding ; aucune cellule fixe indexée n’est déplacée. Les offsets du lot ne sont pas dans les régions de noms à stride fixe recensées par `in_fixed_table`.
 - Le mot non aligné 0x11283a3, dans du code Thumb, ressemble au pointeur de PÓ : il est explicitement exclu et ses octets restent intacts.
 - L’anglais de 0x415fad est absent du corpus EN. La ROM donne F8 04 + Cry, confirmé par le FR « Cri » : traduction Grito avec l’icône Select intacte.
@@ -29,7 +29,7 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 |---|---|---|
 | `0x3fd876` | Traduit/vérifié | 0x3fe46c ; A Box está cheia!\nNão pode capturar mais!\p |
 | `0x3fd8a2` | Conservé/vérifié | 0xd7f94, 0xd8698 ; Enigma Berry |
-| `0x3fd8af` | Traduit/vérifié | 0xd7f8c, 0xd8688 ; Berry |
+| `0x3fd8af` | Traduit/vérifié | 0xd7f8c, 0xd8688 ; <0x00>Berry |
 | `0x3fd8b0` | Exception | aucun pointeur direct ; Suffixe intérieur du texte précédent, sans pointeur propre ; traduire écraserait la chaîne vivante. |
 | `0x3fd8b9` | Traduit/vérifié | 0x3fe398 ; <0xFD><0x13>: <0xFD><0x16>\ncurou a paralisia! |
 | `0x3fd8d2` | Traduit/vérifié | 0x3fe39c ; <0xFD><0x13>: <0xFD><0x16>\ncurou o envenenamento! |
@@ -70,7 +70,7 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x3fe714` | Traduit/vérifié | 0x30b8c ; <0xFC><0x08><0x10>Aguardando conexão... |
 | `0x3fe725` | Traduit/vérifié | 0x32c38, 0x158bcc ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Lutar<0xFC><0x13><0x38>Bolsa\nPokémon<0xFC><0x13><0x38>Fugir |
 | `0x3fe747` | Traduit/vérifié | 0xddcdc ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Ball<0xFC><0x13><0x38>Isca\nPedra<0xFC><0x13><0x38>Fugir |
-| `0x3fe766` | Traduit/vérifié | 0x308c8 ; PP |
+| `0x3fe766` | Traduit/vérifié | 0x308c8 ; PP<0x00> |
 | `0x3fe76a` | Traduit/vérifié | 0x309b8 ; Tipo/ |
 | `0x3fe770` | Traduit/vérifié | 0x308a0, 0x309bc ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F> |
 | `0x3fe791` | Traduit/vérifié | 0x253f0, 0x25720, 0x25f08, 0x2dda0, 0xcf1b4, 0x9b8ad0 ; <0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Sim\nNão |
@@ -78,7 +78,7 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x3fe7b6` | Exception | aucun pointeur direct ; Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction. |
 | `0x3fe7c5` | Exception | aucun pointeur direct ; Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction. |
 | `0x3fe7c7` | Traduit/vérifié | 0x3fe7f4 ; <0xFC><0x06><0x00>Máx.<0xFC><0x06><0x02> PS |
-| `0x3fe7d4` | Traduit/vérifié | 0x3fe7fc ; Ataque |
+| `0x3fe7d4` | Traduit/vérifié | 0x3fe7fc ; Ataque<0x00> |
 | `0x3fe7d5` | Exception | aucun pointeur direct ; Suffixe intérieur du texte précédent, sans pointeur propre ; traduire écraserait la chaîne vivante. |
 | `0x3fe7dc` | Traduit/vérifié | 0x3fe804 ; Defesa |
 | `0x3fe7e4` | Traduit/vérifié | 0x3fe7f8 ; Atq. Esp. |
@@ -195,7 +195,7 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x415f4a` | Traduit/vérifié | 0x103510 ; Buscar |
 | `0x415f51` | Traduit/vérifié | 0x103234, 0x103514, 0x1423a8 ; <0xF8><0x0A>Escolher <0xF8><0x00> OK <0xF8><0x01>Cancelar |
 | `0x415f6c` | Traduit/vérifié | 0x10504c ; <0xF8><0x0B>Escolher<0xF9><0x04>Página <0xF8><0x00> Ver <0xF8><0x01>Cancelar |
-| `0x415f8f` | Traduit/vérifié | 0x1058c0 ; Pokémon |
+| `0x415f8f` | Traduit/vérifié | 0x1058c0 ; <0x00>Pokémon |
 | `0x415fad` | Traduit/vérifié | 0x105fe4, 0x1067b8 ; <0xF8><0x04>Grito |
 | `0x415fb3` | Traduit/vérifié | 0x105fe8 ; <0xF8><0x00> Próx. dados <0xF8><0x01>Cancelar |
 | `0x415fc8` | Traduit/vérifié | 0x106010 ; <0xF8><0x00> Avançar |
@@ -242,7 +242,7 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x416296` | Traduit/vérifié | 0x3a736c ; Opções |
 | `0x41629d` | Traduit/vérifié | 0x3a7374, 0xa6d214 ; Sair |
 | `0x4162a2` | Traduit/vérifié | 0x3a737c, 0xa6d204 ; Desistir |
-| `0x4162bd` | Traduit/vérifié | 0x99eb4 ; Berry |
+| `0x4162bd` | Traduit/vérifié | 0x99eb4 ; <0x00>Berry |
 | `0x4162c7` | Exception | aucun pointeur direct ; Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction. |
 | `0x4162cd` | Traduit/vérifié | 0x452cfc ; Itens |
 | `0x4162d3` | Conservé/vérifié | 0x452d04 ; Poké Balls |
@@ -259,7 +259,7 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x4163a7` | Traduit/vérifié | 0x10ace4, 0x1eba664 ; Depositou <0xFD><0x03>\n<0xFD><0x02>. |
 | `0x4163bb` | Traduit/vérifié | 0x10ad08, 0x1eba678 ; Não há espaço para\nguardar itens. |
 | `0x4163db` | Traduit/vérifié | 0x109d30, 0x13df4c ; Quantos\n<0xFD><0x02> jogar fora? |
-| `0x416409` | Traduit/vérifié | 0x109da8, 0x13dfc0 ; Descartar <0xFD><0x03>\ndeste item? |
+| `0x416409` | Traduit/vérifié | 0x109da8, 0x13dfc0 ; Jogar fora <0xFD><0x03>\ndeste item? |
 | `0x416425` | Traduit/vérifié | 0xa1128, 0xa2270, 0x1eb26f4, 0x1eba4d0, 0x1ed6a24, 0x1edac68 ; Log: <0xFD><0x01>!\nNão é hora de usar isso!<0xFC><0x09> |
 | `0x416451` | Traduit/vérifié | 0xa12b8 ; Não pode descer da Bike aqui.<0xFC><0x09> |
 | `0x41647e` | Traduit/vérifié | 0x13f378 ; Hã?\nO Dowser está reagindo!\pHá um item enterrado por aqui!<0xFC><0x09> |
