@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { PNG } from 'pngjs';
 
-for (const selected of [0, 64, 80, 170]) {
+for (const selected of [0, 64, 80, 154, 170, 206]) {
   test(`HI-03 : métriques de toutes les cellules et rendu natif ${selected}`, async ({ page }) => {
     const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'hi03-native-'));
     execFileSync('python3', ['tests/e2e-playwright/fixtures/prepare_hi03_probe.py', temp, String(selected)]);
@@ -33,9 +33,10 @@ for (const selected of [0, 64, 80, 170]) {
       const glyphs = rom.readUInt32LE(0x658c) - 0x08000000;
       const widths = rom.readUInt32LE(0x6594) - 0x08000000;
       const target = result.rows[selected].target - 0x08000000;
-      let cursorX = 4, cursorY = 8, checked = 0;
-      for (const code of rom.subarray(target, rom.indexOf(255, target))) {
-        if (code === 0xfe) { cursorX = 4; cursorY += 16; continue; }
+      let cursorX = 4, cursorY = 4, checked = 0;
+      const expected = records[selected].expanded_hex ? Buffer.from(records[selected].expanded_hex, 'hex').subarray(0, -1) : rom.subarray(target, rom.indexOf(255, target));
+      for (const code of expected) {
+        if (code === 0xfe) { cursorX = 4; cursorY += 14; continue; }
         for (let y = 0; y < 16; y++) for (let x = 0; x < Math.min(rom[widths + code], 8); x++) {
           const at = glyphs + code * 64 + (y >> 3) * 32 + (y % 8) * 2;
           const value = rom.readUInt16LE(at) >> (14 - 2 * x) & 3;

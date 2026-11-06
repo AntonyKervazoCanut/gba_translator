@@ -66,6 +66,9 @@ talents 192 px sur une ligne, descriptions d'objets 176 px sur trois lignes,
 dialogues/combat 192 px et deux lignes visibles avec pagination conservée.
 Les retours, pauses et arguments sont comparés aux préimages ; FD 0F reste
 FD 0F, même si l'ancien snapshot le rendait sous la forme « Ô ».
+Sa réserve de 156 px inclut le préfixe EN vivant « The opposing », douze
+glyphes larges et un symbole de genre ; le nom seul ne suffit pas. Le message
+présente le résultat puis le sujet sur la seconde ligne pour tenir ce cas large.
 
 Chaque ajout à combined_indie possède sa protection exacte last-wins dans
 le même lot. Les fichiers combined existants ne sont ni triés ni régénérés.

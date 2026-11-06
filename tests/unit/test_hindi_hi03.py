@@ -105,3 +105,21 @@ def test_each_table_route_has_a_current_consumer() -> None:
             assert all(0x456E7C <= p <= 0x456EF4 for p in refs)
         elif entry['surface'] == 'trainer_class':
             assert (int(entry['offset'], 16) - 0x23E558) % 13 == 0
+
+
+def test_battle_prefix_and_maximum_name_fit_the_second_line() -> None:
+    """FD 0F inclut le préfixe adverse, pas seulement le surnom du Pokémon."""
+    from src.core.dialogue_linewrap import line_width
+    from src.core.text_codec import TextDecoder
+
+    source = (ROOT / 'input/roms/englishrom.gba').read_bytes()
+    patch = make_patch(source)
+    definition = next(d for d in patch.definitions if int(d['offset'], 16) == 0x277A12)
+    prefix = TextDecoder.decode_pokemon(source[0xA4C61A:source.index(255, 0xA4C61A)])
+    assert prefix == 'The opposing '
+    # Douze glyphes larges et un symbole de genre : marge au-delà du surnom usuel.
+    worst_name = prefix + 'W' * 12 + '♂'
+    assert line_width(worst_name) <= definition['layout']['buffer_widths']['15']
+    text = patch.texts[0x277A12].replace('<0xFD><0x0F>', worst_name)
+    assert all(line_width(line) <= 192 for line in text.split(r'\n'))
+    assert len(patch.entries()) == 147

@@ -9,7 +9,11 @@ void run(void) {
     volatile u32 *params = (u32 *)0x202b000;
     volatile u32 *results = (u32 *)0x202d000;
     for (u32 n = 0; n < params[0]; n++) {
-        u32 target = *(volatile u32 *)params[2 + n * 3];
+        /* Les scripts GBA ont aussi des pointeurs non alignés : un LDR ARM7
+           les ferait tourner. Lire les quatre octets comme le moteur script. */
+        volatile u8 *ref = (u8 *)params[2 + n * 3];
+        u32 target = ref[0] | ((u32)ref[1] << 8)
+            | ((u32)ref[2] << 16) | ((u32)ref[3] << 24);
         int width = ((int (*)(int, u32, int))0x8005ed5)(2, target, 0);
         volatile u8 *text = (u8 *)target;
         u32 length = 0, lines = 1;
