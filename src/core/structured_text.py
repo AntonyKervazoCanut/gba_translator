@@ -54,6 +54,7 @@ class StructuredTextPatch:
             normalized = builder._normalize_translation_item(offset, {
                 'translation': text, 'english_raw_bytes': raw.hex(),
                 'layout': definition['layout'], 'encoding': 'pokemon',
+                'strict_encoded_layout': definition.get('strict_encoded_layout', False),
             })
             encoded = TextEncoder.encode_pokemon(
                 normalized['translation'], skip_aliases=GERMAN_UMLAUT_CHARS

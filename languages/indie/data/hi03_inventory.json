@@ -1,0 +1,5130 @@
+{
+  "ticket": "F-695",
+  "batch": "HI-03",
+  "dependencies": [
+    "F-691",
+    "D-692"
+  ],
+  "convention": "HI-LATIN-1",
+  "snapshot_sha256": "65e93f43b9f92f19ba011fb4971aea6f44d9cd419363d7b51d9dbe094235af19",
+  "rom_sha256": "7aa25bbf568f7cfcf6ee1cf2e9e6ff637350b3d0705c2375cabb6baa7d9739f7",
+  "entries": [
+    {
+      "offset": "0x23E642",
+      "snapshot": "Kindler",
+      "source_hex": "c5dde2d8e0d9e6ff",
+      "source_en": "Kindler",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Aagbaaz",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E64F",
+      "snapshot": "Shocker",
+      "source_hex": "cddce3d7dfd9e6ff",
+      "source_en": "Shocker",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Bijlibaaz",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E65C",
+      "snapshot": "Bug Maniac",
+      "source_hex": "bce9db00c7d5e2ddd5d7ff",
+      "source_en": "Bug Maniac",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Keet Premi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E669",
+      "snapshot": "Officer",
+      "source_hex": "c9dadaddd7d9e6ff",
+      "source_en": "Officer",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Adhikaari",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E678",
+      "snapshot": "<0xFA>Ìk F-Thor",
+      "source_hex": "fa09df00c0aecedce3e6ff",
+      "source_en": "<0xFA>Ìk F-Thor",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "exclu justifié",
+      "reason": "Extraction au milieu d’une cellule CFRU contenant un pointeur de nom long, pas une chaîne autonome."
+    },
+    {
+      "offset": "0x23E683",
+      "snapshot": "Rich Girl",
+      "source_hex": "ccddd7dc00c1dde6e0ff",
+      "source_en": "Rich Girl",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Ameer Ladki",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E690",
+      "snapshot": "Successor",
+      "source_hex": "cde9d7d7d9e7e7e3e6ff",
+      "source_en": "Successor",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Vaaris",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E69D",
+      "snapshot": "School Kid",
+      "source_hex": "cdd7dce3e3e000c5ddd8ff",
+      "source_en": "School Kid",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Vidyarthi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E6AC",
+      "snapshot": "<0xFA>ÌFerro Bo",
+      "source_hex": "fa09c0d9e6e6e300bce3ff",
+      "source_en": "<0xFA>ÌFerro Bo",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "exclu justifié",
+      "reason": "Extraction au milieu d’une cellule CFRU contenant un pointeur de nom long, pas une chaîne autonome."
+    },
+    {
+      "offset": "0x23E6B7",
+      "snapshot": "Pokéfan",
+      "source_hex": "cae3df1bdad5e2ff",
+      "source_en": "Pokéfan",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Pokefan",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E6C4",
+      "snapshot": "Expert",
+      "source_hex": "bfece4d9e6e8ff",
+      "source_en": "Expert",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Maahir",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E6D1",
+      "snapshot": "Rancher",
+      "source_hex": "ccd5e2d7dcd9e6ff",
+      "source_en": "Rancher",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Pashupaalak",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E6E1",
+      "snapshot": "Ìtier Bra",
+      "source_hex": "09e8ddd9e600bce6d5ff",
+      "source_en": "Ìtier Bra",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "exclu justifié",
+      "reason": "Extraction au milieu d’une cellule CFRU contenant un pointeur de nom long, pas une chaîne autonome."
+    },
+    {
+      "offset": "0x23E6EC",
+      "snapshot": "Q<0xFA>Ìnce Soci",
+      "source_hex": "cbfa09e2d7d900cde3d7ddff",
+      "source_en": "Q<0xFA>Ìnce Soci",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "exclu justifié",
+      "reason": "Extraction au milieu d’une cellule CFRU contenant un pointeur de nom long, pas une chaîne autonome."
+    },
+    {
+      "offset": "0x23E6F8",
+      "snapshot": "Jogger",
+      "source_hex": "c4e3dbdbd9e6ff",
+      "source_en": "Jogger",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Daudbaaz",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E705",
+      "snapshot": "Dragon Tamer",
+      "source_hex": "bee6d5dbe3e200ced5e1d9e6ff",
+      "source_en": "Dragon Tamer",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Dragon Guru",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E712",
+      "snapshot": "BIRD KEEPER",
+      "source_hex": "bcc3ccbe00c5bfbfcabfccff",
+      "source_en": "BIRD KEEPER",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Pakshi Guru",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E71F",
+      "snapshot": "Ninja Boy",
+      "source_hex": "c8dde2ded500bce3edff",
+      "source_en": "Ninja Boy",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Ninja Ladkaa",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E72C",
+      "snapshot": "Mega Trainer",
+      "source_hex": "c7d9dbd500cee6d5dde2d9e6ff",
+      "source_en": "Mega Trainer",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E739",
+      "snapshot": "Parasol Lady",
+      "source_hex": "cad5e6d5e7e3e000c6d5d8edff",
+      "source_en": "Parasol Lady",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Chhatri Bai",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E746",
+      "snapshot": "Black Horizo",
+      "source_hex": "bce0d5d7df00c2e3e6ddeee3ff",
+      "source_en": "Black Horizo",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E753",
+      "snapshot": "PICNICKER",
+      "source_hex": "cac3bdc8c3bdc5bfccff",
+      "source_en": "PICNICKER",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Sair Premi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E763",
+      "snapshot": "Ìoh Leade",
+      "source_hex": "09e3dc00c6d9d5d8d9ff",
+      "source_en": "Ìoh Leade",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "exclu justifié",
+      "reason": "Extraction au milieu d’une cellule CFRU contenant un pointeur de nom long, pas une chaîne autonome."
+    },
+    {
+      "offset": "0x23E76D",
+      "snapshot": "Developer",
+      "source_hex": "bed9ead9e0e3e4d9e6ff",
+      "source_en": "Developer",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Vikaasak",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E77A",
+      "snapshot": "Boarder",
+      "source_hex": "bce3d5e6d8d9e6ff",
+      "source_en": "Boarder",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E787",
+      "snapshot": "Collector",
+      "source_hex": "bde3e0e0d9d7e8e3e6ff",
+      "source_en": "Collector",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Sangraahak",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E794",
+      "snapshot": "<0x53><0x54> Trainer",
+      "source_hex": "535400cee6d5dde2d9e6ff",
+      "source_en": "<0x53><0x54> Trainer",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E7A1",
+      "snapshot": "Black Emboar",
+      "source_hex": "bce0d5d7df00bfe1d6e3d5e6ff",
+      "source_en": "Black Emboar",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E7AF",
+      "snapshot": "Q<0xF2>ÌAdmin",
+      "source_hex": "cbf209bbd8e1dde2ff",
+      "source_en": "QÖÌAdmin",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "exclu justifié",
+      "reason": "Extraction au milieu d’une cellule CFRU contenant un pointeur de nom long, pas une chaîne autonome."
+    },
+    {
+      "offset": "0x23E7BB",
+      "snapshot": "ÍQ<0xF2>Ìt o Ruin",
+      "source_hex": "5acbf209e800e300cce9dde2ff",
+      "source_en": "ÍQÖÌt o Ruin",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "exclu justifié",
+      "reason": "Extraction au milieu d’une cellule CFRU contenant un pointeur de nom long, pas une chaîne autonome."
+    },
+    {
+      "offset": "0x23E7C8",
+      "snapshot": "Shadow Admin",
+      "source_hex": "cddcd5d8e3eb00bbd8e1dde2ff",
+      "source_en": "Shadow Admin",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E7D5",
+      "snapshot": "Ex Shadow Ad",
+      "source_hex": "bfec00cddcd5d8e3eb00bbd8ff",
+      "source_en": "Ex Shadow Ad",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E7E2",
+      "snapshot": "Bug Catcher",
+      "source_hex": "bce9db00bdd5e8d7dcd9e6ff",
+      "source_en": "Bug Catcher",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Keet Pakadak",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E7EF",
+      "snapshot": "HIKER",
+      "source_hex": "c2c3c5bfccff",
+      "source_en": "HIKER",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Pahaadi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E7FC",
+      "snapshot": "Young Couple",
+      "source_hex": "d3e3e9e2db00bde3e9e4e0d9ff",
+      "source_en": "Young Couple",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Yuvaa Jodi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E809",
+      "snapshot": "Expert Duo",
+      "source_hex": "bfece4d9e6e800bee9e3ff",
+      "source_en": "Expert Duo",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Maahir Jodi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E816",
+      "snapshot": "Sis and Bro",
+      "source_hex": "cddde700d5e2d800bce6e3ff",
+      "source_en": "Sis and Bro",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Bahan Bhaai",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E823",
+      "snapshot": "AQUA ADMIN",
+      "source_hex": "bbcbcfbb00bbbec7c3c8ff",
+      "source_en": "AQUA ADMIN",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E830",
+      "snapshot": "MAGMA ADMIN",
+      "source_hex": "c7bbc1c7bb00bbbec7c3c8ff",
+      "source_en": "MAGMA ADMIN",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E83D",
+      "snapshot": "Youngster",
+      "source_hex": "d3e3e9e2dbe7e8d9e6ff",
+      "source_en": "Youngster",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Naujawaan",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E84A",
+      "snapshot": "Bug Catcher",
+      "source_hex": "bce9db00bdd5e8d7dcd9e6ff",
+      "source_en": "Bug Catcher",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Keet Pakadak",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E857",
+      "snapshot": "Lass",
+      "source_hex": "c6d5e7e7ff",
+      "source_en": "Lass",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Ladki",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E864",
+      "snapshot": "Sailor",
+      "source_hex": "cdd5dde0e3e6ff",
+      "source_en": "Sailor",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Naavik",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E871",
+      "snapshot": "Camper",
+      "source_hex": "bdd5e1e4d9e6ff",
+      "source_en": "Camper",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Dera Premi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E87E",
+      "snapshot": "Picnicker",
+      "source_hex": "caddd7e2ddd7dfd9e6ff",
+      "source_en": "Picnicker",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Sair Premi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E88B",
+      "snapshot": "Poké Maniac",
+      "source_hex": "cae3df1b00c7d5e2ddd5d7ff",
+      "source_en": "Poké Maniac",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Poke Premi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E898",
+      "snapshot": "Super Nerd",
+      "source_hex": "cde9e4d9e600c8d9e6d8ff",
+      "source_en": "Super Nerd",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Padhaakoo",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E8A5",
+      "snapshot": "Hiker",
+      "source_hex": "c2dddfd9e6ff",
+      "source_en": "Hiker",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Pahaadi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E8B2",
+      "snapshot": "Biker",
+      "source_hex": "bcdddfd9e6ff",
+      "source_en": "Biker",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E8BF",
+      "snapshot": "Burglar",
+      "source_hex": "bce9e6dbe0d5e6ff",
+      "source_en": "Burglar",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Chor",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E8CC",
+      "snapshot": "Worker",
+      "source_hex": "d1e3e6dfd9e6ff",
+      "source_en": "Worker",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Mazdoor",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E8D9",
+      "snapshot": "Fisherman",
+      "source_hex": "c0dde7dcd9e6e1d5e2ff",
+      "source_en": "Fisherman",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Machhuaaraa",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E8E6",
+      "snapshot": "Swimmer♂",
+      "source_hex": "cdebdde1e1d9e6b5ff",
+      "source_en": "Swimmer♂",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Tairaak<0xB5>",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E8F3",
+      "snapshot": "Roughneck",
+      "source_hex": "cce3e9dbdce2d9d7dfff",
+      "source_en": "Roughneck",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Gundaa",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E900",
+      "snapshot": "Gambler",
+      "source_hex": "c1d5e1d6e0d9e6ff",
+      "source_en": "Gambler",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Juaari",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E90D",
+      "snapshot": "Beauty",
+      "source_hex": "bcd9d5e9e8edff",
+      "source_en": "Beauty",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Sundari",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E91A",
+      "snapshot": "Swimmer♀",
+      "source_hex": "cdebdde1e1d9e6b6ff",
+      "source_en": "Swimmer♀",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Tairaak<0xB6>",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E927",
+      "snapshot": "Psychic",
+      "source_hex": "cae7edd7dcddd7ff",
+      "source_en": "Psychic",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Maansik",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E934",
+      "snapshot": "Rocker",
+      "source_hex": "cce3d7dfd9e6ff",
+      "source_en": "Rocker",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E941",
+      "snapshot": "Juggler",
+      "source_hex": "c4e9dbdbe0d9e6ff",
+      "source_en": "Juggler",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Baazigar",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E94E",
+      "snapshot": "Tamer",
+      "source_hex": "ced5e1d9e6ff",
+      "source_en": "Tamer",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Saadhak",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E95B",
+      "snapshot": "Bird Keeper",
+      "source_hex": "bcdde6d800c5d9d9e4d9e6ff",
+      "source_en": "Bird Keeper",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Pakshi Guru",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E968",
+      "snapshot": "Black Belt",
+      "source_hex": "bce0d5d7df00bcd9e0e8ff",
+      "source_en": "Black Belt",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E975",
+      "snapshot": "Rival",
+      "source_hex": "ccddead5e0ff",
+      "source_en": "Rival",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Pratidvandvi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E982",
+      "snapshot": "Scientist",
+      "source_hex": "cdd7ddd9e2e8dde7e8ff",
+      "source_en": "Scientist",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Vaigyaanik",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E98F",
+      "snapshot": "Boss",
+      "source_hex": "bce3e7e7ff",
+      "source_en": "Boss",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Mukhiyaa",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E99C",
+      "snapshot": "Leader",
+      "source_hex": "c6d9d5d8d9e6ff",
+      "source_en": "Leader",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Netaa",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E9A9",
+      "snapshot": "Shadow",
+      "source_hex": "cddcd5d8e3ebff",
+      "source_en": "Shadow",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E9B6",
+      "snapshot": "Ace Trainer",
+      "source_hex": "bbd7d900cee6d5dde2d9e6ff",
+      "source_en": "Ace Trainer",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E9C3",
+      "snapshot": "Elite Four",
+      "source_hex": "bfe0dde8d900c0e3e9e6ff",
+      "source_en": "Elite Four",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E9D0",
+      "snapshot": "Gentleman",
+      "source_hex": "c1d9e2e8e0d9e1d5e2ff",
+      "source_en": "Gentleman",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Sajjan",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E9DD",
+      "snapshot": "Rival",
+      "source_hex": "ccddead5e0ff",
+      "source_en": "Rival",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Pratidvandvi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23E9EA",
+      "snapshot": "<0x53><0x54> Trainer",
+      "source_hex": "535400cee6d5dde2d9e6ff",
+      "source_en": "<0x53><0x54> Trainer",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23E9F7",
+      "snapshot": "Medium",
+      "source_hex": "c7d9d8dde9e1ff",
+      "source_en": "Medium",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Ojhaa",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EA04",
+      "snapshot": "Twins",
+      "source_hex": "ceebdde2e7ff",
+      "source_en": "Twins",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Judvaan",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EA11",
+      "snapshot": "Ace Duo",
+      "source_hex": "bbd7d900bee9e3ff",
+      "source_en": "Ace Duo",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Ace Jodi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EA1E",
+      "snapshot": "YOUNG COUPLE",
+      "source_hex": "d3c9cfc8c100bdc9cfcac6bfff",
+      "source_en": "YOUNG COUPLE",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Yuvaa Jodi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EA2B",
+      "snapshot": "Crush Kin",
+      "source_hex": "bde6e9e7dc00c5dde2ff",
+      "source_en": "Crush Kin",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Yoddhaa Kul",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EA38",
+      "snapshot": "SIS AND BRO",
+      "source_hex": "cdc3cd00bbc8be00bcccc9ff",
+      "source_en": "SIS AND BRO",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Bahan Bhaai",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EA45",
+      "snapshot": "<0x53><0x54> PROF.",
+      "source_hex": "535400caccc9c0adff",
+      "source_en": "<0x53><0x54> PROF.",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23EA52",
+      "snapshot": "Player",
+      "source_hex": "cae0d5edd9e6ff",
+      "source_en": "Player",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Khilaadi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EA5F",
+      "snapshot": "Battle Girl",
+      "source_hex": "bcd5e8e8e0d900c1dde6e0ff",
+      "source_en": "Battle Girl",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Yoddhaa",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EA6C",
+      "snapshot": "Tuber",
+      "source_hex": "cee9d6d9e6ff",
+      "source_en": "Tuber",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23EA79",
+      "snapshot": "<0x53><0x54> Breeder",
+      "source_hex": "535400bce6d9d9d8d9e6ff",
+      "source_en": "<0x53><0x54> Breeder",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "<0x53><0x54> Paalak",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EA86",
+      "snapshot": "<0x53><0x54> Ranger",
+      "source_hex": "535400ccd5e2dbd9e6ff",
+      "source_en": "<0x53><0x54> Ranger",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x23EA93",
+      "snapshot": "Aroma Lady",
+      "source_hex": "bbe6e3e1d500c6d5d8edff",
+      "source_en": "Aroma Lady",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Sugandh Bai",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EAA0",
+      "snapshot": "Ruin Maniac",
+      "source_hex": "cce9dde200c7d5e2ddd5d7ff",
+      "source_en": "Ruin Maniac",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Khand. Premi",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EAAD",
+      "snapshot": "Lady",
+      "source_hex": "c6d5d8edff",
+      "source_en": "Lady",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Mahilaa",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EABA",
+      "snapshot": "Painter",
+      "source_hex": "cad5dde2e8d9e6ff",
+      "source_en": "Painter",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_class",
+      "status": "traduit",
+      "translation": "Chitrakaar",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés.",
+      "capacity": 13
+    },
+    {
+      "offset": "0x23EAF9",
+      "snapshot": "fghijk",
+      "source_hex": "dadbdcdddedfff",
+      "source_en": "fghijk",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x24F1A7",
+      "snapshot": "FIGHT",
+      "source_hex": "c0c3c1c2ceff",
+      "source_en": "FIGHT",
+      "references": [
+        4550340
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Ladaai",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1AD",
+      "snapshot": " FLYING",
+      "source_hex": "00c0c6d3c3c8c1ff",
+      "source_en": " FLYING",
+      "references": [],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "exclu justifié",
+      "reason": "Préfixe de padding avant le libellé pointé ; cible canonique distincte, aucune injection de cet alias."
+    },
+    {
+      "offset": "0x24F1AE",
+      "snapshot": "FLYING",
+      "source_hex": "c0c6d3c3c8c1ff",
+      "source_en": "FLYING",
+      "references": [
+        4550324
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Udaan",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1B5",
+      "snapshot": "POISON",
+      "source_hex": "cac9c3cdc9c8ff",
+      "source_en": "POISON",
+      "references": [
+        4550348
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Zahar",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1BC",
+      "snapshot": "GROUND",
+      "source_hex": "c1ccc9cfc8beff",
+      "source_en": "GROUND",
+      "references": [
+        4550308
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Zameen",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1C3",
+      "snapshot": "ROCK",
+      "source_hex": "ccc9bdc5ff",
+      "source_en": "ROCK",
+      "references": [
+        4550316
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Chattaan",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1CA",
+      "snapshot": "BUG",
+      "source_hex": "bccfc1ff",
+      "source_en": "BUG",
+      "references": [
+        4550356
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Keet",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1CE",
+      "snapshot": "   GHOST",
+      "source_hex": "000000c1c2c9cdceff",
+      "source_en": "   GHOST",
+      "references": [],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "exclu justifié",
+      "reason": "Préfixe de padding avant le libellé pointé ; cible canonique distincte, aucune injection de cet alias."
+    },
+    {
+      "offset": "0x24F1D1",
+      "snapshot": "GHOST",
+      "source_hex": "c1c2c9cdceff",
+      "source_en": "GHOST",
+      "references": [
+        4550364
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Bhoot",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1D7",
+      "snapshot": " STEEL",
+      "source_hex": "00cdcebfbfc6ff",
+      "source_en": " STEEL",
+      "references": [],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "exclu justifié",
+      "reason": "Préfixe de padding avant le libellé pointé ; cible canonique distincte, aucune injection de cet alias."
+    },
+    {
+      "offset": "0x24F1D8",
+      "snapshot": "STEEL",
+      "source_hex": "cdcebfbfc6ff",
+      "source_en": "STEEL",
+      "references": [
+        4550380
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Ispaat",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1E3",
+      "snapshot": "   FIRE",
+      "source_hex": "000000c0c3ccbfff",
+      "source_en": "   FIRE",
+      "references": [],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "exclu justifié",
+      "reason": "Préfixe de padding avant le libellé pointé ; cible canonique distincte, aucune injection de cet alias."
+    },
+    {
+      "offset": "0x24F1E6",
+      "snapshot": "FIRE",
+      "source_hex": "c0c3ccbfff",
+      "source_en": "FIRE",
+      "references": [
+        4550268
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Aag",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1EB",
+      "snapshot": "  WATER",
+      "source_hex": "0000d1bbcebfccff",
+      "source_en": "  WATER",
+      "references": [],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "exclu justifié",
+      "reason": "Préfixe de padding avant le libellé pointé ; cible canonique distincte, aucune injection de cet alias."
+    },
+    {
+      "offset": "0x24F1ED",
+      "snapshot": "WATER",
+      "source_hex": "d1bbcebfccff",
+      "source_en": "WATER",
+      "references": [
+        4550276
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Paani",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1F3",
+      "snapshot": " GRASS",
+      "source_hex": "00c1ccbbcdcdff",
+      "source_en": " GRASS",
+      "references": [],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "exclu justifié",
+      "reason": "Préfixe de padding avant le libellé pointé ; cible canonique distincte, aucune injection de cet alias."
+    },
+    {
+      "offset": "0x24F1F4",
+      "snapshot": "GRASS",
+      "source_hex": "c1ccbbcdcdff",
+      "source_en": "GRASS",
+      "references": [
+        4550292
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Ghaas",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F1FA",
+      "snapshot": " ELECTR",
+      "source_hex": "00bfc6bfbdceccff",
+      "source_en": " ELECTR",
+      "references": [],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "exclu justifié",
+      "reason": "Préfixe de padding avant le libellé pointé ; cible canonique distincte, aucune injection de cet alias."
+    },
+    {
+      "offset": "0x24F1FB",
+      "snapshot": "ELECTR",
+      "source_hex": "bfc6bfbdceccff",
+      "source_en": "ELECTR",
+      "references": [
+        4550284
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Bijli",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F202",
+      "snapshot": "PSYCHC",
+      "source_hex": "cacdd3bdc2bdff",
+      "source_en": "PSYCHC",
+      "references": [
+        4550332
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Maansik",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F209",
+      "snapshot": "ICE",
+      "source_hex": "c3bdbfff",
+      "source_en": "ICE",
+      "references": [
+        4550300
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Barf",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F20D",
+      "snapshot": "   DRAGON",
+      "source_hex": "000000beccbbc1c9c8ff",
+      "source_en": "   DRAGON",
+      "references": [],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "exclu justifié",
+      "reason": "Préfixe de padding avant le libellé pointé ; cible canonique distincte, aucune injection de cet alias."
+    },
+    {
+      "offset": "0x24F217",
+      "snapshot": "DARK",
+      "source_hex": "bebbccc5ff",
+      "source_en": "DARK",
+      "references": [
+        4550388
+      ],
+      "domain": "interface",
+      "surface": "type_label",
+      "status": "traduit",
+      "translation": "Andheraa",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F3C1",
+      "snapshot": "È  No special ability.",
+      "source_hex": "050000c8e300e7e4d9d7ddd5e000d5d6dde0dde8edadff",
+      "source_en": "È  No special ability.",
+      "references": [],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "exclu justifié",
+      "reason": "Préfixe binaire avant la chaîne canonique 0x24F3C4 traitée dans ce lot."
+    },
+    {
+      "offset": "0x24F3C4",
+      "snapshot": "No special ability.",
+      "source_hex": "c8e300e7e4d9d7ddd5e000d5d6dde0dde8edadff",
+      "source_en": "No special ability.",
+      "references": [
+        2423560,
+        9887236,
+        9887544
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Koi khaas kshamtaa nahin.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F3D8",
+      "snapshot": "Helps repel wild Pokémon.",
+      "source_hex": "c2d9e0e4e700e6d9e4d9e000ebdde0d800cae3df1be1e3e2adff",
+      "source_en": "Helps repel wild Pokémon.",
+      "references": [
+        2423564,
+        9887240
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Jangli Pokemon door rakhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F3F2",
+      "snapshot": "Summons rain in battle.",
+      "source_hex": "cde9e1e1e3e2e700e6d5dde200dde200d6d5e8e8e0d9adff",
+      "source_en": "Summons rain in battle.",
+      "references": [
+        2423568,
+        9887244
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Ladaai mein baarish laaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F40A",
+      "snapshot": "Gradually boosts Speed.",
+      "source_hex": "c1e6d5d8e9d5e0e0ed00d6e3e3e7e8e700cde4d9d9d8adff",
+      "source_en": "Gradually boosts Speed.",
+      "references": [
+        2423572,
+        9887248
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Raftaar dheere badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F422",
+      "snapshot": "Blocks critical hits.",
+      "source_hex": "bce0e3d7dfe700d7e6dde8ddd7d5e000dcdde8e7adff",
+      "source_en": "Blocks critical hits.",
+      "references": [
+        2423576,
+        9887252
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Marm-vaar se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F438",
+      "snapshot": "Negates 1-hit KO attacks.",
+      "source_hex": "c8d9dbd5e8d9e700a2aedcdde800c5c900d5e8e8d5d7dfe7adff",
+      "source_en": "Negates 1-hit KO attacks.",
+      "references": [
+        2423580,
+        9887256
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Ek-vaar KO se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F452",
+      "snapshot": "Prevents self-destruction.",
+      "source_hex": "cae6d9ead9e2e8e700e7d9e0daaed8d9e7e8e6e9d7e8dde3e2adff",
+      "source_en": "Prevents self-destruction.",
+      "references": [
+        2423584,
+        9887260
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Khud ko udaane se roke.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F46D",
+      "snapshot": "Prevents paralysis.",
+      "source_hex": "cae6d9ead9e2e8e700e4d5e6d5e0ede7dde7adff",
+      "source_en": "Prevents paralysis.",
+      "references": [
+        2423588,
+        9887264
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Lakvaa se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F481",
+      "snapshot": "Ups evasion in a sandstorm.",
+      "source_hex": "cfe4e700d9ead5e7dde3e200dde200d500e7d5e2d8e7e8e3e6e1adff",
+      "source_en": "Ups evasion in a sandstorm.",
+      "references": [
+        2423592,
+        9887268
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Ret mein bachaav badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F49D",
+      "snapshot": "Paralyzes on contact.",
+      "source_hex": "cad5e6d5e0edeed9e700e3e200d7e3e2e8d5d7e8adff",
+      "source_en": "Paralyzes on contact.",
+      "references": [
+        2423596,
+        9887272
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Chhoone par lakvaa lage.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F4B3",
+      "snapshot": "Turns electricity into HP.",
+      "source_hex": "cee9e6e2e700d9e0d9d7e8e6ddd7dde8ed00dde2e8e300c2caadff",
+      "source_en": "Turns electricity into HP.",
+      "references": [
+        2423600,
+        9887276
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Bijli se HP bhare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F4CE",
+      "snapshot": "Changes water into HP.",
+      "source_hex": "bddcd5e2dbd9e700ebd5e8d9e600dde2e8e300c2caadff",
+      "source_en": "Changes water into HP.",
+      "references": [
+        2423604,
+        9887280
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Paani se HP bhare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F4E5",
+      "snapshot": "Prevents attraction.",
+      "source_hex": "cae6d9ead9e2e8e700d5e8e8e6d5d7e8dde3e2adff",
+      "source_en": "Prevents attraction.",
+      "references": [
+        2423608,
+        9887284
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Mohit hone se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F4FA",
+      "snapshot": "Negates weather effects.",
+      "source_hex": "c8d9dbd5e8d9e700ebd9d5e8dcd9e600d9dadad9d7e8e7adff",
+      "source_en": "Negates weather effects.",
+      "references": [
+        2423612,
+        9887288
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Mausam ka asar roke.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F513",
+      "snapshot": "Raises accuracy.",
+      "source_hex": "ccd5dde7d9e700d5d7d7e9e6d5d7edadff",
+      "source_en": "Raises accuracy.",
+      "references": [
+        2423616,
+        9887292
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Nishaanaa badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F524",
+      "snapshot": "Prevents sleep.",
+      "source_hex": "cae6d9ead9e2e8e700e7e0d9d9e4adff",
+      "source_en": "Prevents sleep.",
+      "references": [
+        2423620,
+        9887296
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Neend se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F534",
+      "snapshot": "Changes type to foe's move.",
+      "source_hex": "bddcd5e2dbd9e700e8ede4d900e8e300dae3d9b4e700e1e3ead9adff",
+      "source_en": "Changes type to foe's move.",
+      "references": [
+        2423624,
+        9887300
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Pratidvandvi ki chaal ka type le.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F550",
+      "snapshot": "Prevents poisoning.",
+      "source_hex": "cae6d9ead9e2e8e700e4e3dde7e3e2dde2dbadff",
+      "source_en": "Prevents poisoning.",
+      "references": [
+        2423628,
+        9887304
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Zahar se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F564",
+      "snapshot": "Powers up if hit by fire.",
+      "source_hex": "cae3ebd9e6e700e9e400ddda00dcdde800d6ed00dadde6d9adff",
+      "source_en": "Powers up if hit by fire.",
+      "references": [
+        2423632,
+        9887308
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Aag lage to taakat badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F57E",
+      "snapshot": "Prevents added effects.",
+      "source_hex": "cae6d9ead9e2e8e700d5d8d8d9d800d9dadad9d7e8e7adff",
+      "source_en": "Prevents added effects.",
+      "references": [
+        2423636,
+        9887312
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Atirikt asar roke.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F596",
+      "snapshot": "Prevents confusion.",
+      "source_hex": "cae6d9ead9e2e8e700d7e3e2dae9e7dde3e2adff",
+      "source_en": "Prevents confusion.",
+      "references": [
+        2423640,
+        9887316
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Uljhan se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F5AA",
+      "snapshot": "Firmly anchors the body.",
+      "source_hex": "c0dde6e1e0ed00d5e2d7dce3e6e700e8dcd900d6e3d8edadff",
+      "source_en": "Firmly anchors the body.",
+      "references": [
+        2423644,
+        9887320
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Shareer ko jamaa rakhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F5C3",
+      "snapshot": "Lowers the foe's Attack.",
+      "source_hex": "c6e3ebd9e6e700e8dcd900dae3d9b4e700bbe8e8d5d7dfadff",
+      "source_en": "Lowers the foe's Attack.",
+      "references": [
+        2423648,
+        9887324
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Pratidvandvi ka Hamlaa ghate.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F5DC",
+      "snapshot": "Prevents the foe's escape.",
+      "source_hex": "cae6d9ead9e2e8e700e8dcd900dae3d9b4e700d9e7d7d5e4d9adff",
+      "source_en": "Prevents the foe's escape.",
+      "references": [
+        2423652,
+        9887328
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Pratidvandvi ko bhaagne na de.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F5F7",
+      "snapshot": "Hurts to touch.",
+      "source_hex": "c2e9e6e8e700e8e300e8e3e9d7dcadff",
+      "source_en": "Hurts to touch.",
+      "references": [
+        2423656,
+        9887332
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Chhoone par nuksaan ho.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F607",
+      "snapshot": "“Super effective” hits.",
+      "source_hex": "b1cde9e4d9e600d9dadad9d7e8ddead9b200dcdde8e7adff",
+      "source_en": "“Super effective” hits.",
+      "references": [
+        2423660,
+        9887336
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Bahut asardaar vaar hi lage.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F61F",
+      "snapshot": "Not hit by Ground attacks.",
+      "source_hex": "c8e3e800dcdde800d6ed00c1e6e3e9e2d800d5e8e8d5d7dfe7adff",
+      "source_en": "Not hit by Ground attacks.",
+      "references": [
+        2423664,
+        9887340
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Zameen ki chaal na lage.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F63A",
+      "snapshot": "Leaves spores on contact.",
+      "source_hex": "c6d9d5ead9e700e7e4e3e6d9e700e3e200d7e3e2e8d5d7e8adff",
+      "source_en": "Leaves spores on contact.",
+      "references": [
+        2423668,
+        9887344
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Chhoone par beejaanu chhode.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F654",
+      "snapshot": "Passes on status problems.",
+      "source_hex": "cad5e7e7d9e700e3e200e7e8d5e8e9e700e4e6e3d6e0d9e1e7adff",
+      "source_en": "Passes on status problems.",
+      "references": [
+        2423672,
+        9887348
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Sthiti ka asar lautaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F66F",
+      "snapshot": "Prevents stat reduction.",
+      "source_hex": "cae6d9ead9e2e8e700e7e8d5e800e6d9d8e9d7e8dde3e2adff",
+      "source_en": "Prevents stat reduction.",
+      "references": [
+        2423676,
+        9887352,
+        9887936
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Aankde ghatne se roke.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F68B",
+      "snapshot": "Heals upon switching out.",
+      "source_hex": "c2d9d5e0e700e9e4e3e200e7ebdde8d7dcdde2db00e3e9e8adff",
+      "source_en": "Heals upon switching out.",
+      "references": [
+        2423680,
+        9887356
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Badalne par HP bhare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F6A5",
+      "snapshot": "Draws electrical moves.",
+      "source_hex": "bee6d5ebe700d9e0d9d7e8e6ddd7d5e000e1e3ead9e7adff",
+      "source_en": "Draws electrical moves.",
+      "references": [
+        2423684,
+        9887360
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Bijli ki chaal kheenche.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F6BD",
+      "snapshot": "Promotes added effects.",
+      "source_hex": "cae6e3e1e3e8d9e700d5d8d8d9d800d9dadad9d7e8e7adff",
+      "source_en": "Promotes added effects.",
+      "references": [
+        2423688,
+        9887364
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Atirikt asar badhaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F6D5",
+      "snapshot": "Raises Speed in rain.",
+      "source_hex": "ccd5dde7d9e700cde4d9d9d800dde200e6d5dde2adff",
+      "source_en": "Raises Speed in rain.",
+      "references": [
+        2423692,
+        9887368
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Baarish mein raftaar badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F6EB",
+      "snapshot": "Raises Speed in sunshine.",
+      "source_hex": "ccd5dde7d9e700cde4d9d9d800dde200e7e9e2e7dcdde2d9adff",
+      "source_en": "Raises Speed in sunshine.",
+      "references": [
+        2423696,
+        9887372
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Dhoop mein raftaar badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F705",
+      "snapshot": "Encounter rate increases.",
+      "source_hex": "bfe2d7e3e9e2e8d9e600e6d5e8d900dde2d7e6d9d5e7d9e7adff",
+      "source_en": "Encounter rate increases.",
+      "references": [
+        2423700,
+        9887376
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Muthbhed adhik hon.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F71F",
+      "snapshot": "Copies special ability.",
+      "source_hex": "bde3e4ddd9e700e7e4d9d7ddd5e000d5d6dde0dde8edadff",
+      "source_en": "Copies special ability.",
+      "references": [
+        2423704,
+        9887380
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Kshamtaa ki nakal kare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F737",
+      "snapshot": "Raises Attack.",
+      "source_hex": "ccd5dde7d9e700bbe8e8d5d7dfadff",
+      "source_en": "Raises Attack.",
+      "references": [
+        2423708,
+        9887384
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Hamlaa badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F746",
+      "snapshot": "Poisons foe on contact.",
+      "source_hex": "cae3dde7e3e2e700dae3d900e3e200d7e3e2e8d5d7e8adff",
+      "source_en": "Poisons foe on contact.",
+      "references": [
+        2423712,
+        9887388
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Chhoone par pratidvandvi ko zahar.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F75E",
+      "snapshot": "Prevents flinching.",
+      "source_hex": "cae6d9ead9e2e8e700dae0dde2d7dcdde2dbadff",
+      "source_en": "Prevents flinching.",
+      "references": [
+        2423716,
+        9887392
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Hichkichaane se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F772",
+      "snapshot": "Prevents freezing.",
+      "source_hex": "cae6d9ead9e2e8e700dae6d9d9eedde2dbadff",
+      "source_en": "Prevents freezing.",
+      "references": [
+        2423720
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "exclu justifié",
+      "reason": "Copie legacy sans consommateur dans la table vivante 0x96DE04 ; ne pas repointer la copie historique."
+    },
+    {
+      "offset": "0x24F785",
+      "snapshot": "Prevents burns.",
+      "source_hex": "cae6d9ead9e2e8e700d6e9e6e2e7adff",
+      "source_en": "Prevents burns.",
+      "references": [
+        2423724,
+        9887400
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Jalan se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F795",
+      "snapshot": "Traps Steel-type Pokémon.",
+      "source_hex": "cee6d5e4e700cde8d9d9e0aee8ede4d900cae3df1be1e3e2adff",
+      "source_en": "Traps Steel-type Pokémon.",
+      "references": [
+        2423728,
+        9887404
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Ispaat Pokemon ko phansaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F7AF",
+      "snapshot": "Avoids sound-based moves.",
+      "source_hex": "bbeae3ddd8e700e7e3e9e2d8aed6d5e7d9d800e1e3ead9e7adff",
+      "source_en": "Avoids sound-based moves.",
+      "references": [
+        2423732,
+        9887408
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Dhvani ki chaal se bache.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F7C9",
+      "snapshot": "Slight HP recovery in rain.",
+      "source_hex": "cde0dddbdce800c2ca00e6d9d7e3ead9e6ed00dde200e6d5dde2adff",
+      "source_en": "Slight HP recovery in rain.",
+      "references": [
+        2423736,
+        9887412
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Baarish mein thode HP bhare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F7E5",
+      "snapshot": "Summons a sandstorm.",
+      "source_hex": "cde9e1e1e3e2e700d500e7d5e2d8e7e8e3e6e1adff",
+      "source_en": "Summons a sandstorm.",
+      "references": [
+        2423740,
+        9887416
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Ret ka toofaan laaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F7FA",
+      "snapshot": "Raises foe's PP usage.",
+      "source_hex": "ccd5dde7d9e700dae3d9b4e700caca00e9e7d5dbd9adff",
+      "source_en": "Raises foe's PP usage.",
+      "references": [
+        2423744,
+        9887420
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Pratidvandvi ke adhik PP lagen.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F811",
+      "snapshot": "Heat-and-cold protection.",
+      "source_hex": "c2d9d5e8aed5e2d8aed7e3e0d800e4e6e3e8d9d7e8dde3e2adff",
+      "source_en": "Heat-and-cold protection.",
+      "references": [
+        2423748,
+        9887424
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Garmi-sardi se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F82B",
+      "snapshot": "Awakens quickly from sleep.",
+      "source_hex": "bbebd5dfd9e2e700e5e9ddd7dfe0ed00dae6e3e100e7e0d9d9e4adff",
+      "source_en": "Awakens quickly from sleep.",
+      "references": [
+        2423752,
+        9887428
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Neend se jaldi jaage.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F847",
+      "snapshot": "Burns the foe on contact.",
+      "source_hex": "bce9e6e2e700e8dcd900dae3d900e3e200d7e3e2e8d5d7e8adff",
+      "source_en": "Burns the foe on contact.",
+      "references": [
+        2423756,
+        9887432
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Chhoone par pratidvandvi ko jalan.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F861",
+      "snapshot": "Makes escaping easier.",
+      "source_hex": "c7d5dfd9e700d9e7d7d5e4dde2db00d9d5e7ddd9e6adff",
+      "source_en": "Makes escaping easier.",
+      "references": [
+        2423760,
+        9887436
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Bhaagnaa aasaan kare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F878",
+      "snapshot": "Prevents loss of accuracy.",
+      "source_hex": "cae6d9ead9e2e8e700e0e3e7e700e3da00d5d7d7e9e6d5d7edadff",
+      "source_en": "Prevents loss of accuracy.",
+      "references": [
+        2423764,
+        9887440
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Nishaanaa ghatne se roke.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F893",
+      "snapshot": "Prevents Attack reduction.",
+      "source_hex": "cae6d9ead9e2e8e700bbe8e8d5d7df00e6d9d8e9d7e8dde3e2adff",
+      "source_en": "Prevents Attack reduction.",
+      "references": [
+        2423768,
+        9887444
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Hamlaa ghatne se roke.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F8AE",
+      "snapshot": "May pick up items.",
+      "source_hex": "c7d5ed00e4ddd7df00e9e400dde8d9e1e7adff",
+      "source_en": "May pick up items.",
+      "references": [
+        2423772,
+        9887448
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Vastu mil sakti hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F8C1",
+      "snapshot": "Moves only every two turns.",
+      "source_hex": "c7e3ead9e700e3e2e0ed00d9ead9e6ed00e8ebe300e8e9e6e2e7adff",
+      "source_en": "Moves only every two turns.",
+      "references": [
+        2423776,
+        9887452
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Har do baari mein chale.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F8DD",
+      "snapshot": "Trades accuracy for power.",
+      "source_hex": "cee6d5d8d9e700d5d7d7e9e6d5d7ed00dae3e600e4e3ebd9e6adff",
+      "source_en": "Trades accuracy for power.",
+      "references": [
+        2423780,
+        9887456
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Nishaanaa ghate, bal badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F8F8",
+      "snapshot": "Infatuates on contact.",
+      "source_hex": "c3e2dad5e8e9d5e8d9e700e3e200d7e3e2e8d5d7e8adff",
+      "source_en": "Infatuates on contact.",
+      "references": [
+        2423784,
+        9887460
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Chhoone par mohit kare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F90F",
+      "snapshot": "Powers up with Minus.",
+      "source_hex": "cae3ebd9e6e700e9e400ebdde8dc00c7dde2e9e7adff",
+      "source_en": "Powers up with Minus.",
+      "references": [
+        2423788,
+        9887464
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Minus se taakat badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F925",
+      "snapshot": "Powers up with Plus.",
+      "source_hex": "cae3ebd9e6e700e9e400ebdde8dc00cae0e9e7adff",
+      "source_en": "Powers up with Plus.",
+      "references": [
+        2423792,
+        9887468
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Plus se taakat badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F93A",
+      "snapshot": "Changes with the weather.",
+      "source_hex": "bddcd5e2dbd9e700ebdde8dc00e8dcd900ebd9d5e8dcd9e6adff",
+      "source_en": "Changes with the weather.",
+      "references": [
+        2423796,
+        9887472
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Mausam ke saath badle.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F954",
+      "snapshot": "Prevents item theft.",
+      "source_hex": "cae6d9ead9e2e8e700dde8d9e100e8dcd9dae8adff",
+      "source_en": "Prevents item theft.",
+      "references": [
+        2423800,
+        9887476
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Vastu ki chori roke.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F969",
+      "snapshot": "Heals the body by shedding.",
+      "source_hex": "c2d9d5e0e700e8dcd900d6e3d8ed00d6ed00e7dcd9d8d8dde2dbadff",
+      "source_en": "Heals the body by shedding.",
+      "references": [
+        2423804,
+        9887480
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Kenchuli se sthiti sudhaare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F985",
+      "snapshot": "Ups Attack if suffering.",
+      "source_hex": "cfe4e700bbe8e8d5d7df00ddda00e7e9dadad9e6dde2dbadff",
+      "source_en": "Ups Attack if suffering.",
+      "references": [
+        2423808,
+        9887484
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Sthiti lage to Hamlaa badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F99E",
+      "snapshot": "Ups Defense if suffering.",
+      "source_hex": "cfe4e700bed9dad9e2e7d900ddda00e7e9dadad9e6dde2dbadff",
+      "source_en": "Ups Defense if suffering.",
+      "references": [
+        2423812,
+        9887488
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Sthiti lage to Rakshaa badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F9B8",
+      "snapshot": "Draining causes injury.",
+      "source_hex": "bee6d5dde2dde2db00d7d5e9e7d9e700dde2dee9e6edadff",
+      "source_en": "Draining causes injury.",
+      "references": [
+        2423816,
+        9887492
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Ras choosne par nuksaan ho.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F9D0",
+      "snapshot": "Ups Grass moves in a pinch.",
+      "source_hex": "cfe4e700c1e6d5e7e700e1e3ead9e700dde200d500e4dde2d7dcadff",
+      "source_en": "Ups Grass moves in a pinch.",
+      "references": [
+        2423820,
+        9887496
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Sankat mein Ghaas bal badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24F9EC",
+      "snapshot": "Ups Fire moves in a pinch.",
+      "source_hex": "cfe4e700c0dde6d900e1e3ead9e700dde200d500e4dde2d7dcadff",
+      "source_en": "Ups Fire moves in a pinch.",
+      "references": [
+        2423824,
+        9887500
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Sankat mein Aag bal badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24FA07",
+      "snapshot": "Ups Water moves in a pinch.",
+      "source_hex": "cfe4e700d1d5e8d9e600e1e3ead9e700dde200d500e4dde2d7dcadff",
+      "source_en": "Ups Water moves in a pinch.",
+      "references": [
+        2423828,
+        9887504
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Sankat mein Paani bal badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24FA23",
+      "snapshot": "Ups Bug moves in a pinch.",
+      "source_hex": "cfe4e700bce9db00e1e3ead9e700dde200d500e4dde2d7dcadff",
+      "source_en": "Ups Bug moves in a pinch.",
+      "references": [
+        2423832,
+        9887508
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Sankat mein Keet bal badhe.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24FA3D",
+      "snapshot": "Prevents recoil damage.",
+      "source_hex": "cae6d9ead9e2e8e700e6d9d7e3dde000d8d5e1d5dbd9adff",
+      "source_en": "Prevents recoil damage.",
+      "references": [
+        2423836,
+        9887512
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Palat nuksaan se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24FA55",
+      "snapshot": "Summons sunlight in battle.",
+      "source_hex": "cde9e1e1e3e2e700e7e9e2e0dddbdce800dde200d6d5e8e8e0d9adff",
+      "source_en": "Summons sunlight in battle.",
+      "references": [
+        2423840,
+        9887516
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Ladaai mein dhoop laaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24FA71",
+      "snapshot": "Prevents fleeing.",
+      "source_hex": "cae6d9ead9e2e8e700dae0d9d9dde2dbadff",
+      "source_en": "Prevents fleeing.",
+      "references": [
+        2423844,
+        9887520
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Bhaagne se roke.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24FA83",
+      "snapshot": "Prevents sleep.",
+      "source_hex": "cae6d9ead9e2e8e700e7e0d9d9e4adff",
+      "source_en": "Prevents sleep.",
+      "references": [
+        2423848
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "exclu justifié",
+      "reason": "Copie legacy sans consommateur dans la table vivante 0x96DE04 ; ne pas repointer la copie historique."
+    },
+    {
+      "offset": "0x24FA93",
+      "snapshot": "Prevents stat reduction.",
+      "source_hex": "cae6d9ead9e2e8e700e7e8d5e800e6d9d8e9d7e8dde3e2adff",
+      "source_en": "Prevents stat reduction.",
+      "references": [
+        2423852
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "exclu justifié",
+      "reason": "Copie legacy sans consommateur dans la table vivante 0x96DE04 ; ne pas repointer la copie historique."
+    },
+    {
+      "offset": "0x24FAAF",
+      "snapshot": "Raises Attack.",
+      "source_hex": "ccd5dde7d9e700bbe8e8d5d7dfadff",
+      "source_en": "Raises Attack.",
+      "references": [
+        2423856
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "exclu justifié",
+      "reason": "Copie legacy sans consommateur dans la table vivante 0x96DE04 ; ne pas repointer la copie historique."
+    },
+    {
+      "offset": "0x24FABE",
+      "snapshot": "Blocks critical hits.",
+      "source_hex": "bce0e3d7dfe700d7e6dde8ddd7d5e000dcdde8e7adff",
+      "source_en": "Blocks critical hits.",
+      "references": [
+        2423860,
+        9887536
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "traduit",
+      "translation": "Marm-vaar se bachaav.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x24FAD4",
+      "snapshot": "Avoids sound-based moves.",
+      "source_hex": "bbeae3ddd8e700e7e3e9e2d8aed6d5e7d9d800e1e3ead9e7adff",
+      "source_en": "Avoids sound-based moves.",
+      "references": [
+        2423864
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "exclu justifié",
+      "reason": "Copie legacy sans consommateur dans la table vivante 0x96DE04 ; ne pas repointer la copie historique."
+    },
+    {
+      "offset": "0x24FAEE",
+      "snapshot": "Negates weather effects.",
+      "source_hex": "c8d9dbd5e8d9e700ebd9d5e8dcd9e600d9dadad9d7e8e7adff",
+      "source_en": "Negates weather effects.",
+      "references": [
+        2423868,
+        21587995
+      ],
+      "domain": "interface",
+      "surface": "ability_description",
+      "status": "exclu justifié",
+      "reason": "Copie legacy : aucun lecteur dans la table vivante (talents 0x96DE04 / objets 0x876074). Le match 0x149681B est dans des données binaires, pas un lecteur texte."
+    },
+    {
+      "offset": "0x24FC48",
+      "snapshot": "     STENCH",
+      "source_hex": "0000000000cdcebfc8bdc2ff",
+      "source_en": "     STENCH",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FC54",
+      "snapshot": "      DRIZZLE",
+      "source_hex": "000000000000beccc3d4d4c6bfff",
+      "source_en": "      DRIZZLE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FC62",
+      "snapshot": "     Speed BOOST",
+      "source_hex": "0000000000cde4d9d9d800bcc9c9cdceff",
+      "source_en": "     Speed BOOST",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FC73",
+      "snapshot": " BATTLE ARMOR",
+      "source_hex": "00bcbbcecec6bf00bbccc7c9ccff",
+      "source_en": " BATTLE ARMOR",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FC81",
+      "snapshot": "STURDY",
+      "source_hex": "cdcecfccbed3ff",
+      "source_en": "STURDY",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FC88",
+      "snapshot": "      DAMP",
+      "source_hex": "000000000000bebbc7caff",
+      "source_en": "      DAMP",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FC93",
+      "snapshot": "        LIMBER",
+      "source_hex": "0000000000000000c6c3c7bcbfccff",
+      "source_en": "        LIMBER",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FCA2",
+      "snapshot": "      SAND VEIL",
+      "source_hex": "000000000000cdbbc8be00d0bfc3c6ff",
+      "source_en": "      SAND VEIL",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FCB2",
+      "snapshot": "   STATIC",
+      "source_hex": "000000cdcebbcec3bdff",
+      "source_en": "   STATIC",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FCBC",
+      "snapshot": "      VOLT ABSORB",
+      "source_hex": "000000000000d0c9c6ce00bbbccdc9ccbcff",
+      "source_en": "      VOLT ABSORB",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FCCE",
+      "snapshot": " WATER ABSORB",
+      "source_hex": "00d1bbcebfcc00bbbccdc9ccbcff",
+      "source_en": " WATER ABSORB",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FCDC",
+      "snapshot": "OBLIVIOUS",
+      "source_hex": "c9bcc6c3d0c3c9cfcdff",
+      "source_en": "OBLIVIOUS",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FCE6",
+      "snapshot": "   CLOUD NINE",
+      "source_hex": "000000bdc6c9cfbe00c8c3c8bfff",
+      "source_en": "   CLOUD NINE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FCF4",
+      "snapshot": "  COMPOUNDEYES",
+      "source_hex": "0000bdc9c7cac9cfc8bebfd3bfcdff",
+      "source_en": "  COMPOUNDEYES",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD03",
+      "snapshot": "INSOMNIA",
+      "source_hex": "c3c8cdc9c7c8c3bbff",
+      "source_en": "INSOMNIA",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD0C",
+      "snapshot": "    COLOR CHANGE",
+      "source_hex": "00000000bdc9c6c9cc00bdc2bbc8c1bfff",
+      "source_en": "    COLOR CHANGE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD1D",
+      "snapshot": "IMMUNITY",
+      "source_hex": "c3c7c7cfc8c3ced3ff",
+      "source_en": "IMMUNITY",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD26",
+      "snapshot": "    FLASH FIRE",
+      "source_hex": "00000000c0c6bbcdc200c0c3ccbfff",
+      "source_en": "    FLASH FIRE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD35",
+      "snapshot": "  SHIELD DUST",
+      "source_hex": "0000cdc2c3bfc6be00becfcdceff",
+      "source_en": "  SHIELD DUST",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD43",
+      "snapshot": " OWN TEMPO",
+      "source_hex": "00c9d1c800cebfc7cac9ff",
+      "source_en": " OWN TEMPO",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD4E",
+      "snapshot": "   SUCTION CUPS",
+      "source_hex": "000000cdcfbdcec3c9c800bdcfcacdff",
+      "source_en": "   SUCTION CUPS",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD5E",
+      "snapshot": "INTIMIDATE",
+      "source_hex": "c3c8cec3c7c3bebbcebfff",
+      "source_en": "INTIMIDATE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD69",
+      "snapshot": "  SHADOW TAG",
+      "source_hex": "0000cdc2bbbec9d100cebbc1ff",
+      "source_en": "  SHADOW TAG",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD76",
+      "snapshot": "  ROUGH SKIN",
+      "source_hex": "0000ccc9cfc1c200cdc5c3c8ff",
+      "source_en": "  ROUGH SKIN",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD83",
+      "snapshot": "  WONDER GUARD",
+      "source_hex": "0000d1c9c8bebfcc00c1cfbbccbeff",
+      "source_en": "  WONDER GUARD",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD92",
+      "snapshot": "LEVITATE",
+      "source_hex": "c6bfd0c3cebbcebfff",
+      "source_en": "LEVITATE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FD9B",
+      "snapshot": "    EFFECT SPORE",
+      "source_hex": "00000000bfc0c0bfbdce00cdcac9ccbfff",
+      "source_en": "    EFFECT SPORE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FDAC",
+      "snapshot": "SYNCHRONIZE",
+      "source_hex": "cdd3c8bdc2ccc9c8c3d4bfff",
+      "source_en": "SYNCHRONIZE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FDB8",
+      "snapshot": " CLEAR BODY",
+      "source_hex": "00bdc6bfbbcc00bcc9bed3ff",
+      "source_en": " CLEAR BODY",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FDC4",
+      "snapshot": "  NATURAL CURE",
+      "source_hex": "0000c8bbcecfccbbc600bdcfccbfff",
+      "source_en": "  NATURAL CURE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FDD3",
+      "snapshot": "LIGHTNINGROD",
+      "source_hex": "c6c3c1c2cec8c3c8c1ccc9beff",
+      "source_en": "LIGHTNINGROD",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FDE0",
+      "snapshot": "SERENE GRACE",
+      "source_hex": "cdbfccbfc8bf00c1ccbbbdbfff",
+      "source_en": "SERENE GRACE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FDED",
+      "snapshot": "SWIFT SWIM",
+      "source_hex": "cdd1c3c0ce00cdd1c3c7ff",
+      "source_en": "SWIFT SWIM",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FDF8",
+      "snapshot": "  CHLOROPHYLL",
+      "source_hex": "0000bdc2c6c9ccc9cac2d3c6c6ff",
+      "source_en": "  CHLOROPHYLL",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE06",
+      "snapshot": " ILLUMINATE",
+      "source_hex": "00c3c6c6cfc7c3c8bbcebfff",
+      "source_en": " ILLUMINATE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE12",
+      "snapshot": "  TRACE",
+      "source_hex": "0000ceccbbbdbfff",
+      "source_en": "  TRACE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE1A",
+      "snapshot": "       HUGE POWER",
+      "source_hex": "00000000000000c2cfc1bf00cac9d1bfccff",
+      "source_en": "       HUGE POWER",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE2C",
+      "snapshot": "  POISON POINT",
+      "source_hex": "0000cac9c3cdc9c800cac9c3c8ceff",
+      "source_en": "  POISON POINT",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE3B",
+      "snapshot": "INNER FOCUS",
+      "source_hex": "c3c8c8bfcc00c0c9bdcfcdff",
+      "source_en": "INNER FOCUS",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE47",
+      "snapshot": " MAGMA ARMOR",
+      "source_hex": "00c7bbc1c7bb00bbccc7c9ccff",
+      "source_en": " MAGMA ARMOR",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE54",
+      "snapshot": " WATER VEIL",
+      "source_hex": "00d1bbcebfcc00d0bfc3c6ff",
+      "source_en": " WATER VEIL",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE60",
+      "snapshot": "  MAGNET PULL",
+      "source_hex": "0000c7bbc1c8bfce00cacfc6c6ff",
+      "source_en": "  MAGNET PULL",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE6E",
+      "snapshot": " SOUNDPROOF",
+      "source_hex": "00cdc9cfc8becaccc9c9c0ff",
+      "source_en": " SOUNDPROOF",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE7A",
+      "snapshot": "  RAIN DISH",
+      "source_hex": "0000ccbbc3c800bec3cdc2ff",
+      "source_en": "  RAIN DISH",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE86",
+      "snapshot": "   SAND STREAM",
+      "source_hex": "000000cdbbc8be00cdceccbfbbc7ff",
+      "source_en": "   SAND STREAM",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE95",
+      "snapshot": " PRESSURE",
+      "source_hex": "00caccbfcdcdcfccbfff",
+      "source_en": " PRESSURE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FE9F",
+      "snapshot": "    THICK FAT",
+      "source_hex": "00000000cec2c3bdc500c0bbceff",
+      "source_en": "    THICK FAT",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FEAD",
+      "snapshot": "   EARLY BIRD",
+      "source_hex": "000000bfbbccc6d300bcc3ccbeff",
+      "source_en": "   EARLY BIRD",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FEBB",
+      "snapshot": "  FLAME BODY",
+      "source_hex": "0000c0c6bbc7bf00bcc9bed3ff",
+      "source_en": "  FLAME BODY",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FEC8",
+      "snapshot": "  RUN AWAY",
+      "source_hex": "0000cccfc800bbd1bbd3ff",
+      "source_en": "  RUN AWAY",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FED3",
+      "snapshot": "    KEEN EYE",
+      "source_hex": "00000000c5bfbfc800bfd3bfff",
+      "source_en": "    KEEN EYE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FEE0",
+      "snapshot": "    HYPER CUTTER",
+      "source_hex": "00000000c2d3cabfcc00bdcfcecebfccff",
+      "source_en": "    HYPER CUTTER",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FEF1",
+      "snapshot": "PICKUP",
+      "source_hex": "cac3bdc5cfcaff",
+      "source_en": "PICKUP",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FEF8",
+      "snapshot": "      TRUANT",
+      "source_hex": "000000000000cecccfbbc8ceff",
+      "source_en": "      TRUANT",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF05",
+      "snapshot": "      HUSTLE",
+      "source_hex": "000000000000c2cfcdcec6bfff",
+      "source_en": "      HUSTLE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF12",
+      "snapshot": "      CUTE CHARM",
+      "source_hex": "000000000000bdcfcebf00bdc2bbccc7ff",
+      "source_en": "      CUTE CHARM",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF23",
+      "snapshot": "  PLUS",
+      "source_hex": "0000cac6cfcdff",
+      "source_en": "  PLUS",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF2A",
+      "snapshot": "        MINUS",
+      "source_hex": "0000000000000000c7c3c8cfcdff",
+      "source_en": "        MINUS",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF38",
+      "snapshot": "       FORECAST",
+      "source_hex": "00000000000000c0c9ccbfbdbbcdceff",
+      "source_en": "       FORECAST",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF48",
+      "snapshot": "    STICKY HOLD",
+      "source_hex": "00000000cdcec3bdc5d300c2c9c6beff",
+      "source_en": "    STICKY HOLD",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF58",
+      "snapshot": " SHED SKIN",
+      "source_hex": "00cdc2bfbe00cdc5c3c8ff",
+      "source_en": " SHED SKIN",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF63",
+      "snapshot": "   GUTS",
+      "source_hex": "000000c1cfcecdff",
+      "source_en": "   GUTS",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF6B",
+      "snapshot": "        MARVEL SCALE",
+      "source_hex": "0000000000000000c7bbccd0bfc600cdbdbbc6bfff",
+      "source_en": "        MARVEL SCALE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF80",
+      "snapshot": "LIQUID OOZE",
+      "source_hex": "c6c3cbcfc3be00c9c9d4bfff",
+      "source_en": "LIQUID OOZE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF8C",
+      "snapshot": " OVERGROW",
+      "source_hex": "00c9d0bfccc1ccc9d1ff",
+      "source_en": " OVERGROW",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FF96",
+      "snapshot": "    BLAZE",
+      "source_hex": "00000000bcc6bbd4bfff",
+      "source_en": "    BLAZE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FFA0",
+      "snapshot": "       TORRENT",
+      "source_hex": "00000000000000cec9ccccbfc8ceff",
+      "source_en": "       TORRENT",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FFAF",
+      "snapshot": "     SWARM",
+      "source_hex": "0000000000cdd1bbccc7ff",
+      "source_en": "     SWARM",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FFBA",
+      "snapshot": "       ROCK HEAD",
+      "source_hex": "00000000000000ccc9bdc500c2bfbbbeff",
+      "source_en": "       ROCK HEAD",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FFCB",
+      "snapshot": "   DROUGHT",
+      "source_hex": "000000beccc9cfc1c2ceff",
+      "source_en": "   DROUGHT",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FFD6",
+      "snapshot": "     ARENA TRAP",
+      "source_hex": "0000000000bbccbfc8bb00ceccbbcaff",
+      "source_en": "     ARENA TRAP",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FFE6",
+      "snapshot": "  VITAL SPIRIT",
+      "source_hex": "0000d0c3cebbc600cdcac3ccc3ceff",
+      "source_en": "  VITAL SPIRIT",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x24FFF5",
+      "snapshot": "WHITE SMOKE",
+      "source_hex": "d1c2c3cebf00cdc7c9c5bfff",
+      "source_en": "WHITE SMOKE",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x250001",
+      "snapshot": " PURE POWER",
+      "source_hex": "00cacfccbf00cac9d1bfccff",
+      "source_en": " PURE POWER",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x25000D",
+      "snapshot": "  SHELL ARMOR",
+      "source_hex": "0000cdc2bfc6c600bbccc7c9ccff",
+      "source_en": "  SHELL ARMOR",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x25001B",
+      "snapshot": " CACOPHONY",
+      "source_hex": "00bdbbbdc9cac2c9c8d3ff",
+      "source_en": " CACOPHONY",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x250026",
+      "snapshot": "   AIR LOCK",
+      "source_hex": "000000bbc3cc00c6c9bdc5ff",
+      "source_en": "   AIR LOCK",
+      "references": [],
+      "domain": "tables",
+      "surface": "legacy_ability_name",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x255689",
+      "snapshot": "RR zRR                                    R   F   F                    xzzzxzzzRzzzRzzzRRzz Rzz Rzz RzzzRR z   z   zÂ  zÂ  zÂ  zÂ  zÂ                                                                   Rzz FRR  RR  RR  FR   R        zÂ  RÂ  RÂ  RÂ  RÏ  RÏ                 :   Z  <0xF4>i  ",
+      "source_hex": "cccc00eecccc000000000000000000000000000000000000000000000000000000000000000000000000cc000000c0000000c00000000000000000000000000000000000000000eceeeeeeeceeeeeecceeeeeecceeeeeecccceeee00cceeee00cceeee00cceeeeeecccc00ee000000ee000000ee030000ee030000ee030000ee030000ee0300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cceeee00c0cccc0000cccc0000cccc0000c0cc000000cc0000000000000000ee030000cc030000cc030000cc030000cc0c0000cc0c0000000000000000000000000000000000f0000000d40000f4dd0000ff",
+      "source_en": "RR zRR                                    R   F   F                    xzzzxzzzRzzzRzzzRRzz Rzz Rzz RzzzRR z   z   zÂ  zÂ  zÂ  zÂ  zÂ                                                                   Rzz FRR  RR  RR  FR   R        zÂ  RÂ  RÂ  RÂ  RÏ  RÏ                 :   Z  äi  ",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x255A8D",
+      "snapshot": "RR                                   FR   R   F   F                xzzzxzzzxzzzRzzzRzzzRRzz Rzz RzzzRR zRR z   z   zÂ  zÂ  zÂ  zÂ                                                                   Rzz Rzz FRR  RR  RR  FR   R    zÂ  zÂ  RÂ  RÂ  RÂ  RÏ  RÏ                 :   Z  <0xF4>i  ",
+      "source_hex": "cccc0000000000000000000000000000000000000000000000000000000000000000000000c0cc000000cc000000c0000000c000000000000000000000000000000000eceeeeeeeceeeeeeeceeeeeecceeeeeecceeeeeecccceeee00cceeee00cceeeeeecccc00eecccc00ee000000ee000000ee030000ee030000ee030000ee0300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cceeee00cceeee00c0cccc0000cccc0000cccc0000c0cc000000cc00000000ee030000ee030000cc030000cc030000cc030000cc0c0000cc0c0000000000000000000000000000000000f0000000d40000f4dd0000ff",
+      "source_en": "RR                                   FR   R   F   F                xzzzxzzzxzzzRzzzRzzzRRzz Rzz RzzzRR zRR z   z   zÂ  zÂ  zÂ  zÂ                                                                   Rzz Rzz FRR  RR  RR  FR   R    zÂ  zÂ  RÂ  RÂ  RÂ  RÏ  RÏ                 :   Z  äi  ",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x255EF1",
+      "snapshot": "RR zRR zRR z   z   zÂ  zÂ  zÂ                                                                   Rzz Rzz Rzz FRR  RR  RR  FR   RzÂ  zÂ  zÂ  RÂ  RÂ  RÂ  RÏ  RÏ             :   Z  <0xF4>i  ",
+      "source_hex": "cccc00eecccc00eecccc00ee000000ee000000ee030000ee030000ee0300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cceeee00cceeee00cceeee00c0cccc0000cccc0000cccc0000c0cc000000ccee030000ee030000ee030000cc030000cc030000cc030000cc0c0000cc0c00000000000000000000000000f0000000d40000f4dd0000ff",
+      "source_en": "RR zRR zRR z   z   zÂ  zÂ  zÂ                                                                   Rzz Rzz Rzz FRR  RR  RR  FR   RzÂ  zÂ  zÂ  RÂ  RÂ  RÂ  RÏ  RÏ             :   Z  äi  ",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x2562F1",
+      "snapshot": "RR zRR zRR z   z   zÂ  zÂ  zÂ                                                                   Rzz Rzz Rzz FRR  RR  RR  FR   RzÂ  zÂ  zÂ  RÂ  RÂ  RÂ  RÏ  RÏ         :   Z  <0xF4>i  ",
+      "source_hex": "cccc00eecccc00eecccc00ee000000ee000000ee030000ee030000ee0300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cceeee00cceeee00cceeee00c0cccc0000cccc0000cccc0000c0cc000000ccee030000ee030000ee030000cc030000cc030000cc030000cc0c0000cc0c000000000000000000f0000000d40000f4dd0000ff",
+      "source_en": "RR zRR zRR z   z   zÂ  zÂ  zÂ                                                                   Rzz Rzz Rzz FRR  RR  RR  FR   RzÂ  zÂ  zÂ  RÂ  RÂ  RÂ  RÏ  RÏ         :   Z  äi  ",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x26CFBB",
+      "snapshot": "         <0x52>À  Quacker",
+      "source_hex": "00000000000000000052010000cbe9d5d7dfd9e6ff",
+      "source_en": "         <0x52>À  Quacker",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "exclu justifié",
+      "reason": "Extraction mélangeant les champs binaires de la structure et le nom ; aucune injection."
+    },
+    {
+      "offset": "0x26CFF3",
+      "snapshot": "Edmund",
+      "source_hex": "bfd8e1e9e2d8ff",
+      "source_en": "Edmund",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x26D001",
+      "snapshot": "Â  The Top",
+      "source_hex": "030000cedcd900cee3e4ff",
+      "source_en": "Â  The Top",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "exclu justifié",
+      "reason": "Extraction mélangeant les champs binaires de la structure et le nom ; aucune injection."
+    },
+    {
+      "offset": "0x26D02F",
+      "snapshot": "Saige",
+      "source_hex": "cdd5dddbd9ff",
+      "source_en": "Saige",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x26D06B",
+      "snapshot": "Alicia",
+      "source_hex": "bbe0ddd7ddd5ff",
+      "source_en": "Alicia",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x26D0A7",
+      "snapshot": "Shroomu",
+      "source_hex": "cddce6e3e3e1e9ff",
+      "source_en": "Shroomu",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x26D0AF",
+      "snapshot": "     <0x84>Á  Among Us",
+      "source_hex": "000000000084020000bbe1e3e2db00cfe7ff",
+      "source_en": "     <0x84>Á  Among Us",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "exclu justifié",
+      "reason": "Extraction mélangeant les champs binaires de la structure et le nom ; aucune injection."
+    },
+    {
+      "offset": "0x26D0E3",
+      "snapshot": "Shroomu",
+      "source_hex": "cddce6e3e3e1e9ff",
+      "source_en": "Shroomu",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x26D0EB",
+      "snapshot": "     SÂ  Torch",
+      "source_hex": "0000000000cd030000cee3e6d7dcff",
+      "source_en": "     SÂ  Torch",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "exclu justifié",
+      "reason": "Extraction mélangeant les champs binaires de la structure et le nom ; aucune injection."
+    },
+    {
+      "offset": "0x26D11F",
+      "snapshot": "Balogna",
+      "source_hex": "bcd5e0e3dbe2d5ff",
+      "source_en": "Balogna",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x26D15B",
+      "snapshot": "NORMA",
+      "source_hex": "c8c9ccc7bbff",
+      "source_en": "NORMA",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x26D197",
+      "snapshot": "GARETT",
+      "source_hex": "c1bbccbfceceff",
+      "source_en": "GARETT",
+      "references": [],
+      "domain": "tables",
+      "surface": "trainer_record",
+      "status": "conservé selon glossaire",
+      "reason": "Nom EN de personnage, faction, talent ou titre référencé dans le glossaire ; aucune injection."
+    },
+    {
+      "offset": "0x26D4DF",
+      "snapshot": " <0xFC>Â   get started then!",
+      "source_hex": "00fc03000000dbd9e800e7e8d5e6e8d9d800e8dcd9e2abff",
+      "source_en": " <0xFC>Â   get started then!",
+      "references": [
+        2544582,
+        2544612
+      ],
+      "domain": "dialogues",
+      "surface": "dialogue",
+      "status": "exclu justifié",
+      "reason": "Extraction partielle/alias interne du message à préfixe de contrôle ; exclue pour éviter deux injections chevauchantes."
+    },
+    {
+      "offset": "0x26D4E5",
+      "snapshot": "get started then!",
+      "source_hex": "dbd9e800e7e8d5e6e8d9d800e8dcd9e2abff",
+      "source_en": "get started then!",
+      "references": [
+        7479061,
+        7489737
+      ],
+      "domain": "dialogues",
+      "surface": "dialogue",
+      "status": "exclu justifié",
+      "reason": "Extraction partielle/alias interne du message à préfixe de contrôle ; exclue pour éviter deux injections chevauchantes."
+    },
+    {
+      "offset": "0x26D4F7",
+      "snapshot": "That was a great battle! My\\nPokémon had fun!",
+      "source_hex": "cedcd5e800ebd5e700d500dbe6d9d5e800d6d5e8e8e0d9ab00c7edfecae3df1be1e3e200dcd5d800dae9e2abff",
+      "source_en": "That was a great battle! My\\nPokémon had fun!",
+      "references": [
+        2544595,
+        2544625
+      ],
+      "domain": "dialogues",
+      "surface": "dialogue",
+      "status": "traduit",
+      "translation": "Badhiyaa ladaai thi! Mere\\nPokemon ko mazaa aayaa!",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x26D524",
+      "snapshot": "Now that the entrance to the SES\\nExpressway isn't sealed anymore,<0xFA>I've finally been able to train!<0xFB>Say, would you like to battle my\\nnewly trained Pokémon?",
+      "source_hex": "c8e3eb00e8dcd5e800e8dcd900d9e2e8e6d5e2d7d900e8e300e8dcd900cdbfcdfebfece4e6d9e7e7ebd5ed00dde7e2b4e800e7d9d5e0d9d800d5e2ede1e3e6d9b8fac3b4ead900dadde2d5e0e0ed00d6d9d9e200d5d6e0d900e8e300e8e6d5dde2abfbcdd5edb800ebe3e9e0d800ede3e900e0dddfd900e8e300d6d5e8e8e0d900e1edfee2d9ebe0ed00e8e6d5dde2d9d800cae3df1be1e3e2acff",
+      "source_en": "Now that the entrance to the SES\\nExpressway isn't sealed anymore,<0xFA>I've finally been able to train!<0xFB>Say, would you like to battle my\\nnewly trained Pokémon?",
+      "references": [
+        2544552
+      ],
+      "domain": "dialogues",
+      "surface": "dialogue",
+      "status": "traduit",
+      "translation": "Ab SES Expressway ka raastaa\\nband nahin hai,<0xFA>to aakhir abhyaas ho sakaa!<0xFB>Kyaa mere naye prashikshit\\nPokemon se ladoge?",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x26D5BF",
+      "snapshot": "Thanks for battling with me!",
+      "source_hex": "cedcd5e2dfe700dae3e600d6d5e8e8e0dde2db00ebdde8dc00e1d9abff",
+      "source_en": "Thanks for battling with me!",
+      "references": [
+        2544601,
+        2544631
+      ],
+      "domain": "dialogues",
+      "surface": "dialogue",
+      "status": "traduit",
+      "translation": "Mere saath ladne ka shukriyaa!",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x26D5DC",
+      "snapshot": "Are you trying to go through\\nChallenge Road?<0xFB>Then you'll have to go through me\\nfirst!",
+      "source_hex": "bbe6d900ede3e900e8e6eddde2db00e8e300dbe300e8dce6e3e9dbdcfebddcd5e0e0d9e2dbd900cce3d5d8acfbcedcd9e200ede3e9b4e0e000dcd5ead900e8e300dbe300e8dce6e3e9dbdc00e1d9fedadde6e7e8abff",
+      "source_en": "Are you trying to go through\\nChallenge Road?<0xFB>Then you'll have to go through me\\nfirst!",
+      "references": [
+        7811011
+      ],
+      "domain": "dialogues",
+      "surface": "dialogue",
+      "status": "traduit",
+      "translation": "Kyaa tum Challenge Road se\\njaanaa chaahte ho?<0xFB>To pahle mujhse jeetna\\nhogaa!",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x26D6BD",
+      "snapshot": "Hello there traveller.<0xFB>I have three Pokémon in desperate\\nneed of a loving trainer.<0xFB>Will you take care of them for me?",
+      "source_hex": "c2d9e0e0e300e8dcd9e6d900e8e6d5ead9e0e0d9e6adfbc300dcd5ead900e8dce6d9d900cae3df1be1e3e200dde200d8d9e7e4d9e6d5e8d9fee2d9d9d800e3da00d500e0e3eadde2db00e8e6d5dde2d9e6adfbd1dde0e000ede3e900e8d5dfd900d7d5e6d900e3da00e8dcd9e100dae3e600e1d9acff",
+      "source_en": "Hello there traveller.<0xFB>I have three Pokémon in desperate\\nneed of a loving trainer.<0xFB>Will you take care of them for me?",
+      "references": [
+        2545220
+      ],
+      "domain": "dialogues",
+      "surface": "dialogue",
+      "status": "traduit",
+      "translation": "Namaste, musaafir.<0xFB>Mere teen Pokemon ko ek pyaare\\nTrainer ki bahut zaroorat hai.<0xFB>Kyaa tum unkaa dhyaan rakhoge?",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x26D733",
+      "snapshot": "Oh, okay then. If you change your\\nmind you're welcome anytime!",
+      "source_hex": "c9dcb800e3dfd5ed00e8dcd9e2ad00c3da00ede3e900d7dcd5e2dbd900ede3e9e6fee1dde2d800ede3e9b4e6d900ebd9e0d7e3e1d900d5e2ede8dde1d9abff",
+      "source_en": "Oh, okay then. If you change your\\nmind you're welcome anytime!",
+      "references": [
+        2545239
+      ],
+      "domain": "dialogues",
+      "surface": "dialogue",
+      "status": "traduit",
+      "translation": "Achchhaa, theek hai. Man badle\\nto kabhi bhi aa jaanaa!",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x270FA1",
+      "snapshot": "I tried travelling through the\\nGreat Desert to the east of town,<0xFA>but the sandstorm was too strong.<0xFB>It kept whipping sand in my face\\nand I couldn't see anything.<0xFB>Without any sort of protection,\\nit's impossible to go anywhere.<0xFB>I just wish I could find some\"",
+      "source_hex": "c300e8e6ddd9d800e8e6d5ead9e0e0dde2db00e8dce6e3e9dbdc00e8dcd9fec1e6d9d5e800bed9e7d9e6e800e8e300e8dcd900d9d5e7e800e3da00e8e3ebe2b8fad6e9e800e8dcd900e7d5e2d8e7e8e3e6e100ebd5e700e8e3e300e7e8e6e3e2dbadfbc3e800dfd9e4e800ebdcdde4e4dde2db00e7d5e2d800dde200e1ed00dad5d7d9fed5e2d800c300d7e3e9e0d8e2b4e800e7d9d900d5e2ede8dcdde2dbadfbd1dde8dce3e9e800d5e2ed00e7e3e6e800e3da00e4e6e3e8d9d7e8dde3e2b8fedde8b4e700dde1e4e3e7e7ddd6e0d900e8e300dbe300d5e2edebdcd9e6d9adfbc300dee9e7e800ebdde7dc00c300d7e3e9e0d800dadde2d800e7e3e1d9b0ff",
+      "source_en": "I tried travelling through the\\nGreat Desert to the east of town,<0xFA>but the sandstorm was too strong.<0xFB>It kept whipping sand in my face\\nand I couldn't see anything.<0xFB>Without any sort of protection,\\nit's impossible to go anywhere.<0xFB>I just wish I could find some\"",
+      "references": [
+        1469624
+      ],
+      "domain": "dialogues",
+      "surface": "dialogue",
+      "status": "exclu justifié",
+      "reason": "Extraction tronquée (fin artificielle avec guillemet) ; ne pas injecter une traduction partielle du dialogue vivant."
+    },
+    {
+      "offset": "0x271C3E",
+      "snapshot": "Poison spikes were scattered all\\naround your team!",
+      "source_hex": "cae3dde7e3e200e7e4dddfd9e700ebd9e6d900e7d7d5e8e8d9e6d9d800d5e0e0fed5e6e3e9e2d800ede3e9e600e8d9d5e1abff",
+      "source_en": "Poison spikes were scattered all\\naround your team!",
+      "references": [
+        2562972
+      ],
+      "domain": "combat",
+      "surface": "battle_message",
+      "status": "traduit",
+      "translation": "Tumhaare dal ke chaaron or\\nzahreele kaante bichhe hain!",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x27795D",
+      "snapshot": "Pointed stones float in the air\\naround the opposing team!",
+      "source_hex": "cae3dde2e8d9d800e7e8e3e2d9e700dae0e3d5e800dde200e8dcd900d5dde6fed5e6e3e9e2d800e8dcd900e3e4e4e3e7dde2db00e8d9d5e1abff",
+      "source_en": "Pointed stones float in the air\\naround the opposing team!",
+      "references": [
+        2563120
+      ],
+      "domain": "combat",
+      "surface": "battle_message",
+      "status": "traduit",
+      "translation": "Pratidvandvi dal ke chaaron or\\nnukeele patthar tair rahe hain!",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x277999",
+      "snapshot": "A sticky web has been laid out\\naround the opposing team!",
+      "source_hex": "bb00e7e8ddd7dfed00ebd9d600dcd5e700d6d9d9e200e0d5ddd800e3e9e8fed5e6e3e9e2d800e8dcd900e3e4e4e3e7dde2db00e8d9d5e1abff",
+      "source_en": "A sticky web has been laid out\\naround the opposing team!",
+      "references": [
+        2586912
+      ],
+      "domain": "combat",
+      "surface": "battle_message",
+      "status": "traduit",
+      "translation": "Pratidvandvi dal ke chaaron or\\nchipchipa jaal bichhaa hai!",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x2779D4",
+      "snapshot": " Pointed stones dug into\\n<0xFD> !",
+      "source_hex": "00cae3dde2e8d9d800e7e8e3e2d9e700d8e9db00dde2e8e3fefd00abff",
+      "source_en": " Pointed stones dug into\\n<0xFD> !",
+      "references": [],
+      "domain": "combat",
+      "surface": "battle_message",
+      "status": "exclu justifié",
+      "reason": "Début extrait avant la chaîne pointée (padding/contrôle) ; absence de pointeur vers cet offset exact."
+    },
+    {
+      "offset": "0x2779F1",
+      "snapshot": "\\n<0xFD>  was caught in\\na sticky web!",
+      "source_hex": "fefd0000ebd5e700d7d5e9dbdce800dde2fed500e7e8ddd7dfed00ebd9d6abff",
+      "source_en": "\\n<0xFD>  was caught in\\na sticky web!",
+      "references": [],
+      "domain": "combat",
+      "surface": "battle_message",
+      "status": "exclu justifié",
+      "reason": "Début extrait avant la chaîne pointée (padding/contrôle) ; absence de pointeur vers cet offset exact."
+    },
+    {
+      "offset": "0x277A11",
+      "snapshot": " The spikes disappeared from around\\n<0xFD>Ô's feet!",
+      "source_hex": "00cedcd900e7e4dddfd9e700d8dde7d5e4e4d9d5e6d9d800dae6e3e100d5e6e3e9e2d8fefd0fb4e700dad9d9e8abff",
+      "source_en": " The spikes disappeared from around\\n<0xFD>Ô's feet!",
+      "references": [],
+      "domain": "combat",
+      "surface": "battle_message",
+      "status": "exclu justifié",
+      "reason": "Début extrait avant la chaîne pointée (padding/contrôle) ; absence de pointeur vers cet offset exact."
+    },
+    {
+      "offset": "0x277A12",
+      "snapshot": "The spikes disappeared from around\\n<0xFD>Ô's feet!",
+      "source_hex": "cedcd900e7e4dddfd9e700d8dde7d5e4e4d9d5e6d9d800dae6e3e100d5e6e3e9e2d8fefd0fb4e700dad9d9e8abff",
+      "source_en": "The spikes disappeared from around\\n<0xFD>Ô's feet!",
+      "references": [
+        3175125
+      ],
+      "domain": "combat",
+      "surface": "battle_message",
+      "status": "traduit",
+      "translation": "Kaante hat gaye,\\n<0xFD><0x0F> ke pairon se!",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x2A49C5",
+      "snapshot": "kiiii",
+      "source_hex": "dfddddddddff",
+      "source_en": "kiiii",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x2C486A",
+      "snapshot": "RRB<0xF5>RBQ RRAA<0xF3>",
+      "source_hex": "ccccbcf5ccbccb00ccccbbbbf3ff",
+      "source_en": "RRBöRBQ RRAAÜ",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x2C89B0",
+      "snapshot": "  Ez :wo :wz",
+      "source_hex": "0000bfee00f0ebe300f0ebeeff",
+      "source_en": "  Ez :wo :wz",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x2F9AF8",
+      "snapshot": "RyjjSxij    Ô   Ô               ",
+      "source_hex": "cceddedecdecddde000000000f0000000f000000000000000000000000000000ff",
+      "source_en": "RyjjSxij    Ô   Ô               ",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x353F9E",
+      "snapshot": "z\\nAAR",
+      "source_hex": "eefebbbbccff",
+      "source_en": "z\\nAAR",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x354081",
+      "snapshot": "RAAUAAA",
+      "source_hex": "ccbbbbcfbbbbbbff",
+      "source_en": "RAAUAAA",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x369D6A",
+      "snapshot": "  É   É   É   É   É   É   É                                                    iii:QQA:hiS:ACA                ii  ABÔ hSÔ AAÔ :×CA:ACA:8CA:9CA:ACA:RSR ",
+      "source_hex": "00000600000006000000060000000600000006000000060000000600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ddddddf0cbcbbbf0dcddcdf0bbbdbb00000000000000000000000000000000dddd0000bbbc0f00dccd0f00bbbb0f00f0b9bdbbf0bbbdbbf0a9bdbbf0aabdbbf0bbbdbbf0cccdcc00ff",
+      "source_en": "  É   É   É   É   É   É   É                                                    iii:QQA:hiS:ACA                ii  ABÔ hSÔ AAÔ :×CA:ACA:8CA:9CA:ACA:RSR ",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x369E04",
+      "snapshot": "    AAÔ AA<0xFA> AA7ÔAA7ÔAAPÔRRhÔ",
+      "source_hex": "00000000bbbb0f00bbbbfa00bbbba80fbbbba80fbbbbca0fccccdc0fff",
+      "source_en": "    AAÔ AA<0xFA> AA7ÔAA7ÔAAPÔRRhÔ",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x38F86F",
+      "snapshot": "RCAS",
+      "source_hex": "ccbdbbcdff",
+      "source_en": "RCAS",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x38FBF6",
+      "snapshot": "VA\\n\\nCA\\nEAADBAAgAA",
+      "source_hex": "d0bbfefebdbbfebfbbbbbebcbbbbdbbbbbff",
+      "source_en": "VA\\n\\nCA\\nEAADBAAgAA",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x38FDDF",
+      "snapshot": "zzABzAAgAzÏÔ z<0xFB>Ô z",
+      "source_hex": "eeeebbbceebbbbdbbbee0c0f00eefb0f00eeff",
+      "source_en": "zzABzAAgAzÏÔ z<0xFB>Ô z",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x399871",
+      "snapshot": "ifAE<0xAF>9w",
+      "source_hex": "dddabbbfafaaebff",
+      "source_en": "ifAE<0xAF>9w",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x399A71",
+      "snapshot": "ifAE<0xAF>9w",
+      "source_hex": "dddabbbfafaaebff",
+      "source_en": "ifAE<0xAF>9w",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x39BF30",
+      "snapshot": "zzzz",
+      "source_hex": "eeeeeeeeff",
+      "source_en": "zzzz",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x39C044",
+      "snapshot": "zzzz",
+      "source_hex": "eeeeeeeeff",
+      "source_en": "zzzz",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x39C178",
+      "snapshot": "zzzz",
+      "source_hex": "eeeeeeeeff",
+      "source_en": "zzzz",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x39C2AC",
+      "snapshot": "zzzz",
+      "source_hex": "eeeeeeeeff",
+      "source_en": "zzzz",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x39C3C0",
+      "snapshot": "zzzz",
+      "source_hex": "eeeeeeeeff",
+      "source_en": "zzzz",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x39C4F8",
+      "snapshot": "zzzz",
+      "source_hex": "eeeeeeeeff",
+      "source_en": "zzzz",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABDE6",
+      "snapshot": "EUzzzzzzz\\nzz\\nzEgii<0xFB><0xAF>kiA",
+      "source_hex": "bfcfeeeeeeeeeeeeeefeeeeefeeebfdbddddfbafdfddbbff",
+      "source_en": "EUzzzzzzz\\nzz\\nzEgii<0xFB><0xAF>kiA",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABE50",
+      "snapshot": "fCE<0xFB>iCAAi<0xFD>AEi<0xFD>",
+      "source_hex": "dabdbffbddbdbbbbddfdbbbfddfdff",
+      "source_en": "fCE<0xFB>iCAAi<0xFD>AEi<0xFD>",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABE6E",
+      "snapshot": "giE<0xFB>gfAAgi<0xFB>Aki",
+      "source_hex": "dbddbffbdbdabbbbdbddfbbbdfddff",
+      "source_en": "giE<0xFB>gfAAgi<0xFB>Aki",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABE86",
+      "snapshot": "giiCE<0xFB>iCAA<0xFD><0xFD>AE<0xFD>i",
+      "source_hex": "dbddddbdbffbddbdbbbbfdfdbbbffdddff",
+      "source_en": "giiCE<0xFB>iCAA<0xFD><0xFD>AE<0xFD>i",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABE9C",
+      "snapshot": "iiiiii<0xFD>",
+      "source_hex": "ddddddddddddfdff",
+      "source_en": "iiiiii<0xFD>",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABEA4",
+      "snapshot": "iiiiE<0xFB>giAAgi<0xFB>Akk",
+      "source_hex": "ddddddddbffbdbddbbbbdbddfbbbdfdfff",
+      "source_en": "iiiiE<0xFB>giAAgi<0xFB>Akk",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABEB9",
+      "snapshot": "k<0xFD>iiiii",
+      "source_hex": "dffdddddddddddff",
+      "source_en": "k<0xFD>iiiii",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABEC1",
+      "snapshot": "kiiiiiizzzzzzzzzzzA<0xFD>iAEi9",
+      "source_hex": "dfddddddddddddeeeeeeeeeeeeeeeeeeeeeebbfdddbbbfddaaff",
+      "source_en": "kiiiiiizzzzzzzzzzzA<0xFD>iAEi9",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABEE6",
+      "snapshot": "<0xFB>UzzzzzzzzAzzz<0xFB>AikA",
+      "source_hex": "fbcfeeeeeeeeeeeeeeeebbeeeeeefbbbdddfbbff",
+      "source_en": "<0xFB>UzzzzzzzzAzzz<0xFB>AikA",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABF46",
+      "snapshot": "giiCE<0xFB>i/AAi<0xFD>AEi<0xFD>",
+      "source_hex": "dbddddbdbffbddbabbbbddfdbbbfddfdff",
+      "source_en": "giiCE<0xFB>i/AAi<0xFD>AEi<0xFD>",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABF60",
+      "snapshot": "iCE<0xFB>iCAAE<0xFB>!iAAgi<0xFB>Aki",
+      "source_hex": "ddbdbffbddbdbbbbbffbabddbbbbdbddfbbbdfddff",
+      "source_en": "iCE<0xFB>iCAAE<0xFB>!iAAgi<0xFB>Aki",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABF7E",
+      "snapshot": "giE<0xFB>giAAgii<0xFD>AEi<0xFD>",
+      "source_hex": "dbddbffbdbddbbbbdbddddfdbbbfddfdff",
+      "source_en": "giE<0xFB>giAAgii<0xFD>AEi<0xFD>",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABF9C",
+      "snapshot": "iiiii<0xFD>iiii",
+      "source_hex": "ddddddddddfdddddddddff",
+      "source_en": "iiiii<0xFD>iiii",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3ABFB9",
+      "snapshot": "kikiiiiiiki",
+      "source_hex": "dfdddfdddddddddddddfddff",
+      "source_en": "kikiiiiiiki",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC023",
+      "snapshot": "AiCAAA<0xFB>E%A",
+      "source_hex": "bbddbdbbbbbbfbbf5bbbff",
+      "source_en": "AiCAAA<0xFB>E%A",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC05C",
+      "snapshot": "iCE<0xFB>iCAAi<0xFD>AE<0xFB>Ak.",
+      "source_hex": "ddbdbffbddbdbbbbddfdbbbffbbbdfadff",
+      "source_en": "iCE<0xFB>iCAAi<0xFD>AE<0xFB>Ak.",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC07A",
+      "snapshot": "giE<0xFB>giAAgi<0xFB>Akii<0xFD>",
+      "source_hex": "dbddbffbdbddbbbbdbddfbbbdfddddfdff",
+      "source_en": "giE<0xFB>giAAgi<0xFB>Akii<0xFD>",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC094",
+      "snapshot": "iiA<0xFB>iiCAiiiiiiiiiiii",
+      "source_hex": "ddddbbfbddddbdbbddddddddddddddddddddddddff",
+      "source_en": "iiA<0xFB>iiCAiiiiiiiiiiii",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC0B2",
+      "snapshot": "giEAiiAgiiiiiiiiiiiiiizzzzzzzzzzzA<0xFD>iAEi9",
+      "source_hex": "dbddbfbbddddbbdbddddddddddddddddddddddddddddeeeeeeeeeeeeeeeeeeeeeebbfdddbbbfddaaff",
+      "source_en": "giEAiiAgiiiiiiiiiiiiiizzzzzzzzzzzA<0xFD>iAEi9",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC0E6",
+      "snapshot": "<0xFB>UzzzzzzzzAzzz<0xFB>AikA",
+      "source_hex": "fbcfeeeeeeeeeeeeeeeebbeeeeeefbbbdddfbbff",
+      "source_en": "<0xFB>UzzzzzzzzAzzz<0xFB>AikA",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC154",
+      "snapshot": "iCE<0xFB>iCAAi<0xFD>AEi<0xFD>",
+      "source_hex": "ddbdbffbddbdbbbbddfdbbbfddfdff",
+      "source_en": "iCE<0xFB>iCAAi<0xFD>AEi<0xFD>",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC172",
+      "snapshot": "giE<0xFB>g.AAgi<0xFB>Aki",
+      "source_hex": "dbddbffbdbadbbbbdbddfbbbdfddff",
+      "source_en": "giE<0xFB>g.AAgi<0xFB>Aki",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC186",
+      "snapshot": "kiiC",
+      "source_hex": "dfddddbdff",
+      "source_en": "kiiC",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC18C",
+      "snapshot": "iCE<0xFB>iCAAiiAEii<0xFD>",
+      "source_hex": "ddbdbffbddbdbbbbddddbbbfddddfdff",
+      "source_en": "iCE<0xFB>iCAAiiAEii<0xFD>",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC19C",
+      "snapshot": "iiiiiiiiiiii",
+      "source_hex": "ddddddddddddddddddddddddff",
+      "source_en": "iiiiiiiiiiii",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3AC1AA",
+      "snapshot": "giE<0xFB>giAAgi<0xFB>Aii",
+      "source_hex": "dbddbffbdbddbbbbdbddfbbbddddff",
+      "source_en": "giE<0xFB>giAAgi<0xFB>Aii",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3CAF09",
+      "snapshot": "       iii<0xFD>i999.ii.i.9f",
+      "source_hex": "00000000000000ddddddfdddaaaaaaadddddadddadaadaff",
+      "source_en": "       iii<0xFD>i999.ii.i.9f",
+      "references": [],
+      "domain": "tables",
+      "surface": "non_text",
+      "status": "exclu justifié",
+      "reason": "Extraction non textuelle : données binaires sans consommateur texte démontré ; aucune injection."
+    },
+    {
+      "offset": "0x3D4F26",
+      "snapshot": "",
+      "source_hex": "bb00ead9e6ed00dcdddbdcaedbe6d5d8d900bcd5e0e000e8dcd5e800e3dadad9e6e7fed500dcdddbdcd9e600cae3df1be1e3e200d7d5e8d7dc00e6d5e8d900e8dcd5e2fed500c1e6d9d5e800bcd5e0e0adff",
+      "source_en": "A very high-grade Ball that offers\\na higher Pokémon catch rate than\\na Great Ball.",
+      "references": [
+        4042900,
+        8872556
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Bahut badhiyaa Ball. Pokemon\\npakadne ki dar Great Ball\\nse bhi adhik hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D4F78",
+      "snapshot": "",
+      "source_hex": "bb00dbe3e3d8b800e5e9d5e0dde8ed00bcd5e0e000e8dcd5e800e3dadad9e6e7fed500dcdddbdcd9e600cae3df1be1e3e200d7d5e8d7dc00e6d5e8d900e8dcd5e2fed500e7e8d5e2d8d5e6d800cae3df1b00bcd5e0e0adff",
+      "source_en": "A good, quality Ball that offers\\na higher Pokémon catch rate than\\na standard Poké Ball.",
+      "references": [
+        4042944,
+        8872600
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Achchhi Ball. Pokemon pakadne\\nki dar saadhaaran Poke Ball\\nse adhik hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D4FD0",
+      "snapshot": "",
+      "source_hex": "bb00d6d5e0e000e8dce6e3ebe200e8e300d7d5e8d7dc00d500ebdde0d8fecae3df1be1e3e2ad00c3e800dde700d8d9e7dddbe2d9d800dde200d5fed7d5e4e7e9e0d900e7e8ede0d9adff",
+      "source_en": "A ball thrown to catch a wild\\nPokémon. It is designed in a\\ncapsule style.",
+      "references": [
+        4042988,
+        8872644,
+        8884480
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Jangli Pokemon pakadne ko\\nphenki jaane vaali Ball.\\nCapsule jaisi bani hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D501A",
+      "snapshot": "",
+      "source_hex": "bb00e7e4d9d7ddd5e000d6d5e0e000e8dcd5e800dde700e9e7d9d800e3e2e0ed00dde2fee8dcd900cdd5dad5e6dd00d4e3e2d9ad00c3e800dde700dadde2dde7dcd9d800dde2fed500d7d5e1e3e9dae0d5dbd900e4d5e8e8d9e6e2adff",
+      "source_en": "A special ball that is used only in\\nthe Safari Zone. It is finished in\\na camouflage pattern.",
+      "references": [
+        4043032,
+        8872688
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Sirf Safari Zone mein kaam\\naane vaali khaas Ball. Is par\\nchhadmaavaran ka rang hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5077",
+      "snapshot": "",
+      "source_hex": "bb00e7e3e1d9ebdcd5e800d8dddadad9e6d9e2e800bcd5e0e000e8dcd5e8feebe3e6dfe700d9e7e4d9d7ddd5e0e0ed00ebd9e0e000e3e200d1d5e8d9e6ae00d5e2d8febce9dbaee8ede4d900cae3df1be1e3e2adff",
+      "source_en": "A somewhat different Ball that\\nworks especially well on Water- and\\nBug-type Pokémon.",
+      "references": [
+        4043076,
+        8872732
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Alag tarah ki Ball jo Paani\\naur Keet type ke Pokemon par\\nkhaas achchhaa kaam kare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D50CC",
+      "snapshot": "",
+      "source_hex": "bb00e7e3e1d9ebdcd5e800d8dddadad9e6d9e2e800bcd5e0e000e8dcd5e8feebe3e6dfe700d9e7e4d9d7ddd5e0e0ed00ebd9e0e000e3e200cae3df1be1e3e2fed8d9d9e400dde200e8dcd900e7d9d5adff",
+      "source_en": "A somewhat different Ball that\\nworks especially well on Pokémon\\ndeep in the sea.",
+      "references": [
+        4043120,
+        8872776
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Alag tarah ki Ball jo samudra\\nki gahraai ke Pokemon par\\nkhaas achchhaa kaam kare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D511D",
+      "snapshot": "",
+      "source_hex": "bb00e7e3e1d9ebdcd5e800d8dddadad9e6d9e2e800bcd5e0e000e8dcd5e8feebe3e6dfe700d9e7e4d9d7ddd5e0e0ed00ebd9e0e000e3e200ebd9d5dfd9e6fecae3df1be1e3e2adff",
+      "source_en": "A somewhat different Ball that\\nworks especially well on weaker\\nPokémon.",
+      "references": [
+        4043164,
+        8872820
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Alag tarah ki Ball jo kamzor\\nPokemon par khaas achchhaa\\nkaam kare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5165",
+      "snapshot": "",
+      "source_hex": "bb00e7e3e1d9ebdcd5e800d8dddadad9e6d9e2e800bcd5e0e000e8dcd5e8feebe3e6dfe700d9e7e4d9d7ddd5e0e0ed00ebd9e0e000e3e200cae3df1be1e3e2fed7d5e9dbdce800d6d9dae3e6d9adff",
+      "source_en": "A somewhat different Ball that\\nworks especially well on Pokémon\\ncaught before.",
+      "references": [
+        4043208,
+        8872864
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Alag tarah ki Ball jo pahle\\npakde hue Pokemon par khaas\\nachchhaa kaam kare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D51B4",
+      "snapshot": "Une Poké Ball un peu spéciale qui\\nfonctionne de mieux en mieux à\\nmesure que le combat s'éternise.",
+      "source_hex": "bb00e7e3e1d9ebdcd5e800d8dddadad9e6d9e2e800bcd5e0e000e8dcd5e8fed6d9d7e3e1d9e700e4e6e3dbe6d9e7e7ddead9e0ed00d6d9e8e8d9e600e8dcd9fee1e3e6d900e8e9e6e2e700e8dcd9e6d900d5e6d900dde200d500d6d5e8e8e0d9adff",
+      "source_en": "A somewhat different Ball that\\nbecomes progressively better the\\nmore turns there are in a battle.",
+      "references": [
+        4043252,
+        8872908
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Alag tarah ki Ball. Ladaai\\nmein jitni baari beete,\\nutnaa behtar kaam kare.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5216",
+      "snapshot": "",
+      "source_hex": "bb00d7e3e1dae3e6e8d5d6e0d900bcd5e0e000e8dcd5e800e1d5dfd9e700d5fed7d5e4e8e9e6d9d800ebdde0d800cae3df1be1e3e200e5e9ddd7dfe0ed00dbe6e3ebfedae6ddd9e2d8e0edadff",
+      "source_en": "A comfortable Ball that makes a\\ncaptured wild Pokémon quickly grow\\nfriendly.",
+      "references": [
+        4043296,
+        8872952
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Aaraamdaayak Ball jo pakde\\ngaye jangli Pokemon ki dosti\\njaldi badhaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5263",
+      "snapshot": "Une Poké Ball assez rare qui fut\\ncréée pour un événement\\nparticulier.",
+      "source_hex": "bb00e6d5e6d900bcd5e0e000e8dcd5e800dcd5e700d6d9d9e2fee7e4d9d7ddd5e0e0ed00e1d5d8d900e8e300d7e3e1e1d9e1e3e6d5e8d900d5e2fed9ead9e2e800e3da00e7e3e1d900e7e3e6e8adff",
+      "source_en": "A rare Ball that has been\\nspecially made to commemorate an\\nevent of some sort.",
+      "references": [
+        4043340,
+        8872996
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Durlabh Ball jo kisi khaas\\navsar ki yaad mein\\nbanaai gayi hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D52B2",
+      "snapshot": "Un spray qui soigne les blessures.\\nRestaure 20 PV à un Pokémon.",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900ebe3e9e2d800e1d9d8ddd7dde2d9adfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a3a100e4e3dde2e8e7adff",
+      "source_en": "A spray-type wound medicine.\\nIt restores the HP of one Pokémon\\nby 20 points.",
+      "references": [
+        4043384,
+        8873040
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Ghaav ki spray davaa.\\nEk Pokemon ke 20 HP\\nlautaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D52FF",
+      "snapshot": "",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900e1d9d8ddd7dde2d9adfec3e800dcd9d5e0e700e3e2d900cae3df1be1e3e200dae6e3e100d5fee4e3dde7e3e2dde2dbadff",
+      "source_en": "A spray-type medicine.\\nIt heals one Pokémon from a\\npoisoning.",
+      "references": [
+        4043428,
+        8873084
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Spray davaa.\\nEk Pokemon ka zahar\\ndoor karti hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D533D",
+      "snapshot": "",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900e1d9d8ddd7dde2d9adfec3e800dcd9d5e0e700e3e2d900cae3df1be1e3e200e3da00d500d6e9e6e2adff",
+      "source_en": "A spray-type medicine.\\nIt heals one Pokémon of a burn.",
+      "references": [
+        4043472,
+        8873128
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Spray davaa.\\nEk Pokemon ki jalan mitaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5374",
+      "snapshot": "A spray-type medicine.\\nIt defrosts a frozen Pokémon.",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900e1d9d8ddd7dde2d9adfec3e800d8d9dae6e3e7e8e700d500dae6e3eed9e200cae3df1be1e3e2adff",
+      "source_en": "A spray-type medicine.\\nIt defrosts a frozen Pokémon.",
+      "references": [
+        4043516
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "exclu justifié",
+      "reason": "Description Ice Heal legacy ; gItems pointe vers une nouvelle description hors lot, aucune injection de la copie morte."
+    },
+    {
+      "offset": "0x3D53A9",
+      "snapshot": "",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900e1d9d8ddd7dde2d9adfec3e800d5ebd5dfd9e2e700d500e7e0d9d9e4dde2db00cae3df1be1e3e2adff",
+      "source_en": "A spray-type medicine.\\nIt awakens a sleeping Pokémon.",
+      "references": [
+        4043560,
+        8873216
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Spray davaa.\\nSote hue Pokemon ko jagaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D53DF",
+      "snapshot": "",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900e1d9d8ddd7dde2d9adfec3e800dcd9d5e0e700e3e2d900cae3df1be1e3e200dae6e3e1fee4d5e6d5e0ede7dde7adff",
+      "source_en": "A spray-type medicine.\\nIt heals one Pokémon from\\nparalysis.",
+      "references": [
+        4043604,
+        8873260
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Spray davaa.\\nEk Pokemon ka lakvaa\\ndoor karti hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D541B",
+      "snapshot": "",
+      "source_hex": "bb00e1d9d8ddd7dde2d900e8dcd5e800dae9e0e0ed00e6d9e7e8e3e6d9e700e8dcd9fec2ca00d5e2d800dcd9d5e0e700d5e2ed00e7e8d5e8e9e700e4e6e3d6e0d9e1e7fee3da00e3e2d900cae3df1be1e3e2adff",
+      "source_en": "A medicine that fully restores the\\nHP and heals any status problems\\nof one Pokémon.",
+      "references": [
+        4043648,
+        8873304
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Ek Pokemon ke saare HP\\nlautaane aur har sthiti ka\\nasar mitaane ki davaa.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D546F",
+      "snapshot": "Un spray qui soigne les blessures.\\nRestaure tous les PV d'un Pokémon.",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900ebe3e9e2d800e1d9d8ddd7dde2d9adfec3e800dae9e0e0ed00e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d9fecae3df1be1e3e2adff",
+      "source_en": "A spray-type wound medicine.\\nIt fully restores the HP of one\\nPokémon.",
+      "references": [
+        4043692,
+        8873348
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Ghaav ki spray davaa.\\nEk Pokemon ke saare\\nHP lautaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D54B5",
+      "snapshot": "Un spray qui soigne les blessures.\\nRestaure 200 PV à un Pokémon.",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900ebe3e9e2d800e1d9d8ddd7dde2d9adfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a3a1a100e4e3dde2e8e7adff",
+      "source_en": "A spray-type wound medicine.\\nIt restores the HP of one Pokémon\\nby 200 points.",
+      "references": [
+        4043736,
+        8873392
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Ghaav ki spray davaa.\\nEk Pokemon ke 200 HP\\nlautaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5503",
+      "snapshot": "Un spray qui soigne les blessures.\\nRestaure 50 PV à un Pokémon.",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900ebe3e9e2d800e1d9d8ddd7dde2d9adfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a6a100e4e3dde2e8e7adff",
+      "source_en": "A spray-type wound medicine.\\nIt restores the HP of one Pokémon\\nby 50 points.",
+      "references": [
+        4043780,
+        8873436
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Ghaav ki spray davaa.\\nEk Pokemon ke 50 HP\\nlautaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5550",
+      "snapshot": "",
+      "source_hex": "bb00e7e4e6d5edaee8ede4d900e1d9d8ddd7dde2d9adfec3e800dcd9d5e0e700d5e0e000e8dcd900e7e8d5e8e9e700e4e6e3d6e0d9e1e700e3dafee3e2d900cae3df1be1e3e2adff",
+      "source_en": "A spray-type medicine.\\nIt heals all the status problems of\\none Pokémon.",
+      "references": [
+        4043824,
+        8873480
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Spray davaa.\\nEk Pokemon ki har sthiti\\nka asar mitaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5598",
+      "snapshot": "Un médicament qui ranime un Pokémon\\nK.O. et restaure la moitié de ses\\nPV max.",
+      "source_hex": "bb00e1d9d8ddd7dde2d900e8dcd5e800e6d9eaddead9e700d500dad5dde2e8d9d8fecae3df1be1e3e2b800e6d9e7e8e3e6dde2db00c2ca00d6ed00dcd5e0da00e8dcd9fee1d5ecdde1e9e100d5e1e3e9e2e8adff",
+      "source_en": "A medicine that revives a fainted\\nPokémon, restoring HP by half the\\nmaximum amount.",
+      "references": [
+        4043868,
+        8873524
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Behosh Pokemon ko hosh\\nmein laakar uske aadhe\\nadhiktam HP lautaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D55EC",
+      "snapshot": "",
+      "source_hex": "bb00e1d9d8ddd7dde2d900e8dcd5e800e6d9eaddead9e700d500dad5dde2e8d9d8fecae3df1be1e3e2b800e6d9e7e8e3e6dde2db00c2ca00dae9e0e0edadff",
+      "source_en": "A medicine that revives a fainted\\nPokémon, restoring HP fully.",
+      "references": [
+        4043912,
+        8873568
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Behosh Pokemon ko hosh mein\\nlaakar saare HP lautaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D562B",
+      "snapshot": "Une eau riche en minéraux. Restaure\\n50 PV à un Pokémon.",
+      "source_hex": "d1d5e8d9e600ebdde8dc00d500dcdddbdc00e1dde2d9e6d5e000d7e3e2e8d9e2e8adfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a6a100e4e3dde2e8e7adff",
+      "source_en": "Water with a high mineral content.\\nIt restores the HP of one Pokémon\\nby 50 points.",
+      "references": [
+        4043956,
+        8873612
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Khanij se bharpoor paani.\\nEk Pokemon ke 50 HP\\nlautaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D567E",
+      "snapshot": "Une boisson pétillante. Restaure 60\\nPV à un Pokémon.",
+      "source_hex": "bb00daddeeeeed00e7e3d8d500d8e6dde2dfadfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a7a100e4e3dde2e8e7adff",
+      "source_en": "A fizzy soda drink.\\nIt restores the HP of one Pokémon\\nby 60 points.",
+      "references": [
+        4044000,
+        8873656
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Bulbule vaalaa soda.\\nEk Pokemon ke 60 HP\\nlautaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D56C2",
+      "snapshot": "Une boisson très sucrée. Restaure\\n80 PV à un Pokémon.",
+      "source_hex": "bb00ead9e6ed00e7ebd9d9e800d8e6dde2dfadfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a9a100e4e3dde2e8e7adff",
+      "source_en": "A very sweet drink.\\nIt restores the HP of one Pokémon\\nby 80 points.",
+      "references": [
+        4044044,
+        8873700
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Bahut meethi pey.\\nEk Pokemon ke 80 HP\\nlautaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5706",
+      "snapshot": "Un lait très nourrissant. Restaure\\n100 PV à un Pokémon.",
+      "source_hex": "c2dddbdce0ed00e2e9e8e6dde8dde3e9e700e1dde0dfadfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a2a1a100e4e3dde2e8e7adff",
+      "source_en": "Highly nutritious milk.\\nIt restores the HP of one Pokémon\\nby 100 points.",
+      "references": [
+        4044088,
+        8873744
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Bahut poshtik doodh.\\nEk Pokemon ke 100 HP\\nlautaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D574F",
+      "snapshot": "Une poudre médicinale très amère.\\nRestaure 50 PV à un Pokémon.",
+      "source_hex": "bb00ead9e6ed00d6dde8e8d9e600e1d9d8ddd7dde2d900e4e3ebd8d9e6adfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a6a100e4e3dde2e8e7adff",
+      "source_en": "A very bitter medicine powder.\\nIt restores the HP of one Pokémon\\nby 50 points.",
+      "references": [
+        4044132,
+        8873788
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Bahut kadvaa davaa chooran.\\nEk Pokemon ke 50 HP\\nlautaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D579E",
+      "snapshot": "Une racine très amère. Restaure 200\\nPV à un Pokémon.",
+      "source_hex": "bb00ead9e6ed00d6dde8e8d9e600e6e3e3e8adfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a3a1a100e4e3dde2e8e7adff",
+      "source_en": "A very bitter root.\\nIt restores the HP of one Pokémon\\nby 200 points.",
+      "references": [
+        4044176,
+        8873832
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Bahut kadvi jad.\\nEk Pokemon ke 200 HP\\nlautaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D57E3",
+      "snapshot": "",
+      "source_hex": "bb00ead9e6ed00d6dde8e8d9e600e1d9d8ddd7dde2d900e4e3ebd8d9e6adfec3e800dcd9d5e0e700d5e0e000e8dcd900e7e8d5e8e9e700e4e6e3d6e0d9e1e700e3dafee3e2d900cae3df1be1e3e2adff",
+      "source_en": "A very bitter medicine powder.\\nIt heals all the status problems of\\none Pokémon.",
+      "references": [
+        4044220,
+        8873876
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Bahut kadvaa davaa chooran.\\nEk Pokemon ki har sthiti\\nka asar mitaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5833",
+      "snapshot": "",
+      "source_hex": "bb00ead9e6ed00d6dde8e8d9e600e1d9d8ddd7dde2d5e000dcd9e6d6adfec3e800e6d9eaddead9e700d500dad5dde2e8d9d800cae3df1be1e3e2b8fee6d9e7e8e3e6dde2db00c2ca00dae9e0e0edadff",
+      "source_en": "A very bitter medicinal herb.\\nIt revives a fainted Pokémon,\\nrestoring HP fully.",
+      "references": [
+        4044264,
+        8873920
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Bahut kadvi jadi-booti.\\nBehosh Pokemon ko hosh mein\\nlaakar saare HP lautaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5883",
+      "snapshot": "Restaure jusqu'à 10 PP d'une\\ncapacité sélectionnée.",
+      "source_hex": "ccd9e7e8e3e6d9e700d500e7d9e0d9d7e8d9d800e1e3ead9b4e700caca00d6edfea2a100e4e3dde2e8e700dae3e600e3e2d900cae3df1be1e3e2adff",
+      "source_en": "Restores a selected move's PP by\\n10 points for one Pokémon.",
+      "references": [
+        4044308,
+        8873964
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Ek Pokemon ki chuni hui chaal\\nke 10 PP lautaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D58BF",
+      "snapshot": "Restaure tous les PP d'une capacité\\nsélectionnée.",
+      "source_hex": "c0e9e0e0ed00e6d9e7e8e3e6d9e700d500e7d9e0d9d7e8d9d800e1e3ead9b4e700cacafedae3e600e3e2d900cae3df1be1e3e2adff",
+      "source_en": "Fully restores a selected move's PP\\nfor one Pokémon.",
+      "references": [
+        4044352,
+        8874008
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Ek Pokemon ki chuni hui chaal\\nke saare PP lautaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D58F4",
+      "snapshot": "Restaure 10 PP de toutes les\\ncapacités d'un Pokémon.",
+      "source_hex": "ccd9e7e8e3e6d9e700e8dcd900caca00e3da00d5e0e000e1e3ead9e700dae3e6fee3e2d900cae3df1be1e3e200d6ed00a2a100e4e3dde2e8e700d9d5d7dcadff",
+      "source_en": "Restores the PP of all moves for\\none Pokémon by 10 points each.",
+      "references": [
+        4044396,
+        8874052
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Ek Pokemon ki har chaal\\nke 10 PP lautaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5934",
+      "snapshot": "",
+      "source_hex": "c0e9e0e0ed00e6d9e7e8e3e6d9e700e8dcd900caca00e3da00d5e0e000e1e3ead9e7fedae3e600e3e2d900cae3df1be1e3e2adff",
+      "source_en": "Fully restores the PP of all moves\\nfor one Pokémon.",
+      "references": [
+        4044440,
+        8874096
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Ek Pokemon ki har chaal\\nke saare PP lautaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5968",
+      "snapshot": "",
+      "source_hex": "c6d5ead5e6ddd8dbd900cee3ebe2b4e700e0e3d7d5e000e7e4d9d7ddd5e0e8edadfec3e800dcd9d5e0e700d5e0e000e8dcd900e7e8d5e8e9e700e4e6e3d6e0d9e1e700e3dafee3e2d900cae3df1be1e3e2adff",
+      "source_en": "Lavaridge Town's local specialty.\\nIt heals all the status problems of\\none Pokémon.",
+      "references": [
+        4044484,
+        8874140
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Lavaridge Town ki khaas vastu.\\nEk Pokemon ki har sthiti\\nka asar mitaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D59BB",
+      "snapshot": "",
+      "source_hex": "bb00d6e0e9d900dbe0d5e7e700dae0e9e8d900e8dcd5e800d5ebd5dfd9e2e7fed500e7e0d9d9e4dde2db00cae3df1be1e3e2adff",
+      "source_en": "A blue glass flute that awakens\\na sleeping Pokémon.",
+      "references": [
+        4044528,
+        8874184
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Neele kaanch ki baansuri jo\\nsote hue Pokemon ko jagaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D59EF",
+      "snapshot": "",
+      "source_hex": "bb00edd9e0e0e3eb00dbe0d5e7e700dae0e9e8d900e8dcd5e800e7e2d5e4e700e3e2d9fecae3df1be1e3e200e3e9e800e3da00d7e3e2dae9e7dde3e2adff",
+      "source_en": "A yellow glass flute that snaps one\\nPokémon out of confusion.",
+      "references": [
+        4044572,
+        8874228
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Peele kaanch ki baansuri jo\\nek Pokemon ki uljhan mitaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5A2D",
+      "snapshot": "",
+      "source_hex": "bb00e6d9d800dbe0d5e7e700dae0e9e8d900e8dcd5e800e7e2d5e4e700e3e2d9fecae3df1be1e3e200e3e9e800e3da00dde2dad5e8e9d5e8dde3e2adff",
+      "source_en": "A red glass flute that snaps one\\nPokémon out of infatuation.",
+      "references": [
+        4044616,
+        8874272
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Laal kaanch ki baansuri jo\\nek Pokemon ka moh mitaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5A6A",
+      "snapshot": "",
+      "source_hex": "bb00d6e0d5d7df00dbe0d5e7e700dae0e9e8d9adfed1dcd9e200d6e0e3ebe2b800dde800e1d5dfd9e700ebdde0d800cae3df1be1e3e2fee0d9ead9e0e700dcdddbdcd9e6adff",
+      "source_en": "A black glass flute.\\nWhen blown, it makes wild Pokémon\\nlevels higher.",
+      "references": [
+        4044660,
+        8874316
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Kaale kaanch ki baansuri.\\nBajaane par jangli Pokemon\\nke star badhte hain.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5AB0",
+      "snapshot": "appear.",
+      "source_hex": "d5e4e4d9d5e6adff",
+      "source_en": "appear.",
+      "references": [],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "exclu justifié",
+      "reason": "Suffixe résiduel après FF, aucun pointeur ; texte mort « appear. » de la description précédente."
+    },
+    {
+      "offset": "0x3D5AB8",
+      "snapshot": "",
+      "source_hex": "bb00ebdcdde8d900dbe0d5e7e700dae0e9e8d9adfed1dcd9e200d6e0e3ebe2b800dde800e1d5dfd9e700ebdde0d800cae3df1be1e3e2fee0d9ead9e0e700e0e3ebd9e6adff",
+      "source_en": "A white glass flute.\\nWhen blown, it makes wild Pokémon\\nlevels lower.",
+      "references": [
+        4044704,
+        8874360
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Safed kaanch ki baansuri.\\nBajaane par jangli Pokemon\\nke star ghatte hain.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5AFD",
+      "snapshot": "",
+      "source_hex": "00d5e4e4d9d5e6adff",
+      "source_en": " appear.",
+      "references": [],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "exclu justifié",
+      "reason": "Suffixe résiduel après FF, aucun pointeur ; texte mort « appear. » de la description précédente."
+    },
+    {
+      "offset": "0x3D5B06",
+      "snapshot": "Une boisson 100% pur jus de Baies.\\nRestaure 20 PV à un Pokémon.",
+      "source_hex": "bb00a2a1a15b00e4e9e6d900dee9ddd7d9adfec3e800e6d9e7e8e3e6d9e700e8dcd900c2ca00e3da00e3e2d900cae3df1be1e3e2fed6ed00a3a100e4e3dde2e8e7adff",
+      "source_en": "A 100% pure juice.\\nIt restores the HP of one Pokémon\\nby 20 points.",
+      "references": [
+        4044748,
+        8874404
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "100 pratishat shuddh ras.\\nEk Pokemon ke 20 HP\\nlautaataa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5B49",
+      "snapshot": "",
+      "source_hex": "ccd9eaddead9e700d5e0e000dad5dde2e8d9d800cae3df1be1e3e2b8fee6d9e7e8e3e6dde2db00c2ca00dae9e0e0edadff",
+      "source_en": "Revives all fainted Pokémon,\\nrestoring HP fully.",
+      "references": [
+        4044792,
+        8874448
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Sab behosh Pokemon ko hosh\\nmein laakar saare HP lautaaye.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5B7A",
+      "snapshot": "",
+      "source_hex": "cae9e6d900e7d5e0e800e3d6e8d5dde2d9d800e9e2d8d9e6ebd5e8d9e6adfec3e800dde700d9ece8e6d9e1d9e0ed00e7d5e0e8edadff",
+      "source_en": "Pure salt obtained underwater.\\nIt is extremely salty.",
+      "references": [
+        4044836,
+        8874492
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Paani ke neeche milaa namak.\\nYah bahut namkeen hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5BC5",
+      "snapshot": "",
+      "source_hex": "bb00e4e6d9e8e8ed00e7d9d5e7dcd9e0e000dae3e9e2d800e9e2d8d9e6ebd5e8d9e6adfec3e800dde700e7e8e6dde4d9d800dde200d6e0e9d900d5e2d800ebdcdde8d9adff",
+      "source_en": "A pretty seashell found underwater.\\nIt is striped in blue and white.",
+      "references": [
+        4044880,
+        8874536
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Paani ke neeche mili sundar\\nseepi. Neeli-safed dhaari hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5C1A",
+      "snapshot": "Petit tesson rouge. Il semble\\nprovenir d'un outil très ancien.",
+      "source_hex": "bb00e7e1d5e0e000e6d9d800e7dcd5e6d8adfec3e800d5e4e4d9d5e6e700e8e300d6d900dae6e3e100e7e3e1d900e7e3e6e800e3dafed500e8e3e3e000e1d5d8d900e0e3e2db00d5dbe3adff",
+      "source_en": "A small red shard.\\nIt appears to be from some sort of\\na tool made long ago.",
+      "references": [
+        4044924,
+        8874580
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Chhotaa laal tukdaa.\\nShaayad kisi bahut puraane\\nauzaar ka hissaa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5C66",
+      "snapshot": "Petit tesson bleu. Il semble\\nprovenir d'un outil très ancien.",
+      "source_hex": "bb00e7e1d5e0e000d6e0e9d900e7dcd5e6d8adfec3e800d5e4e4d9d5e6e700e8e300d6d900dae6e3e100e7e3e1d900e7e3e6e800e3dafed500e8e3e3e000e1d5d8d900e0e3e2db00d5dbe3adff",
+      "source_en": "A small blue shard.\\nIt appears to be from some sort of\\na tool made long ago.",
+      "references": [
+        4044968,
+        8874624
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Chhotaa neelaa tukdaa.\\nShaayad kisi bahut puraane\\nauzaar ka hissaa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5CB3",
+      "snapshot": "Petit tesson jaune. Il semble\\nprovenir d'un outil très ancien.",
+      "source_hex": "bb00e7e1d5e0e000edd9e0e0e3eb00e7dcd5e6d8adfec3e800d5e4e4d9d5e6e700e8e300d6d900dae6e3e100e7e3e1d900e7e3e6e800e3dafed500e8e3e3e000e1d5d8d900e0e3e2db00d5dbe3adff",
+      "source_en": "A small yellow shard.\\nIt appears to be from some sort of\\na tool made long ago.",
+      "references": [
+        4045012,
+        8874668
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Chhotaa peelaa tukdaa.\\nShaayad kisi bahut puraane\\nauzaar ka hissaa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5D02",
+      "snapshot": "Petit tesson vert. Il semble\\nprovenir d'un outil très ancien.",
+      "source_hex": "bb00e7e1d5e0e000dbe6d9d9e200e7dcd5e6d8adfec3e800d5e4e4d9d5e6e700e8e300d6d900dae6e3e100e7e3e1d900e7e3e6e800e3dafed500e8e3e3e000e1d5d8d900e0e3e2db00d5dbe3adff",
+      "source_en": "A small green shard.\\nIt appears to be from some sort of\\na tool made long ago.",
+      "references": [
+        4045056,
+        8874712
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Chhotaa haraa tukdaa.\\nShaayad kisi bahut puraane\\nauzaar ka hissaa hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    },
+    {
+      "offset": "0x3D5D50",
+      "snapshot": "Une boisson très nutritive qui\\nmonte les PV de base d'un Pokémon.",
+      "source_hex": "bb00e2e9e8e6dde8dde3e9e700d8e6dde2df00dae3e600cae3df1be1e3e2adfec3e800e6d5dde7d9e700e8dcd900d6d5e7d900c2ca00e3da00e3e2d9fecae3df1be1e3e2adff",
+      "source_en": "A nutritious drink for Pokémon.\\nIt raises the base HP of one\\nPokémon.",
+      "references": [
+        4045584,
+        8875240
+      ],
+      "domain": "interface",
+      "surface": "item_description",
+      "status": "traduit",
+      "translation": "Pokemon ke liye poshtik pey.\\nEk Pokemon ke mool HP\\nbadhaati hai.",
+      "reason": "Anglais vivant ; HI-LATIN-1, source ROM et consommateurs vérifiés."
+    }
+  ]
+}
