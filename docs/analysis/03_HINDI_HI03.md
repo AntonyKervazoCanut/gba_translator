@@ -91,6 +91,11 @@ textes livrés. Les captures restent dans /tmp et sont jointes au ticket.
 La validation des métriques natives ne prétend pas rejouer tous les parcours
 menant aux 210 textes.
 
+Après intégration de HI-01 et HI-02, le glossaire cumulatif est en version
+1.3.0 (262 termes). Le descripteur conserve simultanément les routes
+structurées `batch_02` et `hi03`, ainsi que les sources préservées de HI-01.
+Un test interdit les clés YAML dupliquées qui masqueraient un lot.
+
 ## Non vérifié
 
 Relecture par un locuteur hindi natif, parcours exhaustif de toutes les

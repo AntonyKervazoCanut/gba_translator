@@ -123,3 +123,17 @@ def test_battle_prefix_and_maximum_name_fit_the_second_line() -> None:
     text = patch.texts[0x277A12].replace('<0xFD><0x0F>', worst_name)
     assert all(line_width(line) <= 192 for line in text.split(r'\n'))
     assert len(patch.entries()) == 147
+
+
+def test_integrated_descriptor_keeps_all_structured_batches():
+    """Un ajout de lot ne doit pas masquer les routes des lots déjà intégrés."""
+    import yaml
+
+    descriptor = ROOT / 'languages/indie/lang.yaml'
+    document = yaml.compose(descriptor.read_text())
+    keys = [key.value for key, _ in document.value]
+    assert len(keys) == len(set(keys)), 'Clé YAML dupliquée'
+    config = yaml.safe_load(descriptor.read_text())
+    assert {'batch_02', 'hi03'} <= set(config['structured_text_patches'])
+    assert {'batch_02', 'hi03'} <= set(config['patches'])
+    assert config['text_aliases'] == 'languages/indie/data/hi01_preserved_sources.json'
