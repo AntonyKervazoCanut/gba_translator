@@ -54,3 +54,20 @@ def test_qualification_keeps_exclusions_and_certifies_nothing():
         assert table['base_references'] == []
         assert table['interior_references'] == []
         assert f"0x{int(table['offset'], 16):06X}" in text
+
+
+def test_routes_final_decision_matches_residual_report():
+    # Arrange
+    routes = (ROOT / 'docs/analysis/es/013_ROUTES.md').read_text(encoding='utf-8')
+    _, report = _load()
+    final = routes.split('## Décision finale après F-1047', 1)
+    # Assert : la clôture F-1044 garde les 60 exclusions conservatoires.
+    assert len(final) == 2, 'décision finale F-1044 absente de 013_ROUTES.md'
+    section = final[1]
+    routed = 20 + 124 + 25 + 6
+    assert f'**{routed} clés routées**' in section
+    residual = len(report['decorations']['keys']) + len(report['unrooted_system']['keys'])
+    assert residual == 60 and 'Ces 60 exclusions résiduelles, le fragment `4556F6`' in section
+    assert '**conservatoires**' in section and '512 octets' in section
+    for table in report['unrooted_system']['tables']:
+        assert f"`{int(table['offset'], 16):06X}`" in section

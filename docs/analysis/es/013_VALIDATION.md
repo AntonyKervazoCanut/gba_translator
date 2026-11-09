@@ -110,3 +110,20 @@ La reprise après clôture de D-1050 est consignée dans
 [013_QUALIFICATION.md](013_QUALIFICATION.md) : l'attente documentaire est levée,
 mais aucune certification supplémentaire n'est acquise. Les 60 exclusions
 résiduelles et le plafond contractuel 512 restent en vigueur.
+
+## Revalidation finale F-1044 après F-1047 (9 novembre 2026)
+
+Base `unbound` incluant ES-018, ES-020 (modification de `text_aliases.json`)
+et la qualification F-1047. Aucune route, contrat ni combined de production
+modifié par cette reprise ; seule la documentation de décision est complétée.
+
+- `prepare_es013_pipeline.py` : **175 sentinelles, 241 références**, comparaison
+  intégrale avant/après patches réussie sur la base actuelle.
+- `npx playwright test -c tests/e2e-playwright/es013-routes.config.ts` :
+  trois scénarios natifs réussis (résumé, natures, système), headless/offscreen,
+  sans sauvegarde en jeu. Captures attachées après assertions :
+  `attachment://a132f8d7-453f-4347-a5ab-874fa0dfa9b2`,
+  `attachment://02a15344-e4a0-460e-8819-3eec880aed9a`,
+  `attachment://dad79508-5807-4b5d-8846-1d93096c4457`.
+- Décision : les 60 exclusions résiduelles et le plafond 512 restent
+  conservatoires (voir [013_ROUTES.md](013_ROUTES.md)).

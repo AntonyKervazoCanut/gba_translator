@@ -61,5 +61,26 @@ ni navigation exhaustive ni connexion multijoueur. Aucune sauvegarde en jeu.
 Les captures sont temporaires hors dépôt et attachées après assertions.
 
 Les résultats de builds, tests, témoin FR et preuves sont consignés dans
-`013_VALIDATION.md` à l'issue de l'exécution locale. La qualification manquante
-des décorations interdit de présenter ce checkpoint comme une livraison complète.
+`013_VALIDATION.md` à l'issue de l'exécution locale.
+
+## Décision finale après F-1047
+
+F-1047 est clos sans certification supplémentaire
+([013_QUALIFICATION.md](013_QUALIFICATION.md)) : D-1050 a établi que le dossier
+de construction de la ROM EN canonique n'est pas obtenable par un canal autorisé,
+et les octets canoniques ne suffisent pas à établir les lecteurs restants.
+F-1044 livre donc l'acheminement des **175 clés routées** du tableau ci-dessus
+et maintient, sans nouvelle route ni contrat :
+
+- les 54 descriptions de décorations et le fragment `4556F6` (fenêtre, police
+  et budget non certifiés) ;
+- les six textes de tables `457898`, `457B80`, `458F94` sans racine établie,
+  qui restent textuels mais sans injection ;
+- le plafond contractuel de 512 octets pour gStringVar4, protégé par canaris,
+  sans revendication de capacité physique.
+
+Ces 60 exclusions résiduelles, le fragment `4556F6` et ce plafond sont
+**conservatoires** : ils ne qualifient pas
+les chaînes de données non textuelles. F-863 ne doit pas leur affecter de
+traduction de production tant qu'une preuve binaire reproductible des lecteurs
+et budgets n'est pas apportée.
