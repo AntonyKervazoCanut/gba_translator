@@ -26,6 +26,8 @@ patches:
   - repair_localized_lz77
   - repoint_stale
   - legendary_ritual
+  # ES-024 : noms d'habilidades en cellules fixes de 17 octets (sans pointeur).
+  - ability_names
   - font
   - status_abbrevs
   - status_badges

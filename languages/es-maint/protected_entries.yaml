@@ -11140,3 +11140,1161 @@ entries:
 - offset: "0x009100b0"
   name: "ES-022 : 0x009100B0"
   expected: "¡El Deseo Cura se cumplió\\npara <0xFD><0x13>!"
+- offset: '0x00a34f9e'
+  name: 'ES-024 : 0x00a34f9e'
+  expected: "La electricidad le da Velocidad."
+- offset: '0x00a34fbc'
+  name: 'ES-024 : 0x00a34fbc'
+  expected: "Reduce el daño con PS al máximo."
+- offset: '0x00a34fd7'
+  name: 'ES-024 : 0x00a34fd7'
+  expected: "Potencia los movimientos débiles."
+- offset: '0x00a34fec'
+  name: 'ES-024 : 0x00a34fec'
+  expected: "Sus mov. dañan al tipo Fantasma."
+- offset: '0x00a3500a'
+  name: 'ES-024 : 0x00a3500a'
+  expected: "Da golpes críticos más a menudo."
+- offset: '0x00a35029'
+  name: 'ES-024 : 0x00a35029'
+  expected: "Potencia los golpes críticos."
+- offset: '0x00a3503f'
+  name: 'ES-024 : 0x00a3503f'
+  expected: "Se cura al ser retirado."
+- offset: '0x00a35059'
+  name: 'ES-024 : 0x00a35059'
+  expected: "Sus mov. de estado van primero."
+- offset: '0x00a35071'
+  name: 'ES-024 : 0x00a35071'
+  expected: "Potencia los ataques de su tipo."
+- offset: '0x00a3508b'
+  name: 'ES-024 : 0x00a3508b'
+  expected: "Evita bajadas de Defensa."
+- offset: '0x00a350a7'
+  name: 'ES-024 : 0x00a350a7'
+  expected: "Devuelve los mov. de estado."
+- offset: '0x00a350be'
+  name: 'ES-024 : 0x00a350be'
+  expected: "Potencia los mov. con retroceso."
+- offset: '0x00a350d8'
+  name: 'ES-024 : 0x00a350d8'
+  expected: "Cambia efectos extra por poder."
+- offset: '0x00a350f8'
+  name: 'ES-024 : 0x00a350f8'
+  expected: "Potencia los puñetazos."
+- offset: '0x00a3510f'
+  name: 'ES-024 : 0x00a3510f'
+  expected: "Más potencia ante su mismo sexo."
+- offset: '0x00a3512e'
+  name: 'ES-024 : 0x00a3512e'
+  expected: "Potencia sus mov. con arena."
+- offset: '0x00a3514b'
+  name: 'ES-024 : 0x00a3514b'
+  expected: "Con sol, cambia PS por potencia."
+- offset: '0x00a3516c'
+  name: 'ES-024 : 0x00a3516c'
+  expected: "Protege del calor."
+- offset: '0x00a3517d'
+  name: 'ES-024 : 0x00a3517d'
+  expected: "Prefiere la lluvia al calor."
+- offset: '0x00a35197'
+  name: 'ES-024 : 0x00a35197'
+  expected: "Potencia mov. “poco eficaces”."
+- offset: '0x00a351ba'
+  name: 'ES-024 : 0x00a351ba'
+  expected: "Debilita los mov. supereficaces."
+- offset: '0x00a351d9'
+  name: 'ES-024 : 0x00a351d9'
+  expected: "Atraviesa barreras y niebla."
+- offset: '0x00a351fa'
+  name: 'ES-024 : 0x00a351fa'
+  expected: "Ajusta su poder según el rival."
+- offset: '0x00a3521a'
+  name: 'ES-024 : 0x00a3521a'
+  expected: "Recupera PS si está envenenado."
+- offset: '0x00a35233'
+  name: 'ES-024 : 0x00a35233'
+  expected: "Recupera algo de PS con granizo."
+- offset: '0x00a3524f'
+  name: 'ES-024 : 0x00a3524f'
+  expected: "Sube una estadística, baja otra."
+- offset: '0x00a3526f'
+  name: 'ES-024 : 0x00a3526f'
+  expected: "Cura su estado con lluvia."
+- offset: '0x00a3528e'
+  name: 'ES-024 : 0x00a3528e'
+  expected: "Puede curar el estado aliado."
+- offset: '0x00a352af'
+  name: 'ES-024 : 0x00a352af'
+  expected: "Sube Evasión con granizo."
+- offset: '0x00a352c4'
+  name: 'ES-024 : 0x00a352c4'
+  expected: "Sube Evasión si está confuso."
+- offset: '0x00a352dd'
+  name: 'ES-024 : 0x00a352dd'
+  expected: "Invoca granizo en combate."
+- offset: '0x00a352fc'
+  name: 'ES-024 : 0x00a352fc'
+  expected: "Sube Velocidad si sufre."
+- offset: '0x00a35314'
+  name: 'ES-024 : 0x00a35314'
+  expected: "Mov. Planta le suben el Ataque."
+- offset: '0x00a35333'
+  name: 'ES-024 : 0x00a35333'
+  expected: "Inmune al clima y a los polvos."
+- offset: '0x00a35351'
+  name: 'ES-024 : 0x00a35351'
+  expected: "Solo le dañan los ataques."
+- offset: '0x00a3536a'
+  name: 'ES-024 : 0x00a3536a'
+  expected: "Evita mov. de bombas y balas."
+- offset: '0x00a35386'
+  name: 'ES-024 : 0x00a35386'
+  expected: "Sus mov. Volador van primero."
+- offset: '0x00a353a3'
+  name: 'ES-024 : 0x00a353a3'
+  expected: "Debilitar a otro sube su Ataque."
+- offset: '0x00a353bb'
+  name: 'ES-024 : 0x00a353bb'
+  expected: "Al debilitarse, daña al rival."
+- offset: '0x00a353d5'
+  name: 'ES-024 : 0x00a353d5'
+  expected: "Puede anular un mov. del rival."
+- offset: '0x00a353ef'
+  name: 'ES-024 : 0x00a353ef'
+  expected: "Baja Vel. a quien le golpea."
+- offset: '0x00a3540e'
+  name: 'ES-024 : 0x00a3540e'
+  expected: "Se contagia por contacto."
+- offset: '0x00a35434'
+  name: 'ES-024 : 0x00a35434'
+  expected: "Sube Velocidad con arena."
+- offset: '0x00a35451'
+  name: 'ES-024 : 0x00a35451'
+  expected: "Actuar el último le da potencia."
+- offset: '0x00a3546b'
+  name: 'ES-024 : 0x00a3546b'
+  expected: "Todos los movimientos aciertan."
+- offset: '0x00a35488'
+  name: 'ES-024 : 0x00a35488'
+  expected: "Potencia mov. de aura y pulso."
+- offset: '0x00a354a5'
+  name: 'ES-024 : 0x00a354a5'
+  expected: "Potencia los mov. de contacto."
+- offset: '0x00a354c5'
+  name: 'ES-024 : 0x00a354c5'
+  expected: "Potencia los mordiscos."
+- offset: '0x00a354da'
+  name: 'ES-024 : 0x00a354da'
+  expected: "Sube la Precisión suya y aliada."
+- offset: '0x00a354fa'
+  name: 'ES-024 : 0x00a354fa'
+  expected: "Atrae el agua para subir At. Esp."
+- offset: '0x00a35518'
+  name: 'ES-024 : 0x00a35518'
+  expected: "Potencia los mov. Siniestro."
+- offset: '0x00a35533'
+  name: 'ES-024 : 0x00a35533'
+  expected: "Potencia los mov. Hada."
+- offset: '0x00a3554f'
+  name: 'ES-024 : 0x00a3554f'
+  expected: "Invierte las habilidades de aura."
+- offset: '0x00a35568'
+  name: 'ES-024 : 0x00a35568'
+  expected: "Los mov. Normal pasan a Hielo."
+- offset: '0x00a35581'
+  name: 'ES-024 : 0x00a35581'
+  expected: "Los mov. Normal pasan a Hada."
+- offset: '0x00a3559c'
+  name: 'ES-024 : 0x00a3559c'
+  expected: "Los mov. Normal pasan a Volador."
+- offset: '0x00a355b8'
+  name: 'ES-024 : 0x00a355b8'
+  expected: "Todos sus mov. pasan a Normal."
+- offset: '0x00a355d6'
+  name: 'ES-024 : 0x00a355d6'
+  expected: "Dobla Vel. si pierde su objeto."
+- offset: '0x00a355f5'
+  name: 'ES-024 : 0x00a355f5'
+  expected: "Duplica cambios de estadísticas."
+- offset: '0x00a3560b'
+  name: 'ES-024 : 0x00a3560b'
+  expected: "Ignora los cambios del rival."
+- offset: '0x00a35627'
+  name: 'ES-024 : 0x00a35627'
+  expected: "Sube su Ataque ante bajadas."
+- offset: '0x00a35645'
+  name: 'ES-024 : 0x00a35645'
+  expected: "Sube su At. Esp. ante bajadas."
+- offset: '0x00a35664'
+  name: 'ES-024 : 0x00a35664'
+  expected: "Se desanima con la mitad de PS."
+- offset: '0x00a35679'
+  name: 'ES-024 : 0x00a35679'
+  expected: "Tarda en arrancar."
+- offset: '0x00a35695'
+  name: 'ES-024 : 0x00a35695'
+  expected: "Sube Ataque si está envenenado."
+- offset: '0x00a356b1'
+  name: 'ES-024 : 0x00a356b1'
+  expected: "Sube At. Esp. si está quemado."
+- offset: '0x00a356cc'
+  name: 'ES-024 : 0x00a356cc'
+  expected: "Reduce a mitad el daño físico."
+- offset: '0x00a356e4'
+  name: 'ES-024 : 0x00a356e4'
+  expected: "Esquiva mejor mov. de estado."
+- offset: '0x00a356fd'
+  name: 'ES-024 : 0x00a356fd'
+  expected: "Adopta el tipo del movimiento."
+- offset: '0x00a35719'
+  name: 'ES-024 : 0x00a35719'
+  expected: "Golpea otra vez, más débil."
+- offset: '0x00a35738'
+  name: 'ES-024 : 0x00a35738'
+  expected: "Sus mov. ignoran habilidades."
+- offset: '0x00a35750'
+  name: 'ES-024 : 0x00a35750'
+  expected: "Cambia de forma a mitad de PS."
+- offset: '0x00a3576a'
+  name: 'ES-024 : 0x00a3576a'
+  expected: "Se transforma al debilitar."
+- offset: '0x00a35781'
+  name: 'ES-024 : 0x00a35781'
+  expected: "Vencer sube su mejor estadística."
+- offset: '0x00a3579f'
+  name: 'ES-024 : 0x00a3579f'
+  expected: "Puede envenenar a cualquier tipo."
+- offset: '0x00a357b4'
+  name: 'ES-024 : 0x00a357b4'
+  expected: "Aguanta un golpe sin sufrir daño."
+- offset: '0x00a357d2'
+  name: 'ES-024 : 0x00a357d2'
+  expected: "Se retira a mitad de PS."
+- offset: '0x00a357ee'
+  name: 'ES-024 : 0x00a357ee'
+  expected: "Resiste contacto. Débil a Fuego."
+- offset: '0x00a35825'
+  name: 'ES-024 : 0x00a35825'
+  expected: "Cambia de forma a mitad de PS."
+- offset: '0x00a3583f'
+  name: 'ES-024 : 0x00a3583f'
+  expected: "Su tipo cambia según el Disco."
+- offset: '0x00a3585d'
+  name: 'ES-024 : 0x00a3585d'
+  expected: "Forma un banco con muchos PS."
+- offset: '0x00a35876'
+  name: 'ES-024 : 0x00a35876'
+  expected: "Reduce el daño con PS al máximo."
+- offset: '0x00a35891'
+  name: 'ES-024 : 0x00a35891'
+  expected: "Baja su escudo a mitad de PS."
+- offset: '0x00a358af'
+  name: 'ES-024 : 0x00a358af'
+  expected: "Sube Velocidad con granizo."
+- offset: '0x00a358c5'
+  name: 'ES-024 : 0x00a358c5'
+  expected: "Debilitar a otro sube su At. Esp."
+- offset: '0x00a358de'
+  name: 'ES-024 : 0x00a358de'
+  expected: "Sube Defensa al recibir un golpe."
+- offset: '0x00a358fb'
+  name: 'ES-024 : 0x00a358fb'
+  expected: "Potencia los mov. Acero."
+- offset: '0x00a35917'
+  name: 'ES-024 : 0x00a35917'
+  expected: "Prioriza los mov. curativos."
+- offset: '0x00a35938'
+  name: 'ES-024 : 0x00a35938'
+  expected: "Potencia Agua. Evita quemaduras."
+- offset: '0x00a3595a'
+  name: 'ES-024 : 0x00a3595a'
+  expected: "Golpes Agua le suben Defensa."
+- offset: '0x00a35979'
+  name: 'ES-024 : 0x00a35979'
+  expected: "Suele actuar el último."
+- offset: '0x00a3598d'
+  name: 'ES-024 : 0x00a3598d'
+  expected: "Su tipo cambia según la Tabla."
+- offset: '0x00a359af'
+  name: 'ES-024 : 0x00a359af'
+  expected: "Crea un campo eléctrico."
+- offset: '0x00a359cc'
+  name: 'ES-024 : 0x00a359cc'
+  expected: "Crea un campo de hierba."
+- offset: '0x00a359e6'
+  name: 'ES-024 : 0x00a359e6'
+  expected: "Crea un campo de niebla."
+- offset: '0x00a359ff'
+  name: 'ES-024 : 0x00a359ff'
+  expected: "Crea un campo psíquico."
+- offset: '0x00a35a1a'
+  name: 'ES-024 : 0x00a35a1a'
+  expected: "Sube Vel. en campo eléctrico."
+- offset: '0x00a35a3c'
+  name: 'ES-024 : 0x00a35a3c'
+  expected: "Sube Defensa en campo de hierba."
+- offset: '0x00a35a5b'
+  name: 'ES-024 : 0x00a35a5b'
+  expected: "Ataque al máximo tras un crítico."
+- offset: '0x00a35a7e'
+  name: 'ES-024 : 0x00a35a7e'
+  expected: "Intuye movimientos supereficaces."
+- offset: '0x00a35a9c'
+  name: 'ES-024 : 0x00a35a9c'
+  expected: "Revela el mejor mov. del rival."
+- offset: '0x00a35abf'
+  name: 'ES-024 : 0x00a35abf'
+  expected: "Revela el objeto del rival."
+- offset: '0x00a35adc'
+  name: 'ES-024 : 0x00a35adc'
+  expected: "Invierte cambios de estadísticas."
+- offset: '0x00a35af3'
+  name: 'ES-024 : 0x00a35af3'
+  expected: "El rival no puede comer Bayas."
+- offset: '0x00a35b16'
+  name: 'ES-024 : 0x00a35b16'
+  expected: "Si le golpean, +Vel. y -Def."
+- offset: '0x00a35b36'
+  name: 'ES-024 : 0x00a35b36'
+  expected: "Duplica su peso."
+- offset: '0x00a35b46'
+  name: 'ES-024 : 0x00a35b46'
+  expected: "Reduce su peso a la mitad."
+- offset: '0x00a35b55'
+  name: 'ES-024 : 0x00a35b55'
+  expected: "Sube Velocidad al retroceder."
+- offset: '0x00a35b6d'
+  name: 'ES-024 : 0x00a35b6d'
+  expected: "Se transforma al entrar."
+- offset: '0x00a35b8e'
+  name: 'ES-024 : 0x00a35b8e'
+  expected: "Golpes Siniestro le suben Ataque."
+- offset: '0x00a35bab'
+  name: 'ES-024 : 0x00a35bab'
+  expected: "Ciertos tipos le suben Velocidad."
+- offset: '0x00a35bc9'
+  name: 'ES-024 : 0x00a35bc9'
+  expected: "Da críticos a los envenenados."
+- offset: '0x00a35be8'
+  name: 'ES-024 : 0x00a35be8'
+  expected: "Protege de problemas mentales."
+- offset: '0x00a35c0a'
+  name: 'ES-024 : 0x00a35c0a'
+  expected: "Evita estados al tipo Planta."
+- offset: '0x00a35c2c'
+  name: 'ES-024 : 0x00a35c2c'
+  expected: "Protege del estado con sol."
+- offset: '0x00a35c4d'
+  name: 'ES-024 : 0x00a35c4d'
+  expected: "No puede usar objetos."
+- offset: '0x00a35c5e'
+  name: 'ES-024 : 0x00a35c5e'
+  expected: "Potencia al equipo con sol."
+- offset: '0x00a35c79'
+  name: 'ES-024 : 0x00a35c79'
+  expected: "Daña a los rivales dormidos."
+- offset: '0x00a35c8e'
+  name: 'ES-024 : 0x00a35c8e'
+  expected: "Roba el objeto del atacante."
+- offset: '0x00a35caa'
+  name: 'ES-024 : 0x00a35caa'
+  expected: "Debilita mov. sin contacto."
+- offset: '0x00a35cc5'
+  name: 'ES-024 : 0x00a35cc5'
+  expected: "Puede envenenar al contacto."
+- offset: '0x00a35ce0'
+  name: 'ES-024 : 0x00a35ce0'
+  expected: "Puede robar un objeto al atacar."
+- offset: '0x00a35d03'
+  name: 'ES-024 : 0x00a35d03'
+  expected: "Cambia de forma al atacar."
+- offset: '0x00a35d21'
+  name: 'ES-024 : 0x00a35d21'
+  expected: "Invoca una lluvia torrencial."
+- offset: '0x00a35d3c'
+  name: 'ES-024 : 0x00a35d3c'
+  expected: "Invoca un sol abrasador."
+- offset: '0x00a35d5e'
+  name: 'ES-024 : 0x00a35d5e'
+  expected: "Invoca turbulencias misteriosas."
+- offset: '0x00a35d80'
+  name: 'ES-024 : 0x00a35d80'
+  expected: "Sube At. Esp. a mitad de PS."
+- offset: '0x00a35d9b'
+  name: 'ES-024 : 0x00a35d9b'
+  expected: "Nunca entra en contacto."
+- offset: '0x00a35db0'
+  name: 'ES-024 : 0x00a35db0'
+  expected: "Sus mov. de sonido pasan a Agua."
+- offset: '0x00a35de6'
+  name: 'ES-024 : 0x00a35de6'
+  expected: "Al debilitarse, daña al rival."
+- offset: '0x00a35e00'
+  name: 'ES-024 : 0x00a35e00'
+  expected: "Bloquea mov. con prioridad."
+- offset: '0x00a35e17'
+  name: 'ES-024 : 0x00a35e17'
+  expected: "Come las Bayas antes."
+- offset: '0x00a35e2b'
+  name: 'ES-024 : 0x00a35e2b'
+  expected: "Recoge Miel tras los combates."
+- offset: '0x00a35e48'
+  name: 'ES-024 : 0x00a35e48'
+  expected: "Reduce el daño a los aliados."
+- offset: '0x00a35e67'
+  name: 'ES-024 : 0x00a35e67'
+  expected: "Puede recuperar Bayas usadas."
+- offset: '0x00a35e84'
+  name: 'ES-024 : 0x00a35e84'
+  expected: "Evita los mov. de sus aliados."
+- offset: '0x00a35ea1'
+  name: 'ES-024 : 0x00a35ea1'
+  expected: "Entra al combate disfrazado."
+- offset: '0x00a35eba'
+  name: 'ES-024 : 0x00a35eba'
+  expected: "Comer Bayas le restaura PS."
+- offset: '0x00a35ed6'
+  name: 'ES-024 : 0x00a35ed6'
+  expected: "Cede su objeto al aliado sin él."
+- offset: '0x00a35ef4'
+  name: 'ES-024 : 0x00a35ef4'
+  expected: "Dobla el daño a los relevos."
+- offset: '0x00a35f14'
+  name: 'ES-024 : 0x00a35f14'
+  expected: "Actúa como si durmiera."
+- offset: '0x00a35f27'
+  name: 'ES-024 : 0x00a35f27'
+  expected: "Copia los mov. de baile."
+- offset: '0x00a35f3b'
+  name: 'ES-024 : 0x00a35f3b'
+  expected: "Potencia a los aliados."
+- offset: '0x00a35f4d'
+  name: 'ES-024 : 0x00a35f4d'
+  expected: "Hereda la habilidad aliada."
+- offset: '0x00a35f6f'
+  name: 'ES-024 : 0x00a35f6f'
+  expected: "Potencia golpes supereficaces."
+- offset: '0x00a35f8f'
+  name: 'ES-024 : 0x00a35f8f'
+  expected: "Mov. Normal pasan a Eléctrico."
+- offset: '0x00a35fad'
+  name: 'ES-024 : 0x00a35fad'
+  expected: "Sube Ataque al entrar."
+- offset: '0x00a35fc2'
+  name: 'ES-024 : 0x00a35fc2'
+  expected: "Sube Defensa al entrar."
+- offset: '0x00a35fd8'
+  name: 'ES-024 : 0x00a35fd8'
+  expected: "Recoge la 1.ª Poké Ball fallida."
+- offset: '0x00a35ff8'
+  name: 'ES-024 : 0x00a35ff8'
+  expected: "Golpeado, baja Vel. a todos."
+- offset: '0x00a3601a'
+  name: 'ES-024 : 0x00a3601a'
+  expected: "Refleja bajadas de estadísticas."
+- offset: '0x00a36037'
+  name: 'ES-024 : 0x00a36037'
+  expected: "Escupe presas si le golpean."
+- offset: '0x00a36057'
+  name: 'ES-024 : 0x00a36057'
+  expected: "Sus mov. no se desvían."
+- offset: '0x00a36071'
+  name: 'ES-024 : 0x00a36071'
+  expected: "Fuego y Agua le suben Velocidad."
+- offset: '0x00a36092'
+  name: 'ES-024 : 0x00a36092'
+  expected: "Potencia y resiste mov. sonoros."
+- offset: '0x00a360af'
+  name: 'ES-024 : 0x00a360af'
+  expected: "Si le golpean, invoca arena."
+- offset: '0x00a360cd'
+  name: 'ES-024 : 0x00a360cd'
+  expected: "Reduce a la mitad daño especial."
+- offset: '0x00a360e4'
+  name: 'ES-024 : 0x00a360e4'
+  expected: "Duplica el efecto de las Bayas."
+- offset: '0x00a360fb'
+  name: 'ES-024 : 0x00a360fb'
+  expected: "Para golpe físico; granizo repara"
+- offset: '0x00a3611b'
+  name: 'ES-024 : 0x00a3611b'
+  expected: "Potencia los mov. de aliados."
+- offset: '0x00a36131'
+  name: 'ES-024 : 0x00a36131'
+  expected: "Cambia de tipo según el campo."
+- offset: '0x00a3614c'
+  name: 'ES-024 : 0x00a3614c'
+  expected: "Anula las pantallas al entrar."
+- offset: '0x00a3616a'
+  name: 'ES-024 : 0x00a3616a'
+  expected: "Potencia mov. Acero de su lado."
+- offset: '0x00a3618b'
+  name: 'ES-024 : 0x00a3618b'
+  expected: "Contagia Canto Mortal al tocar."
+- offset: '0x00a361ac'
+  name: 'ES-024 : 0x00a361ac'
+  expected: "Cambia habilidades al contacto."
+- offset: '0x00a361c9'
+  name: 'ES-024 : 0x00a361c9'
+  expected: "Sube Ataque, pero un solo mov."
+- offset: '0x00a361ea'
+  name: 'ES-024 : 0x00a361ea'
+  expected: "Anula todas las habilidades."
+- offset: '0x00a36207'
+  name: 'ES-024 : 0x00a36207'
+  expected: "Protege al equipo del veneno."
+- offset: '0x00a36222'
+  name: 'ES-024 : 0x00a36222'
+  expected: "Cambia de forma cada turno."
+- offset: '0x00a3623a'
+  name: 'ES-024 : 0x00a3623a'
+  expected: "Su contacto ignora Protección."
+- offset: '0x00a36258'
+  name: 'ES-024 : 0x00a36258'
+  expected: "Potencia los mov. Dragón."
+- offset: '0x00a36275'
+  name: 'ES-024 : 0x00a36275'
+  expected: "Potencia los mov. Eléctrico."
+- offset: '0x00a36294'
+  name: 'ES-024 : 0x00a36294'
+  expected: "Debilitar a otro sube su At. Esp."
+- offset: '0x00a362ad'
+  name: 'ES-024 : 0x00a362ad'
+  expected: "Nerviosismo y Relincho Negro."
+- offset: '0x00a362ca'
+  name: 'ES-024 : 0x00a362ca'
+  expected: "Nerviosismo y Relincho Blanco."
+- offset: '0x00a362eb'
+  name: 'ES-024 : 0x00a362eb'
+  expected: "A veces actúa más rápido."
+- offset: '0x00a36304'
+  name: 'ES-024 : 0x00a36304'
+  expected: "Reinicia los cambios aliados."
+- offset: '0x00a36320'
+  name: 'ES-024 : 0x00a36320'
+  expected: "Anula el agua para subir At. Esp."
+- offset: '0x00a36343'
+  name: 'ES-024 : 0x00a36343'
+  expected: "Sus mov. Planta van primero."
+- offset: '0x00a3635f'
+  name: 'ES-024 : 0x00a3635f'
+  expected: "Sus mov. de cola van primero."
+- offset: '0x00a36375'
+  name: 'ES-024 : 0x00a36375'
+  expected: "Sus mov. de taladro dan críticos."
+- offset: '0x00a363a9'
+  name: 'ES-024 : 0x00a363a9'
+  expected: "Hedor"
+- offset: '0x00a363ba'
+  name: 'ES-024 : 0x00a363ba'
+  expected: "Llovizna"
+- offset: '0x00a363cb'
+  name: 'ES-024 : 0x00a363cb'
+  expected: "Impulso"
+- offset: '0x00a363dc'
+  name: 'ES-024 : 0x00a363dc'
+  expected: "Armadura Batalla"
+- offset: '0x00a363ed'
+  name: 'ES-024 : 0x00a363ed'
+  expected: "Robustez"
+- offset: '0x00a363fe'
+  name: 'ES-024 : 0x00a363fe'
+  expected: "Humedad"
+- offset: '0x00a3640f'
+  name: 'ES-024 : 0x00a3640f'
+  expected: "Flexibilidad"
+- offset: '0x00a36420'
+  name: 'ES-024 : 0x00a36420'
+  expected: "Velo Arena"
+- offset: '0x00a36431'
+  name: 'ES-024 : 0x00a36431'
+  expected: "Elec. Estát."
+- offset: '0x00a36442'
+  name: 'ES-024 : 0x00a36442'
+  expected: "Absorbe Elec"
+- offset: '0x00a36453'
+  name: 'ES-024 : 0x00a36453'
+  expected: "Absorbe Agua"
+- offset: '0x00a36464'
+  name: 'ES-024 : 0x00a36464'
+  expected: "Despiste"
+- offset: '0x00a36475'
+  name: 'ES-024 : 0x00a36475'
+  expected: "Aclimatación"
+- offset: '0x00a36486'
+  name: 'ES-024 : 0x00a36486'
+  expected: "Ojo Compuesto"
+- offset: '0x00a36497'
+  name: 'ES-024 : 0x00a36497'
+  expected: "Insomnio"
+- offset: '0x00a364a8'
+  name: 'ES-024 : 0x00a364a8'
+  expected: "Cambio Color"
+- offset: '0x00a364b9'
+  name: 'ES-024 : 0x00a364b9'
+  expected: "Inmunidad"
+- offset: '0x00a364ca'
+  name: 'ES-024 : 0x00a364ca'
+  expected: "Absorbe Fuego"
+- offset: '0x00a364db'
+  name: 'ES-024 : 0x00a364db'
+  expected: "Polvo Escudo"
+- offset: '0x00a364ec'
+  name: 'ES-024 : 0x00a364ec'
+  expected: "Ritmo Propio"
+- offset: '0x00a364fd'
+  name: 'ES-024 : 0x00a364fd'
+  expected: "Ventosas"
+- offset: '0x00a3650e'
+  name: 'ES-024 : 0x00a3650e'
+  expected: "Intimidación"
+- offset: '0x00a3651f'
+  name: 'ES-024 : 0x00a3651f'
+  expected: "Sombra Trampa"
+- offset: '0x00a36530'
+  name: 'ES-024 : 0x00a36530'
+  expected: "Piel Tosca"
+- offset: '0x00a36541'
+  name: 'ES-024 : 0x00a36541'
+  expected: "Superguarda"
+- offset: '0x00a36552'
+  name: 'ES-024 : 0x00a36552'
+  expected: "Levitación"
+- offset: '0x00a36563'
+  name: 'ES-024 : 0x00a36563'
+  expected: "Efecto Espora"
+- offset: '0x00a36574'
+  name: 'ES-024 : 0x00a36574'
+  expected: "Sincronía"
+- offset: '0x00a36585'
+  name: 'ES-024 : 0x00a36585'
+  expected: "Cuerpo Puro"
+- offset: '0x00a36596'
+  name: 'ES-024 : 0x00a36596'
+  expected: "Cura Natural"
+- offset: '0x00a365a7'
+  name: 'ES-024 : 0x00a365a7'
+  expected: "Pararrayos"
+- offset: '0x00a365b8'
+  name: 'ES-024 : 0x00a365b8'
+  expected: "Dicha"
+- offset: '0x00a365c9'
+  name: 'ES-024 : 0x00a365c9'
+  expected: "Nado Rápido"
+- offset: '0x00a365da'
+  name: 'ES-024 : 0x00a365da'
+  expected: "Clorofila"
+- offset: '0x00a365eb'
+  name: 'ES-024 : 0x00a365eb'
+  expected: "Iluminación"
+- offset: '0x00a365fc'
+  name: 'ES-024 : 0x00a365fc'
+  expected: "Rastro"
+- offset: '0x00a3660d'
+  name: 'ES-024 : 0x00a3660d'
+  expected: "Potencia"
+- offset: '0x00a3661e'
+  name: 'ES-024 : 0x00a3661e'
+  expected: "Punto Tóxico"
+- offset: '0x00a3662f'
+  name: 'ES-024 : 0x00a3662f'
+  expected: "Foco Interno"
+- offset: '0x00a36640'
+  name: 'ES-024 : 0x00a36640'
+  expected: "Escudo Magma"
+- offset: '0x00a36651'
+  name: 'ES-024 : 0x00a36651'
+  expected: "Velo Agua"
+- offset: '0x00a36662'
+  name: 'ES-024 : 0x00a36662'
+  expected: "Imán"
+- offset: '0x00a36673'
+  name: 'ES-024 : 0x00a36673'
+  expected: "Insonorizar"
+- offset: '0x00a36684'
+  name: 'ES-024 : 0x00a36684'
+  expected: "Cura Lluvia"
+- offset: '0x00a36695'
+  name: 'ES-024 : 0x00a36695'
+  expected: "Chorro Arena"
+- offset: '0x00a366a6'
+  name: 'ES-024 : 0x00a366a6'
+  expected: "Presión"
+- offset: '0x00a366b7'
+  name: 'ES-024 : 0x00a366b7'
+  expected: "Sebo"
+- offset: '0x00a366c8'
+  name: 'ES-024 : 0x00a366c8'
+  expected: "Madrugar"
+- offset: '0x00a366d9'
+  name: 'ES-024 : 0x00a366d9'
+  expected: "Cuerpo Llama"
+- offset: '0x00a366ea'
+  name: 'ES-024 : 0x00a366ea'
+  expected: "Fuga"
+- offset: '0x00a366fb'
+  name: 'ES-024 : 0x00a366fb'
+  expected: "Vista Lince"
+- offset: '0x00a3670c'
+  name: 'ES-024 : 0x00a3670c'
+  expected: "Corte Fuerte"
+- offset: '0x00a3671d'
+  name: 'ES-024 : 0x00a3671d'
+  expected: "Recogida"
+- offset: '0x00a3672e'
+  name: 'ES-024 : 0x00a3672e'
+  expected: "Ausente"
+- offset: '0x00a3673f'
+  name: 'ES-024 : 0x00a3673f'
+  expected: "Entusiasmo"
+- offset: '0x00a36750'
+  name: 'ES-024 : 0x00a36750'
+  expected: "Gran Encanto"
+- offset: '0x00a36761'
+  name: 'ES-024 : 0x00a36761'
+  expected: "Más"
+- offset: '0x00a36772'
+  name: 'ES-024 : 0x00a36772'
+  expected: "Menos"
+- offset: '0x00a36783'
+  name: 'ES-024 : 0x00a36783'
+  expected: "Predicción"
+- offset: '0x00a36794'
+  name: 'ES-024 : 0x00a36794'
+  expected: "Viscosidad"
+- offset: '0x00a367a5'
+  name: 'ES-024 : 0x00a367a5'
+  expected: "Mudar"
+- offset: '0x00a367b6'
+  name: 'ES-024 : 0x00a367b6'
+  expected: "Agallas"
+- offset: '0x00a367c7'
+  name: 'ES-024 : 0x00a367c7'
+  expected: "Escama Especial"
+- offset: '0x00a367d8'
+  name: 'ES-024 : 0x00a367d8'
+  expected: "Lodo Líquido"
+- offset: '0x00a367e9'
+  name: 'ES-024 : 0x00a367e9'
+  expected: "Espesura"
+- offset: '0x00a367fa'
+  name: 'ES-024 : 0x00a367fa'
+  expected: "Mar Llamas"
+- offset: '0x00a3680b'
+  name: 'ES-024 : 0x00a3680b'
+  expected: "Torrente"
+- offset: '0x00a3681c'
+  name: 'ES-024 : 0x00a3681c'
+  expected: "Enjambre"
+- offset: '0x00a3682d'
+  name: 'ES-024 : 0x00a3682d'
+  expected: "Cabeza Roca"
+- offset: '0x00a3683e'
+  name: 'ES-024 : 0x00a3683e'
+  expected: "Sequía"
+- offset: '0x00a3684f'
+  name: 'ES-024 : 0x00a3684f'
+  expected: "Trampa Arena"
+- offset: '0x00a36871'
+  name: 'ES-024 : 0x00a36871'
+  expected: "Mandíbula Dragón"
+- offset: '0x00a36882'
+  name: 'ES-024 : 0x00a36882'
+  expected: "Gas Reactivo"
+- offset: '0x00a36893'
+  name: 'ES-024 : 0x00a36893'
+  expected: "Caparazón"
+- offset: '0x00a368a4'
+  name: 'ES-024 : 0x00a368a4'
+  expected: "Mutapetito"
+- offset: '0x00a368c6'
+  name: 'ES-024 : 0x00a368c6'
+  expected: "Velo Dulce"
+- offset: '0x00a368d7'
+  name: 'ES-024 : 0x00a368d7'
+  expected: "Encadenado"
+- offset: '0x00a368e8'
+  name: 'ES-024 : 0x00a368e8'
+  expected: "Electromotor"
+- offset: '0x00a368f9'
+  name: 'ES-024 : 0x00a368f9'
+  expected: "Multiescamas"
+- offset: '0x00a3690a'
+  name: 'ES-024 : 0x00a3690a'
+  expected: "Experto"
+- offset: '0x00a3691b'
+  name: 'ES-024 : 0x00a3691b'
+  expected: "Intrépido"
+- offset: '0x00a3692c'
+  name: 'ES-024 : 0x00a3692c'
+  expected: "Afortunado"
+- offset: '0x00a3693d'
+  name: 'ES-024 : 0x00a3693d'
+  expected: "Francotirador"
+- offset: '0x00a3694e'
+  name: 'ES-024 : 0x00a3694e'
+  expected: "Regeneración"
+- offset: '0x00a3695f'
+  name: 'ES-024 : 0x00a3695f'
+  expected: "Bromista"
+- offset: '0x00a36970'
+  name: 'ES-024 : 0x00a36970'
+  expected: "Adaptable"
+- offset: '0x00a36981'
+  name: 'ES-024 : 0x00a36981'
+  expected: "Sacapecho"
+- offset: '0x00a36992'
+  name: 'ES-024 : 0x00a36992'
+  expected: "Espejo Mágico"
+- offset: '0x00a369a3'
+  name: 'ES-024 : 0x00a369a3'
+  expected: "Audaz"
+- offset: '0x00a369b4'
+  name: 'ES-024 : 0x00a369b4'
+  expected: "Potencia Bruta"
+- offset: '0x00a369c5'
+  name: 'ES-024 : 0x00a369c5'
+  expected: "Puño Férreo"
+- offset: '0x00a369d6'
+  name: 'ES-024 : 0x00a369d6'
+  expected: "Rivalidad"
+- offset: '0x00a369e7'
+  name: 'ES-024 : 0x00a369e7'
+  expected: "Poder Arena"
+- offset: '0x00a369f8'
+  name: 'ES-024 : 0x00a369f8'
+  expected: "Poder Solar"
+- offset: '0x00a36a09'
+  name: 'ES-024 : 0x00a36a09'
+  expected: "Ignífugo"
+- offset: '0x00a36a1a'
+  name: 'ES-024 : 0x00a36a1a'
+  expected: "Piel Seca"
+- offset: '0x00a36a2b'
+  name: 'ES-024 : 0x00a36a2b'
+  expected: "Cromolente"
+- offset: '0x00a36a3c'
+  name: 'ES-024 : 0x00a36a3c'
+  expected: "Puño Invisible"
+- offset: '0x00a36a4d'
+  name: 'ES-024 : 0x00a36a4d'
+  expected: "Filtro"
+- offset: '0x00a36a5e'
+  name: 'ES-024 : 0x00a36a5e'
+  expected: "Allanamiento"
+- offset: '0x00a36a6f'
+  name: 'ES-024 : 0x00a36a6f'
+  expected: "Descarga"
+- offset: '0x00a36a80'
+  name: 'ES-024 : 0x00a36a80'
+  expected: "Antídoto"
+- offset: '0x00a36a91'
+  name: 'ES-024 : 0x00a36a91'
+  expected: "Gélido"
+- offset: '0x00a36aa2'
+  name: 'ES-024 : 0x00a36aa2'
+  expected: "Veleta"
+- offset: '0x00a36ab3'
+  name: 'ES-024 : 0x00a36ab3'
+  expected: "Hidratación"
+- offset: '0x00a36ac4'
+  name: 'ES-024 : 0x00a36ac4'
+  expected: "Alma Cura"
+- offset: '0x00a36ad5'
+  name: 'ES-024 : 0x00a36ad5'
+  expected: "Manto Níveo"
+- offset: '0x00a36ae6'
+  name: 'ES-024 : 0x00a36ae6'
+  expected: "Tumbos"
+- offset: '0x00a36af7'
+  name: 'ES-024 : 0x00a36af7'
+  expected: "Nevada"
+- offset: '0x00a36b08'
+  name: 'ES-024 : 0x00a36b08'
+  expected: "Pies Rápidos"
+- offset: '0x00a36b19'
+  name: 'ES-024 : 0x00a36b19'
+  expected: "Herbívoro"
+- offset: '0x00a36b2a'
+  name: 'ES-024 : 0x00a36b2a'
+  expected: "Funda"
+- offset: '0x00a36b3b'
+  name: 'ES-024 : 0x00a36b3b'
+  expected: "Muro Mágico"
+- offset: '0x00a36b4c'
+  name: 'ES-024 : 0x00a36b4c'
+  expected: "Antibalas"
+- offset: '0x00a36b5d'
+  name: 'ES-024 : 0x00a36b5d'
+  expected: "Alas Vendaval"
+- offset: '0x00a36b6e'
+  name: 'ES-024 : 0x00a36b6e'
+  expected: "Autoestima"
+- offset: '0x00a36b7f'
+  name: 'ES-024 : 0x00a36b7f'
+  expected: "Detonación"
+- offset: '0x00a36b90'
+  name: 'ES-024 : 0x00a36b90'
+  expected: "Cuerpo Maldito"
+- offset: '0x00a36ba1'
+  name: 'ES-024 : 0x00a36ba1'
+  expected: "Baba"
+- offset: '0x00a36bb2'
+  name: 'ES-024 : 0x00a36bb2'
+  expected: "Momia"
+- offset: '0x00a36bc3'
+  name: 'ES-024 : 0x00a36bc3'
+  expected: "Relincho Negro"
+- offset: '0x00a36bd4'
+  name: 'ES-024 : 0x00a36bd4'
+  expected: "Ímpetu Arena"
+- offset: '0x00a36be5'
+  name: 'ES-024 : 0x00a36be5'
+  expected: "Cálculo Final"
+- offset: '0x00a36bf6'
+  name: 'ES-024 : 0x00a36bf6'
+  expected: "Indefenso"
+- offset: '0x00a36c07'
+  name: 'ES-024 : 0x00a36c07'
+  expected: "Megadisparador"
+- offset: '0x00a36c18'
+  name: 'ES-024 : 0x00a36c18'
+  expected: "Garra Dura"
+- offset: '0x00a36c29'
+  name: 'ES-024 : 0x00a36c29'
+  expected: "Mandíbula Fuerte"
+- offset: '0x00a36c3a'
+  name: 'ES-024 : 0x00a36c3a'
+  expected: "Tinovictoria"
+- offset: '0x00a36c4b'
+  name: 'ES-024 : 0x00a36c4b'
+  expected: "Colector"
+- offset: '0x00a36c5c'
+  name: 'ES-024 : 0x00a36c5c'
+  expected: "Aura Oscura"
+- offset: '0x00a36c6d'
+  name: 'ES-024 : 0x00a36c6d'
+  expected: "Aura Feérica"
+- offset: '0x00a36c7e'
+  name: 'ES-024 : 0x00a36c7e'
+  expected: "Rompeaura"
+- offset: '0x00a36c8f'
+  name: 'ES-024 : 0x00a36c8f'
+  expected: "Piel Helada"
+- offset: '0x00a36ca0'
+  name: 'ES-024 : 0x00a36ca0'
+  expected: "Piel Feérica"
+- offset: '0x00a36cb1'
+  name: 'ES-024 : 0x00a36cb1'
+  expected: "Piel Celeste"
+- offset: '0x00a36cc2'
+  name: 'ES-024 : 0x00a36cc2'
+  expected: "Normalidad"
+- offset: '0x00a36cd3'
+  name: 'ES-024 : 0x00a36cd3'
+  expected: "Liviano"
+- offset: '0x00a36cf5'
+  name: 'ES-024 : 0x00a36cf5'
+  expected: "Ignorante"
+- offset: '0x00a36d06'
+  name: 'ES-024 : 0x00a36d06'
+  expected: "Competitivo"
+- offset: '0x00a36d17'
+  name: 'ES-024 : 0x00a36d17'
+  expected: "Tenacidad"
+- offset: '0x00a36d28'
+  name: 'ES-024 : 0x00a36d28'
+  expected: "Flaqueza"
+- offset: '0x00a36d39'
+  name: 'ES-024 : 0x00a36d39'
+  expected: "Inicio Lento"
+- offset: '0x00a36d4a'
+  name: 'ES-024 : 0x00a36d4a'
+  expected: "Ímpetu Tóxico"
+- offset: '0x00a36d5b'
+  name: 'ES-024 : 0x00a36d5b'
+  expected: "Ímpetu Ardiente"
+- offset: '0x00a36d6c'
+  name: 'ES-024 : 0x00a36d6c'
+  expected: "Pelaje Recio"
+- offset: '0x00a36d7d'
+  name: 'ES-024 : 0x00a36d7d'
+  expected: "Piel Milagro"
+- offset: '0x00a36d8e'
+  name: 'ES-024 : 0x00a36d8e'
+  expected: "Mutatipo"
+- offset: '0x00a36d9f'
+  name: 'ES-024 : 0x00a36d9f'
+  expected: "Amor Filial"
+- offset: '0x00a36db0'
+  name: 'ES-024 : 0x00a36db0'
+  expected: "Rompemoldes"
+- offset: '0x00a36dc1'
+  name: 'ES-024 : 0x00a36dc1'
+  expected: "Unidad Ecuestre"
+- offset: '0x00a36dd2'
+  name: 'ES-024 : 0x00a36dd2'
+  expected: "Unidad Ecuestre"
+- offset: '0x00a36de3'
+  name: 'ES-024 : 0x00a36de3'
+  expected: "Modo Daruma"
+- offset: '0x00a36df4'
+  name: 'ES-024 : 0x00a36df4'
+  expected: "Fuerte Afecto"
+- offset: '0x00a36e05'
+  name: 'ES-024 : 0x00a36e05'
+  expected: "Ultraimpulso"
+- offset: '0x00a36e16'
+  name: 'ES-024 : 0x00a36e16'
+  expected: "Corrosión"
+- offset: '0x00a36e27'
+  name: 'ES-024 : 0x00a36e27'
+  expected: "Disfraz"
+- offset: '0x00a36e38'
+  name: 'ES-024 : 0x00a36e38'
+  expected: "Retirada"
+- offset: '0x00a36e49'
+  name: 'ES-024 : 0x00a36e49'
+  expected: "Peluche"
+- offset: '0x00a36e5a'
+  name: 'ES-024 : 0x00a36e5a'
+  expected: "Alma Acerada"
+- offset: '0x00a36e6b'
+  name: 'ES-024 : 0x00a36e6b'
+  expected: "Cuerpo Mortal"
+- offset: '0x00a36e7c'
+  name: 'ES-024 : 0x00a36e7c'
+  expected: "Alma Errante"
+- offset: '0x00a36e8d'
+  name: 'ES-024 : 0x00a36e8d'
+  expected: "Agrupamiento"
+- offset: '0x00a36e9e'
+  name: 'ES-024 : 0x00a36e9e'
+  expected: "Armadura Prisma"
+- offset: '0x00a36eaf'
+  name: 'ES-024 : 0x00a36eaf'
+  expected: "Sistema Alfa"
+- offset: '0x00a36ec0'
+  name: 'ES-024 : 0x00a36ec0'
+  expected: "Banco"
+- offset: '0x00a36ed1'
+  name: 'ES-024 : 0x00a36ed1'
+  expected: "Guardia Espectro"
+- offset: '0x00a36ee2'
+  name: 'ES-024 : 0x00a36ee2'
+  expected: "Escudo Limitado"
+- offset: '0x00a36ef3'
+  name: 'ES-024 : 0x00a36ef3'
+  expected: "Quitanieves"
+- offset: '0x00a36f04'
+  name: 'ES-024 : 0x00a36f04'
+  expected: "Coránima"
+- offset: '0x00a36f15'
+  name: 'ES-024 : 0x00a36f15'
+  expected: "Firmeza"
+- offset: '0x00a36f26'
+  name: 'ES-024 : 0x00a36f26'
+  expected: "Acero Templado"
+- offset: '0x00a36f37'
+  name: 'ES-024 : 0x00a36f37'
+  expected: "Guardia Metálica"
+- offset: '0x00a36f48'
+  name: 'ES-024 : 0x00a36f48'
+  expected: "Primer Auxilio"
+- offset: '0x00a36f59'
+  name: 'ES-024 : 0x00a36f59'
+  expected: "Pompa"
+- offset: '0x00a36f6a'
+  name: 'ES-024 : 0x00a36f6a'
+  expected: "Hidrorrefuerzo"
+- offset: '0x00a36f7b'
+  name: 'ES-024 : 0x00a36f7b'
+  expected: "Rezagado"
+- offset: '0x00a36f8c'
+  name: 'ES-024 : 0x00a36f8c'
+  expected: "Multitipo"
+- offset: '0x00a36f9d'
+  name: 'ES-024 : 0x00a36f9d'
+  expected: "Electrogénesis"
+- offset: '0x00a36fae'
+  name: 'ES-024 : 0x00a36fae'
+  expected: "Herbogénesis"
+- offset: '0x00a36fbf'
+  name: 'ES-024 : 0x00a36fbf'
+  expected: "Nebulogénesis"
+- offset: '0x00a36fd0'
+  name: 'ES-024 : 0x00a36fd0'
+  expected: "Psicogénesis"
+- offset: '0x00a36fe1'
+  name: 'ES-024 : 0x00a36fe1'
+  expected: "Cola Surf"
+- offset: '0x00a36ff2'
+  name: 'ES-024 : 0x00a36ff2'
+  expected: "Manto Frondoso"
+- offset: '0x00a37003'
+  name: 'ES-024 : 0x00a37003'
+  expected: "Irascible"
+- offset: '0x00a37014'
+  name: 'ES-024 : 0x00a37014'
+  expected: "Anticipación"
+- offset: '0x00a37025'
+  name: 'ES-024 : 0x00a37025'
+  expected: "Alerta"
+- offset: '0x00a37036'
+  name: 'ES-024 : 0x00a37036'
+  expected: "Cacheo"
+- offset: '0x00a37047'
+  name: 'ES-024 : 0x00a37047'
+  expected: "Respondón"
+- offset: '0x00a37058'
+  name: 'ES-024 : 0x00a37058'
+  expected: "Nerviosismo"
+- offset: '0x00a37069'
+  name: 'ES-024 : 0x00a37069'
+  expected: "Armadura Frágil"
+- offset: '0x00a3707a'
+  name: 'ES-024 : 0x00a3707a'
+  expected: "Metal Pesado"
+- offset: '0x00a3708b'
+  name: 'ES-024 : 0x00a3708b'
+  expected: "Metal Liviano"
+- offset: '0x00a3709c'
+  name: 'ES-024 : 0x00a3709c'
+  expected: "Impasible"
+- offset: '0x00a370ad'
+  name: 'ES-024 : 0x00a370ad'
+  expected: "Impostor"
+- offset: '0x00a370be'
+  name: 'ES-024 : 0x00a370be'
+  expected: "Justiciero"
+- offset: '0x00a370cf'
+  name: 'ES-024 : 0x00a370cf'
+  expected: "Cobardía"
+- offset: '0x00a370e0'
+  name: 'ES-024 : 0x00a370e0'
+  expected: "Ensañamiento"
+- offset: '0x00a370f1'
+  name: 'ES-024 : 0x00a370f1'
+  expected: "Velo Aroma"
+- offset: '0x00a37102'
+  name: 'ES-024 : 0x00a37102'
+  expected: "Velo Flor"
+- offset: '0x00a37113'
+  name: 'ES-024 : 0x00a37113'
+  expected: "Defensa Hoja"
+- offset: '0x00a37124'
+  name: 'ES-024 : 0x00a37124'
+  expected: "Zoquete"
+- offset: '0x00a37135'
+  name: 'ES-024 : 0x00a37135'
+  expected: "Don Floral"
+- offset: '0x00a37146'
+  name: 'ES-024 : 0x00a37146'
+  expected: "Mal Sueño"
+- offset: '0x00a37157'
+  name: 'ES-024 : 0x00a37157'
+  expected: "Hurto"
+- offset: '0x00a37179'
+  name: 'ES-024 : 0x00a37179'
+  expected: "Toque Tóxico"

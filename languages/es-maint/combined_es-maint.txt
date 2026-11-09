@@ -3705,3 +3705,390 @@
 0x0090fd30: ¡<0xFD><0x0F> espera a que\n<0xFD><0x10> actúe!
 0x0090fd50: ¡<0xFD><0x0F> usó\n<0xFD><0x14>!<0xFB>¡Los dos movimientos se unieron!\n¡Es un movimiento combinado!
 0x009100b0: ¡El Deseo Cura se cumplió\npara <0xFD><0x13>!
+# ES-024 : descriptions et noms d'habilidades (table 0x96DE04, cellules 0xA36398+17*ID).
+0x00a34f9e: La electricidad le da Velocidad.
+0x00a34fbc: Reduce el daño con PS al máximo.
+0x00a34fd7: Potencia los movimientos débiles.
+0x00a34fec: Sus mov. dañan al tipo Fantasma.
+0x00a3500a: Da golpes críticos más a menudo.
+0x00a35029: Potencia los golpes críticos.
+0x00a3503f: Se cura al ser retirado.
+0x00a35059: Sus mov. de estado van primero.
+0x00a35071: Potencia los ataques de su tipo.
+0x00a3508b: Evita bajadas de Defensa.
+0x00a350a7: Devuelve los mov. de estado.
+0x00a350be: Potencia los mov. con retroceso.
+0x00a350d8: Cambia efectos extra por poder.
+0x00a350f8: Potencia los puñetazos.
+0x00a3510f: Más potencia ante su mismo sexo.
+0x00a3512e: Potencia sus mov. con arena.
+0x00a3514b: Con sol, cambia PS por potencia.
+0x00a3516c: Protege del calor.
+0x00a3517d: Prefiere la lluvia al calor.
+0x00a35197: Potencia mov. “poco eficaces”.
+0x00a351ba: Debilita los mov. supereficaces.
+0x00a351d9: Atraviesa barreras y niebla.
+0x00a351fa: Ajusta su poder según el rival.
+0x00a3521a: Recupera PS si está envenenado.
+0x00a35233: Recupera algo de PS con granizo.
+0x00a3524f: Sube una estadística, baja otra.
+0x00a3526f: Cura su estado con lluvia.
+0x00a3528e: Puede curar el estado aliado.
+0x00a352af: Sube Evasión con granizo.
+0x00a352c4: Sube Evasión si está confuso.
+0x00a352dd: Invoca granizo en combate.
+0x00a352fc: Sube Velocidad si sufre.
+0x00a35314: Mov. Planta le suben el Ataque.
+0x00a35333: Inmune al clima y a los polvos.
+0x00a35351: Solo le dañan los ataques.
+0x00a3536a: Evita mov. de bombas y balas.
+0x00a35386: Sus mov. Volador van primero.
+0x00a353a3: Debilitar a otro sube su Ataque.
+0x00a353bb: Al debilitarse, daña al rival.
+0x00a353d5: Puede anular un mov. del rival.
+0x00a353ef: Baja Vel. a quien le golpea.
+0x00a3540e: Se contagia por contacto.
+0x00a35434: Sube Velocidad con arena.
+0x00a35451: Actuar el último le da potencia.
+0x00a3546b: Todos los movimientos aciertan.
+0x00a35488: Potencia mov. de aura y pulso.
+0x00a354a5: Potencia los mov. de contacto.
+0x00a354c5: Potencia los mordiscos.
+0x00a354da: Sube la Precisión suya y aliada.
+0x00a354fa: Atrae el agua para subir At. Esp.
+0x00a35518: Potencia los mov. Siniestro.
+0x00a35533: Potencia los mov. Hada.
+0x00a3554f: Invierte las habilidades de aura.
+0x00a35568: Los mov. Normal pasan a Hielo.
+0x00a35581: Los mov. Normal pasan a Hada.
+0x00a3559c: Los mov. Normal pasan a Volador.
+0x00a355b8: Todos sus mov. pasan a Normal.
+0x00a355d6: Dobla Vel. si pierde su objeto.
+0x00a355f5: Duplica cambios de estadísticas.
+0x00a3560b: Ignora los cambios del rival.
+0x00a35627: Sube su Ataque ante bajadas.
+0x00a35645: Sube su At. Esp. ante bajadas.
+0x00a35664: Se desanima con la mitad de PS.
+0x00a35679: Tarda en arrancar.
+0x00a35695: Sube Ataque si está envenenado.
+0x00a356b1: Sube At. Esp. si está quemado.
+0x00a356cc: Reduce a mitad el daño físico.
+0x00a356e4: Esquiva mejor mov. de estado.
+0x00a356fd: Adopta el tipo del movimiento.
+0x00a35719: Golpea otra vez, más débil.
+0x00a35738: Sus mov. ignoran habilidades.
+0x00a35750: Cambia de forma a mitad de PS.
+0x00a3576a: Se transforma al debilitar.
+0x00a35781: Vencer sube su mejor estadística.
+0x00a3579f: Puede envenenar a cualquier tipo.
+0x00a357b4: Aguanta un golpe sin sufrir daño.
+0x00a357d2: Se retira a mitad de PS.
+0x00a357ee: Resiste contacto. Débil a Fuego.
+0x00a35825: Cambia de forma a mitad de PS.
+0x00a3583f: Su tipo cambia según el Disco.
+0x00a3585d: Forma un banco con muchos PS.
+0x00a35876: Reduce el daño con PS al máximo.
+0x00a35891: Baja su escudo a mitad de PS.
+0x00a358af: Sube Velocidad con granizo.
+0x00a358c5: Debilitar a otro sube su At. Esp.
+0x00a358de: Sube Defensa al recibir un golpe.
+0x00a358fb: Potencia los mov. Acero.
+0x00a35917: Prioriza los mov. curativos.
+0x00a35938: Potencia Agua. Evita quemaduras.
+0x00a3595a: Golpes Agua le suben Defensa.
+0x00a35979: Suele actuar el último.
+0x00a3598d: Su tipo cambia según la Tabla.
+0x00a359af: Crea un campo eléctrico.
+0x00a359cc: Crea un campo de hierba.
+0x00a359e6: Crea un campo de niebla.
+0x00a359ff: Crea un campo psíquico.
+0x00a35a1a: Sube Vel. en campo eléctrico.
+0x00a35a3c: Sube Defensa en campo de hierba.
+0x00a35a5b: Ataque al máximo tras un crítico.
+0x00a35a7e: Intuye movimientos supereficaces.
+0x00a35a9c: Revela el mejor mov. del rival.
+0x00a35abf: Revela el objeto del rival.
+0x00a35adc: Invierte cambios de estadísticas.
+0x00a35af3: El rival no puede comer Bayas.
+0x00a35b16: Si le golpean, +Vel. y -Def.
+0x00a35b36: Duplica su peso.
+0x00a35b46: Reduce su peso a la mitad.
+0x00a35b55: Sube Velocidad al retroceder.
+0x00a35b6d: Se transforma al entrar.
+0x00a35b8e: Golpes Siniestro le suben Ataque.
+0x00a35bab: Ciertos tipos le suben Velocidad.
+0x00a35bc9: Da críticos a los envenenados.
+0x00a35be8: Protege de problemas mentales.
+0x00a35c0a: Evita estados al tipo Planta.
+0x00a35c2c: Protege del estado con sol.
+0x00a35c4d: No puede usar objetos.
+0x00a35c5e: Potencia al equipo con sol.
+0x00a35c79: Daña a los rivales dormidos.
+0x00a35c8e: Roba el objeto del atacante.
+0x00a35caa: Debilita mov. sin contacto.
+0x00a35cc5: Puede envenenar al contacto.
+0x00a35ce0: Puede robar un objeto al atacar.
+0x00a35d03: Cambia de forma al atacar.
+0x00a35d21: Invoca una lluvia torrencial.
+0x00a35d3c: Invoca un sol abrasador.
+0x00a35d5e: Invoca turbulencias misteriosas.
+0x00a35d80: Sube At. Esp. a mitad de PS.
+0x00a35d9b: Nunca entra en contacto.
+0x00a35db0: Sus mov. de sonido pasan a Agua.
+0x00a35de6: Al debilitarse, daña al rival.
+0x00a35e00: Bloquea mov. con prioridad.
+0x00a35e17: Come las Bayas antes.
+0x00a35e2b: Recoge Miel tras los combates.
+0x00a35e48: Reduce el daño a los aliados.
+0x00a35e67: Puede recuperar Bayas usadas.
+0x00a35e84: Evita los mov. de sus aliados.
+0x00a35ea1: Entra al combate disfrazado.
+0x00a35eba: Comer Bayas le restaura PS.
+0x00a35ed6: Cede su objeto al aliado sin él.
+0x00a35ef4: Dobla el daño a los relevos.
+0x00a35f14: Actúa como si durmiera.
+0x00a35f27: Copia los mov. de baile.
+0x00a35f3b: Potencia a los aliados.
+0x00a35f4d: Hereda la habilidad aliada.
+0x00a35f6f: Potencia golpes supereficaces.
+0x00a35f8f: Mov. Normal pasan a Eléctrico.
+0x00a35fad: Sube Ataque al entrar.
+0x00a35fc2: Sube Defensa al entrar.
+0x00a35fd8: Recoge la 1.ª Poké Ball fallida.
+0x00a35ff8: Golpeado, baja Vel. a todos.
+0x00a3601a: Refleja bajadas de estadísticas.
+0x00a36037: Escupe presas si le golpean.
+0x00a36057: Sus mov. no se desvían.
+0x00a36071: Fuego y Agua le suben Velocidad.
+0x00a36092: Potencia y resiste mov. sonoros.
+0x00a360af: Si le golpean, invoca arena.
+0x00a360cd: Reduce a la mitad daño especial.
+0x00a360e4: Duplica el efecto de las Bayas.
+0x00a360fb: Para golpe físico; granizo repara
+0x00a3611b: Potencia los mov. de aliados.
+0x00a36131: Cambia de tipo según el campo.
+0x00a3614c: Anula las pantallas al entrar.
+0x00a3616a: Potencia mov. Acero de su lado.
+0x00a3618b: Contagia Canto Mortal al tocar.
+0x00a361ac: Cambia habilidades al contacto.
+0x00a361c9: Sube Ataque, pero un solo mov.
+0x00a361ea: Anula todas las habilidades.
+0x00a36207: Protege al equipo del veneno.
+0x00a36222: Cambia de forma cada turno.
+0x00a3623a: Su contacto ignora Protección.
+0x00a36258: Potencia los mov. Dragón.
+0x00a36275: Potencia los mov. Eléctrico.
+0x00a36294: Debilitar a otro sube su At. Esp.
+0x00a362ad: Nerviosismo y Relincho Negro.
+0x00a362ca: Nerviosismo y Relincho Blanco.
+0x00a362eb: A veces actúa más rápido.
+0x00a36304: Reinicia los cambios aliados.
+0x00a36320: Anula el agua para subir At. Esp.
+0x00a36343: Sus mov. Planta van primero.
+0x00a3635f: Sus mov. de cola van primero.
+0x00a36375: Sus mov. de taladro dan críticos.
+0x00a363a9: Hedor
+0x00a363ba: Llovizna
+0x00a363cb: Impulso
+0x00a363dc: Armadura Batalla
+0x00a363ed: Robustez
+0x00a363fe: Humedad
+0x00a3640f: Flexibilidad
+0x00a36420: Velo Arena
+0x00a36431: Elec. Estát.
+0x00a36442: Absorbe Elec
+0x00a36453: Absorbe Agua
+0x00a36464: Despiste
+0x00a36475: Aclimatación
+0x00a36486: Ojo Compuesto
+0x00a36497: Insomnio
+0x00a364a8: Cambio Color
+0x00a364b9: Inmunidad
+0x00a364ca: Absorbe Fuego
+0x00a364db: Polvo Escudo
+0x00a364ec: Ritmo Propio
+0x00a364fd: Ventosas
+0x00a3650e: Intimidación
+0x00a3651f: Sombra Trampa
+0x00a36530: Piel Tosca
+0x00a36541: Superguarda
+0x00a36552: Levitación
+0x00a36563: Efecto Espora
+0x00a36574: Sincronía
+0x00a36585: Cuerpo Puro
+0x00a36596: Cura Natural
+0x00a365a7: Pararrayos
+0x00a365b8: Dicha
+0x00a365c9: Nado Rápido
+0x00a365da: Clorofila
+0x00a365eb: Iluminación
+0x00a365fc: Rastro
+0x00a3660d: Potencia
+0x00a3661e: Punto Tóxico
+0x00a3662f: Foco Interno
+0x00a36640: Escudo Magma
+0x00a36651: Velo Agua
+0x00a36662: Imán
+0x00a36673: Insonorizar
+0x00a36684: Cura Lluvia
+0x00a36695: Chorro Arena
+0x00a366a6: Presión
+0x00a366b7: Sebo
+0x00a366c8: Madrugar
+0x00a366d9: Cuerpo Llama
+0x00a366ea: Fuga
+0x00a366fb: Vista Lince
+0x00a3670c: Corte Fuerte
+0x00a3671d: Recogida
+0x00a3672e: Ausente
+0x00a3673f: Entusiasmo
+0x00a36750: Gran Encanto
+0x00a36761: Más
+0x00a36772: Menos
+0x00a36783: Predicción
+0x00a36794: Viscosidad
+0x00a367a5: Mudar
+0x00a367b6: Agallas
+0x00a367c7: Escama Especial
+0x00a367d8: Lodo Líquido
+0x00a367e9: Espesura
+0x00a367fa: Mar Llamas
+0x00a3680b: Torrente
+0x00a3681c: Enjambre
+0x00a3682d: Cabeza Roca
+0x00a3683e: Sequía
+0x00a3684f: Trampa Arena
+0x00a36871: Mandíbula Dragón
+0x00a36882: Gas Reactivo
+0x00a36893: Caparazón
+0x00a368a4: Mutapetito
+0x00a368c6: Velo Dulce
+0x00a368d7: Encadenado
+0x00a368e8: Electromotor
+0x00a368f9: Multiescamas
+0x00a3690a: Experto
+0x00a3691b: Intrépido
+0x00a3692c: Afortunado
+0x00a3693d: Francotirador
+0x00a3694e: Regeneración
+0x00a3695f: Bromista
+0x00a36970: Adaptable
+0x00a36981: Sacapecho
+0x00a36992: Espejo Mágico
+0x00a369a3: Audaz
+0x00a369b4: Potencia Bruta
+0x00a369c5: Puño Férreo
+0x00a369d6: Rivalidad
+0x00a369e7: Poder Arena
+0x00a369f8: Poder Solar
+0x00a36a09: Ignífugo
+0x00a36a1a: Piel Seca
+0x00a36a2b: Cromolente
+0x00a36a3c: Puño Invisible
+0x00a36a4d: Filtro
+0x00a36a5e: Allanamiento
+0x00a36a6f: Descarga
+0x00a36a80: Antídoto
+0x00a36a91: Gélido
+0x00a36aa2: Veleta
+0x00a36ab3: Hidratación
+0x00a36ac4: Alma Cura
+0x00a36ad5: Manto Níveo
+0x00a36ae6: Tumbos
+0x00a36af7: Nevada
+0x00a36b08: Pies Rápidos
+0x00a36b19: Herbívoro
+0x00a36b2a: Funda
+0x00a36b3b: Muro Mágico
+0x00a36b4c: Antibalas
+0x00a36b5d: Alas Vendaval
+0x00a36b6e: Autoestima
+0x00a36b7f: Detonación
+0x00a36b90: Cuerpo Maldito
+0x00a36ba1: Baba
+0x00a36bb2: Momia
+0x00a36bc3: Relincho Negro
+0x00a36bd4: Ímpetu Arena
+0x00a36be5: Cálculo Final
+0x00a36bf6: Indefenso
+0x00a36c07: Megadisparador
+0x00a36c18: Garra Dura
+0x00a36c29: Mandíbula Fuerte
+0x00a36c3a: Tinovictoria
+0x00a36c4b: Colector
+0x00a36c5c: Aura Oscura
+0x00a36c6d: Aura Feérica
+0x00a36c7e: Rompeaura
+0x00a36c8f: Piel Helada
+0x00a36ca0: Piel Feérica
+0x00a36cb1: Piel Celeste
+0x00a36cc2: Normalidad
+0x00a36cd3: Liviano
+0x00a36cf5: Ignorante
+0x00a36d06: Competitivo
+0x00a36d17: Tenacidad
+0x00a36d28: Flaqueza
+0x00a36d39: Inicio Lento
+0x00a36d4a: Ímpetu Tóxico
+0x00a36d5b: Ímpetu Ardiente
+0x00a36d6c: Pelaje Recio
+0x00a36d7d: Piel Milagro
+0x00a36d8e: Mutatipo
+0x00a36d9f: Amor Filial
+0x00a36db0: Rompemoldes
+0x00a36dc1: Unidad Ecuestre
+0x00a36dd2: Unidad Ecuestre
+0x00a36de3: Modo Daruma
+0x00a36df4: Fuerte Afecto
+0x00a36e05: Ultraimpulso
+0x00a36e16: Corrosión
+0x00a36e27: Disfraz
+0x00a36e38: Retirada
+0x00a36e49: Peluche
+0x00a36e5a: Alma Acerada
+0x00a36e6b: Cuerpo Mortal
+0x00a36e7c: Alma Errante
+0x00a36e8d: Agrupamiento
+0x00a36e9e: Armadura Prisma
+0x00a36eaf: Sistema Alfa
+0x00a36ec0: Banco
+0x00a36ed1: Guardia Espectro
+0x00a36ee2: Escudo Limitado
+0x00a36ef3: Quitanieves
+0x00a36f04: Coránima
+0x00a36f15: Firmeza
+0x00a36f26: Acero Templado
+0x00a36f37: Guardia Metálica
+0x00a36f48: Primer Auxilio
+0x00a36f59: Pompa
+0x00a36f6a: Hidrorrefuerzo
+0x00a36f7b: Rezagado
+0x00a36f8c: Multitipo
+0x00a36f9d: Electrogénesis
+0x00a36fae: Herbogénesis
+0x00a36fbf: Nebulogénesis
+0x00a36fd0: Psicogénesis
+0x00a36fe1: Cola Surf
+0x00a36ff2: Manto Frondoso
+0x00a37003: Irascible
+0x00a37014: Anticipación
+0x00a37025: Alerta
+0x00a37036: Cacheo
+0x00a37047: Respondón
+0x00a37058: Nerviosismo
+0x00a37069: Armadura Frágil
+0x00a3707a: Metal Pesado
+0x00a3708b: Metal Liviano
+0x00a3709c: Impasible
+0x00a370ad: Impostor
+0x00a370be: Justiciero
+0x00a370cf: Cobardía
+0x00a370e0: Ensañamiento
+0x00a370f1: Velo Aroma
+0x00a37102: Velo Flor
+0x00a37113: Defensa Hoja
+0x00a37124: Zoquete
+0x00a37135: Don Floral
+0x00a37146: Mal Sueño
+0x00a37157: Hurto
+0x00a37179: Toque Tóxico
