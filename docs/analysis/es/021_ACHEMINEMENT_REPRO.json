@@ -1,0 +1,33 @@
+{
+  "status": "sonde temporaire, aucune traduction de production",
+  "entries": [
+    {
+      "contract_offset": "0x00834AE7",
+      "expected_live": "0x00834AF4",
+      "temporary_text": "DATOS EV-IV",
+      "json_entries": [],
+      "resolved_live": false
+    },
+    {
+      "contract_offset": "0x008B105B",
+      "expected_live": "0x008B105C",
+      "temporary_text": "<0xF8><0x0C>MOVER  <0xF8><0x00>SOLTAR  <0xF8><0x01>SALIR",
+      "json_entries": [],
+      "resolved_live": false
+    }
+  ],
+  "unqualified_pointer_probe": [
+    {
+      "offset": 8390784,
+      "original_text": "It had no effect on\n<0xFD>Œ\"",
+      "translation": "Sin efecto sobre\n<0xFD><0x10>.",
+      "length": 20,
+      "original_length": 23,
+      "padding_used": -3,
+      "encoding": "pokemon",
+      "category": "other",
+      "notes": "",
+      "too_long": false
+    }
+  ]
+}
