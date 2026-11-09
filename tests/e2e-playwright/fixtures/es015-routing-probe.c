@@ -24,6 +24,12 @@ void run(void) {
     ((volatile u8 *)0x2021cf0)[PROBE_BUFFER_LENGTH]=0xff;
 #endif
     *(volatile u32 *)0x300500c=(u32)name;
+#ifdef PROBE_RIVAL
+    /* FD06 : SaveBlock1 + 0x3a4c, sans sauvegarde sur disque. */
+    *(volatile u32 *)0x3005008=0x2010000;
+    for (int i=0;i<7;i++) ((volatile u8 *)0x2013a4c)[i]=0xc7;
+    ((volatile u8 *)0x2013a4c)[7]=0xff;
+#endif
     u8 *text=(u8 *)0x202a000;
     u8 *line=(u8 *)0x202a400;
     volatile u8 *ref=(u8 *)params[0];
