@@ -382,19 +382,26 @@ build-de: check-translations-de
 
 ## Certifie que deux constructions DE repartant de la même source produisent
 ## exactement les mêmes octets. Le premier artefact vit hors de output/ afin
-## qu'aucun résidu généré ne puisse influencer la seconde invocation.
+## qu'aucun résidu généré ne puisse influencer la seconde invocation. Chaque
+## étape occupe sa propre ligne : sous `make --dry-run`, seules les lignes
+## `$(MAKE)` s'exécutent (elles-mêmes à blanc), jamais la copie ni la comparaison.
+DE_DETERMINISM_TMP := $(patsubst %/,%,$(or $(TMPDIR),/tmp))/gba_translator-GenedRom-de$(subst /,_,$(CURDIR)).gba
+
 verify-de-determinism:
-	@tmp_rom="$$(mktemp -t GenedRom-de.XXXXXX)"; \
-	trap 'rm -f "$$tmp_rom"' EXIT; \
-	$(MAKE) --no-print-directory build-de BUILD_NUMBER=0; \
-	cp "output/roms/GenedRom-de.gba" "$$tmp_rom"; \
-	$(MAKE) --no-print-directory build-de BUILD_NUMBER=0; \
-	if ! cmp -s "$$tmp_rom" "output/roms/GenedRom-de.gba"; then \
+	@rm -f "$(DE_DETERMINISM_TMP)"
+	@$(MAKE) --no-print-directory build-de BUILD_NUMBER=0
+	@cp "output/roms/GenedRom-de.gba" "$(DE_DETERMINISM_TMP)"
+	@$(MAKE) --no-print-directory build-de BUILD_NUMBER=0
+	@status=0; \
+	if ! cmp -s "$(DE_DETERMINISM_TMP)" "output/roms/GenedRom-de.gba"; then \
 		echo "DE build is non-deterministic: differing byte offsets (first 20):"; \
-		cmp -l "$$tmp_rom" "output/roms/GenedRom-de.gba" | head -n 20; \
-		exit 1; \
+		cmp -l "$(DE_DETERMINISM_TMP)" "output/roms/GenedRom-de.gba" | head -n 20; \
+		status=1; \
+	else \
+		echo "✓ DE build is byte-identical across consecutive rebuilds."; \
 	fi; \
-	echo "✓ DE build is byte-identical across consecutive rebuilds."
+	rm -f "$(DE_DETERMINISM_TMP)"; \
+	exit $$status
 
 ## Audits ROM de la release allemande. La couverture reste exportée pour la
 ## revue humaine ; toutes les gardes de sûreté et de contenu échouent dur.
