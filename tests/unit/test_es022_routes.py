@@ -6,6 +6,20 @@ import pytest
 from src.core.item_description_routes import SystemTextRoutes
 
 
+def test_older_formatted_probe_does_not_claim_new_battle_routes():
+    from pathlib import Path
+
+    from tests.e2e.es.test_es009_formatted_routes import formatted_entries
+
+    root = Path(__file__).resolve().parents[2]
+    manifest = json.loads((root / 'languages/es-maint/system_texts.json').read_text())
+    entries = {int(entry['offset'], 16): entry for entry in manifest['entries']}
+    selected = formatted_entries(entries)
+    assert len(selected) == 26
+    assert 0x417C33 in selected
+    assert not any(entry.get('lot') == 'ES-022' for entry in selected.values())
+
+
 def test_spanish_routes_reject_changed_preimage_and_mapping():
     entry = {'offset': '0x00000004', 'spanish_offset': 8,
              'spanish_raw_hex': 'bbff'}

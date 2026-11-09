@@ -15,13 +15,20 @@ ROOT = Path(__file__).resolve().parents[3]
 pytestmark = [pytest.mark.rom, pytest.mark.slow]
 
 
+def formatted_entries(entries: dict) -> dict:
+    """Sélection contractuelle indépendante des opt-ins des autres lots."""
+    lots = json.loads((ROOT / 'docs/analysis/es/lots.json').read_text())
+    selected = {int(key, 16) for lot in lots if lot['id'] == 'ES-009' for key in lot['offsets']}
+    return {key: entry for key, entry in entries.items()
+            if key in selected and entry.get('layout', {}).get('engine_layout')}
+
+
 def prepare_probe(tmp_path: Path) -> dict:
     """Force la relocation sans changer noms, prix, nombres ou commandes source."""
     source = driver.ENGLISH_ROM.read_bytes()
     config = load_registry().get('es-maint')
     routes = SystemTextRoutes.load(ROOT / config.system_texts, source)
-    entries = {key: entry for key, entry in routes.entries.items()
-               if entry.get('layout', {}).get('engine_layout')}
+    entries = formatted_entries(routes.entries)
     assert len(entries) == 26
     combined_map = {key: ''.join(f'<0x{b:02X}>' for b in bytes.fromhex(e['source_hex'])[:-1])
                     for key, e in entries.items()}

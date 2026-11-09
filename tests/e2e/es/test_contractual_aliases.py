@@ -13,6 +13,27 @@ from src.i18n import load_registry
 ROOT = Path(__file__).resolve().parents[3]
 pytestmark = [pytest.mark.rom, pytest.mark.slow]
 
+# Ces préimages EN dépassent déjà leur fenêtre (réserves de buffers comprises) :
+# « Z » + source serait refusé. Chaque sentinelle garde commandes, arguments,
+# FE/FB dans l'ordre, tient dans le budget et reste plus longue que la source
+# afin d'exiger la relocalisation.
+APOS = "'"  # 3 px, glyphe le plus étroit de la police normale
+OVERFLOWING_PREIMAGES = {
+    # Descriptions d’objets : deux FE, trois lignes de 176 pixels.
+    0x781278: 'TEST ' + 'i'*25 + '<0xFE>' + 'i'*28 + '<0xFE>' + 'i'*28,
+    0x7B3BE9: 'TEST ' + 'i'*27 + '<0xFE>' + 'i'*28 + '<0xFE>' + 'i'*28,
+    # ES-018 : 234 px pour 208 ; FC0108, FB, FD02, FD03.
+    0x7C7C9B: ('TEST ' + 'i'*20 + '<0xFC><0x01><0x08>' + 'i'*20 + '<0xFB>'
+               + 'i'*10 + '<0xFD><0x02>' + 'i'*10 + '<0xFD><0x03>' + 'i'*10),
+    # ES-021 : Méga-Évolution, FE puis FD00 ; FD00..FD03 réservent 72/84/84/84 px.
+    0x83003B: 'TEST ' + 'i'*36 + '<0xFE><0xFD><0x00>' + 'i'*5,
+    0x83008A: ('<0xFD><0x00>' + APOS*8 + '<0xFD><0x01>' + APOS*7 + '<0xFE>'
+               + '<0xFD><0x02>' + APOS*6 + '<0xFD><0x03>' + APOS*6),
+    # ES-021 : aide MOVE/DROP/EXIT, petite police, 106 px, F8 0C/00/01.
+    0x8B105B: ('<0xF8><0x0C>' + 'i'*6 + '<0xF8><0x00>' + 'i'*6
+               + '<0xF8><0x01>' + 'i'*6),
+}
+
 
 def test_all_contractual_sentinels_reach_live_pointers(tmp_path, monkeypatch):
     config = load_registry().get('es-maint')
@@ -35,10 +56,7 @@ def test_all_contractual_sentinels_reach_live_pointers(tmp_path, monkeypatch):
         # Literal bytes preserve every command AND its arguments, FA/FB and FD order.
         text = ('Z' if 'layout' in record else sentinel) + ''.join(f'<0x{b:02X}>' for b in raw)
         text = es011.get(int(record['contract_offset'], 16), text)
-        if int(record['contract_offset'], 16) in (0x781278, 0x7B3BE9):
-            # Ces préimages objet débordent déjà : conserver leurs deux FE avec une
-            # sentinelle de trois lignes conforme aux 176 pixels du moteur.
-            text = 'TEST ' + 'i'*25 + '<0xFE>' + 'i'*28 + '<0xFE>' + 'i'*28
+        text = OVERFLOWING_PREIMAGES.get(int(record['contract_offset'], 16), text)
         texts[int(record['contract_offset'], 16)] = text
         lines.append(f"{record['contract_offset']}: {text}\n")
     combined.write_text(''.join(lines))
