@@ -1,6 +1,7 @@
 /** F-1051 : lectures finales et mire RAM native, sans sauvegarde ni parcours simulé.
  * Les sept premières lignes de chaque route sont rendues séparément. Toutes les
- * lignes et commandes sont vérifiées ; les traductions finales restent à F-871. */
+ * lignes et commandes sont vérifiées. F-871 : ES021_ROUTING_REPORT pointe vers le
+ * rapport des valeurs livrées (ROM es-maint finale) au lieu des sentinelles. */
 import { test, expect } from '@playwright/test';
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -13,10 +14,13 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../.
 interface Entry {
   source_hex: string; font_id: number; buffer_fixture: boolean;
   key: number; live: number; pointers: number[]; expected_hex: string; target: number;
-  layout?: { glyph_widths_hex: string; max_width: number; max_lines: number; max_bytes?: number; keypad_widths?: number[] };
+  layout?: { glyph_widths_hex: string; max_width: number; max_lines: number; max_bytes?: number; keypad_widths?: number[];
+    buffer_widths?: Record<string, number> };
 }
 
-function decodeContract(raw: Buffer, widths: Buffer, playerWidth: number, maxLines = 2, keypad: number[] = []) {
+// Les réserves de buffers du contrat (layout.buffer_widths) priment sur la valeur uniforme.
+function decodeContract(raw: Buffer, widths: Buffer, playerWidth: number, maxLines = 2, keypad: number[] = [],
+                        bufferWidths: Record<string, number> = {}) {
   const lines = [0];
   const commands: string[] = [];
   let visibleLines = 1;
@@ -29,7 +33,7 @@ function decodeContract(raw: Buffer, widths: Buffer, playerWidth: number, maxLin
     } else if(value===0xfd) {
       expect([0,1,2,3,16]).toContain(raw[i+1]);
       commands.push(raw.subarray(i,i+2).toString('hex')); i++;
-      lines[lines.length-1]+=playerWidth;
+      lines[lines.length-1]+=bufferWidths[String(raw[i])] ?? playerWidth;
     } else if(value===0xf8) {
       commands.push(raw.subarray(i,i+2).toString('hex'));
       expect(keypad[raw[i+1]]).toBeGreaterThan(0);
@@ -48,7 +52,8 @@ function decodeContract(raw: Buffer, widths: Buffer, playerWidth: number, maxLin
 }
 
 test('ES-021 : 6 routes, deux aides et trois clés canoniques et métriques moteur après patches', async ({ page }) => {
-  const reportPath=path.join(root,'output/reports/es021-routing-probe.json');
+  const reportPath=path.resolve(root,process.env.ES021_ROUTING_REPORT ?? 'output/reports/es021-routing-probe.json');
+  const final=process.env.ES021_ROUTING_REPORT!==undefined;
   const report=JSON.parse(fs.readFileSync(reportPath,'utf8')) as {rom: string;records: Entry[]};
   expect(report.records).toHaveLength(6);
   const rom=fs.readFileSync(path.resolve(root,report.rom));
@@ -72,7 +77,7 @@ test('ES-021 : 6 routes, deux aides et trois clés canoniques et métriques mote
     expect(widths).toHaveLength(512);
     const actual=Buffer.from(row.expected_hex,'hex');
     const original=Buffer.from(row.source_hex,'hex');
-    const checked=decodeContract(actual,widths,84,row.layout!.max_lines,row.layout!.keypad_widths);
+    const checked=decodeContract(actual,widths,84,row.layout!.max_lines,row.layout!.keypad_widths,row.layout!.buffer_widths);
     expect(checked.commands).toEqual(decodeContract(original,widths,84,row.layout!.max_lines,row.layout!.keypad_widths).commands);
     expect(Math.max(...checked.lines)).toBeLessThanOrEqual(row.layout!.max_width);
     expect(actual.length).toBeLessThanOrEqual(row.layout!.max_bytes ?? 512);
@@ -125,13 +130,13 @@ test('ES-021 : 6 routes, deux aides et trois clés canoniques et métriques mote
       expect(ink,`Rendu natif absent ${row.key.toString(16)}`).toBeGreaterThan(20);
       panels.push(`<figure><figcaption>0x${row.key.toString(16).toUpperCase()} · ${render.widths.length} lignes mesurées</figcaption><img alt="Alias ${row.key.toString(16)} rendu moteur" src="data:image/png;base64,${bytes.toString('base64')}"></figure>`);
     }
-    await page.setContent(`<style>body{background:#152334;color:white;font:16px monospace;margin:20px}main{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}figure{margin:0}img{width:100%;image-rendering:pixelated}figcaption{padding:6px 0}</style><h1>ES-021 · acheminement mécanique</h1><p>6 routes vérifiées · 2 aides · 3 clés canoniques · 1 message combat · commandes et largeurs natives contrôlées</p><main>${panels.join('')}</main><p>Mire RAM de sentinelles temporaires : buffers remplacés par sept M pour la mesure et le rendu natifs.<br>Qualification linguistique et parcours de jeu réservés à F-871.</p>`);
+    await page.setContent(`<style>body{background:#152334;color:white;font:16px monospace;margin:20px}main{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}figure{margin:0}img{width:100%;image-rendering:pixelated}figcaption{padding:6px 0}</style><h1>ES-021 · ${final?'valeurs livrées F-871':'acheminement mécanique'}</h1><p>6 routes vérifiées · 2 aides · 3 clés canoniques · 1 message combat · commandes et largeurs natives contrôlées</p><main>${panels.join('')}</main><p>${final?'ROM es-maint finale : textes ES-021 livrés':'Mire RAM de sentinelles temporaires'} ; buffers remplacés par sept M pour la mesure et le rendu natifs.<br>${final?'Parcours de jeu naturels non certifiés par cette sonde.':'Qualification linguistique et parcours de jeu réservés à F-871.'}</p>`);
     await expect(page.getByRole('img')).toHaveCount(6);
     for(const img of await page.getByRole('img').all()) {
       await img.evaluate(async(node:HTMLImageElement)=>node.decode());
       await expect(img).toBeVisible();
     }
-    const proof=path.join(os.tmpdir(),'f1051-es021-proof.png');
+    const proof=path.join(os.tmpdir(),final?'f871-es021-routes-proof.png':'f1051-es021-proof.png');
     expect(fs.readFileSync(path.join(temp,'game.gba'))).toEqual(rom);
     // mGBA crée automatiquement la flash vide ; aucune sauvegarde en jeu.
     for(const name of fs.readdirSync(temp).filter(name=>name.endsWith('.sav'))) {
