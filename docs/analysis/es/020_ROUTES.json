@@ -1,0 +1,226 @@
+{
+  "lot": "ES-020",
+  "status": "candidats à certifier, aucune route autorisée par ce relevé",
+  "routes": [
+    {
+      "contract_offset": "0x007EB584",
+      "offset": "0x007EB585",
+      "prefix_hex": "aa",
+      "references": [
+        {
+          "offset": "0x00771DC2",
+          "context_start": "0x00771DBE",
+          "context_hex": "77080f0085b57e0809024f0f804e167c"
+        }
+      ],
+      "snapshot": {
+        "raw_hex": "c9dcb800ebdce300e1dddbdce800ede3e900d6d9acfbb0fbfd01acfbbbe100c300d7e3e6e6d9d7e800dde200d5e7e7e9e1dde2db00ede3e9b4e6d9fee0e3e3dfdde2db00dae3e600fd06acfbc2d900d7d5e1d900d6ed00dcd9e6d900d500ebdcdde0d900d5dbe300d5e7dfdde2dbfedce3eb00e8e300dbd9e800e8e300cedcd900cce9dde2e700e3da00d0e3ddd8adfbc3b4e0e000e8d9e0e000ede3e900d9ecd5d7e8e0ed00ebdcd5e800c300e8e3e0d8fedcdde1adfbcedcd900e3e2e0ed00ebd5ed00c3b4e100d5ebd5e6d900e3da00dde700d6edfee8d5dfdde2db00d500d6e3d5e800e3e600d6ed00e3e600e7e9e6dadde2dbfad8e3ebe200cce3e9e8d900a2a5adfbc3b4e100e7e3e6e6ed00ddda00e8dcd5e800d8e3d9e7e2b4e800dcd9e0e400ede3e9fee1e9d7dcadff",
+        "bytes_including_ff": 302,
+        "decoded_control_aware": "Oh, who might you be?<0xFB>\"<0xFB><0xFD><0x01>?<0xFB>Am I correct in assuming you're\\nlooking for <0xFD><0x06>?<0xFB>He came by here a while ago asking\\nhow to get to The Ruins of Void.<0xFB>I'll tell you exactly what I told\\nhim.<0xFB>The only way I'm aware of is by\\ntaking a boat or by or surfing<0xFA>down Route 14.<0xFB>I'm sorry if that doesn't help you\\nmuch.",
+        "commands": [
+          {
+            "relative_offset": 21,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 23,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 24,
+            "hex": "fd01"
+          },
+          {
+            "relative_offset": 27,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 72,
+            "hex": "fd06"
+          },
+          {
+            "relative_offset": 75,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 143,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 182,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 245,
+            "hex": "fa"
+          },
+          {
+            "relative_offset": 260,
+            "hex": "fb"
+          }
+        ]
+      },
+      "in_same_lot": false,
+      "offset_map_matches": [
+        {
+          "mapping": {
+            "english_offset": 8304005,
+            "spanish_offset": 8304005,
+            "status": "matched"
+          },
+          "spanish_snapshot": {
+            "raw_hex": "c9dcb800ebdce300e1dddbdce800ede3e900d6d9acfbb0fbfd01acfbbbe100c300d7e3e6e6d9d7e800dde200d5e7e7e9e1dde2db00ede3e9b4e6d9fee0e3e3dfdde2db00dae3e600fd06acfbc2d900d7d5e1d900d6ed00dcd9e6d900d500ebdcdde0d900d5dbe300d5e7dfdde2dbfedce3eb00e8e300dbd9e800e8e300cedcd900cce9dde2e700e3da00d0e3ddd8adfbc3b4e0e000e8d9e0e000ede3e900d9ecd5d7e8e0ed00ebdcd5e800c300e8e3e0d8fedcdde1adfbcedcd900e3e2e0ed00ebd5ed00c3b4e100d5ebd5e6d900e3da00dde700d6edfee8d5dfdde2db00d500d6e3d5e800e3e600d6ed00e3e600e7e9e6dadde2dbfad8e3ebe200cce3e9e8d900a2a5adfbc3b4e100e7e3e6e6ed00ddda00e8dcd5e800d8e3d9e7e2b4e800dcd9e0e400ede3e9fee1e9d7dcadff",
+            "bytes_including_ff": 302,
+            "decoded_control_aware": "Oh, who might you be?<0xFB>\"<0xFB><0xFD><0x01>?<0xFB>Am I correct in assuming you're\\nlooking for <0xFD><0x06>?<0xFB>He came by here a while ago asking\\nhow to get to The Ruins of Void.<0xFB>I'll tell you exactly what I told\\nhim.<0xFB>The only way I'm aware of is by\\ntaking a boat or by or surfing<0xFA>down Route 14.<0xFB>I'm sorry if that doesn't help you\\nmuch.",
+            "commands": [
+              {
+                "relative_offset": 21,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 23,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 24,
+                "hex": "fd01"
+              },
+              {
+                "relative_offset": 27,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 72,
+                "hex": "fd06"
+              },
+              {
+                "relative_offset": 75,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 143,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 182,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 245,
+                "hex": "fa"
+              },
+              {
+                "relative_offset": 260,
+                "hex": "fb"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "contract_offset": "0x007F04CF",
+      "offset": "0x007F04D0",
+      "prefix_hex": "aa",
+      "references": [
+        {
+          "offset": "0x00780747",
+          "context_start": "0x00780743",
+          "context_hex": "08030f00d0047f0809024f0a004e167c"
+        }
+      ],
+      "snapshot": {
+        "raw_hex": "d1dcd9e2d9ead9e600c300e7e8d5e2d800dcd9e6d9b800c300d7d5e200e7d9d9fee6d9d5e0e0ed00d7e3e3e000e8dcdde2dbe7abfbc3e8b4e700e0dddfd900e8dcd900ebd5e8d9e600dbe3d9e700dde2e8e300e8dcd9fee8e6d9d9e7abff",
+        "bytes_including_ff": 94,
+        "decoded_control_aware": "Whenever I stand here, I can see\\nreally cool things!<0xFB>It's like the water goes into the\\ntrees!",
+        "commands": [
+          {
+            "relative_offset": 52,
+            "hex": "fb"
+          }
+        ]
+      },
+      "in_same_lot": false,
+      "offset_map_matches": [
+        {
+          "mapping": {
+            "english_offset": 8324304,
+            "spanish_offset": 8324304,
+            "status": "matched"
+          },
+          "spanish_snapshot": {
+            "raw_hex": "d1dcd9e2d9ead9e600c300e7e8d5e2d800dcd9e6d9b800c300d7d5e200e7d9d9fee6d9d5e0e0ed00d7e3e3e000e8dcdde2dbe7abfbc3e8b4e700e0dddfd900e8dcd900ebd5e8d9e600dbe3d9e700dde2e8e300e8dcd9fee8e6d9d9e7abff",
+            "bytes_including_ff": 94,
+            "decoded_control_aware": "Whenever I stand here, I can see\\nreally cool things!<0xFB>It's like the water goes into the\\ntrees!",
+            "commands": [
+              {
+                "relative_offset": 52,
+                "hex": "fb"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "contract_offset": "0x007F0787",
+      "offset": "0x007F0788",
+      "prefix_hex": "aa",
+      "references": [
+        {
+          "offset": "0x007F317A",
+          "context_start": "0x007F3176",
+          "context_hex": "5d09060088077f086ac7015a6704317f"
+        }
+      ],
+      "snapshot": {
+        "raw_hex": "c7030f0019247f0809064f0900d4387408a10a0300006739247f0866510000c56802bbe2d800dde8b4e700e2e3e800e0dddfd900e8dcd9e6d9b4e700d9ead9e2fed5e2ede3e2d900e8e300d5e7dfadfbcedcdde700e8e3ebe200dde700e4e6d5d7e8ddd7d5e0e0ed00d8d9e7d9e6e8d9d8b0fbc3b4ead900e3e2e0ed00e7d9d9e200e3e2d900dbe9ed00dde200d500d7e0e3d5dffee7e8d5e2d8dde2db00d6ed00d500ebd5e6d9dce3e9e7d900e3e200e8dcd9fae2e3e6e8dc00d9e2d800e3da00e8e3ebe2b800d6e9e800e8dcd5e8b4e700dde8adff",
+        "bytes_including_ff": 214,
+        "decoded_control_aware": "MÂÔ çô<0x7F>ËÌÉ<0x4F>Ì Z<0x38><0x74>Ë0<0x0A>Â  <0x67><0x39>ô<0x7F>Ë<0x66><0x51>  KâÁAnd it's not like there's even\\nanyone to ask.<0xFB>This town is practically deserted\"<0xFB>I've only seen one guy in a cloak\\nstanding by a warehouse on the<0xFA>north end of town, but that's it.",
+        "commands": [
+          {
+            "relative_offset": 79,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 114,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 179,
+            "hex": "fa"
+          }
+        ]
+      },
+      "in_same_lot": false,
+      "offset_map_matches": [
+        {
+          "mapping": {
+            "english_offset": 8325000,
+            "spanish_offset": 8325000,
+            "status": "matched"
+          },
+          "spanish_snapshot": {
+            "raw_hex": "c7030f0019247f0809064f0900d4387408a10a0300006739247f0866510000c56802bbe2d800dde8b4e700e2e3e800e0dddfd900e8dcd9e6d9b4e700d9ead9e2fed5e2ede3e2d900e8e300d5e7dfadfbcedcdde700e8e3ebe200dde700e4e6d5d7e8ddd7d5e0e0ed00d8d9e7d9e6e8d9d8b0fbc3b4ead900e3e2e0ed00e7d9d9e200e3e2d900dbe9ed00dde200d500d7e0e3d5dffee7e8d5e2d8dde2db00d6ed00d500ebd5e6d9dce3e9e7d900e3e200e8dcd9fae2e3e6e8dc00d9e2d800e3da00e8e3ebe2b800d6e9e800e8dcd5e8b4e700dde8adff",
+            "bytes_including_ff": 214,
+            "decoded_control_aware": "MÂÔ çô<0x7F>ËÌÉ<0x4F>Ì Z<0x38><0x74>Ë0<0x0A>Â  <0x67><0x39>ô<0x7F>Ë<0x66><0x51>  KâÁAnd it's not like there's even\\nanyone to ask.<0xFB>This town is practically deserted\"<0xFB>I've only seen one guy in a cloak\\nstanding by a warehouse on the<0xFA>north end of town, but that's it.",
+            "commands": [
+              {
+                "relative_offset": 79,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 114,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 179,
+                "hex": "fa"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
