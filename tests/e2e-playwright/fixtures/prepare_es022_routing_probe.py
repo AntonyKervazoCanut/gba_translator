@@ -1,4 +1,6 @@
 """Compile une mire RAM indépendante ; les ROM et sauvegardes restent immuables."""
+from __future__ import annotations
+
 import argparse
 import json
 import struct
@@ -7,11 +9,13 @@ from pathlib import Path
 
 PROBE_KEYS = {0x9056B4, 0x906BF0, 0x90F8F0}
 
-def prepare(destination: Path, report_path: Path) -> None:
+def prepare(destination: Path, report_path: Path, keys: list[int] | None = None) -> None:
     """Prépare les impressions sélectionnées et les observations de tous les lecteurs."""
     records = json.loads(report_path.read_text())['records']
-    aliases = [row for row in records if row['key'] in PROBE_KEYS]
-    assert {row['key'] for row in aliases} == PROBE_KEYS
+    wanted = keys or sorted(PROBE_KEYS)
+    by_key = {row['key']: row for row in records}
+    assert set(wanted) <= set(by_key)
+    aliases = [by_key[key] for key in wanted]
     obj = destination / 'probe.o'
     subprocess.run(['clang', '--target=armv4t-none-eabi', '-mthumb', '-Os',
                     '-ffreestanding', '-fno-builtin', '-c',
@@ -90,5 +94,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('destination', type=Path)
     parser.add_argument('report', type=Path)
+    parser.add_argument('--keys', help='clés hexadécimales à rendre, séparées par des virgules')
     args = parser.parse_args()
-    prepare(args.destination, args.report)
+    keys = [int(key, 16) for key in args.keys.split(',')] if args.keys else None
+    prepare(args.destination, args.report, keys)
