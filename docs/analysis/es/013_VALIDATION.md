@@ -105,3 +105,8 @@ un contre-exemple natif à l'assimilation FireRed/Unbound (slot script 81), et
 le test natif d'expansion à 512/1000/1001 octets. L'absence de garde dans
 l'expanseur est démontrée ; la capacité physique et les fenêtres résiduelles
 restent inconnues. Aucune exclusion ni route de ce checkpoint n'est levée.
+
+La reprise après clôture de D-1050 est consignée dans
+[013_QUALIFICATION.md](013_QUALIFICATION.md) : l'attente documentaire est levée,
+mais aucune certification supplémentaire n'est acquise. Les 60 exclusions
+résiduelles et le plafond contractuel 512 restent en vigueur.
