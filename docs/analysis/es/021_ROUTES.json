@@ -1,0 +1,445 @@
+{
+  "routes": [
+    {
+      "contract_offset": "0x00834AE7",
+      "offset": "0x00834AF4",
+      "prefix_hex": "00000000000000000000000000",
+      "references": [
+        {
+          "offset": "0x00834270",
+          "context_start": "0x0083426C",
+          "context_hex": "5d440008f44a8308045a41081de51208"
+        }
+      ],
+      "snapshot": {
+        "raw_hex": "bfd0aec3d000bec3cdcac6bbd3ff",
+        "bytes_including_ff": 14,
+        "decoded_control_aware": "EV-IV DISPLAY",
+        "commands": []
+      },
+      "in_same_lot": false,
+      "offset_map_matches": [
+        {
+          "mapping": {
+            "english_offset": 8604404,
+            "spanish_offset": 8604404,
+            "status": "matched"
+          },
+          "spanish_snapshot": {
+            "raw_hex": "bfd0aec3d000bec3cdcac6bbd3ff",
+            "bytes_including_ff": 14,
+            "decoded_control_aware": "EV-IV DISPLAY",
+            "commands": []
+          }
+        }
+      ],
+      "layout": {
+        "font": "normal",
+        "max_width": 93,
+        "max_lines": 1
+      },
+      "reader": {
+        "ldr": "0x00834242",
+        "pool": "0x00834270",
+        "call": "0x00834258",
+        "printer": "0x0012E51D",
+        "font_id": 2,
+        "window_template": "0x00834A88",
+        "cells": [
+          12,
+          2
+        ],
+        "origin": [
+          3,
+          3
+        ],
+        "remaining_pixels": 93
+      }
+    },
+    {
+      "contract_offset": "0x008B105B",
+      "offset": "0x008B105C",
+      "prefix_hex": "00",
+      "references": [
+        {
+          "offset": "0x008AD92C",
+          "context_start": "0x008AD928",
+          "context_hex": "74108b085c108b08d070030282b06b46"
+        }
+      ],
+      "snapshot": {
+        "raw_hex": "f80cc7c9d0bf0000f800beccc9ca0000f801bfd2c3ceff",
+        "bytes_including_ff": 23,
+        "decoded_control_aware": "<0xF8><0x0C>MOVE  <0xF8><0x00>DROP  <0xF8><0x01>EXIT",
+        "commands": [
+          {
+            "relative_offset": 0,
+            "hex": "f80c"
+          },
+          {
+            "relative_offset": 8,
+            "hex": "f800"
+          },
+          {
+            "relative_offset": 16,
+            "hex": "f801"
+          }
+        ]
+      },
+      "in_same_lot": false,
+      "offset_map_matches": [
+        {
+          "mapping": {
+            "english_offset": 9113692,
+            "spanish_offset": 9113692,
+            "status": "matched"
+          },
+          "spanish_snapshot": {
+            "raw_hex": "f80cc7c9d0bf0000f800beccc9ca0000f801bfd2c3ceff",
+            "bytes_including_ff": 23,
+            "decoded_control_aware": "<0xF8><0x0C>MOVE  <0xF8><0x00>DROP  <0xF8><0x01>EXIT",
+            "commands": [
+              {
+                "relative_offset": 0,
+                "hex": "f80c"
+              },
+              {
+                "relative_offset": 8,
+                "hex": "f800"
+              },
+              {
+                "relative_offset": 16,
+                "hex": "f801"
+              }
+            ]
+          }
+        }
+      ],
+      "layout": {
+        "font": "small",
+        "max_width": 106,
+        "max_lines": 1
+      },
+      "reader": {
+        "ldr": "0x008AD822",
+        "pool": "0x008AD92C",
+        "call": "0x008AD828",
+        "wrapper": "0x008ACAF4",
+        "printer": "0x0012E51D",
+        "font_id": 0,
+        "window_template": "0x003E22C0",
+        "cells": [
+          30,
+          2
+        ],
+        "origin": [
+          134,
+          1
+        ],
+        "remaining_pixels": 106
+      }
+    },
+    {
+      "contract_offset": "0x0083003B",
+      "offset": "0x0083003C",
+      "prefix_hex": "00",
+      "references": [
+        {
+          "offset": "0x0082FFE8",
+          "context_start": "0x0082FFE4",
+          "context_hex": "680083083c008308fd0000e6d9dbd5dd"
+        }
+      ],
+      "snapshot": {
+        "raw_hex": "bce6dddbdce800e0dddbdce800dde700d5d6e3e9e800e8e300d6e9e6e7e800e3e9e800e3dafefd00abff",
+        "bytes_including_ff": 42,
+        "decoded_control_aware": "Bright light is about to burst out of\\n<0xFD><0x00>!",
+        "commands": [
+          {
+            "relative_offset": 38,
+            "hex": "fd00"
+          }
+        ]
+      },
+      "in_same_lot": true,
+      "offset_map_matches": [
+        {
+          "mapping": {
+            "english_offset": 8585276,
+            "spanish_offset": 8585276,
+            "status": "matched"
+          },
+          "spanish_snapshot": {
+            "raw_hex": "52cfe2d500e0e9ee00d6e6dde0e0d5e2e8d900e4e6e3e2e8e300e7d5e0d8e61700d8d9fefd00abff",
+            "bytes_including_ff": 40,
+            "decoded_control_aware": "<0x52>Una luz brillante pronto saldrá de\\n<0xFD><0x00>!",
+            "commands": [
+              {
+                "relative_offset": 36,
+                "hex": "fd00"
+              }
+            ]
+          }
+        }
+      ],
+      "layout": {
+        "font": "normal",
+        "max_width": 208,
+        "max_lines": 2,
+        "paged_dialogue": true,
+        "buffer_widths": {
+          "0": 72,
+          "1": 84,
+          "2": 84,
+          "3": 84
+        }
+      },
+      "reader": {
+        "table_base": "0x0082FFDC",
+        "load": "0x0082EB18",
+        "indexed_load": "0x0082EB1C",
+        "expander": "0x0082EA30",
+        "fd_switch": "0x0082FCB4",
+        "canonical_key": "0x0083003C"
+      }
+    },
+    {
+      "contract_offset": "0x00830066",
+      "offset": "0x00830068",
+      "prefix_hex": "0000",
+      "references": [
+        {
+          "offset": "0x0082FFE4",
+          "context_start": "0x0082FFE0",
+          "context_hex": "00000000680083083c008308fd0000e6"
+        }
+      ],
+      "snapshot": {
+        "raw_hex": "fd02b4e700dad9e6ead9e2e800ebdde7dcfedcd5e700e6d9d5d7dcd9d800fd00abff",
+        "bytes_including_ff": 34,
+        "decoded_control_aware": "<0xFD><0x02>'s fervent wish\\nhas reached <0xFD><0x00>!",
+        "commands": [
+          {
+            "relative_offset": 0,
+            "hex": "fd02"
+          },
+          {
+            "relative_offset": 30,
+            "hex": "fd00"
+          }
+        ]
+      },
+      "in_same_lot": true,
+      "offset_map_matches": [
+        {
+          "mapping": {
+            "english_offset": 8585320,
+            "spanish_offset": 8585320,
+            "status": "matched"
+          },
+          "spanish_snapshot": {
+            "raw_hex": "fd02b4e700dad9e6ead9e2e800ebdde7dcfedcd5e700e6d9d5d7dcd9d800fd00abff",
+            "bytes_including_ff": 34,
+            "decoded_control_aware": "<0xFD><0x02>'s fervent wish\\nhas reached <0xFD><0x00>!",
+            "commands": [
+              {
+                "relative_offset": 0,
+                "hex": "fd02"
+              },
+              {
+                "relative_offset": 30,
+                "hex": "fd00"
+              }
+            ]
+          }
+        }
+      ],
+      "layout": {
+        "font": "normal",
+        "max_width": 208,
+        "max_lines": 2,
+        "paged_dialogue": true,
+        "buffer_widths": {
+          "0": 72,
+          "1": 84,
+          "2": 84,
+          "3": 84
+        }
+      },
+      "reader": {
+        "table_base": "0x0082FFDC",
+        "load": "0x0082EB18",
+        "indexed_load": "0x0082EB1C",
+        "expander": "0x0082EA30",
+        "fd_switch": "0x0082FCB4",
+        "canonical_key": "0x00830068"
+      }
+    },
+    {
+      "contract_offset": "0x0083008A",
+      "offset": "0x0083008C",
+      "prefix_hex": "0000",
+      "references": [
+        {
+          "offset": "0x0082FFDC",
+          "context_start": "0x0082FFD8",
+          "context_hex": "ecff82088c0083080000000068008308"
+        }
+      ],
+      "snapshot": {
+        "raw_hex": "fd00b4e700fd0100dde700e6d9d5d7e8dde2dbfee8e300fd02b4e700fd03abff",
+        "bytes_including_ff": 32,
+        "decoded_control_aware": "<0xFD><0x00>'s <0xFD><0x01> is reacting\\nto <0xFD><0x02>'s <0xFD><0x03>!",
+        "commands": [
+          {
+            "relative_offset": 0,
+            "hex": "fd00"
+          },
+          {
+            "relative_offset": 5,
+            "hex": "fd01"
+          },
+          {
+            "relative_offset": 23,
+            "hex": "fd02"
+          },
+          {
+            "relative_offset": 28,
+            "hex": "fd03"
+          }
+        ]
+      },
+      "in_same_lot": true,
+      "offset_map_matches": [
+        {
+          "mapping": {
+            "english_offset": 8585356,
+            "spanish_offset": 8585356,
+            "status": "matched"
+          },
+          "spanish_snapshot": {
+            "raw_hex": "fd00b4e700fd0100dde700e7e7d5d7e8dde2dbfee8e300fd02b4e700fd03abff",
+            "bytes_including_ff": 32,
+            "decoded_control_aware": "<0xFD><0x00>'s <0xFD><0x01> is ssacting\\nto <0xFD><0x02>'s <0xFD><0x03>!",
+            "commands": [
+              {
+                "relative_offset": 0,
+                "hex": "fd00"
+              },
+              {
+                "relative_offset": 5,
+                "hex": "fd01"
+              },
+              {
+                "relative_offset": 23,
+                "hex": "fd02"
+              },
+              {
+                "relative_offset": 28,
+                "hex": "fd03"
+              }
+            ]
+          }
+        }
+      ],
+      "layout": {
+        "font": "normal",
+        "max_width": 208,
+        "max_lines": 2,
+        "paged_dialogue": true,
+        "buffer_widths": {
+          "0": 72,
+          "1": 84,
+          "2": 84,
+          "3": 84
+        }
+      },
+      "reader": {
+        "table_base": "0x0082FFDC",
+        "load": "0x0082EB18",
+        "indexed_load": "0x0082EB1C",
+        "expander": "0x0082EA30",
+        "fd_switch": "0x0082FCB4",
+        "canonical_key": "0x0083008C"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "offset": "0x00834234",
+      "hex": "10b5002184b000200b4b00f03bf80b4b0293002301930a4b03220093022103230020084c00f02ff80020074b00f02af804b010bc01bc0047"
+    },
+    {
+      "offset": "0x00834274",
+      "hex": "045a41081de51208a13f0008"
+    },
+    {
+      "offset": "0x00834A88",
+      "hex": "000a020c020f5700ff000000000000000001111c020e00000001050e0a0d6f000011050c0a0d0903797a7b7c00e8e300e1e3ead900d5e2d800bc00e8e300e5e9dde8adffcac9c51bc7c9c8ff2e530000ff7f0000ff7fff7fff7fff7fff7fff"
+    },
+    {
+      "offset": "0x00834B02",
+      "hex": "0000bfd0e7f0ff000000c3d0e7f0ff000000dce4f0ffd5e8dff0ff000000d8d9"
+    },
+    {
+      "offset": "0x008AD822",
+      "hex": "424b00211800fff764f9"
+    },
+    {
+      "offset": "0x008ACAF4",
+      "hex": "00b587b005900491ff210020fff7a8ff049b012b01d1ca2200e08622059b029300230193054b0093012300210020fff74dffc04607b001bc0047c04640108b08"
+    },
+    {
+      "offset": "0x008AC9C0",
+      "hex": "10b588b00400080011001a0017236b441c7016236b44187015236b44197005ab1a700d4b079305ab1b7815226a4412781621694409781720684400780c9c02940b9c01940a9c0094079c00f0c0ffc04608b010bc01bc00471de51208"
+    },
+    {
+      "offset": "0x008AD920",
+      "hex": "44108b086a06020274108b08"
+    },
+    {
+      "offset": "0x008B1044",
+      "hex": "f80cc7e3ead90000f800c1e6d5d60000f801cbe9dde8ff"
+    },
+    {
+      "offset": "0x008B1073",
+      "hex": "00f800f801bfd2c3ceff0000000300000400080b0600000e000700090100000f02"
+    },
+    {
+      "offset": "0x00FA6620",
+      "hex": "0000000000000000000000000000000000000000000080088008680f8086668f8086767f806677870000000000000000000000000000000000000000080000000800000000008800000000000000000000000000000000000000000000000000"
+    },
+    {
+      "offset": "0x00FA6C1C",
+      "hex": "0000000000000000000000000000000000000000000080088008680f8086668f8086767f80667787757655ff0000000000000000000000000000000008000000080000000000880000808688000000000000000000000000000000000000000000000000"
+    },
+    {
+      "offset": "0x0082EAF0",
+      "hex": "70b5104c236a1a7a002a19d101321a72fff7fefd05008088fff738ff63681878094b00f02ff8eb88084a9b009958a06bfff786ffa06bfff799fe0548fff7aefe70bd"
+    },
+    {
+      "offset": "0x0082EA30",
+      "hex": "f0b5de46574645464e46e0b585b00d000400fff789ff8146fff76efe2e239b46254b80469a460020244f2b78ff2b07d0fd2b0dd0237001352b780134ff2bf7d1237005b03cbc90469946a246ab46f0bd6b78ae1c042b04d89b00fb589f46fff761fe002808d1013c3500dee701aa0221484600f069f801a8010022000b7801300134137001002200ff2bf7d1ebe7fff76bfefff73dfee4e75a46434641469b5c2f22885c00021843fff732fed9e74846fff77afed5e7c046e9fb0308b4fc"
+    },
+    {
+      "offset": "0x003E22C0",
+      "hex": "0000001e020b6c00ff00000000000000"
+    },
+    {
+      "offset": "0x008ACE3A",
+      "hex": "104b1800fff79ffe"
+    },
+    {
+      "offset": "0x008ACE7C",
+      "hex": "c0223e08"
+    },
+    {
+      "offset": "0x008ACB80",
+      "hex": "00b585b00190054b0393019a039b100000f0fcfec04605b001bc0047253b0008"
+    },
+    {
+      "offset": "0x008ACEBC",
+      "hex": "44108b08"
+    }
+  ]
+}

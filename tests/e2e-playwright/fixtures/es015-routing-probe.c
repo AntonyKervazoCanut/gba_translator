@@ -28,7 +28,18 @@ void run(void) {
     u8 *line=(u8 *)0x202a400;
     volatile u8 *ref=(u8 *)params[0];
     u32 target=ref[0]|(ref[1]<<8)|(ref[2]<<16)|(ref[3]<<24);
-    ((u8 *(*)(u8 *,u32))0x8008fcd)(text,target);
+    if (params[2]) {
+        /* Mire ES-021 : sept M par tampon, jamais un contexte de combat simulé.
+         * Les commandes originales sont lues et vérifiées séparément en ROM. */
+        volatile u8 *source=(u8 *)target;
+        int out=0;
+        for(int i=0;i<512 && out<500;i++) {
+            int value=source[i];
+            if(value==0xfd) {i++;for(int j=0;j<7;j++)text[out++]=0xc7;}
+            else {text[out++]=value;if(value==0xff)break;}
+        }
+        text[out]=0xff;
+    } else ((u8 *(*)(u8 *,u32))0x8008fcd)(text,target);
     for(int i=0;i<19200;i++)tiles[i]=0;
     for(int i=0;i<12;i++)window[i]=0;
     window[3]=30; window[4]=20;
@@ -41,10 +52,10 @@ void run(void) {
         int value=text[i];
         if(value==0xfe || value==0xfa || value==0xfb || value==0xff) {
             line[length]=0xff;
-            int width=((int (*)(int,u32,int))0x8005ed5)(2,(u32)line,0);
+            int width=((int (*)(int,u32,int))0x8005ed5)(params[1],(u32)line,0);
             result[4+count]=width;
             if(count<7) ((void (*)(int,int,int,int,u32,int,u32))0x812e51d)
-                (0,2,4,4+20*count,(u32)colors,255,(u32)line);
+                (0,params[1],4,4+20*count,(u32)colors,255,(u32)line);
             count++; length=0;
             if(value==0xff)break;
         } else {

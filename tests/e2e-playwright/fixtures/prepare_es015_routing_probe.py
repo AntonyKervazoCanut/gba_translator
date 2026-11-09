@@ -50,6 +50,8 @@ end''')
         cases.append(f'''
  if frames=={300+index*60} then
   emu:write32(0x202f000,{0x8000000+row['pointers'][0]})
+  emu:write32(0x202f004,{row.get('font_id', 2)})
+  emu:write32(0x202f008,{int(row.get('buffer_fixture', False))})
   emu:write32(0x202e000,0)
   emu:writeRegister('cpsr',0x3f)
   emu:writeRegister('sp',0x3007e00)

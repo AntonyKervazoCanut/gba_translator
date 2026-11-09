@@ -41,6 +41,8 @@ class TextSourcePreservation:
                 'original_length': len(raw)-(live-key)-1,
                 'max_length': len(raw)-(live-key), 'padding_available': 0,
             }
+            if 'layout' in record:
+                self.routes[live].update(layout=record['layout'], strict_encoded_layout=True, category='description')
             if key in aliases and 'layout' in aliases[key]:
                 self.routes[live].update(layout=aliases[key]['layout'], strict_encoded_layout=True, category='description')
 

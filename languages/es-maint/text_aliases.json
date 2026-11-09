@@ -2128,6 +2128,107 @@
         "paged_dialogue": true,
         "buffer_widths": {}
       }
+    },
+    {
+      "contract_offset": "0x00834AE7",
+      "live_offset": "0x00834AF4",
+      "prefix_hex": "00000000000000000000000000",
+      "english_raw_hex": "bfd0aec3d000bec3cdcac6bbd3ff",
+      "pointer_offsets": [
+        "0x00834270"
+      ],
+      "spanish_offset": "0x00834AF4",
+      "spanish_raw_hex": "bfd0aec3d000bec3cdcac6bbd3ff",
+      "layout": {
+        "font": "normal",
+        "max_width": 93,
+        "max_lines": 1
+      }
+    },
+    {
+      "contract_offset": "0x008B105B",
+      "live_offset": "0x008B105C",
+      "prefix_hex": "00",
+      "english_raw_hex": "f80cc7c9d0bf0000f800beccc9ca0000f801bfd2c3ceff",
+      "pointer_offsets": [
+        "0x008AD92C"
+      ],
+      "spanish_offset": "0x008B105C",
+      "spanish_raw_hex": "f80cc7c9d0bf0000f800beccc9ca0000f801bfd2c3ceff",
+      "layout": {
+        "font": "small",
+        "max_width": 106,
+        "max_lines": 1
+      }
+    },
+    {
+      "contract_offset": "0x0083003B",
+      "live_offset": "0x0083003C",
+      "prefix_hex": "00",
+      "english_raw_hex": "bce6dddbdce800e0dddbdce800dde700d5d6e3e9e800e8e300d6e9e6e7e800e3e9e800e3dafefd00abff",
+      "pointer_offsets": [
+        "0x0082FFE8"
+      ],
+      "spanish_offset": "0x0083003C",
+      "spanish_raw_hex": "52cfe2d500e0e9ee00d6e6dde0e0d5e2e8d900e4e6e3e2e8e300e7d5e0d8e61700d8d9fefd00abff",
+      "layout": {
+        "font": "normal",
+        "max_width": 208,
+        "max_lines": 2,
+        "paged_dialogue": true,
+        "buffer_widths": {
+          "0": 72,
+          "1": 84,
+          "2": 84,
+          "3": 84
+        }
+      }
+    },
+    {
+      "contract_offset": "0x00830066",
+      "live_offset": "0x00830068",
+      "prefix_hex": "0000",
+      "english_raw_hex": "fd02b4e700dad9e6ead9e2e800ebdde7dcfedcd5e700e6d9d5d7dcd9d800fd00abff",
+      "pointer_offsets": [
+        "0x0082FFE4"
+      ],
+      "spanish_offset": "0x00830068",
+      "spanish_raw_hex": "fd02b4e700dad9e6ead9e2e800ebdde7dcfedcd5e700e6d9d5d7dcd9d800fd00abff",
+      "layout": {
+        "font": "normal",
+        "max_width": 208,
+        "max_lines": 2,
+        "paged_dialogue": true,
+        "buffer_widths": {
+          "0": 72,
+          "1": 84,
+          "2": 84,
+          "3": 84
+        }
+      }
+    },
+    {
+      "contract_offset": "0x0083008A",
+      "live_offset": "0x0083008C",
+      "prefix_hex": "0000",
+      "english_raw_hex": "fd00b4e700fd0100dde700e6d9d5d7e8dde2dbfee8e300fd02b4e700fd03abff",
+      "pointer_offsets": [
+        "0x0082FFDC"
+      ],
+      "spanish_offset": "0x0083008C",
+      "spanish_raw_hex": "fd00b4e700fd0100dde700e7e7d5d7e8dde2dbfee8e300fd02b4e700fd03abff",
+      "layout": {
+        "font": "normal",
+        "max_width": 208,
+        "max_lines": 2,
+        "paged_dialogue": true,
+        "buffer_widths": {
+          "0": 72,
+          "1": 84,
+          "2": 84,
+          "3": 84
+        }
+      }
     }
   ],
   "fonts": {
@@ -2724,6 +2825,82 @@
     {
       "offset": "0x00231E78",
       "hex": "2d91000835910008"
+    },
+    {
+      "offset": "0x00834234",
+      "hex": "10b5002184b000200b4b00f03bf80b4b0293002301930a4b03220093022103230020084c00f02ff80020074b00f02af804b010bc01bc0047"
+    },
+    {
+      "offset": "0x00834274",
+      "hex": "045a41081de51208a13f0008"
+    },
+    {
+      "offset": "0x00834A88",
+      "hex": "000a020c020f5700ff000000000000000001111c020e00000001050e0a0d6f000011050c0a0d0903797a7b7c00e8e300e1e3ead900d5e2d800bc00e8e300e5e9dde8adffcac9c51bc7c9c8ff2e530000ff7f0000ff7fff7fff7fff7fff7fff"
+    },
+    {
+      "offset": "0x00834B02",
+      "hex": "0000bfd0e7f0ff000000c3d0e7f0ff000000dce4f0ffd5e8dff0ff000000d8d9"
+    },
+    {
+      "offset": "0x008AD822",
+      "hex": "424b00211800fff764f9"
+    },
+    {
+      "offset": "0x008ACAF4",
+      "hex": "00b587b005900491ff210020fff7a8ff049b012b01d1ca2200e08622059b029300230193054b0093012300210020fff74dffc04607b001bc0047c04640108b08"
+    },
+    {
+      "offset": "0x008AC9C0",
+      "hex": "10b588b00400080011001a0017236b441c7016236b44187015236b44197005ab1a700d4b079305ab1b7815226a4412781621694409781720684400780c9c02940b9c01940a9c0094079c00f0c0ffc04608b010bc01bc00471de51208"
+    },
+    {
+      "offset": "0x008AD920",
+      "hex": "44108b086a06020274108b08"
+    },
+    {
+      "offset": "0x008B1044",
+      "hex": "f80cc7e3ead90000f800c1e6d5d60000f801cbe9dde8ff"
+    },
+    {
+      "offset": "0x008B1073",
+      "hex": "00f800f801bfd2c3ceff0000000300000400080b0600000e000700090100000f02"
+    },
+    {
+      "offset": "0x00FA6620",
+      "hex": "0000000000000000000000000000000000000000000080088008680f8086668f8086767f806677870000000000000000000000000000000000000000080000000800000000008800000000000000000000000000000000000000000000000000"
+    },
+    {
+      "offset": "0x00FA6C1C",
+      "hex": "0000000000000000000000000000000000000000000080088008680f8086668f8086767f80667787757655ff0000000000000000000000000000000008000000080000000000880000808688000000000000000000000000000000000000000000000000"
+    },
+    {
+      "offset": "0x0082EAF0",
+      "hex": "70b5104c236a1a7a002a19d101321a72fff7fefd05008088fff738ff63681878094b00f02ff8eb88084a9b009958a06bfff786ffa06bfff799fe0548fff7aefe70bd"
+    },
+    {
+      "offset": "0x0082EA30",
+      "hex": "f0b5de46574645464e46e0b585b00d000400fff789ff8146fff76efe2e239b46254b80469a460020244f2b78ff2b07d0fd2b0dd0237001352b780134ff2bf7d1237005b03cbc90469946a246ab46f0bd6b78ae1c042b04d89b00fb589f46fff761fe002808d1013c3500dee701aa0221484600f069f801a8010022000b7801300134137001002200ff2bf7d1ebe7fff76bfefff73dfee4e75a46434641469b5c2f22885c00021843fff732fed9e74846fff77afed5e7c046e9fb0308b4fc"
+    },
+    {
+      "offset": "0x003E22C0",
+      "hex": "0000001e020b6c00ff00000000000000"
+    },
+    {
+      "offset": "0x008ACE3A",
+      "hex": "104b1800fff79ffe"
+    },
+    {
+      "offset": "0x008ACE7C",
+      "hex": "c0223e08"
+    },
+    {
+      "offset": "0x008ACB80",
+      "hex": "00b585b00190054b0393019a039b100000f0fcfec04605b001bc0047253b0008"
+    },
+    {
+      "offset": "0x008ACEBC",
+      "hex": "44108b08"
     }
   ],
   "excluded": [
@@ -6574,6 +6751,200 @@
       "pointer_offsets": [
         "0x007C8C54"
       ]
+    },
+    {
+      "lot": "ES-021",
+      "offset": "0x00834AE7",
+      "english_raw_hex": "00000000000000000000000000bfd0aec3d000bec3cdcac6bbd3ff",
+      "direct_references": [],
+      "interior_references": [
+        {
+          "offset": "0x00834270",
+          "context_start": "0x0083426C",
+          "context_hex": "5d440008f44a8308045a41081de51208",
+          "target": "0x00834AF4",
+          "text_reader": true,
+          "qualification": "thumb_text_reader"
+        }
+      ],
+      "pointer_offsets": [
+        "0x00834270"
+      ]
+    },
+    {
+      "lot": "ES-021",
+      "offset": "0x008B105B",
+      "english_raw_hex": "00f80cc7c9d0bf0000f800beccc9ca0000f801bfd2c3ceff",
+      "direct_references": [],
+      "interior_references": [
+        {
+          "offset": "0x008AD92C",
+          "context_start": "0x008AD928",
+          "context_hex": "74108b085c108b08d070030282b06b46",
+          "target": "0x008B105C",
+          "text_reader": true,
+          "qualification": "thumb_text_reader"
+        }
+      ],
+      "pointer_offsets": [
+        "0x008AD92C"
+      ]
+    },
+    {
+      "lot": "ES-021",
+      "offset": "0x0083003B",
+      "english_raw_hex": "00bce6dddbdce800e0dddbdce800dde700d5d6e3e9e800e8e300d6e9e6e7e800e3e9e800e3dafefd00abff",
+      "direct_references": [],
+      "interior_references": [
+        {
+          "offset": "0x0082FFE8",
+          "context_start": "0x0082FFE4",
+          "context_hex": "680083083c008308fd0000e6d9dbd5dd",
+          "target": "0x0083003C",
+          "text_reader": true,
+          "qualification": "thumb_text_reader"
+        },
+        {
+          "offset": "0x00D9E5AA",
+          "context_start": "0x00D9E5A6",
+          "context_hex": "3333335c3d0083080033338100440033",
+          "target": "0x0083003D",
+          "text_reader": false,
+          "qualification": "unselected_binary_occurrence"
+        }
+      ],
+      "pointer_offsets": [
+        "0x0082FFE8"
+      ]
+    },
+    {
+      "lot": "ES-021",
+      "offset": "0x00830066",
+      "english_raw_hex": "0000fd02b4e700dad9e6ead9e2e800ebdde7dcfedcd5e700e6d9d5d7dcd9d800fd00abff",
+      "direct_references": [],
+      "interior_references": [
+        {
+          "offset": "0x0082FFE4",
+          "context_start": "0x0082FFE0",
+          "context_hex": "00000000680083083c008308fd0000e6",
+          "target": "0x00830068",
+          "text_reader": true,
+          "qualification": "thumb_text_reader"
+        }
+      ],
+      "pointer_offsets": [
+        "0x0082FFE4"
+      ]
+    },
+    {
+      "lot": "ES-021",
+      "offset": "0x0083008A",
+      "english_raw_hex": "0000fd00b4e700fd0100dde700e6d9d5d7e8dde2dbfee8e300fd02b4e700fd03abff",
+      "direct_references": [],
+      "interior_references": [
+        {
+          "offset": "0x0082FFDC",
+          "context_start": "0x0082FFD8",
+          "context_hex": "ecff82088c0083080000000068008308",
+          "target": "0x0083008C",
+          "text_reader": true,
+          "qualification": "thumb_text_reader"
+        }
+      ],
+      "pointer_offsets": [
+        "0x0082FFDC"
+      ]
+    },
+    {
+      "lot": "ES-021",
+      "offset": "0x00800880",
+      "english_raw_hex": "c3e800dcd5d800e2e300d9dadad9d7e800e3e2fefd10b0ff",
+      "pointer_offsets": [
+        "0x003FDF78"
+      ],
+      "direct_references": [
+        {
+          "offset": "0x003FDF78",
+          "context_start": "0x003FDF74",
+          "context_hex": "94b33f088008800800b43f080db43f08",
+          "text_reader": true,
+          "qualification": "battle_string_table"
+        },
+        {
+          "offset": "0x00FA6636",
+          "context_start": "0x00FA6632",
+          "context_hex": "0000000080088008680f8086668f8086",
+          "text_reader": false,
+          "qualification": "4bpp_pixels"
+        },
+        {
+          "offset": "0x00FA6C32",
+          "context_start": "0x00FA6C2E",
+          "context_hex": "0000000080088008680f8086668f8086",
+          "text_reader": false,
+          "qualification": "4bpp_pixels"
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x000C864B",
+          "context_start": "0x000C8647",
+          "context_hex": "68406940880880088821490978214a12",
+          "target": "0x00800888",
+          "text_reader": false,
+          "qualification": "unselected_binary_occurrence"
+        },
+        {
+          "offset": "0x000D9B23",
+          "context_start": "0x000D9B1F",
+          "context_hex": "49084800880880084908480068086020",
+          "target": "0x00800888",
+          "text_reader": false,
+          "qualification": "unselected_binary_occurrence"
+        },
+        {
+          "offset": "0x0015C921",
+          "context_start": "0x0015C91D",
+          "context_hex": "490b480088088008390a4800880880f2",
+          "target": "0x00800888",
+          "text_reader": false,
+          "qualification": "unselected_binary_occurrence"
+        },
+        {
+          "offset": "0x0088E51E",
+          "context_start": "0x0088E51A",
+          "context_hex": "00000080880880080000000000000f00",
+          "target": "0x00800888",
+          "text_reader": false,
+          "qualification": "unselected_binary_occurrence"
+        },
+        {
+          "offset": "0x0088ED1E",
+          "context_start": "0x0088ED1A",
+          "context_hex": "00000080880880080000000000000f00",
+          "target": "0x00800888",
+          "text_reader": false,
+          "qualification": "unselected_binary_occurrence"
+        },
+        {
+          "offset": "0x00030509",
+          "context_start": "0x00030505",
+          "context_hex": "800949688b08800848b9000918084808",
+          "target": "0x0080088B",
+          "text_reader": false,
+          "qualification": "unselected_binary_occurrence"
+        }
+      ],
+      "layout": {
+        "font": "normal",
+        "max_width": 208,
+        "max_lines": 2,
+        "paged_dialogue": true,
+        "buffer_widths": {
+          "16": 144
+        },
+        "glyph_widths_hex": "060606060606060606060606060606060806060606060606060606060606060606060606060806060606060609080806060606060a08050606060606060606060606060606060606060606060606060606060608080808080804060805050606060606060606060606060606060606060606060606060606060c0c0c0c06060606060606080808060606060606060606060606060606060606060606060606060806060606060606060606060605060506060603030606080509060606060606060606060606060606060606060606060606060606060606060605060604060505060506060605050506060606060608050606060606060606060606060606060c0c0c0c080a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a06060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606060606080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080806"
+      }
     }
   ]
 }
