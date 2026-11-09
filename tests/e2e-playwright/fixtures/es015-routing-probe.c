@@ -1,5 +1,8 @@
 /* Mire RAM : consommateurs ROM, expansion FD et impression natives.
  * Les pages sont présentées en lignes séparées ; ce n'est pas un parcours de jeu. */
+#ifndef PROBE_BUFFER_LENGTH
+#define PROBE_BUFFER_LENGTH 5
+#endif
 typedef unsigned char u8;
 typedef unsigned short u16;
 typedef unsigned int u32;
@@ -13,9 +16,13 @@ void run(void) {
     volatile u8 *name = (u8 *)0x202f200;
     for (int i=0;i<7;i++) name[i]=0xc7; /* MMMMMMM : fixture uniquement. */
     name[7]=0xff;
-    /* FD02 : tampon temporaire borné à cinq glyphes, comme sir/madam ES-016. */
-    for (int i=0;i<5;i++) ((volatile u8 *)0x2021cd0)[i]=0xc7;
-    ((volatile u8 *)0x2021cd0)[5]=0xff;
+    /* FD02 : cinq glyphes par défaut (ES-016), trois pour les pronoms ES-018. */
+    for (int i=0;i<PROBE_BUFFER_LENGTH;i++) ((volatile u8 *)0x2021cd0)[i]=0xc7;
+    ((volatile u8 *)0x2021cd0)[PROBE_BUFFER_LENGTH]=0xff;
+#ifdef PROBE_SECOND_BUFFER
+    for (int i=0;i<PROBE_BUFFER_LENGTH;i++) ((volatile u8 *)0x2021cf0)[i]=0xc7;
+    ((volatile u8 *)0x2021cf0)[PROBE_BUFFER_LENGTH]=0xff;
+#endif
     *(volatile u32 *)0x300500c=(u32)name;
     u8 *text=(u8 *)0x202a000;
     u8 *line=(u8 *)0x202a400;

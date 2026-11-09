@@ -1,0 +1,1569 @@
+{
+  "lot": "ES-018",
+  "status": "préparation technique ; lot non livré",
+  "source_sha256": "7aa25bbf568f7cfcf6ee1cf2e9e6ff637350b3d0705c2375cabb6baa7d9739f7",
+  "spanish_sha256": "a98a14adc231327db22baa7d7762b95abc0fe5bfe6fcc64e38a2c6b525429ff6",
+  "offset_map_sha256": "7cb21f07a699a9b1799c219fe9d889a8e6bd57d458229c41b16eaf012b2ce23d",
+  "preserved_sha256": {
+    "languages/en/combined_en.txt": "65e93f43b9f92f19ba011fb4971aea6f44d9cd419363d7b51d9dbe094235af19",
+    "languages/es/combined_es.txt": "2c38c5949a3c5df46758abb7b58d156e72cae753c64b4dfcc4f74bf1af0bb591",
+    "languages/fr/combined_fr.txt": "b5ec52f6aa0c488006b66946141a9f416bf81beb6c07b248a3e69a8fff602520",
+    "languages/es-maint/combined_es-maint.txt": "91286baa37fbf9dd91273a0d7059ce24fb042520e47e5a075daf8e4fb41dd8c7",
+    "languages/es-maint/protected_entries.yaml": "a41b44e5c90d312ab8857f7987bc28ce29356f1b1bf2b8120c0562778944952b",
+    "languages/es-maint/glossary.md": "eb3c308a1d4d1772db87ed7d8b8180e3380b70781dde08d4f2cda3d306ee9d43"
+  },
+  "summary": {
+    "entries": 17,
+    "with_direct_references": 0,
+    "with_interior_references": 17,
+    "max_bytes_including_ff": 230
+  },
+  "entries": [
+    {
+      "offset": "0x007BA5B2",
+      "inventory": {
+        "offset": "0x007BA5B2",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "10",
+        "octets_es": "10",
+        "en": "9<0xFC>ÀËGrunt!",
+        "es": "9<0xFC>ÀËGrunt!",
+        "fr": "9{COLOR}ËSbire !\\n",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aafc0108c1e6e9e2e8abff",
+        "bytes_including_ff": 11,
+        "decoded_control_aware": "9<0xFC><0x01><0x08>Grunt!",
+        "commands": [
+          {
+            "relative_offset": 1,
+            "hex": "fc0108"
+          }
+        ]
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007BA5B3",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007DE6EA",
+              "context_start": "0x007DE6E6",
+              "context_hex": "00000f00b3a57b0809064f7f00940075"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "fc0108c1e6e9e2e8abff",
+            "bytes_including_ff": 10,
+            "decoded_control_aware": "<0xFC><0x01><0x08>Grunt!",
+            "commands": [
+              {
+                "relative_offset": 0,
+                "hex": "fc0108"
+              }
+            ]
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8103347,
+                "spanish_offset": 8103347,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "fc0108c1e6e9e2e8abff",
+                "bytes_including_ff": 10,
+                "decoded_control_aware": "<0xFC><0x01><0x08>Grunt!",
+                "commands": [
+                  {
+                    "relative_offset": 0,
+                    "hex": "fc0108"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007BA5B3",
+          "references": [
+            {
+              "offset": "0x007DE6EA",
+              "context_start": "0x007DE6E6",
+              "context_hex": "00000f00b3a57b0809064f7f00940075"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007BA63D",
+      "inventory": {
+        "offset": "0x007BA63D",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "different_en",
+        "alertes": "",
+        "octets_en": "20",
+        "octets_es": "20",
+        "en": "9Grunt: <0xFC>ÀËYes, sir!",
+        "es": "9Grunt: <0xFC>ÀËsss, sir!",
+        "fr": "9Sbire : {COLOR}ËOui, monsieur !\\n",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aac1e6e9e2e8f000fc0108d3d9e7b800e7dde6abff",
+        "bytes_including_ff": 21,
+        "decoded_control_aware": "9Grunt: <0xFC><0x01><0x08>Yes, sir!",
+        "commands": [
+          {
+            "relative_offset": 8,
+            "hex": "fc0108"
+          }
+        ]
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007BA63E",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007DE727",
+              "context_start": "0x007DE723",
+              "context_hex": "00000f003ea67b0809064f0500e63f7e"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "c1e6e9e2e8f000fc0108d3d9e7b800e7dde6abff",
+            "bytes_including_ff": 20,
+            "decoded_control_aware": "Grunt: <0xFC><0x01><0x08>Yes, sir!",
+            "commands": [
+              {
+                "relative_offset": 7,
+                "hex": "fc0108"
+              }
+            ]
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8103486,
+                "spanish_offset": 8103486,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "c1e6e9e2e8f000fc0108e7e7e7b800e7dde6abff",
+                "bytes_including_ff": 20,
+                "decoded_control_aware": "Grunt: <0xFC><0x01><0x08>sss, sir!",
+                "commands": [
+                  {
+                    "relative_offset": 7,
+                    "hex": "fc0108"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007BA63E",
+          "references": [
+            {
+              "offset": "0x007DE727",
+              "context_start": "0x007DE723",
+              "context_hex": "00000f003ea67b0809064f0500e63f7e"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007BA66F",
+      "inventory": {
+        "offset": "0x007BA66F",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "96",
+        "octets_es": "96",
+        "en": "9???: <0xFC>ÀËOnce that grunt has obtained\\nthat package, take it, and use it<0xFA>to capture specimen UNO.",
+        "es": "9???: <0xFC>ÀËOnce that grunt has obtained\\nthat package, take it, and use it<0xFA>to capture specimen UNO.",
+        "fr": "9???: {COLOR}ËQuand le sbire a le\\n\\lcolis, prends-le et utilise-le pour\\ncapturer le spécimen UNO.",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aaacacacf000fc0108c9e2d7d900e8dcd5e800dbe6e9e2e800dcd5e700e3d6e8d5dde2d9d8fee8dcd5e800e4d5d7dfd5dbd9b800e8d5dfd900dde8b800d5e2d800e9e7d900dde8fae8e300d7d5e4e8e9e6d900e7e4d9d7dde1d9e200cfc8c9adff",
+        "bytes_including_ff": 97,
+        "decoded_control_aware": "9???: <0xFC><0x01><0x08>Once that grunt has obtained\\nthat package, take it, and use it<0xFA>to capture specimen UNO.",
+        "commands": [
+          {
+            "relative_offset": 6,
+            "hex": "fc0108"
+          },
+          {
+            "relative_offset": 71,
+            "hex": "fa"
+          }
+        ]
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007BA670",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007DE75C",
+              "context_start": "0x007DE758",
+              "context_hex": "00000f0070a67b0809064f7f009c0075"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "acacacf000fc0108c9e2d7d900e8dcd5e800dbe6e9e2e800dcd5e700e3d6e8d5dde2d9d8fee8dcd5e800e4d5d7dfd5dbd9b800e8d5dfd900dde8b800d5e2d800e9e7d900dde8fae8e300d7d5e4e8e9e6d900e7e4d9d7dde1d9e200cfc8c9adff",
+            "bytes_including_ff": 96,
+            "decoded_control_aware": "???: <0xFC><0x01><0x08>Once that grunt has obtained\\nthat package, take it, and use it<0xFA>to capture specimen UNO.",
+            "commands": [
+              {
+                "relative_offset": 5,
+                "hex": "fc0108"
+              },
+              {
+                "relative_offset": 70,
+                "hex": "fa"
+              }
+            ]
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8103536,
+                "spanish_offset": 8103536,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "acacacf000fc0108c9e2d7d900e8dcd5e800dbe6e9e2e800dcd5e700e3d6e8d5dde2d9d8fee8dcd5e800e4d5d7dfd5dbd9b800e8d5dfd900dde8b800d5e2d800e9e7d900dde8fae8e300d7d5e4e8e9e6d900e7e4d9d7dde1d9e200cfc8c9adff",
+                "bytes_including_ff": 96,
+                "decoded_control_aware": "???: <0xFC><0x01><0x08>Once that grunt has obtained\\nthat package, take it, and use it<0xFA>to capture specimen UNO.",
+                "commands": [
+                  {
+                    "relative_offset": 5,
+                    "hex": "fc0108"
+                  },
+                  {
+                    "relative_offset": 70,
+                    "hex": "fa"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007BA670",
+          "references": [
+            {
+              "offset": "0x007DE75C",
+              "context_start": "0x007DE758",
+              "context_hex": "00000f0070a67b0809064f7f009c0075"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007BD833",
+      "inventory": {
+        "offset": "0x007BD833",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "27",
+        "octets_es": "27",
+        "en": "9I'm going to rough you up!",
+        "es": "9I'm going to rough you up!",
+        "fr": "9Je vais te malmener !\\n",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aac3b4e100dbe3dde2db00e8e300e6e3e9dbdc00ede3e900e9e4abff",
+        "bytes_including_ff": 28,
+        "decoded_control_aware": "9I'm going to rough you up!",
+        "commands": []
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007BD834",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007BA8A2",
+              "context_start": "0x007BA89E",
+              "context_hex": "f900000034d87b08c0fd7b080f00f156"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "c3b4e100dbe3dde2db00e8e300e6e3e9dbdc00ede3e900e9e4abff",
+            "bytes_including_ff": 27,
+            "decoded_control_aware": "I'm going to rough you up!",
+            "commands": []
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8116276,
+                "spanish_offset": 8116276,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "c3b4e100dbe3dde2db00e8e300e6e3e9dbdc00ede3e900e9e4abff",
+                "bytes_including_ff": 27,
+                "decoded_control_aware": "I'm going to rough you up!",
+                "commands": []
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007BD834",
+          "references": [
+            {
+              "offset": "0x007BA8A2",
+              "context_start": "0x007BA89E",
+              "context_hex": "f900000034d87b08c0fd7b080f00f156"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007BFDBF",
+      "inventory": {
+        "offset": "0x007BFDBF",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "9",
+        "octets_es": "9",
+        "en": "9Roughed.",
+        "es": "9Roughed.",
+        "fr": "9Brut.\\n",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aacce3e9dbdcd9d8adff",
+        "bytes_including_ff": 10,
+        "decoded_control_aware": "9Roughed.",
+        "commands": []
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007BFDC0",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007BA8A6",
+              "context_start": "0x007BA8A2",
+              "context_hex": "34d87b08c0fd7b080f00f15676080906"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "cce3e9dbdcd9d8adff",
+            "bytes_including_ff": 9,
+            "decoded_control_aware": "Roughed.",
+            "commands": []
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8125888,
+                "spanish_offset": 8125888,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "cce3e9dbdcd9d8adff",
+                "bytes_including_ff": 9,
+                "decoded_control_aware": "Roughed.",
+                "commands": []
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007BFDC0",
+          "references": [
+            {
+              "offset": "0x007BA8A6",
+              "context_start": "0x007BA8A2",
+              "context_hex": "34d87b08c0fd7b080f00f15676080906"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C0E23",
+      "inventory": {
+        "offset": "0x007C0E23",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "11",
+        "octets_es": "11",
+        "en": "9Beautiful.",
+        "es": "9Beautiful.",
+        "fr": "9Magnifique.\\n",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aabcd9d5e9e8dddae9e0adff",
+        "bytes_including_ff": 12,
+        "decoded_control_aware": "9Beautiful.",
+        "commands": []
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C0E24",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007BD225",
+              "context_start": "0x007BD221",
+              "context_hex": "720e7c08240e7c080f00f15676080906"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "bcd9d5e9e8dddae9e0adff",
+            "bytes_including_ff": 11,
+            "decoded_control_aware": "Beautiful.",
+            "commands": []
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8130084,
+                "spanish_offset": 8130084,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "bcd9d5e9e8dddae9e0adff",
+                "bytes_including_ff": 11,
+                "decoded_control_aware": "Beautiful.",
+                "commands": []
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C0E24",
+          "references": [
+            {
+              "offset": "0x007BD225",
+              "context_start": "0x007BD221",
+              "context_hex": "720e7c08240e7c080f00f15676080906"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C13AF",
+      "inventory": {
+        "offset": "0x007C13AF",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "different_en",
+        "alertes": "",
+        "octets_en": "50",
+        "octets_es": "26",
+        "en": "9My hidden power is telling me that\\nyou want this!",
+        "es": "9<0x51>Quieres mi Poder Oculto?",
+        "fr": "9Mon pouvoir caché me dit que tu\\nveux ça !",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aac7ed00dcddd8d8d9e200e4e3ebd9e600dde700e8d9e0e0dde2db00e1d900e8dcd5e8feede3e900ebd5e2e800e8dcdde7abff",
+        "bytes_including_ff": 51,
+        "decoded_control_aware": "9My hidden power is telling me that\\nyou want this!",
+        "commands": []
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C13B0",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x0016F072",
+              "context_start": "0x0016F06E",
+              "context_hex": "16080f00b0137c0809041a00802a011a"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "c7ed00dcddd8d8d9e200e4e3ebd9e600dde700e8d9e0e0dde2db00e1d900e8dcd5e8feede3e900ebd5e2e800e8dcdde7abff",
+            "bytes_including_ff": 50,
+            "decoded_control_aware": "My hidden power is telling me that\\nyou want this!",
+            "commands": []
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8131504,
+                "spanish_offset": 8131504,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "51cbe9ddd9e6d9e700e1dd00cae3d8d9e600c9d7e9e0e8e3acff",
+                "bytes_including_ff": 26,
+                "decoded_control_aware": "<0x51>Quieres mi Poder Oculto?",
+                "commands": []
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C13B0",
+          "references": [
+            {
+              "offset": "0x0016F072",
+              "context_start": "0x0016F06E",
+              "context_hex": "16080f00b0137c0809041a00802a011a"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C16AB",
+      "inventory": {
+        "offset": "0x007C16AB",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "152",
+        "octets_es": "152",
+        "en": "9Epidimy town is the epitome of\\nbliss!<0xFB>\"<0xFB>\"<0xFB>What? You don't think its funny?\\nSorry\"<0xFB>I feel bad now\"<0xFB>You know what? Take these. It'll\\nhelp me feel better.",
+        "es": "9Epidimy town is the epitome of\\nbliss!<0xFB>\"<0xFB>\"<0xFB>What? You don't think its funny?\\nSorry\"<0xFB>I feel bad now\"<0xFB>You know what? Take these. It'll\\nhelp me feel better.",
+        "fr": "9Épidia est l'épitome\\ndu bonheur !\\p…\\p…\\pQuoi ? Tu trouves pas ça drôle ?\\nDésolé…\\pJe me sens mal, maintenant…\\pTu sais quoi ? Prends ça. Ça va\\nme faire du bien.",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aabfe4ddd8dde1ed00e8e3ebe200dde700e8dcd900d9e4dde8e3e1d900e3dafed6e0dde7e7abfbb0fbb0fbd1dcd5e8ac00d3e3e900d8e3e2b4e800e8dcdde2df00dde8e700dae9e2e2edacfecde3e6e6edb0fbc300dad9d9e000d6d5d800e2e3ebb0fbd3e3e900dfe2e3eb00ebdcd5e8ac00ced5dfd900e8dcd9e7d9ad00c3e8b4e0e0fedcd9e0e400e1d900dad9d9e000d6d9e8e8d9e6adff",
+        "bytes_including_ff": 153,
+        "decoded_control_aware": "9Epidimy town is the epitome of\\nbliss!<0xFB>\"<0xFB>\"<0xFB>What? You don't think its funny?\\nSorry\"<0xFB>I feel bad now\"<0xFB>You know what? Take these. It'll\\nhelp me feel better.",
+        "commands": [
+          {
+            "relative_offset": 38,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 40,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 42,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 82,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 98,
+            "hex": "fb"
+          }
+        ]
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C16AC",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x0077F940",
+              "context_start": "0x0077F93C",
+              "context_hex": "77080f00ac167c080902460200030021"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "bfe4ddd8dde1ed00e8e3ebe200dde700e8dcd900d9e4dde8e3e1d900e3dafed6e0dde7e7abfbb0fbb0fbd1dcd5e8ac00d3e3e900d8e3e2b4e800e8dcdde2df00dde8e700dae9e2e2edacfecde3e6e6edb0fbc300dad9d9e000d6d5d800e2e3ebb0fbd3e3e900dfe2e3eb00ebdcd5e8ac00ced5dfd900e8dcd9e7d9ad00c3e8b4e0e0fedcd9e0e400e1d900dad9d9e000d6d9e8e8d9e6adff",
+            "bytes_including_ff": 152,
+            "decoded_control_aware": "Epidimy town is the epitome of\\nbliss!<0xFB>\"<0xFB>\"<0xFB>What? You don't think its funny?\\nSorry\"<0xFB>I feel bad now\"<0xFB>You know what? Take these. It'll\\nhelp me feel better.",
+            "commands": [
+              {
+                "relative_offset": 37,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 39,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 41,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 81,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 97,
+                "hex": "fb"
+              }
+            ]
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8132268,
+                "spanish_offset": 8132268,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "bfe4ddd8dde1ed00e8e3ebe200dde700e8dcd900d9e4dde8e3e1d900e3dafed6e0dde7e7abfbb0fbb0fbd1dcd5e8ac00d3e3e900d8e3e2b4e800e8dcdde2df00dde8e700dae9e2e2edacfecde3e6e6edb0fbc300dad9d9e000d6d5d800e2e3ebb0fbd3e3e900dfe2e3eb00ebdcd5e8ac00ced5dfd900e8dcd9e7d9ad00c3e8b4e0e0fedcd9e0e400e1d900dad9d9e000d6d9e8e8d9e6adff",
+                "bytes_including_ff": 152,
+                "decoded_control_aware": "Epidimy town is the epitome of\\nbliss!<0xFB>\"<0xFB>\"<0xFB>What? You don't think its funny?\\nSorry\"<0xFB>I feel bad now\"<0xFB>You know what? Take these. It'll\\nhelp me feel better.",
+                "commands": [
+                  {
+                    "relative_offset": 37,
+                    "hex": "fb"
+                  },
+                  {
+                    "relative_offset": 39,
+                    "hex": "fb"
+                  },
+                  {
+                    "relative_offset": 41,
+                    "hex": "fb"
+                  },
+                  {
+                    "relative_offset": 81,
+                    "hex": "fb"
+                  },
+                  {
+                    "relative_offset": 97,
+                    "hex": "fb"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C16AC",
+          "references": [
+            {
+              "offset": "0x0077F940",
+              "context_start": "0x0077F93C",
+              "context_hex": "77080f00ac167c080902460200030021"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C2067",
+      "inventory": {
+        "offset": "0x007C2067",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "96",
+        "octets_es": "96",
+        "en": "9I come here every day to pray to\\nZapdos.<0xFB>Zapdos saved me once, and I can\\nnever thank it enough.",
+        "es": "9I come here every day to pray to\\nZapdos.<0xFB>Zapdos saved me once, and I can\\nnever thank it enough.",
+        "fr": "9Je viens ici chaque jour prier\\nÉlecthor.\\pÉlecthor m'a sauvé un jour, et je\\nne le remercierai jamais assez.",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aac300d7e3e1d900dcd9e6d900d9ead9e6ed00d8d5ed00e8e300e4e6d5ed00e8e3fed4d5e4d8e3e7adfbd4d5e4d8e3e700e7d5ead9d800e1d900e3e2d7d9b800d5e2d800c300d7d5e2fee2d9ead9e600e8dcd5e2df00dde800d9e2e3e9dbdcadff",
+        "bytes_including_ff": 97,
+        "decoded_control_aware": "9I come here every day to pray to\\nZapdos.<0xFB>Zapdos saved me once, and I can\\nnever thank it enough.",
+        "commands": [
+          {
+            "relative_offset": 41,
+            "hex": "fb"
+          }
+        ]
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C2068",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007C1886",
+              "context_start": "0x007C1882",
+              "context_hex": "aa6a0f0068207c0809024f01004e167c"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "c300d7e3e1d900dcd9e6d900d9ead9e6ed00d8d5ed00e8e300e4e6d5ed00e8e3fed4d5e4d8e3e7adfbd4d5e4d8e3e700e7d5ead9d800e1d900e3e2d7d9b800d5e2d800c300d7d5e2fee2d9ead9e600e8dcd5e2df00dde800d9e2e3e9dbdcadff",
+            "bytes_including_ff": 96,
+            "decoded_control_aware": "I come here every day to pray to\\nZapdos.<0xFB>Zapdos saved me once, and I can\\nnever thank it enough.",
+            "commands": [
+              {
+                "relative_offset": 40,
+                "hex": "fb"
+              }
+            ]
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8134760,
+                "spanish_offset": 8134760,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "c300d7e3e1d900dcd9e6d900d9ead9e6ed00d8d5ed00e8e300e4e6d5ed00e8e3fed4d5e4d8e3e7adfbd4d5e4d8e3e700e7d5ead9d800e1d900e3e2d7d9b800d5e2d800c300d7d5e2fee2d9ead9e600e8dcd5e2df00dde800d9e2e3e9dbdcadff",
+                "bytes_including_ff": 96,
+                "decoded_control_aware": "I come here every day to pray to\\nZapdos.<0xFB>Zapdos saved me once, and I can\\nnever thank it enough.",
+                "commands": [
+                  {
+                    "relative_offset": 40,
+                    "hex": "fb"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C2068",
+          "references": [
+            {
+              "offset": "0x007C1886",
+              "context_start": "0x007C1882",
+              "context_hex": "aa6a0f0068207c0809024f01004e167c"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C24A9",
+      "inventory": {
+        "offset": "0x007C24A9",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "85",
+        "octets_es": "85",
+        "en": "9Do you plan on exploring Thundercap\\nMountain?<0xFB>If you do, you're going to need\\nthese!",
+        "es": "9Do you plan on exploring Thundercap\\nMountain?<0xFB>If you do, you're going to need\\nthese!",
+        "fr": "9Tu comptes explorer le Mont Foudroyant ?\\pSi oui, tu vas avoir besoin\\nde ça !",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aabee300ede3e900e4e0d5e200e3e200d9ece4e0e3e6dde2db00cedce9e2d8d9e6d7d5e4fec7e3e9e2e8d5dde2acfbc3da00ede3e900d8e3b800ede3e9b4e6d900dbe3dde2db00e8e300e2d9d9d8fee8dcd9e7d9abff",
+        "bytes_including_ff": 86,
+        "decoded_control_aware": "9Do you plan on exploring Thundercap\\nMountain?<0xFB>If you do, you're going to need\\nthese!",
+        "commands": [
+          {
+            "relative_offset": 46,
+            "hex": "fb"
+          }
+        ]
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C24AA",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x00780DE8",
+              "context_start": "0x00780DE4",
+              "context_hex": "78080f00aa247c080902684654000300"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "bee300ede3e900e4e0d5e200e3e200d9ece4e0e3e6dde2db00cedce9e2d8d9e6d7d5e4fec7e3e9e2e8d5dde2acfbc3da00ede3e900d8e3b800ede3e9b4e6d900dbe3dde2db00e8e300e2d9d9d8fee8dcd9e7d9abff",
+            "bytes_including_ff": 85,
+            "decoded_control_aware": "Do you plan on exploring Thundercap\\nMountain?<0xFB>If you do, you're going to need\\nthese!",
+            "commands": [
+              {
+                "relative_offset": 45,
+                "hex": "fb"
+              }
+            ]
+          },
+          "in_same_lot": true,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8135850,
+                "spanish_offset": 8135850,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "bee300ede3e900e4e0d5e200e3e200d9ece4e0e3e6dde2db00cedce9e2d8d9e6d7d5e4fec7e3e9e2e8d5dde2acfbc3da00ede3e900d8e3b800ede3e9b4e6d900dbe3dde2db00e8e300e2d9d9d8fee8dcd9e7d9abff",
+                "bytes_including_ff": 85,
+                "decoded_control_aware": "Do you plan on exploring Thundercap\\nMountain?<0xFB>If you do, you're going to need\\nthese!",
+                "commands": [
+                  {
+                    "relative_offset": 45,
+                    "hex": "fb"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C24AA",
+          "references": [
+            {
+              "offset": "0x00780DE8",
+              "context_start": "0x00780DE4",
+              "context_hex": "78080f00aa247c080902684654000300"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C3228",
+      "inventory": {
+        "offset": "0x007C3228",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "69",
+        "octets_es": "69",
+        "en": "9The fact that you battled me, means\\nthat you're going the right way.",
+        "es": "9The fact that you battled me, means\\nthat you're going the right way.",
+        "fr": "9Le fait que tu m'aies affronté\\nprouve que tu vas dans le bon sens.",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aacedcd900dad5d7e800e8dcd5e800ede3e900d6d5e8e8e0d9d800e1d9b800e1d9d5e2e7fee8dcd5e800ede3e9b4e6d900dbe3dde2db00e8dcd900e6dddbdce800ebd5edadff",
+        "bytes_including_ff": 70,
+        "decoded_control_aware": "9The fact that you battled me, means\\nthat you're going the right way.",
+        "commands": []
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C3229",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x001A9A35",
+              "context_start": "0x001A9A31",
+              "context_hex": "1a080f0029327c080906025c05910000"
+            },
+            {
+              "offset": "0x001A9A4C",
+              "context_start": "0x001A9A48",
+              "context_hex": "7b080f0029327c08090602ffffffffff"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "cedcd900dad5d7e800e8dcd5e800ede3e900d6d5e8e8e0d9d800e1d9b800e1d9d5e2e7fee8dcd5e800ede3e9b4e6d900dbe3dde2db00e8dcd900e6dddbdce800ebd5edadff",
+            "bytes_including_ff": 69,
+            "decoded_control_aware": "The fact that you battled me, means\\nthat you're going the right way.",
+            "commands": []
+          },
+          "in_same_lot": true,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8139305,
+                "spanish_offset": 8139305,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "cedcd900dad5d7e800e8dcd5e800ede3e900d6d5e8e8e0d9d800e1d9b800e1d9d5e2e7fee8dcd5e800ede3e9b4e6d900dbe3dde2db00e8dcd900e6dddbdce800ebd5edadff",
+                "bytes_including_ff": 69,
+                "decoded_control_aware": "The fact that you battled me, means\\nthat you're going the right way.",
+                "commands": []
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C3229",
+          "references": [
+            {
+              "offset": "0x001A9A35",
+              "context_start": "0x001A9A31",
+              "context_hex": "1a080f0029327c080906025c05910000"
+            },
+            {
+              "offset": "0x001A9A4C",
+              "context_start": "0x001A9A48",
+              "context_hex": "7b080f0029327c08090602ffffffffff"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C3E6D",
+      "inventory": {
+        "offset": "0x007C3E6D",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "57",
+        "octets_es": "57",
+        "en": "9The door is tightly shut.\\nIt appears impossible to open.",
+        "es": "9The door is tightly shut.\\nIt appears impossible to open.",
+        "fr": "9La porte est fermée à clé.\\nImpossible de l'ouvrir.",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aacedcd900d8e3e3e600dde700e8dddbdce8e0ed00e7dce9e8adfec3e800d5e4e4d9d5e6e700dde1e4e3e7e7ddd6e0d900e8e300e3e4d9e2adff",
+        "bytes_including_ff": 58,
+        "decoded_control_aware": "9The door is tightly shut.\\nIt appears impossible to open.",
+        "commands": []
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C3E6E",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x0078BFF6",
+              "context_start": "0x0078BFF2",
+              "context_hex": "ffaa0f006e3e7c0809036c02ff1a0080"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "cedcd900d8e3e3e600dde700e8dddbdce8e0ed00e7dce9e8adfec3e800d5e4e4d9d5e6e700dde1e4e3e7e7ddd6e0d900e8e300e3e4d9e2adff",
+            "bytes_including_ff": 57,
+            "decoded_control_aware": "The door is tightly shut.\\nIt appears impossible to open.",
+            "commands": []
+          },
+          "in_same_lot": true,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8142446,
+                "spanish_offset": 8142446,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "cedcd900d8e3e3e600dde700e8dddbdce8e0ed00e7dce9e8adfec3e800d5e4e4d9d5e6e700dde1e4e3e7e7ddd6e0d900e8e300e3e4d9e2adff",
+                "bytes_including_ff": 57,
+                "decoded_control_aware": "The door is tightly shut.\\nIt appears impossible to open.",
+                "commands": []
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C3E6E",
+          "references": [
+            {
+              "offset": "0x0078BFF6",
+              "context_start": "0x0078BFF2",
+              "context_hex": "ffaa0f006e3e7c0809036c02ff1a0080"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C4356",
+      "inventory": {
+        "offset": "0x007C4356",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "229",
+        "octets_es": "229",
+        "en": "9Mega Evolution was first discovered\\nin the Kalos Region by the renowned<0xFA>Professor Sycamore.<0xFB>Thanks to his research, Pokémon\\nare now able to Mega Evolve<0xFA>mid-battle.<0xFB>However, a large part of Mega\\nEvolution still remains a mystery.",
+        "es": "9Mega Evolution was first discovered\\nin the Kalos Region by the renowned<0xFA>Professor Sycamore.<0xFB>Thanks to his research, Pokémon\\nare now able to Mega Evolve<0xFA>mid-battle.<0xFB>However, a large part of Mega\\nEvolution still remains a mystery.",
+        "fr": "9La Méga-Évolution a été découverte\\nen premier à Kalos par le célèbre\\lProfesseur Platane.\\pGrâce à ses recherches, les Pokémon\\npeuvent désormais Méga-évoluer\\len plein combat.\\pCependant, une grande partie de la\\nMéga-Évolution reste un mystère.",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aac7d9dbd500bfeae3e0e9e8dde3e200ebd5e700dadde6e7e800d8dde7d7e3ead9e6d9d8fedde200e8dcd900c5d5e0e3e700ccd9dbdde3e200d6ed00e8dcd900e6d9e2e3ebe2d9d8facae6e3dad9e7e7e3e600cdedd7d5e1e3e6d9adfbcedcd5e2dfe700e8e300dcdde700e6d9e7d9d5e6d7dcb800cae3df1be1e3e2fed5e6d900e2e3eb00d5d6e0d900e8e300c7d9dbd500bfeae3e0ead9fae1ddd8aed6d5e8e8e0d9adfbc2e3ebd9ead9e6b800d500e0d5e6dbd900e4d5e6e800e3da00c7d9dbd5febfeae3e0e9e8dde3e200e7e8dde0e000e6d9e1d5dde2e700d500e1ede7e8d9e6edadff",
+        "bytes_including_ff": 230,
+        "decoded_control_aware": "9Mega Evolution was first discovered\\nin the Kalos Region by the renowned<0xFA>Professor Sycamore.<0xFB>Thanks to his research, Pokémon\\nare now able to Mega Evolve<0xFA>mid-battle.<0xFB>However, a large part of Mega\\nEvolution still remains a mystery.",
+        "commands": [
+          {
+            "relative_offset": 72,
+            "hex": "fa"
+          },
+          {
+            "relative_offset": 92,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 152,
+            "hex": "fa"
+          },
+          {
+            "relative_offset": 164,
+            "hex": "fb"
+          }
+        ]
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C4357",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x0078BB91",
+              "context_start": "0x0078BB8D",
+              "context_hex": "6c020f0057437c0809036c02fffc0106"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "c7d9dbd500bfeae3e0e9e8dde3e200ebd5e700dadde6e7e800d8dde7d7e3ead9e6d9d8fedde200e8dcd900c5d5e0e3e700ccd9dbdde3e200d6ed00e8dcd900e6d9e2e3ebe2d9d8facae6e3dad9e7e7e3e600cdedd7d5e1e3e6d9adfbcedcd5e2dfe700e8e300dcdde700e6d9e7d9d5e6d7dcb800cae3df1be1e3e2fed5e6d900e2e3eb00d5d6e0d900e8e300c7d9dbd500bfeae3e0ead9fae1ddd8aed6d5e8e8e0d9adfbc2e3ebd9ead9e6b800d500e0d5e6dbd900e4d5e6e800e3da00c7d9dbd5febfeae3e0e9e8dde3e200e7e8dde0e000e6d9e1d5dde2e700d500e1ede7e8d9e6edadff",
+            "bytes_including_ff": 229,
+            "decoded_control_aware": "Mega Evolution was first discovered\\nin the Kalos Region by the renowned<0xFA>Professor Sycamore.<0xFB>Thanks to his research, Pokémon\\nare now able to Mega Evolve<0xFA>mid-battle.<0xFB>However, a large part of Mega\\nEvolution still remains a mystery.",
+            "commands": [
+              {
+                "relative_offset": 71,
+                "hex": "fa"
+              },
+              {
+                "relative_offset": 91,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 151,
+                "hex": "fa"
+              },
+              {
+                "relative_offset": 163,
+                "hex": "fb"
+              }
+            ]
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8143703,
+                "spanish_offset": 8143703,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "c7d9dbd500bfeae3e0e9e8dde3e200ebd5e700dadde6e7e800d8dde7d7e3ead9e6d9d8fedde200e8dcd900c5d5e0e3e700ccd9dbdde3e200d6ed00e8dcd900e6d9e2e3ebe2d9d8facae6e3dad9e7e7e3e600cdedd7d5e1e3e6d9adfbcedcd5e2dfe700e8e300dcdde700e6d9e7d9d5e6d7dcb800cae3df1be1e3e2fed5e6d900e2e3eb00d5d6e0d900e8e300c7d9dbd500bfeae3e0ead9fae1ddd8aed6d5e8e8e0d9adfbc2e3ebd9ead9e6b800d500e0d5e6dbd900e4d5e6e800e3da00c7d9dbd5febfeae3e0e9e8dde3e200e7e8dde0e000e6d9e1d5dde2e700d500e1ede7e8d9e6edadff",
+                "bytes_including_ff": 229,
+                "decoded_control_aware": "Mega Evolution was first discovered\\nin the Kalos Region by the renowned<0xFA>Professor Sycamore.<0xFB>Thanks to his research, Pokémon\\nare now able to Mega Evolve<0xFA>mid-battle.<0xFB>However, a large part of Mega\\nEvolution still remains a mystery.",
+                "commands": [
+                  {
+                    "relative_offset": 71,
+                    "hex": "fa"
+                  },
+                  {
+                    "relative_offset": 91,
+                    "hex": "fb"
+                  },
+                  {
+                    "relative_offset": 151,
+                    "hex": "fa"
+                  },
+                  {
+                    "relative_offset": 163,
+                    "hex": "fb"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C4357",
+          "references": [
+            {
+              "offset": "0x0078BB91",
+              "context_start": "0x0078BB8D",
+              "context_hex": "6c020f0057437c0809036c02fffc0106"
+            }
+          ]
+        },
+        {
+          "offset": "0x007C4400",
+          "references": [
+            {
+              "offset": "0x00D94757",
+              "context_start": "0x00D94753",
+              "context_hex": "0044080000447c08f2fdf30ff321f333"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C77BD",
+      "inventory": {
+        "offset": "0x007C77BD",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "51",
+        "octets_es": "51",
+        "en": "9<0xFC>ÀÇNow, Moltres, it's time for you to\\nbecome ours.",
+        "es": "9<0xFC>ÀÇNow, Moltres, it's time for you to\\nbecome ours.",
+        "fr": "9{COLOR}ÇMaintenant, Sulfura, il est temps\\nde nous appartenir.",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aafc0104c8e3ebb800c7e3e0e8e6d9e7b800dde8b4e700e8dde1d900dae3e600ede3e900e8e3fed6d9d7e3e1d900e3e9e6e7adff",
+        "bytes_including_ff": 52,
+        "decoded_control_aware": "9<0xFC><0x01><0x04>Now, Moltres, it's time for you to\\nbecome ours.",
+        "commands": [
+          {
+            "relative_offset": 1,
+            "hex": "fc0104"
+          }
+        ]
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C77BE",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007C773D",
+              "context_start": "0x007C7739",
+              "context_hex": "11000f00be777c080904682f0f002a17"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "fc0104c8e3ebb800c7e3e0e8e6d9e7b800dde8b4e700e8dde1d900dae3e600ede3e900e8e3fed6d9d7e3e1d900e3e9e6e7adff",
+            "bytes_including_ff": 51,
+            "decoded_control_aware": "<0xFC><0x01><0x04>Now, Moltres, it's time for you to\\nbecome ours.",
+            "commands": [
+              {
+                "relative_offset": 0,
+                "hex": "fc0104"
+              }
+            ]
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8157118,
+                "spanish_offset": 8157118,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "fc0104c8e3ebb800c7e3e0e8e6d9e7b800dde8b4e700e8dde1d900dae3e600ede3e900e8e3fed6d9d7e3e1d900e3e9e6e7adff",
+                "bytes_including_ff": 51,
+                "decoded_control_aware": "<0xFC><0x01><0x04>Now, Moltres, it's time for you to\\nbecome ours.",
+                "commands": [
+                  {
+                    "relative_offset": 0,
+                    "hex": "fc0104"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C77BE",
+          "references": [
+            {
+              "offset": "0x007C773D",
+              "context_start": "0x007C7739",
+              "context_hex": "11000f00be777c080904682f0f002a17"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C7C9B",
+      "inventory": {
+        "offset": "0x007C7C9B",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "50",
+        "octets_es": "50",
+        "en": "9Zeph: <0xFC>ÀËGrunts!<0xFB>Grab <0xFD>Á now before <0xFD>Â gets away!",
+        "es": "9Zeph: <0xFC>ÀËGrunts!<0xFB>Grab <0xFD>Á now before <0xFD>Â gets away!",
+        "fr": "9Zeph : <0xFC><0x01><0x08>Sbires !\\pAttrapez-le, vite !",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aad4d9e4dcf000fc0108c1e6e9e2e8e7abfbc1e6d5d600fd0200e2e3eb00d6d9dae3e6d900fd0300dbd9e8e700d5ebd5edabff",
+        "bytes_including_ff": 51,
+        "decoded_control_aware": "9Zeph: <0xFC><0x01><0x08>Grunts!<0xFB>Grab <0xFD><0x02> now before <0xFD><0x03> gets away!",
+        "commands": [
+          {
+            "relative_offset": 7,
+            "hex": "fc0108"
+          },
+          {
+            "relative_offset": 17,
+            "hex": "fb"
+          },
+          {
+            "relative_offset": 23,
+            "hex": "fd02"
+          },
+          {
+            "relative_offset": 37,
+            "hex": "fd03"
+          }
+        ]
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C7C9C",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x0074AE6B",
+              "context_start": "0x0074AE67",
+              "context_hex": "75080f009c7c7c0809064f0800ee7c7c"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "d4d9e4dcf000fc0108c1e6e9e2e8e7abfbc1e6d5d600fd0200e2e3eb00d6d9dae3e6d900fd0300dbd9e8e700d5ebd5edabff",
+            "bytes_including_ff": 50,
+            "decoded_control_aware": "Zeph: <0xFC><0x01><0x08>Grunts!<0xFB>Grab <0xFD><0x02> now before <0xFD><0x03> gets away!",
+            "commands": [
+              {
+                "relative_offset": 6,
+                "hex": "fc0108"
+              },
+              {
+                "relative_offset": 16,
+                "hex": "fb"
+              },
+              {
+                "relative_offset": 22,
+                "hex": "fd02"
+              },
+              {
+                "relative_offset": 36,
+                "hex": "fd03"
+              }
+            ]
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8158364,
+                "spanish_offset": 8158364,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "d4d9e4dcf000fc0108c1e6e9e2e8e7abfbc1e6d5d600fd0200e2e3eb00d6d9dae3e6d900fd0300dbd9e8e700d5ebd5edabff",
+                "bytes_including_ff": 50,
+                "decoded_control_aware": "Zeph: <0xFC><0x01><0x08>Grunts!<0xFB>Grab <0xFD><0x02> now before <0xFD><0x03> gets away!",
+                "commands": [
+                  {
+                    "relative_offset": 6,
+                    "hex": "fc0108"
+                  },
+                  {
+                    "relative_offset": 16,
+                    "hex": "fb"
+                  },
+                  {
+                    "relative_offset": 22,
+                    "hex": "fd02"
+                  },
+                  {
+                    "relative_offset": 36,
+                    "hex": "fd03"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C7C9C",
+          "references": [
+            {
+              "offset": "0x0074AE6B",
+              "context_start": "0x0074AE67",
+              "context_hex": "75080f009c7c7c0809064f0800ee7c7c"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C83C5",
+      "inventory": {
+        "offset": "0x007C83C5",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "18",
+        "octets_es": "18",
+        "en": "9Double knockdown!",
+        "es": "9Double knockdown!",
+        "fr": "9Double K.O. !",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aabee3e9d6e0d900dfe2e3d7dfd8e3ebe2abff",
+        "bytes_including_ff": 19,
+        "decoded_control_aware": "9Double knockdown!",
+        "commands": []
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C83C6",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007E6FF9",
+              "context_start": "0x007E6FF5",
+              "context_hex": "3f837c08c6837c0820e57f080f00f156"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "bee3e9d6e0d900dfe2e3d7dfd8e3ebe2abff",
+            "bytes_including_ff": 18,
+            "decoded_control_aware": "Double knockdown!",
+            "commands": []
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8160198,
+                "spanish_offset": 8160198,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "bee3e9d6e0d900dfe2e3d7dfd8e3ebe2abff",
+                "bytes_including_ff": 18,
+                "decoded_control_aware": "Double knockdown!",
+                "commands": []
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C83C6",
+          "references": [
+            {
+              "offset": "0x007E6FF9",
+              "context_start": "0x007E6FF5",
+              "context_hex": "3f837c08c6837c0820e57f080f00f156"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    },
+    {
+      "offset": "0x007C93E0",
+      "inventory": {
+        "offset": "0x007C93E0",
+        "domaine": "banques_centrales_monde_et_interface",
+        "etat": "identique_en",
+        "alertes": "",
+        "octets_en": "36",
+        "octets_es": "36",
+        "en": "9Stop! How'd you get past the guard?",
+        "es": "9Stop! How'd you get past the guard?",
+        "fr": "9Arrêtez ! Comment as-tu passé le\\ngarde ?",
+        "lot": "ES-018"
+      },
+      "english_snapshot": {
+        "raw_hex": "aacde8e3e4ab00c2e3ebb4d800ede3e900dbd9e800e4d5e7e800e8dcd900dbe9d5e6d8acff",
+        "bytes_including_ff": 37,
+        "decoded_control_aware": "9Stop! How'd you get past the guard?",
+        "commands": []
+      },
+      "direct_references": [],
+      "offset_map_matches": [],
+      "nearby_candidates": [
+        {
+          "offset": "0x007C93E1",
+          "prefix_hex": "aa",
+          "references": [
+            {
+              "offset": "0x007C8C54",
+              "context_start": "0x007C8C50",
+              "context_hex": "70010000e1937c0805947c080f002494"
+            }
+          ],
+          "snapshot": {
+            "raw_hex": "cde8e3e4ab00c2e3ebb4d800ede3e900dbd9e800e4d5e7e800e8dcd900dbe9d5e6d8acff",
+            "bytes_including_ff": 36,
+            "decoded_control_aware": "Stop! How'd you get past the guard?",
+            "commands": []
+          },
+          "in_same_lot": false,
+          "offset_map_matches": [
+            {
+              "mapping": {
+                "english_offset": 8164321,
+                "spanish_offset": 8164321,
+                "status": "matched"
+              },
+              "spanish_snapshot": {
+                "raw_hex": "cde8e3e4ab00c2e3ebb4d800ede3e900dbd9e800e4d5e7e800e8dcd900dbe9d5e6d8acff",
+                "bytes_including_ff": 36,
+                "decoded_control_aware": "Stop! How'd you get past the guard?",
+                "commands": []
+              }
+            }
+          ]
+        }
+      ],
+      "interior_references": [
+        {
+          "offset": "0x007C93E1",
+          "references": [
+            {
+              "offset": "0x007C8C54",
+              "context_start": "0x007C8C50",
+              "context_hex": "70010000e1937c0805947c080f002494"
+            }
+          ]
+        }
+      ],
+      "alias_configured": false,
+      "zone": null,
+      "translation_status": "non traité — qualification des scripts requise",
+      "injection_certified": false
+    }
+  ],
+  "scope": "17 clés décalées uniquement ; relevé complet des 393 entrées réservé au parent"
+}

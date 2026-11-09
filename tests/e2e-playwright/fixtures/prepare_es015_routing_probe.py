@@ -17,6 +17,7 @@ def prepare(destination: Path, report_path: Path, all_records: bool = False, lot
     obj = destination / 'probe.o'
     subprocess.run(['clang', '--target=armv4t-none-eabi', '-mthumb', '-Os',
                     '-ffreestanding', '-fno-builtin', '-c',
+                    *(['-DPROBE_BUFFER_LENGTH=3', '-DPROBE_SECOND_BUFFER=1'] if lot == 'es018' else []),
                     str(Path(__file__).with_name('es015-routing-probe.c')),
                     '-o', str(obj)], check=True)
     data = obj.read_bytes()
@@ -91,6 +92,6 @@ if __name__ == '__main__':
     parser.add_argument('destination', type=Path)
     parser.add_argument('report', type=Path)
     parser.add_argument('--all-records', action='store_true')
-    parser.add_argument('--lot', choices=['es015', 'es016'], default='es015')
+    parser.add_argument('--lot', choices=['es015', 'es016', 'es018'], default='es015')
     args = parser.parse_args()
     prepare(args.destination, args.report, args.all_records, args.lot)
