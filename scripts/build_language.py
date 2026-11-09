@@ -278,6 +278,7 @@ def generate_translation_json(config) -> Path:
         from scripts.apply_combined_fr import _load_combined
         from src.core.item_description_routes import SystemTextRoutes
         routes = SystemTextRoutes.load(REPO_ROOT / config.system_texts, ENGLISH_ROM.read_bytes())
+        routes.validate_spanish(SPANISH_ROM.read_bytes(), json.loads(OFFSET_MAP.read_text(encoding='utf-8')))
         combined_map, _ = _load_combined(REPO_ROOT / config.combined)
         stats["successful"] = routes.enrich_json(out_json, combined_map)
 
@@ -831,6 +832,7 @@ def main() -> int:
     if getattr(config, "system_texts", None):
         from src.core.item_description_routes import SystemTextRoutes
         routes = SystemTextRoutes.load(REPO_ROOT / config.system_texts, ENGLISH_ROM.read_bytes())
+        routes.validate_spanish(SPANISH_ROM.read_bytes(), json.loads(OFFSET_MAP.read_text(encoding='utf-8')))
         routes.verify(out_rom.read_bytes(), translation_json,
                       _load_module(APPLY_COMBINED_SCRIPT)._load_combined(config.combined_path(REPO_ROOT))[0])
 

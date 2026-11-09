@@ -1,6 +1,7 @@
 """Préimages et consommateurs explicites des descriptions d'objets hors extraction."""
 from __future__ import annotations
 
+import hashlib
 import importlib
 import json
 from pathlib import Path
@@ -95,7 +96,7 @@ class ItemDescriptionRoutes:
     def enrich_json(self, path: Path, combined: dict[int, str]) -> int:
         """Reconstruit les entrées manquantes et déclare leur fenêtre fixe gItems."""
         if self.excluded & {offset for offset, text in combined.items() if text}:
-            raise ValueError('Clé conservée sans injection : consommateur actuel hors lot ou donnée non textuelle')
+            raise ValueError('Clé conservée sans injection : exclusion mécanique explicite du contrat')
         payload = json.loads(path.read_text(encoding='utf-8'))
         items = payload['translations']
         existing = {}
@@ -163,6 +164,8 @@ class ItemDescriptionRoutes:
             encoded = TextEncoder.encode_pokemon(normalized['translation'], skip_aliases=SPANISH_GLYPH_CHARS)
             for ref in ([offset] if entry.get('fixed_capacity') else entry['pointer_offsets']):
                 target = offset if entry.get('fixed_capacity') else int.from_bytes(rom[ref:ref+4], 'little') - ROM_BASE
+                if entry.get('force_relocation') and target == offset:
+                    raise ValueError(f'0x{offset:X}: relocalisation obligatoire absente')
                 if target < 0 or rom[target:target+len(encoded)] != encoded:
                     raise ValueError(f'0x{offset:X}: description non injectée au consommateur {ref:X}')
                 spans.add((target, target+len(encoded)))
@@ -177,8 +180,10 @@ class SystemTextRoutes(ItemDescriptionRoutes):
     @classmethod
     def load(cls, path: Path, source: bytes) -> SystemTextRoutes:
         """Charge les métriques moteur opt-in et les protège après les patches."""
-        routes = super().load(path, source)
         data = json.loads(path.read_text(encoding='utf-8'))
+        if data.get('source_sha256') and hashlib.sha256(source).hexdigest() != data['source_sha256']:
+            raise ValueError('empreinte de la ROM source différente')
+        routes = super().load(path, source)
         fonts = data.get('engine_fonts', {})
         guards = list(fonts.values()) + data.get('engine_guards', [])
         cls.verify_guards(source, guards)
@@ -206,6 +211,28 @@ class SystemTextRoutes(ItemDescriptionRoutes):
     @staticmethod
     def layout_metadata(entry: dict | None = None) -> dict:
         """Conserve le contrat de commandes existant, notamment FA et FB."""
+        metadata = {'category': 'dialogue', 'preserve_control_flow': True}
         if entry and 'layout' in entry:
-            return {'category': 'description', 'strict_encoded_layout': True, 'layout': entry['layout']}
-        return {'category': 'dialogue', 'preserve_control_flow': True}
+            metadata = {'category': 'description', 'strict_encoded_layout': True, 'layout': entry['layout']}
+        for field in ('force_relocation', 'preserve_control_flow'):
+            if entry and field in entry:
+                if not isinstance(entry[field], bool):
+                    raise ValueError(f'{field}: opt-in booléen requis')
+                metadata[field] = entry[field]
+        return metadata
+
+    def validate_spanish(self, source: bytes, mapping: dict) -> None:
+        """Valide les correspondances ES explicitement déclarées, sans les inférer."""
+        by_offset: dict[int, list[dict]] = {}
+        for match in mapping['offset_map']:
+            by_offset.setdefault(match['english_offset'], []).append(match)
+        for offset, entry in self.entries.items():
+            if 'spanish_offset' not in entry:
+                continue
+            target = entry['spanish_offset']
+            matches = by_offset.get(offset, [])
+            if len(matches) != 1 or matches[0].get('status') != 'matched' or matches[0].get('spanish_offset') != target:
+                raise ValueError(f'0x{offset:X}: correspondance ES différente ou ambiguë')
+            raw = bytes.fromhex(entry['spanish_raw_hex'])
+            if not raw.endswith(b'\xff') or source[target:target + len(raw)] != raw:
+                raise ValueError(f'0x{offset:X}: préimage espagnole différente')

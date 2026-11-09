@@ -54,8 +54,8 @@ class EngineTextLayout:
                     if widths[-1] > argument:
                         raise ValueError('Nom dépassant la colonne de prix')
                     widths[-1] = argument
-                elif command == 0x08 and command in layout.get('allowed_fc', []):
-                    # PAUSE consomme son argument sans déplacer le curseur.
+                elif command in (0x01, 0x02, 0x03, 0x08) and command in layout.get('allowed_fc', []):
+                    # Couleurs et pause consomment leur argument sans déplacer le curseur.
                     pass
                 else:
                     raise ValueError('Commande moteur non qualifiée')
@@ -65,8 +65,9 @@ class EngineTextLayout:
                 argument = raw[i]
                 i += 1
                 expanded += 1
-                if value == 0xF7:
-                    buffer = layout.get('buffers', {}).get(str(argument))
+                if value in (0xF7, 0xFD):
+                    field = 'buffers' if value == 0xF7 else 'fd_buffers'
+                    buffer = layout.get(field, {}).get(str(argument))
                     if buffer is None:
                         raise ValueError('Tampon moteur non qualifié')
                     widths[-1] += buffer['max_width']

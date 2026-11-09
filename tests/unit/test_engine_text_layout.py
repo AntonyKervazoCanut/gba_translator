@@ -138,3 +138,25 @@ def test_paginated_expansion_capacity_covers_all_pages(layout):
     layout['max_expanded_bytes'] = 21
     with pytest.raises(ValueError, match='expansé'):
         Builder._encoded_layout_widths(bytes.fromhex('f700fbf700ff'), layout)
+
+
+@pytest.mark.parametrize('command', [1, 2, 3])
+def test_qualified_color_arguments_are_not_glyphs(layout, command):
+    layout['allowed_fc'] = [command]
+    raw = bytes([0xBB, 0xFC, command, 0xFE, 0xBB, 0xFF])
+    assert Builder._encoded_layout_widths(raw, layout) == [12]
+    layout['allowed_fc'] = []
+    with pytest.raises(ValueError, match='non qualifiée'):
+        Builder._encoded_layout_widths(raw, layout)
+
+
+def test_fd_buffers_have_separate_qualified_bounds_from_f7(layout):
+    layout.update(fd_buffers={'1': {'max_width': 42, 'max_bytes': 7}},
+                  max_expanded_bytes=18)
+    raw = bytes.fromhex('fd01f700ff')
+    assert Builder._encoded_layout_widths(raw, layout) == [102]
+    layout['max_expanded_bytes'] = 17
+    with pytest.raises(ValueError, match='expansé'):
+        Builder._encoded_layout_widths(raw, layout)
+    with pytest.raises(ValueError, match='qualifié'):
+        Builder._encoded_layout_widths(bytes.fromhex('fd00ff'), layout)
