@@ -54,3 +54,29 @@ Les deux premières commandes réécrivent les diagnostics ; conserver la preuve
 ## Non vérifié
 
 Aucune traduction ES-018 injectée ni certifiée. Attribution exhaustive des zones, qualité linguistique, budgets et rendu restent à réaliser après les contrats techniques. Aucun affichage modifié par cette préparation ; aucune preuve visuelle de traduction revendiquée. Aucun push ni pipeline distant.
+
+## Reprise du 9 novembre 2026 — intégration F-1048
+
+Le commit 4ba6f35b est présent dans l’historique du worktree parent. Ses
+17 contrats et 18 lecteurs sont décrits dans 018_ROUTING.md ; les préimages
+et correspondances du relevé enfant sont identiques aux 17 lignes du relevé
+parent initial. Les preuves négatives restent historiques, antérieures aux
+contrats livrés, et ne décrivent plus la capacité actuelle du pipeline.
+
+La revue parent a reproduit deux échecs de test : le rapport avait été réduit
+à 17 lignes, supprimant les 376 autres préimages et le tutoriel complet.
+Le relevé historique exhaustif de f159332e est rétabli, sans changer les
+17 lignes communes, les contrats, les routes ni les preuves positives enfant.
+Les indicateurs alias_configured de ce relevé décrivent sa date de collecte,
+pas l’état des contrats désormais livrés.
+
+Ce rétablissement ne livre aucune traduction. Les 393 décisions finales,
+l’attribution des zones, les valeurs protégées, les contrôles d’injection et
+les preuves d’affichage du lot restent à réaliser. Le tutoriel MO de
+611 octets demeure une préimage complète, sans traduction certifiée.
+
+Contrôles de reprise : 128 tests ciblés préparation/acheminement réussis ;
+test ROM du vrai pipeline CSV → JSON → builder → patches réussi (17 routes,
+18 lecteurs, sentinelles temporaires) ; make build-es-maint BUILD_NUMBER=0
+réussi. Les 393 préimages ont été comparées intégralement à la ROM EN source.
+Aucun texte de production ajouté, aucun rendu nouveau à certifier.

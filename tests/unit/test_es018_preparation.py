@@ -15,6 +15,12 @@ def test_es018_exact_keys_and_control_aware_preimages():
     assert [row['offset'] for row in report['entries']] == keys
     assert len(set(keys)) == report['summary']['entries'] == 393
     assert report['summary']['inventory_states'] == {'identique_en': 375, 'different_en': 18}
+    assert sum(bool(row['direct_references']) for row in report['entries']) == 366
+    assert sum(bool(row['interior_references']) for row in report['entries']) == 58
+    assert report['summary']['with_direct_references'] == 366
+    assert report['summary']['with_interior_references'] == 58
+    assert max(row['english_snapshot']['bytes_including_ff']
+               for row in report['entries']) == report['summary']['max_bytes_including_ff'] == 611
     for row in report['entries']:
         image = row['english_snapshot']
         assert snapshot(bytes.fromhex(image['raw_hex']), 0) == image

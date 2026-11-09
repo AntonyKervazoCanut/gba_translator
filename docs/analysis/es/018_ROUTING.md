@@ -4,8 +4,9 @@ Aucun import linguistique. Le contrat réutilise TextAliases et
 TextSourcePreservation, sans modification du réinserteur ni de check_keys.
 Les relevés 018_PREPARATION.json et 018_ROUTES.json sont reconstruits depuis les
 ROM sources et la map avec `scripts/audit_es016_preparation.py --lot ES-018`.
-Le relevé versionné est limité ensuite aux 17 clés décalées ; les 376 autres
-entrées et leur qualification restent au parent.
+Le relevé de préparation conserve les 393 clés contractuelles du parent.
+Les routes et la validation mécanique portent sur les 17 clés décalées ;
+la qualification linguistique des 393 entrées reste au parent.
 
 ## Clés et consommateurs
 
