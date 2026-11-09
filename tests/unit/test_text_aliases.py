@@ -20,6 +20,7 @@ ES018 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es018.json').
 ES019 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es019.json').read_text())
 ES021 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es021.json').read_text())
 ES020 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es020.json').read_text())
+ES023 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es023.json').read_text())
 for language in ('english', 'spanish'):
     FIXTURE[language].extend(ES018[language])
     FIXTURE[language].extend(ES021[language])
@@ -52,7 +53,7 @@ def rom_fixture():
         offset = int(guard['offset'], 16)
         raw = bytes.fromhex(guard['hex'])
         rom[offset:offset + len(raw)] = raw
-    for part in ES015["slices"] + ES017["slices"] + ES016["slices"] + ES019["slices"] + ES018["slices"] + ES021["slices"] + ES020["slices"]:
+    for part in ES015["slices"] + ES017["slices"] + ES016["slices"] + ES019["slices"] + ES018["slices"] + ES021["slices"] + ES020["slices"] + ES023["slices"]:
         start = part["offset"]
         raw = bytes.fromhex(part["hex"])
         rom[start:start+len(raw)] = raw

@@ -2940,6 +2940,10 @@
     {
       "offset": "0x008ACEBC",
       "hex": "44108b08"
+    },
+    {
+      "offset": "0x00030940",
+      "hex": "0048004705809f08"
     }
   ],
   "excluded": [
@@ -3458,6 +3462,30 @@
       "spanish_offset": "0x00780E34",
       "spanish_raw_hex": "bbe200d5e8e8d5d7df00ebdcddd7dc00e1d5edfee0d9d5ead900e8dcd900e8d5e6dbd9e8fedae6e3eed9e2ad00c3e800dde700d5e0e7e3fee7e9e4d9e600d9dadad9d7e8ddead900e3e2fed1d5e8d9e600e8ede4d9e7adff",
       "reason": "Table historique 904000 sans racine moteur ; capacité 501 à 99F964 → A3A6D6, hors lot."
+    },
+    {
+      "contract_offset": "0x00961B87",
+      "live_offset": "0x00961B88",
+      "prefix_hex": "00",
+      "english_raw_hex": "cde8d9d9e0ff",
+      "pointer_offsets": [
+        "0x0075CDA9"
+      ],
+      "spanish_offset": "0x00961B88",
+      "spanish_raw_hex": "cde8d9d9e0ff",
+      "reason": "Script legacy de choix du starter (0x75CB3F, aucun pointeur ni chute, remplacé par 0x1E9054B référencé par les objets 0xB5066C/0xB50684/0xB5069C) ; lecteur indexé 0x961B50+7*type mort : entrée 0x08030940 détournée vers 0x089F8004 (icône), 0x456E74 n'étiquette que la cellule 0. Cible active Steel : 0x1F97864 (table 0x1FB2284, bufferstring 0x1E90546, lot ES-055). Ne pas injecter."
+    },
+    {
+      "contract_offset": "0x00961BBD",
+      "live_offset": "0x00961BC0",
+      "prefix_hex": "000000",
+      "english_raw_hex": "bee6d5dbe3e2ff",
+      "pointer_offsets": [
+        "0x0075CD5B"
+      ],
+      "spanish_offset": "0x00961BC0",
+      "spanish_raw_hex": "bee6d5dbe3e2ff",
+      "reason": "Script legacy de choix du starter (0x75CB3F, aucun pointeur ni chute, remplacé par 0x1E9054B référencé par les objets 0xB5066C/0xB50684/0xB5069C) ; lecteur indexé 0x961B50+7*type mort : entrée 0x08030940 détournée vers 0x089F8004 (icône), 0x456E74 n'étiquette que la cellule 0. Cible active Dragon : 0x1F97890 (table 0x1FB2284, bufferstring 0x1E90508, lot ES-055). Ne pas injecter."
     }
   ],
   "preserved_sources": [
