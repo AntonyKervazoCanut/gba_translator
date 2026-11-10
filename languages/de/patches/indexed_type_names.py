@@ -32,6 +32,15 @@ CONSUMERS = {
 class IndexedTypeNames:
     """Valide toute la table avant d'écrire, sans relocaliser ses cellules."""
 
+    BASE = BASE
+    END = END
+    STRIDE = STRIDE
+    COUNT = COUNT
+    REFERENCES = REFERENCES
+    TABLE_SHA256 = TABLE_SHA256
+    RESERVED = RESERVED
+    CONSUMERS = CONSUMERS
+
     def __init__(self, source: bytes, combined: Path) -> None:
         self.source = source
         self.texts, _ = _load_combined(combined)
@@ -39,36 +48,36 @@ class IndexedTypeNames:
     def apply(self, rom: bytearray) -> None:
         """Restaure les bases et injecte les dernières valeurs DE, atomiquement."""
         source = self.source
-        if len(rom) != len(source) or len(rom) < END:
+        if len(rom) != len(source) or len(rom) < self.END:
             raise ValueError('Taille de ROM incompatible')
-        if hashlib.sha256(source[BASE:END]).hexdigest() != TABLE_SHA256:
+        if hashlib.sha256(source[self.BASE:self.END]).hexdigest() != self.TABLE_SHA256:
             raise ValueError('Préimage gTypeNames EN inconnue')
-        pointer = (BASE + 0x08000000).to_bytes(4, 'little')
-        for ref in REFERENCES:
+        pointer = (self.BASE + 0x08000000).to_bytes(4, 'little')
+        for ref in self.REFERENCES:
             target = int.from_bytes(rom[ref:ref+4], 'little') - 0x08000000
-            if source[ref:ref+4] != pointer or not 0 <= target <= len(rom)-STRIDE:
+            if source[ref:ref+4] != pointer or not 0 <= target <= len(rom)-self.STRIDE:
                 raise ValueError(f'Référence de base invalide : {ref:#x}')
-        for offset, code in CONSUMERS.items():
+        for offset, code in self.CONSUMERS.items():
             if source[offset:offset+len(code)] != code or rom[offset:offset+len(code)] != code:
                 raise ValueError(f'Consommateur modifié : {offset:#x}')
-        table = bytearray(source[BASE:END])
-        for index in range(COUNT):
-            if index in RESERVED:
+        table = bytearray(source[self.BASE:self.END])
+        for index in range(self.COUNT):
+            if index in self.RESERVED:
                 continue
-            offset = BASE + index * STRIDE
+            offset = self.BASE + index * self.STRIDE
             text = self.texts.get(offset)
             if not text or any(c not in CHAR_TO_BYTE for c in text):
                 raise ValueError(f'Texte absent ou glyphe/commande interdit : {offset:#x}')
             encoded = TextEncoder.encode_pokemon(text, skip_aliases=GERMAN_UMLAUT_CHARS)
-            if len(encoded) > STRIDE or line_width(text) > 36:
+            if len(encoded) > self.STRIDE or line_width(text) > 36:
                 raise ValueError(f'Budget dépassé : {offset:#x}')
             if encoded[-1:] != b'\xff' or b'\xff' in encoded[:-1]:
                 raise ValueError(f'Terminateur invalide : {offset:#x}')
-            table[index*STRIDE:(index+1)*STRIDE] = encoded.ljust(STRIDE, b'\xff')
+            table[index*self.STRIDE:(index+1)*self.STRIDE] = encoded.ljust(self.STRIDE, b'\xff')
         # Le pipeline générique peut avoir relocalisé le premier nom seul.
         # Ces quatre lecteurs appartiennent à la table complète, jamais à ce nom.
-        rom[BASE:END] = table
-        for ref in REFERENCES:
+        rom[self.BASE:self.END] = table
+        for ref in self.REFERENCES:
             rom[ref:ref+4] = pointer
 
 

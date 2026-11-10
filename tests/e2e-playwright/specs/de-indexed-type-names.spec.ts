@@ -7,22 +7,31 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 
-for (const [index, label, expected] of [[6, 'Käfer', 'c5f4dad9e6ffff'], [15, 'Eis', 'bfdde7ffffffff']] as const) {
-test(`B-1014 : gTypeNames[${index}] rend ${label}`, async ({ page }) => {
+const cases = [
+  ['B-1014', 0xA4EAD4, 6, 'Käfer', 'c5f4dad9e6ffff'],
+  ['B-1014', 0xA4EAD4, 15, 'Eis', 'bfdde7ffffffff'],
+  ['B-1019', 0x961B50, 5, 'Gest.', 'c1d9e7e8adffff'],
+  ['B-1019', 0x961B50, 6, 'Käfer', 'c5f4dad9e6ffff'],
+  ['B-1019', 0x961B50, 13, 'Elekt.', 'bfe0d9dfe8adff'],
+  ['B-1019', 0x961B50, 17, 'Unl.', 'cfe2e0adffffff'],
+] as const;
+for (const [ticket, tableBase, index, label, expected] of cases) {
+test(`${ticket} : table ${tableBase.toString(16)}[${index}] rend ${label}`, async ({ page }) => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'gtype-names-de-'));
   fs.copyFileSync(process.env.ROM_PATH ?? path.join(root, 'output/roms/GenedRom-de.gba'), path.join(temp, 'game.gba'));
   fs.copyFileSync(path.join(root, 'tests/fixtures/saves/party_hp_bar_fr.sav'), path.join(temp, 'game.sav'));
   const testRom = fs.readFileSync(path.join(temp, 'game.gba'));
-  const references = [0xD8510, 0x11972C, 0x11977C, 0xA09478];
+  const references = tableBase === 0x961B50 ? [0x309C8, 0x456E74] : [0xD8510, 0x11972C, 0x11977C, 0xA09478];
   for (const ref of references) {
     const base = testRom.readUInt32LE(ref) - 0x08000000;
-    expect(base).toBe(0xA4EAD4);
+    expect(base).toBe(tableBase);
     expect(testRom.subarray(base + index * 7, base + (index + 1) * 7).toString('hex')).toBe(expected);
     for (let cell = 0; cell < 24; cell++) {
       const bytes = testRom.subarray(base + cell * 7, base + (cell + 1) * 7);
       expect(bytes.length).toBe(7);
       expect(bytes.indexOf(255)).toBeGreaterThanOrEqual(0);
-      expect([...bytes.subarray(bytes.indexOf(255))].every(b => b === 255)).toBe(true);
+      const preserved = tableBase === 0x961B50 && [9, 18, 19, 20, 21, 22, 23].includes(cell);
+      expect([...bytes.subarray(bytes.indexOf(255))].every(b => b === 255 || (preserved && b === 0))).toBe(true);
     }
   }
   const textPointer = testRom.readUInt32LE(references[0]) + index * 7;
@@ -112,7 +121,7 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
       ]);
     }
     expect(text).not.toMatch(/Bug|Ice/);
-    const proof = path.join(os.tmpdir(), `b1014-gtype-${index}.png`);
+    const proof = path.join(os.tmpdir(), `${ticket.toLowerCase()}-gtype-${index}.png`);
     await page.locator('main').screenshot({ path: proof });
     console.log(`Preuve : ${proof}`);
   } finally {

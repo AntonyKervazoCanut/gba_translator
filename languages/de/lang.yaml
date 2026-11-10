@@ -224,6 +224,7 @@ patches:
   - mission_tab_labels   # « All » → « Alle » et supprime le suffixe runtime
   - mission_titles       # « The Food Thief » → « Der Essensdieb » in-place
   - combat_ui_structure  # B-1013 : 67 textes structurés, après les réparations
+  - secondary_type_names  # B-1019 : cellules secondaires bornées, Fairy préservé
   - indexed_type_names  # B-1014 : table texte gTypeNames, 24 cellules de 7 octets
   - mission_descriptions
   - worldmap_junction_panels
