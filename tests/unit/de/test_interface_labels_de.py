@@ -12,14 +12,14 @@ import pytest
 
 from languages.de.patches import (
     dexnav_headers,
-    levelup_stat_abbreviations,
     item_names,
+    levelup_stat_abbreviations,
     options_footer,
     pc_messages,
     shop,
 )
-from src.core.text_codec import GERMAN_UMLAUT_CHARS, TextEncoder
 from src.core.dialogue_linewrap import line_width
+from src.core.text_codec import GERMAN_UMLAUT_CHARS, TextEncoder
 from src.i18n import load_registry
 
 ROOT = Path(__file__).resolve().parents[3]
