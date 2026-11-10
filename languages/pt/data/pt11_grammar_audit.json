@@ -1,0 +1,41 @@
+{
+  "ticket": "B-1033",
+  "scope": "Trois exceptions grammaticales de PT-11 seulement ; ne remplace pas le bilan des 281 offsets F-770.",
+  "decision": "Aucun patch de production : les deux suffixes calculés ne sont pas consommés par les phrases CFRU, et la routine de liste d'équipe n'a pas de racine exécutable.",
+  "entries": [
+    {
+      "offset": "0x3fe865",
+      "status": "exception_verified_no_executable_root",
+      "actual_start": "0x3fe864",
+      "literal": "0x0e674c",
+      "routine": "0x0e6648",
+      "reason": "Alias intérieur de la terminaison d'une ancienne liste d'éligibilité d'équipe ; StringAppend 0x008da4 vers 0x02021cd0. Scans des racines absolues, Thumb et ARM vérifiés sur le build PT."
+    },
+    {
+      "offset": "0x3fe88c",
+      "status": "exception_verified_unused_result",
+      "actual_start": "0x3fe88b",
+      "literal": "0x0d8704",
+      "routine": "0x0d86c8",
+      "groups": [0, 1, 2],
+      "copied_hex": "00dde7ff",
+      "reason": "Alias intérieur sans pointeur propre. StringCopy écrit is dans le buffer 0 ; aucune lecture de ce buffer pendant l'expansion réelle du message 4."
+    },
+    {
+      "offset": "0x3fe88f",
+      "status": "exception_verified_unused_result",
+      "actual_start": "0x3fe88f",
+      "literal": "0x0d871c",
+      "routine": "0x0d86c8",
+      "groups": [3, 4],
+      "copied_hex": "b4e7ff",
+      "reason": "StringCopy écrit apostrophe-s dans le buffer 0. Ce résultat n'est ni un possessif ni une contraction affichée dans les phrases CFRU ; aucune lecture pendant leur expansion."
+    }
+  ],
+  "delivered_templates": [
+    {"source": "0x3fd57b", "owner": "PT-10", "literal": "0x9be13c", "final_target": "0x7a3b00", "hex": "fd0f00e9e7e3e9fefd01ff"},
+    {"source": "0xa4c42b", "owner": "PT-46", "literal": "0x9be0ec", "final_target": "0xa4c42b", "hex": "fd0f00e9e7e3e9fed4aefd01ff"}
+  ],
+  "certification_limit": "T-848 doit attendre F-770 : le repli par type 0x3fe892 produit encore a NORMAL move. Ce bilan ne certifie ni ce texte ni les autres entrées PT-11.",
+  "rom_sha256": "0a0144c0260b874c26d88f01d90540630ff0d95ae02b62e44a53a6429ba72b73"
+}

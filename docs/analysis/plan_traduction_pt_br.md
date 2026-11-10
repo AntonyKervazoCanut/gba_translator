@@ -140,3 +140,14 @@ les budgets et les pointeurs ; une entrée non traduisible doit être justifiée
 
 L’entrée isolée 0x028780 est rattachée au premier lot du manifeste, qui fait autorité
 sur les identifiants définitifs (88 lots ; aucun lot inférieur à 150 entrées).
+
+## Réserve grammaticale PT-11 pour T-848 (B-1033)
+
+Les trois fragments `0x3fe865`, `0x3fe88c`, `0x3fe88f` sont qualifiés dans
+[23_PT11_GRAMMAIRE_COMBAT.md](23_PT11_GRAMMAIRE_COMBAT.md) : routine sans racine
+pour le premier, résultats calculés mais non affichés pour les deux autres.
+Les modèles `usou` ordinaires et Z sont vérifiés dans la ROM finale, avec tests
+Thumb et Playwright/mGBA. Aucun patch de suffixe n'est nécessaire.
+Le repli `a NORMAL move` à `0x3fe892` reste anglais et relève de F-770 ;
+**T-848 ne doit pas certifier ce repli avant sa livraison et sa vérification**.
+Ce résultat ne vaut pas clôture ni certification des 281 entrées du parent PT-11.
