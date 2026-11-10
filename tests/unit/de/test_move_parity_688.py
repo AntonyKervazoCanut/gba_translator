@@ -2,6 +2,8 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from languages.fr.patches.tm_item_descriptions import load_combined
 from src.core import moves
 from src.core.pokedex import line_width
@@ -100,3 +102,26 @@ def test_live_audit_reads_the_relocated_target_instead_of_the_old_cell():
     assert untranslated['english']
     assert untranslated['exact']
     assert not untranslated['ok']
+
+
+@pytest.mark.rom
+def test_final_built_rom_has_all_228_exact_descriptions(tmp_path):
+    """Les prérequis intégrés doivent résoudre tout le corpus, pas le seul lot B-688."""
+    import subprocess
+    import sys
+
+    report = tmp_path / 'parity.json'
+    command = [sys.executable, str(ROOT / 'scripts/audit_de_move_parity.py'),
+               '--output', str(report)]
+
+    result = subprocess.run(command, capture_output=True, text=True, check=False)
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    rows = json.loads(report.read_text())['references']
+    assert len(rows) == 228
+    assert {owner: sum(row['owner'] == owner for row in rows)
+            for owner in ('B-688', 'B-669', 'B-670')} == {
+                'B-688': 72, 'B-669': 72, 'B-670': 84}
+    for row in rows:
+        assert row['ok'] and row['exact'], (row['kind'], row['index'], row)
+        assert not row['english']

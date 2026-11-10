@@ -1,4 +1,50 @@
-# B-688 — Parité des descriptions DE : preuve partielle et blocage technique
+# B-688 — Parité des descriptions DE vérifiée
+
+## Résultat final après intégration — 10 novembre 2026
+
+**228/228 descriptions conformes, toutes exactes octet par octet**, terminateur
+FF compris : 220 attaques et huit CT/CS. La 229e clé `_comment` est une
+métadonnée. Aucun texte anglais résiduel, aucun dépassement des budgets
+(122 px / cinq lignes au résumé ; 144 px / quatre lignes CT/CS), aucun contrôle
+spécial inattendu. Les huit associations CT/attaque sont conservées.
+Les 72 références B-688, 72 B-669 et 84 B-670 sont toutes conformes.
+
+Le réinséreur générique **seul ne suffit pas**. Les corrections d'injection
+B-1013 et B-1017, intégrées dans `combat_ui_structure`, rendent les textes
+existants accessibles. Aucun nouveau patch ni changement de traduction n'est
+nécessaire dans cette reprise. Les 71 corrections protégées de B-688 et leurs
+preuves initiales restent conservées dans l'historique et la fixture.
+
+B-1016 est intégré (`b41ed02f`, `1ac9d377`, `e1fdb389`) : cinq dialogues longs
+et deux textes Cube TV atteignent leurs huit consommateurs. Sa preuve de
+commandes, budgets et idempotence est détaillée dans
+`1016_ACHEMINEMENT_DIALOGUES_DE.md`. Le tri Cube et Cube V3 ne nécessitent pas
+de nouveau port. La qualité linguistique Cube TV reste attribuée à B-682.
+
+La preuve complète fraîche est produite par
+`python3 scripts/audit_de_move_parity.py --output output/reports/b688-parite-final.json`.
+Elle contient pour chaque référence pointeur, cible, texte attendu/réel, octets,
+largeur, nombre de lignes et verdict. ROM DE SHA-256 :
+`949712a1e414443e4f5a1fb14d0776bc642c27232fe254d55d4ef71c99ef506f` (build frais de `cefb35e1`).
+
+Playwright headless : deux scénarios réussis, fiche réelle TM26 avec navigation
+aller/retour et quatre descriptions dans la vraie fenêtre du résumé, avec
+assertions OCR des dernières lignes. Les sondes utilisent une copie ROM et une
+équipe temporairement ajustée en RAM ; aucune sauvegarde en jeu.
+
+### Non vérifié
+
+Les 228 affichages individuels et les mécaniques de combat attaque par attaque
+ne sont pas rejoués. Les sept scènes B-1016 ne sont pas parcourues naturellement
+ni toutes leurs pages affichées. Les autres tables secondaires du patch FR
+`dup_move_descriptions` ne sont pas certifiées par ce corpus borné.
+Aucun push ni pipeline distant. Aucune ressource ou référence de hash FR/IT modifiée.
+
+## Historique avant intégration (mesures périmées, conservées pour comparaison)
+
+Les sections suivantes décrivent le point de contrôle initial. Leurs blocages
+sont levés pour les 228 références par le résultat final ci-dessus ; elles ne
+représentent pas la ROM reconstruite du 10 novembre.
 
 La parité n'est **pas acquise**. Le réinséreur générique suffit pour une partie du
 corpus, mais **combined_de.txt seul ne suffit pas pour l'ensemble** : après deux
@@ -415,3 +461,236 @@ vue indexée donne les sites, résultats et responsabilités sans omettre de cl�
 | CT/CS / 429 | 0xa3a733 | 0x87aa44 | EN | EN ; 4 l. / 110 px | Source corrigée ; attend B-1013 |
 | CT/CS / 452 | 0x484986 | 0x87ae38 | EN | EN ; 4 l. / 106 px | Source corrigée ; attend B-1013 |
 | CT/CS / 432 | 0xa3961d | 0x87aac8 | EN | EN ; 4 l. / 102 px | Source corrigée ; attend B-1013 |
+
+## Relevé final des 228 consommateurs
+
+| Type / index | Lot | Pointeur | Cible DE | Lignes / px | Verdict |
+|---|---|---|---|---|---|
+| move / 23 | B-688 | 0x99f1ec | 0x482dc8 | 4 / 95 | DE exact, conforme |
+| move / 29 | B-688 | 0x99f204 | 0x482f4c | 3 / 122 | DE exact, conforme |
+| move / 44 | B-688 | 0x99f240 | 0x483358 | 3 / 122 | DE exact, conforme |
+| move / 51 | B-688 | 0x99f25c | 0x483534 | 4 / 109 | DE exact, conforme |
+| move / 69 | B-688 | 0x99f2a4 | 0x8e55fe | 4 / 112 | DE exact, conforme |
+| move / 78 | B-688 | 0x99f2c8 | 0x483c5d | 3 / 106 | DE exact, conforme |
+| move / 90 | B-688 | 0x99f2f8 | 0x73fc60 | 4 / 103 | DE exact, conforme |
+| move / 99 | B-688 | 0x99f31c | 0x4841e9 | 4 / 95 | DE exact, conforme |
+| move / 127 | B-688 | 0x99f38c | 0xe26caf | 4 / 113 | DE exact, conforme |
+| move / 133 | B-688 | 0x99f3a4 | 0x186b03 | 4 / 104 | DE exact, conforme |
+| move / 135 | B-688 | 0x99f3ac | 0x484ba1 | 4 / 96 | DE exact, conforme |
+| move / 138 | B-688 | 0x99f3b8 | 0x484c75 | 3 / 120 | DE exact, conforme |
+| move / 141 | B-688 | 0x99f3c4 | 0x484d42 | 3 / 113 | DE exact, conforme |
+| move / 148 | B-688 | 0x99f3e0 | 0x484f20 | 4 / 88 | DE exact, conforme |
+| move / 161 | B-669 | 0x99f414 | 0x6e8978 | 4 / 117 | DE exact, conforme |
+| move / 182 | B-688 | 0x99f468 | 0xd1915c | 4 / 121 | DE exact, conforme |
+| move / 193 | B-688 | 0x99f494 | 0x6e8d14 | 5 / 97 | DE exact, conforme |
+| move / 197 | B-688 | 0x99f4a4 | 0xd1915c | 4 / 121 | DE exact, conforme |
+| move / 208 | B-688 | 0x99f4d0 | 0x485f6c | 4 / 96 | DE exact, conforme |
+| move / 217 | B-688 | 0x99f4f4 | 0x4861d1 | 4 / 101 | DE exact, conforme |
+| move / 222 | B-688 | 0x99f508 | 0x486330 | 4 / 106 | DE exact, conforme |
+| move / 249 | B-688 | 0x99f574 | 0x486aa6 | 4 / 111 | DE exact, conforme |
+| move / 251 | B-688 | 0x99f57c | 0x486b36 | 4 / 108 | DE exact, conforme |
+| move / 254 | B-688 | 0x99f588 | 0x6e94e6 | 4 / 116 | DE exact, conforme |
+| move / 280 | B-688 | 0x99f5f0 | 0x4872f2 | 4 / 115 | DE exact, conforme |
+| move / 289 | B-688 | 0x99f614 | 0x8d3eb8 | 4 / 110 | DE exact, conforme |
+| move / 291 | B-688 | 0x99f61c | 0x4875e5 | 3 / 111 | DE exact, conforme |
+| move / 316 | B-688 | 0x99f680 | 0x6e8d14 | 5 / 97 | DE exact, conforme |
+| move / 344 | B-688 | 0x99f6f0 | 0x93aabe | 4 / 120 | DE exact, conforme |
+| move / 347 | B-688 | 0x99f6fc | 0x8d394e | 4 / 109 | DE exact, conforme |
+| move / 355 | B-669 | 0x99f71c | 0x77778d | 4 / 115 | DE exact, conforme |
+| move / 362 | B-669 | 0x99f738 | 0xa380ab | 4 / 110 | DE exact, conforme |
+| move / 363 | B-669 | 0x99f73c | 0xa380f4 | 4 / 105 | DE exact, conforme |
+| move / 372 | B-669 | 0x99f760 | 0xa38385 | 4 / 109 | DE exact, conforme |
+| move / 373 | B-688 | 0x99f764 | 0xa383d5 | 4 / 109 | DE exact, conforme |
+| move / 374 | B-688 | 0x99f768 | 0x8f4f9c | 4 / 104 | DE exact, conforme |
+| move / 391 | B-669 | 0x99f7ac | 0xa388a6 | 4 / 105 | DE exact, conforme |
+| move / 404 | B-688 | 0x99f7e0 | 0xa38c36 | 4 / 103 | DE exact, conforme |
+| move / 410 | B-669 | 0x99f7f8 | 0xa38dea | 4 / 102 | DE exact, conforme |
+| move / 411 | B-669 | 0x99f7fc | 0x8ed63d | 4 / 111 | DE exact, conforme |
+| move / 412 | B-669 | 0x99f800 | 0xa38e70 | 4 / 91 | DE exact, conforme |
+| move / 415 | B-669 | 0x99f80c | 0xa38f30 | 4 / 104 | DE exact, conforme |
+| move / 427 | B-669 | 0x99f83c | 0x918134 | 4 / 119 | DE exact, conforme |
+| move / 434 | B-669 | 0x99f858 | 0xa3947a | 4 / 114 | DE exact, conforme |
+| move / 437 | B-669 | 0x99f864 | 0xa39557 | 4 / 84 | DE exact, conforme |
+| move / 442 | B-669 | 0x99f878 | 0x16997d | 4 / 120 | DE exact, conforme |
+| move / 443 | B-669 | 0x99f87c | 0x16997d | 4 / 120 | DE exact, conforme |
+| move / 449 | B-688 | 0x99f894 | 0xa3987a | 4 / 109 | DE exact, conforme |
+| move / 451 | B-688 | 0x99f89c | 0x8d3d2c | 4 / 103 | DE exact, conforme |
+| move / 452 | B-669 | 0x99f8a0 | 0xe27963 | 4 / 113 | DE exact, conforme |
+| move / 453 | B-669 | 0x99f8a4 | 0xa3998b | 4 / 116 | DE exact, conforme |
+| move / 465 | B-669 | 0x99f8d4 | 0xa39ccd | 4 / 108 | DE exact, conforme |
+| move / 473 | B-669 | 0x99f8f4 | 0x168790 | 4 / 122 | DE exact, conforme |
+| move / 475 | B-669 | 0x99f8fc | 0x1c5fea | 4 / 105 | DE exact, conforme |
+| move / 477 | B-669 | 0x99f904 | 0xa3a006 | 4 / 112 | DE exact, conforme |
+| move / 479 | B-669 | 0x99f90c | 0xa3a097 | 4 / 98 | DE exact, conforme |
+| move / 480 | B-669 | 0x99f910 | 0xa3a0da | 4 / 99 | DE exact, conforme |
+| move / 481 | B-669 | 0x99f914 | 0x16968f | 4 / 112 | DE exact, conforme |
+| move / 482 | B-669 | 0x99f918 | 0x9177b4 | 4 / 108 | DE exact, conforme |
+| move / 486 | B-688 | 0x99f928 | 0xa3a285 | 4 / 90 | DE exact, conforme |
+| move / 495 | B-669 | 0x99f94c | 0xa3a506 | 5 / 100 | DE exact, conforme |
+| move / 498 | B-669 | 0x99f958 | 0xa3a5f3 | 4 / 111 | DE exact, conforme |
+| move / 501 | B-688 | 0x99f964 | 0xa3a6d6 | 4 / 97 | DE exact, conforme |
+| move / 503 | B-688 | 0x99f96c | 0xa3a77d | 3 / 114 | DE exact, conforme |
+| move / 505 | B-669 | 0x99f974 | 0xa3a821 | 5 / 108 | DE exact, conforme |
+| move / 506 | B-688 | 0x99f978 | 0xa3a87d | 4 / 102 | DE exact, conforme |
+| move / 507 | B-669 | 0x99f97c | 0xa3a8c5 | 4 / 85 | DE exact, conforme |
+| move / 508 | B-669 | 0x99f980 | 0xa3a903 | 5 / 105 | DE exact, conforme |
+| move / 509 | B-669 | 0x99f984 | 0xa3a955 | 4 / 97 | DE exact, conforme |
+| move / 511 | B-669 | 0x99f98c | 0xa3a9ee | 5 / 99 | DE exact, conforme |
+| move / 513 | B-669 | 0x99f994 | 0xa3aaa0 | 5 / 103 | DE exact, conforme |
+| move / 515 | B-669 | 0x99f99c | 0xa3ab56 | 5 / 108 | DE exact, conforme |
+| move / 516 | B-669 | 0x99f9a0 | 0xa3abb2 | 5 / 105 | DE exact, conforme |
+| move / 517 | B-688 | 0x99f9a4 | 0xa3ac0c | 3 / 117 | DE exact, conforme |
+| move / 518 | B-688 | 0x99f9a8 | 0xa3ac63 | 3 / 114 | DE exact, conforme |
+| move / 522 | B-669 | 0x99f9b8 | 0xa3adc8 | 5 / 98 | DE exact, conforme |
+| move / 523 | B-669 | 0x99f9bc | 0xa3ae26 | 5 / 108 | DE exact, conforme |
+| move / 525 | B-688 | 0x99f9c4 | 0xa3aed7 | 4 / 90 | DE exact, conforme |
+| move / 527 | B-669 | 0x99f9cc | 0xa3af8e | 5 / 92 | DE exact, conforme |
+| move / 529 | B-669 | 0x99f9d4 | 0xa3b037 | 5 / 91 | DE exact, conforme |
+| move / 530 | B-688 | 0x99f9d8 | 0xa3b090 | 4 / 109 | DE exact, conforme |
+| move / 531 | B-688 | 0x99f9dc | 0xa3b0f3 | 4 / 109 | DE exact, conforme |
+| move / 532 | B-669 | 0x99f9e0 | 0xa3b14d | 5 / 109 | DE exact, conforme |
+| move / 534 | B-669 | 0x99f9e8 | 0xa3b1fd | 5 / 89 | DE exact, conforme |
+| move / 535 | B-669 | 0x99f9ec | 0xa3b25a | 4 / 93 | DE exact, conforme |
+| move / 536 | B-669 | 0x99f9f0 | 0xa3b2a6 | 5 / 86 | DE exact, conforme |
+| move / 538 | B-669 | 0x99f9f8 | 0xa3b35d | 5 / 98 | DE exact, conforme |
+| move / 540 | B-669 | 0x99fa00 | 0xa3b408 | 5 / 84 | DE exact, conforme |
+| move / 543 | B-669 | 0x99fa0c | 0xa3b4fd | 5 / 100 | DE exact, conforme |
+| move / 544 | B-669 | 0x99fa10 | 0xa3b552 | 5 / 99 | DE exact, conforme |
+| move / 545 | B-669 | 0x99fa14 | 0xa3b5ae | 5 / 95 | DE exact, conforme |
+| move / 550 | B-669 | 0x99fa28 | 0xa3b779 | 5 / 85 | DE exact, conforme |
+| move / 551 | B-688 | 0x99fa2c | 0xa3b7d7 | 4 / 100 | DE exact, conforme |
+| move / 552 | B-688 | 0x99fa30 | 0xa3b836 | 4 / 120 | DE exact, conforme |
+| move / 553 | B-669 | 0x99fa34 | 0xa3b892 | 5 / 110 | DE exact, conforme |
+| move / 554 | B-669 | 0x99fa38 | 0xa3b8ef | 5 / 91 | DE exact, conforme |
+| move / 556 | B-688 | 0x99fa40 | 0xa3b9a7 | 4 / 97 | DE exact, conforme |
+| move / 557 | B-688 | 0x99fa44 | 0xa3ba04 | 4 / 95 | DE exact, conforme |
+| move / 559 | B-688 | 0x99fa4c | 0xa3babd | 4 / 109 | DE exact, conforme |
+| move / 560 | B-669 | 0x99fa50 | 0xa3bb24 | 5 / 105 | DE exact, conforme |
+| move / 563 | B-688 | 0x99fa5c | 0xa3bc34 | 3 / 110 | DE exact, conforme |
+| move / 565 | B-669 | 0x99fa64 | 0xa3bce2 | 4 / 106 | DE exact, conforme |
+| move / 566 | B-669 | 0x99fa68 | 0xa3bd35 | 5 / 84 | DE exact, conforme |
+| move / 568 | B-669 | 0x99fa70 | 0xa3bdef | 5 / 98 | DE exact, conforme |
+| move / 570 | B-669 | 0x99fa78 | 0xa3be9d | 5 / 99 | DE exact, conforme |
+| move / 571 | B-669 | 0x99fa7c | 0xa3bef9 | 5 / 104 | DE exact, conforme |
+| move / 573 | B-688 | 0x99fa84 | 0xa3bfa0 | 4 / 100 | DE exact, conforme |
+| move / 574 | B-669 | 0x99fa88 | 0xa3bffd | 5 / 95 | DE exact, conforme |
+| move / 575 | B-669 | 0x99fa8c | 0xa3c052 | 5 / 116 | DE exact, conforme |
+| move / 576 | B-669 | 0x99fa90 | 0xa3c0ad | 5 / 90 | DE exact, conforme |
+| move / 579 | B-669 | 0x99fa9c | 0xa3c1b4 | 5 / 108 | DE exact, conforme |
+| move / 580 | B-669 | 0x99faa0 | 0xa3c210 | 5 / 102 | DE exact, conforme |
+| move / 581 | B-669 | 0x99faa4 | 0x743c24 | 4 / 117 | DE exact, conforme |
+| move / 583 | B-669 | 0x99faac | 0xa3c314 | 5 / 119 | DE exact, conforme |
+| move / 584 | B-669 | 0x99fab0 | 0xa3c36c | 5 / 88 | DE exact, conforme |
+| move / 585 | B-669 | 0x99fab4 | 0xa3c3c6 | 5 / 87 | DE exact, conforme |
+| move / 587 | B-688 | 0x99fabc | 0xa3c46a | 4 / 102 | DE exact, conforme |
+| move / 588 | B-688 | 0x99fac0 | 0xa3c4c7 | 4 / 96 | DE exact, conforme |
+| move / 590 | B-688 | 0x99fac8 | 0xa3c57d | 4 / 109 | DE exact, conforme |
+| move / 591 | B-669 | 0x99facc | 0xa3c5db | 5 / 109 | DE exact, conforme |
+| move / 594 | B-688 | 0x99fad8 | 0xa3c6bd | 4 / 96 | DE exact, conforme |
+| move / 597 | B-669 | 0x99fae4 | 0xa3c7ae | 5 / 85 | DE exact, conforme |
+| move / 599 | B-669 | 0x99faec | 0xa3c863 | 5 / 106 | DE exact, conforme |
+| move / 601 | B-669 | 0x99faf4 | 0xa3c90e | 5 / 93 | DE exact, conforme |
+| move / 602 | B-669 | 0x99faf8 | 0xa3c96b | 5 / 98 | DE exact, conforme |
+| move / 603 | B-670 | 0x99fafc | 0xa3c9c6 | 5 / 107 | DE exact, conforme |
+| move / 604 | B-670 | 0x99fb00 | 0xa3ca1f | 5 / 99 | DE exact, conforme |
+| move / 606 | B-670 | 0x99fb08 | 0xa3cad9 | 5 / 109 | DE exact, conforme |
+| move / 608 | B-670 | 0x99fb10 | 0xa3cb88 | 5 / 104 | DE exact, conforme |
+| move / 609 | B-670 | 0x99fb14 | 0xa3cbe2 | 5 / 109 | DE exact, conforme |
+| move / 611 | B-670 | 0x99fb1c | 0xa3cc78 | 5 / 105 | DE exact, conforme |
+| move / 612 | B-670 | 0x99fb20 | 0x777161 | 5 / 104 | DE exact, conforme |
+| move / 613 | B-688 | 0x99fb24 | 0xa3cd26 | 4 / 107 | DE exact, conforme |
+| move / 617 | B-670 | 0x99fb34 | 0x8894a7 | 4 / 104 | DE exact, conforme |
+| move / 619 | B-688 | 0x99fb3c | 0xa3cefc | 4 / 109 | DE exact, conforme |
+| move / 620 | B-670 | 0x99fb40 | 0xa3cf56 | 5 / 80 | DE exact, conforme |
+| move / 621 | B-670 | 0x99fb44 | 0xa3cfb3 | 5 / 105 | DE exact, conforme |
+| move / 622 | B-688 | 0x99fb48 | 0xa3d013 | 4 / 88 | DE exact, conforme |
+| move / 625 | B-670 | 0x99fb54 | 0xa3d10e | 5 / 104 | DE exact, conforme |
+| move / 626 | B-670 | 0x99fb58 | 0xa3d16c | 5 / 104 | DE exact, conforme |
+| move / 627 | B-670 | 0x99fb5c | 0xa3d1c9 | 5 / 100 | DE exact, conforme |
+| move / 628 | B-670 | 0x99fb60 | 0xa3d228 | 5 / 104 | DE exact, conforme |
+| move / 629 | B-670 | 0x99fb64 | 0xa3d286 | 4 / 95 | DE exact, conforme |
+| move / 630 | B-670 | 0x99fb68 | 0xa3d2d5 | 4 / 98 | DE exact, conforme |
+| move / 631 | B-670 | 0x99fb6c | 0x162092 | 4 / 92 | DE exact, conforme |
+| move / 633 | B-670 | 0x99fb74 | 0xa3d3ca | 5 / 107 | DE exact, conforme |
+| move / 634 | B-670 | 0x99fb78 | 0xa3d424 | 5 / 105 | DE exact, conforme |
+| move / 635 | B-670 | 0x99fb7c | 0xa3d47d | 5 / 88 | DE exact, conforme |
+| move / 636 | B-670 | 0x99fb80 | 0xa3d4d0 | 5 / 114 | DE exact, conforme |
+| move / 637 | B-670 | 0x99fb84 | 0xa3d530 | 3 / 102 | DE exact, conforme |
+| move / 638 | B-670 | 0x99fb88 | 0xa3d56d | 4 / 102 | DE exact, conforme |
+| move / 641 | B-670 | 0x99fb94 | 0xa3d652 | 5 / 112 | DE exact, conforme |
+| move / 646 | B-670 | 0x99fba8 | 0xa3d81d | 5 / 110 | DE exact, conforme |
+| move / 647 | B-670 | 0x99fbac | 0xa3d87a | 4 / 114 | DE exact, conforme |
+| move / 648 | B-670 | 0x99fbb0 | 0xa3d8c9 | 5 / 101 | DE exact, conforme |
+| move / 651 | B-670 | 0x99fbbc | 0xa3d9cd | 5 / 105 | DE exact, conforme |
+| move / 652 | B-670 | 0x99fbc0 | 0xa3da2c | 5 / 105 | DE exact, conforme |
+| move / 653 | B-670 | 0x99fbc4 | 0xa3da7e | 5 / 96 | DE exact, conforme |
+| move / 659 | B-670 | 0x99fbdc | 0xa3dc7c | 4 / 121 | DE exact, conforme |
+| move / 661 | B-670 | 0x99fbe4 | 0xa3dd2a | 5 / 105 | DE exact, conforme |
+| move / 662 | B-670 | 0x99fbe8 | 0xa3dd88 | 5 / 108 | DE exact, conforme |
+| move / 663 | B-670 | 0x99fbec | 0xa3dde1 | 5 / 110 | DE exact, conforme |
+| move / 664 | B-670 | 0x99fbf0 | 0x1620d4 | 5 / 110 | DE exact, conforme |
+| move / 667 | B-670 | 0x99fbfc | 0xa3df4d | 5 / 109 | DE exact, conforme |
+| move / 669 | B-670 | 0x99fc04 | 0xa3dfd8 | 4 / 108 | DE exact, conforme |
+| move / 673 | B-670 | 0x99fc14 | 0xa3e0ea | 4 / 122 | DE exact, conforme |
+| move / 675 | B-670 | 0x99fc1c | 0xa3e195 | 5 / 94 | DE exact, conforme |
+| move / 678 | B-670 | 0x99fc28 | 0xa3e256 | 4 / 106 | DE exact, conforme |
+| move / 679 | B-670 | 0x99fc2c | 0xa3e2a6 | 4 / 98 | DE exact, conforme |
+| move / 680 | B-670 | 0x99fc30 | 0xa3e2ee | 4 / 99 | DE exact, conforme |
+| move / 682 | B-670 | 0x99fc38 | 0xa3e37b | 4 / 106 | DE exact, conforme |
+| move / 683 | B-670 | 0x99fc3c | 0xa3e3c8 | 4 / 110 | DE exact, conforme |
+| move / 685 | B-670 | 0x99fc44 | 0x8ddece | 4 / 104 | DE exact, conforme |
+| move / 686 | B-670 | 0x99fc48 | 0xa3e4a6 | 3 / 118 | DE exact, conforme |
+| move / 687 | B-670 | 0x99fc4c | 0xa3e4ef | 4 / 104 | DE exact, conforme |
+| move / 688 | B-670 | 0x99fc50 | 0xa3e538 | 4 / 96 | DE exact, conforme |
+| move / 689 | B-670 | 0x99fc54 | 0xa3e580 | 4 / 96 | DE exact, conforme |
+| move / 692 | B-670 | 0x99fc60 | 0x73fbe0 | 4 / 108 | DE exact, conforme |
+| move / 694 | B-670 | 0x99fc68 | 0xa3e6c4 | 4 / 106 | DE exact, conforme |
+| move / 695 | B-670 | 0x99fc6c | 0xa3e70b | 4 / 113 | DE exact, conforme |
+| move / 697 | B-670 | 0x99fc74 | 0xa3e795 | 4 / 106 | DE exact, conforme |
+| move / 698 | B-670 | 0x99fc78 | 0xa3e7df | 4 / 106 | DE exact, conforme |
+| move / 699 | B-670 | 0x99fc7c | 0xa3e82a | 4 / 106 | DE exact, conforme |
+| move / 702 | B-670 | 0x99fc88 | 0xa3e904 | 4 / 108 | DE exact, conforme |
+| move / 703 | B-670 | 0x99fc8c | 0xa3e94c | 4 / 104 | DE exact, conforme |
+| move / 704 | B-670 | 0x99fc90 | 0xa3e998 | 4 / 110 | DE exact, conforme |
+| move / 705 | B-670 | 0x99fc94 | 0xa3e9e4 | 4 / 86 | DE exact, conforme |
+| move / 707 | B-670 | 0x99fc9c | 0xa3ea7b | 4 / 94 | DE exact, conforme |
+| move / 708 | B-670 | 0x99fca0 | 0xa3eac2 | 4 / 119 | DE exact, conforme |
+| move / 709 | B-670 | 0x99fca4 | 0xa3eb0d | 3 / 105 | DE exact, conforme |
+| move / 711 | B-670 | 0x99fcac | 0xbdba8b | 4 / 107 | DE exact, conforme |
+| move / 712 | B-670 | 0x99fcb0 | 0xa3ebe3 | 4 / 104 | DE exact, conforme |
+| move / 713 | B-670 | 0x99fcb4 | 0xa3ec26 | 4 / 100 | DE exact, conforme |
+| move / 714 | B-670 | 0x99fcb8 | 0xa3ec76 | 4 / 100 | DE exact, conforme |
+| move / 715 | B-670 | 0x99fcbc | 0xa3ecc8 | 4 / 107 | DE exact, conforme |
+| move / 716 | B-670 | 0x99fcc0 | 0xa3ed0e | 4 / 106 | DE exact, conforme |
+| move / 717 | B-670 | 0x99fcc4 | 0xa3ed59 | 4 / 118 | DE exact, conforme |
+| move / 718 | B-670 | 0x99fcc8 | 0xa3eda8 | 4 / 105 | DE exact, conforme |
+| move / 719 | B-670 | 0x99fccc | 0xa3edf3 | 4 / 103 | DE exact, conforme |
+| move / 720 | B-670 | 0x99fcd0 | 0xa3ee3a | 4 / 103 | DE exact, conforme |
+| move / 723 | B-670 | 0x99fcdc | 0xa3ef25 | 4 / 95 | DE exact, conforme |
+| move / 724 | B-670 | 0x99fce0 | 0xa3ef73 | 4 / 95 | DE exact, conforme |
+| move / 725 | B-670 | 0x99fce4 | 0xa3efbd | 4 / 109 | DE exact, conforme |
+| move / 728 | B-670 | 0x99fcf0 | 0xa3f0a1 | 4 / 94 | DE exact, conforme |
+| move / 732 | B-670 | 0x99fd00 | 0xa3f1bc | 4 / 102 | DE exact, conforme |
+| move / 733 | B-670 | 0x99fd04 | 0xa3f202 | 4 / 105 | DE exact, conforme |
+| move / 734 | B-670 | 0x99fd08 | 0xa3f24a | 4 / 101 | DE exact, conforme |
+| move / 736 | B-670 | 0x99fd10 | 0xa3f2e3 | 4 / 95 | DE exact, conforme |
+| move / 737 | B-670 | 0x99fd14 | 0xa3f32a | 4 / 110 | DE exact, conforme |
+| move / 738 | B-670 | 0x99fd18 | 0xa3f377 | 4 / 105 | DE exact, conforme |
+| move / 739 | B-670 | 0x99fd1c | 0xa3f3c7 | 4 / 94 | DE exact, conforme |
+| move / 740 | B-670 | 0x99fd20 | 0xa3f410 | 4 / 97 | DE exact, conforme |
+| move / 744 | B-688 | 0x99fd30 | 0xa3f53a | 3 / 110 | DE exact, conforme |
+| move / 747 | B-688 | 0x99fd3c | 0xa3f612 | 4 / 103 | DE exact, conforme |
+| move / 750 | B-688 | 0x99fd48 | 0xa3f6fb | 3 / 114 | DE exact, conforme |
+| move / 751 | B-688 | 0x99fd4c | 0xa3f74b | 4 / 92 | DE exact, conforme |
+| move / 754 | B-688 | 0x99fd58 | 0xa3f832 | 4 / 120 | DE exact, conforme |
+| move / 758 | B-688 | 0x99fd68 | 0xa3f985 | 5 / 93 | DE exact, conforme |
+| move / 759 | B-688 | 0x99fd6c | 0xa3f9d8 | 4 / 118 | DE exact, conforme |
+| move / 820 | B-688 | 0x99fe60 | 0xd1915c | 4 / 121 | DE exact, conforme |
+| tm / 323 | B-688 | 0x87980c | 0x483f44 | 3 / 119 | DE exact, conforme |
+| tm / 326 | B-688 | 0x879890 | 0x484098 | 4 / 108 | DE exact, conforme |
+| tm / 399 | B-688 | 0x87a51c | 0xa3a99e | 3 / 121 | DE exact, conforme |
+| tm / 401 | B-688 | 0x87a574 | 0xa39d8d | 4 / 117 | DE exact, conforme |
+| tm / 409 | B-669 | 0x87a6d4 | 0xa39198 | 4 / 105 | DE exact, conforme |
+| tm / 429 | B-688 | 0x87aa44 | 0x6e8cc7 | 4 / 121 | DE exact, conforme |
+| tm / 452 | B-688 | 0x87ae38 | 0xe26caf | 4 / 113 | DE exact, conforme |
+| tm / 432 | B-688 | 0x87aac8 | 0xa3961d | 3 / 114 | DE exact, conforme |

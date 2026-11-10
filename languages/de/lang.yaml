@@ -7,9 +7,10 @@
 # Translations live in languages/de/combined_de.txt (same `<offset_hex>:
 # <text>` format as combined_fr.txt). Offsets not present there stay
 # English — this still includes proper names/credits and corrupted/garbage
-# cells. Move descriptions are only partly reached by the generic pipeline:
-# B-688 checks live pointers and documents extraction gaps requiring B-1013
-# (docs/analysis/688_PARITE_DESCRIPTIONS_DE.md). No dedicated DE patch yet;
+# cells. B-688 verifies 220 move descriptions and 8 TM/HM descriptions at
+# live pointers, after the B-1013/B-1017 structured injection fixes. The generic
+# reinserter alone is insufficient; no additional B-688 patch is needed.
+# See docs/analysis/688_PARITE_DESCRIPTIONS_DE.md for scope and binary evidence.
 #
 # Other tables are covered:
 # the species-name table, move-name table, ability-name table, mission/
