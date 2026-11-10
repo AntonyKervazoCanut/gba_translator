@@ -319,3 +319,72 @@ def test_quick_ball_description_fits_before_honey():
     text = translations[0x7B3EB0].replace(r"\n", "\n")
     assert "début" in text
     assert len(TextEncoder.encode_pokemon(text)) <= 0x7B3F15 - 0x7B3EB0
+
+
+def test_b1024_item_descriptions_are_protected_and_static(tmp_path):
+    """Les 38 sources DE rejoignent le JSON, sans pagination ni débordement."""
+    import json
+
+    from scripts.apply_combined_fr import _load_combined
+    from src.core.dialogue_linewrap import line_width
+    from src.core.item_description_routes import ItemDescriptionRoutes
+    from src.core.text_codec import GERMAN_UMLAUT_CHARS
+    from src.core.text_reinserter import SmartReinserter
+    from src.i18n import load_registry
+
+    contract = ROOT / 'languages/de/data/item_description_routes.json'
+    data = json.loads(contract.read_text())
+    expected_ids = {10, 11, 13, 14, 15, 16, 17, 18, 20, 23, 24, 26, 27, 28,
+                    32, 34, 41, 42, 46, 47, 48, 49, 50, 51, 52, 54, 55, 56,
+                    61, 67, 69, 70, 77, 81, 83, 89, 90, 94}
+    assert {i for e in data['entries'] for i in e['item_ids']} == expected_ids
+    assert len(data['entries']) == 38
+    assert load_registry().get('de').item_descriptions == str(contract.relative_to(ROOT))
+    combined, _ = _load_combined(ROOT / 'languages/de/combined_de.txt')
+    protected = {e.offset: e.expected for e in cti.load_manifest(ROOT / 'languages/de/protected_entries.yaml')}
+    # Tranches réelles figées : texte et tous les pointeurs canoniques.
+    source = bytearray(0x880000)
+    for entry in data['entries']:
+        offset = int(entry['offset'], 16)
+        raw = bytes.fromhex(entry['source_hex'])
+        source[offset:offset+len(raw)] = raw
+        for ref in entry['pointer_offsets']:
+            source[ref:ref+4] = (offset+0x08000000).to_bytes(4, 'little')
+        assert combined[offset].replace('\n', r'\n') == protected[offset]
+        assert not any(token in combined[offset] for token in [r'\l', r'\p', '{', '<0x'])
+        lines = combined[offset].split('\n')
+        assert len(lines) <= 3
+        assert max(map(line_width, lines)) <= 176
+    routes = ItemDescriptionRoutes.load(contract, source)
+    ready = tmp_path / 'ready.json'
+    ready.write_text('{"translations": []}')
+    routes.enrich_json(ready, combined)
+    items = json.loads(ready.read_text())['translations']
+    assert len(items) == 38
+    assert all(item['pointer_offsets'] for item in items)
+    assert all(not item['allow_fallback'] and not item['allow_truncate'] for item in items)
+    # Exercice réel de l'insertion, y compris les traductions plus longues
+    # que leur préimage : vérifier toutes les références, pas seulement gItems.
+    source.extend(b'\xff' * 65536)
+    result = bytearray(source)
+    inserter = SmartReinserter(result, allow_relocate=True, skip_encode_aliases=GERMAN_UMLAUT_CHARS)
+    for item in items:
+        assert inserter.reinsert_text(routes.normalize(item, language=routes.language))
+    inserter.flush_relocations()
+    routes.verify(result, ready, combined)
+    expected = bytearray(source)
+    for offset, entry in routes.entries.items():
+        raw = TextEncoder.encode_pokemon(combined[offset], skip_aliases=GERMAN_UMLAUT_CHARS)
+        for ref in entry['pointer_offsets']:
+            target = int.from_bytes(result[ref:ref+4], 'little') - 0x08000000
+            expected[ref:ref+4] = result[ref:ref+4]
+            expected[target:target+len(raw)] = raw
+    assert result == expected, 'Écriture hors des descriptions et de leurs pointeurs'
+    # Le vérificateur doit distinguer les umlauts de leur repli ASCII.
+    first = routes.entries[0x3D4ECC]['pointer_offsets'][0]
+    target = int.from_bytes(result[first:first+4], 'little') - 0x08000000
+    umlaut = TextEncoder.encode_pokemon('ä', skip_aliases=GERMAN_UMLAUT_CHARS)[0]
+    at = result.index(umlaut, target, target+100)
+    result[at] = TextEncoder.encode_pokemon('a')[0]
+    with pytest.raises(ValueError, match='non injectée'):
+        routes.verify(result, ready, combined)

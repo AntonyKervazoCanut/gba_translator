@@ -170,11 +170,12 @@ def test_existing_layout_contract_keeps_strict_line_count():
         ItemDescriptionRoutes.normalize(item)
 
 
-def test_descriptor_routes_are_only_enabled_for_es_maint():
+def test_descriptor_routes_are_only_enabled_for_explicit_languages():
     from src.i18n import load_registry
     registry = load_registry()
     assert registry.get('es-maint').item_descriptions == 'languages/es-maint/item_descriptions.json'
-    assert all(not config.item_descriptions for config in registry if config.code != 'es-maint')
+    assert registry.get('de').item_descriptions == 'languages/de/data/item_description_routes.json'
+    assert all(not config.item_descriptions for config in registry if config.code not in {'es-maint', 'de'})
 
 
 def test_es004_active_descriptions_are_all_declared():
@@ -220,3 +221,9 @@ def test_encoded_layout_cannot_hide_breaks_glyphs_or_spaces(text):
             **ItemDescriptionRoutes.layout_metadata()}
     with pytest.raises(ValueError, match='fenêtre'):
         ItemDescriptionRoutes.normalize(item)
+
+
+def test_routes_reject_unknown_glyph_policy():
+    """Une politique inconnue ne doit jamais translittérer silencieusement."""
+    with pytest.raises(ValueError, match='glyphes'):
+        ItemDescriptionRoutes({}, language='unknown')

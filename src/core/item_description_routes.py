@@ -6,7 +6,12 @@ import importlib
 import json
 from pathlib import Path
 
-from src.core.text_codec import SPANISH_GLYPH_CHARS, TextDecoder, TextEncoder
+from src.core.text_codec import (
+    GERMAN_UMLAUT_CHARS,
+    SPANISH_GLYPH_CHARS,
+    TextDecoder,
+    TextEncoder,
+)
 
 ITEM_TABLE_BASE = 0x876074
 ITEM_STRIDE = 44
@@ -17,7 +22,11 @@ ROM_BASE = 0x08000000
 class ItemDescriptionRoutes:
     """Enrichit le JSON existant ; l'insertion reste celle du builder commun."""
 
-    def __init__(self, entries: dict[int, dict], excluded: set[int] | None = None, guards: list[dict] | None = None) -> None:
+    def __init__(self, entries: dict[int, dict], excluded: set[int] | None = None, guards: list[dict] | None = None, language: str = 'spanish') -> None:
+        if language not in {'spanish', 'german'}:
+            raise ValueError('Politique de glyphes des descriptions inconnue')
+        self.language = language
+        self.skip_encode_aliases = GERMAN_UMLAUT_CHARS if language == 'german' else SPANISH_GLYPH_CHARS
         self.entries = entries
         self.excluded = excluded or set()
         self.guards = guards or []
@@ -57,7 +66,7 @@ class ItemDescriptionRoutes:
         excluded = {int(entry['offset'], 16) for entry in data.get('excluded', [])}
         if excluded & entries.keys():
             raise ValueError('Routes et exclusions se chevauchent')
-        return cls(entries, excluded, guards)
+        return cls(entries, excluded, guards, language=data.get('language', 'spanish'))
 
     @staticmethod
     def verify_guards(rom: bytes, guards: list[dict]) -> None:
@@ -85,12 +94,13 @@ class ItemDescriptionRoutes:
             'max_lines': 3, 'max_width': 176, 'preserve_line_count': False}}
 
     @staticmethod
-    def normalize(item: dict) -> dict:
+    def normalize(item: dict, *, language: str = 'spanish') -> dict:
         """Réutilise le contrat de normalisation du builder, sans rewrap parallèle."""
         module = importlib.import_module('src.translators.19_build_translated_rom_generic')
         builder = module.TranslatedROMBuilder.__new__(module.TranslatedROMBuilder)
         builder.english_texts = None
-        builder.config = module.BuildConfig(source_rom=Path(), preserve_spanish_glyphs=True)
+        builder.config = module.BuildConfig(source_rom=Path(), language=language,
+                                            preserve_spanish_glyphs=language == 'spanish')
         return builder._normalize_translation_item(item['offset'], item)
 
     def enrich_json(self, path: Path, combined: dict[int, str]) -> int:
@@ -125,7 +135,7 @@ class ItemDescriptionRoutes:
             item.pop('raw_bytes', None)
             # Validation immédiate : une mauvaise traduction ne peut devenir un
             # build vert avec une chaîne EN conservée ou une commande supprimée.
-            self.normalize(item)
+            self.normalize(item, language=self.language)
         payload.setdefault('required_routes', {})[type(self).__name__] = [
             offset for offset in self.entries if combined.get(offset)
         ]
@@ -160,8 +170,8 @@ class ItemDescriptionRoutes:
             )
             if combined is not None and combined.get(offset):
                 canonical['translation'] = combined[offset]
-            normalized = self.normalize(canonical)
-            encoded = TextEncoder.encode_pokemon(normalized['translation'], skip_aliases=SPANISH_GLYPH_CHARS)
+            normalized = self.normalize(canonical, language=self.language)
+            encoded = TextEncoder.encode_pokemon(normalized['translation'], skip_aliases=self.skip_encode_aliases)
             for ref in ([offset] if entry.get('fixed_capacity') else entry['pointer_offsets']):
                 target = offset if entry.get('fixed_capacity') else int.from_bytes(rom[ref:ref+4], 'little') - ROM_BASE
                 if entry.get('force_relocation') and target == offset:

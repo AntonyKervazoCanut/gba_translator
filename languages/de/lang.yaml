@@ -29,6 +29,8 @@ status: complete                  # complete | in_progress
 build: generic                    # dedicated (make build-fr) | generic (build_language.py)
 
 combined: languages/de/combined_de.txt
+# B-1024 : 38 descriptions canoniques, préimages et consommateurs vérifiés.
+item_descriptions: languages/de/data/item_description_routes.json
 critical: languages/de/critical_strings_de.txt   # optional; created when needed
 output_rom: GenedRom-de.gba
 patch_source: input/roms/englishrom.gba
