@@ -65,3 +65,27 @@ def test_qualification_agrees_with_winning_german_sources() -> None:
     assert corrected == {0xEB1CB6, 0xEB30BA, 0xEB4122}
     for row in report["entries"]:
         assert row["corpus"]["de"]["text"] == combined.get(int(row["offset"], 16))
+
+
+def test_delegated_item_consumers_are_covered_by_delivered_routes() -> None:
+    """Le suivi B-1024 couvre toutes les cibles et cellules déléguées par B-676."""
+    report = json.loads((ROOT / "docs/analysis/676_DIALOGUES_04_DE.json").read_text())
+    contract = json.loads(
+        (ROOT / "languages/de/data/item_description_routes.json").read_text()
+    )
+    consumers = [
+        consumer
+        for row in report["entries"]
+        for consumer in row.get("canonical_consumers", [])
+        if consumer.get("owner") == "B-1024"
+    ]
+
+    routes = {int(entry["offset"], 16): entry for entry in contract["entries"]}
+    delegated = {int(consumer["canonical_target"], 16) for consumer in consumers}
+
+    assert len(delegated) == 38
+    assert set(routes) == delegated
+    for consumer in consumers:
+        route = routes[int(consumer["canonical_target"], 16)]
+        assert int(consumer["pointer"], 16) in route["pointer_offsets"]
+        assert int(consumer["pointer"], 16) == 0x876074 + consumer["index"] * 44 + 20

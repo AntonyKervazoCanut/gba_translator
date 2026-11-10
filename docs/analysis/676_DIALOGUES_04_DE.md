@@ -55,10 +55,18 @@ raccorder automatiquement écraserait des allocations libres ou de nouveaux
 textes sans corriger le bon consommateur. Les besoins aux adresses canoniques
 hors lot sont signalés séparément ; aucune de ces adresses n'est éditée ici.
 
-Le suivi autonome **B-1024** porte les 38 adresses canoniques d'objets : 31
-restent anglaises dans le build vérifié ; les sept autres incluent des problèmes
-de qualité ou de commandes à qualifier. Exemple : `0x3D4F26` décrit à tort un
-« Memory Ball » dans la source DE, et sa traduction n'atteint pas la ROM.
+Le suivi autonome **B-1024** a livré les 38 adresses canoniques d'objets au
+commit `f6a495a4`, présent dans l'historique intégré de ce worktree. Les 31
+chaînes anglaises résiduelles observées lors de l'audit initial, ainsi que les
+sept autres descriptions à qualifier, sont corrigées et acheminées vers leurs
+72 références gItems. Le contresens « Memory Ball » de `0x3D4F26` est corrigé.
+Les décisions, préimages et budgets sont détaillés dans
+[`1024_DESCRIPTIONS_OBJETS_DE.md`](1024_DESCRIPTIONS_OBJETS_DE.md) ; le contrat
+`languages/de/data/item_description_routes.json` impose les consommateurs et
+la vérification des octets allemands. Ce correctif distinct ne modifie pas les
+anciens offsets exclusifs de B-676. Le JSON de qualification B-676 conserve
+l'état historique observé lors de l'audit, notamment ses constats ROM avant
+B-1024 ; il ne représente pas un nouvel audit de la ROM après intégration.
 Les 22 descriptions d'attaques/CT correspondent aux périmètres existants B-688
 et B-669/B-1013 ; sept restent anglaises à leurs adresses canoniques. Le JSON
 donne le propriétaire et l'état de chaque consommateur, sans élargir B-676.
