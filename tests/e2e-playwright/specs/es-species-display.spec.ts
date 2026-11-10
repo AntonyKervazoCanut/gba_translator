@@ -26,7 +26,12 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
 }
 
 test('noms longs résolus par bufferpokemon hooké et imprimés par le moteur natif', async ({ page }) => {
-  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'f1061-species-'));
+  const lot063 = process.env.ES_SPECIES_LOT === 'ES-063';
+  test.setTimeout(lot063 ? 600_000 : 300_000);
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), lot063 ? 'f913-species-' : 'f1061-species-'));
+  const rows: {offset: string; desired_es: string; decision: string}[] = lot063
+    ? JSON.parse(fs.readFileSync(path.join(root, 'docs/analysis/es/063_SPECIES_AUDIT.json'), 'utf8')).entries.filter((row: {decision: string}) => row.decision === 'corrige_nom_complet') : [];
+  const names = lot063 ? rows.map(row => row.desired_es) : ['Fletchinder', 'Crabominable', 'Código Cero', 'Corviknight'];
   const romPath = path.join(temp, 'game.gba');
   fs.copyFileSync(path.join(root, 'output/roms/GenedRom-es-maint.gba'), romPath);
   fs.copyFileSync(path.join(root, 'tests/fixtures/saves/party_hp_bar_fr.sav'), path.join(temp, 'game.sav'));
@@ -37,12 +42,12 @@ test('noms longs résolus par bufferpokemon hooké et imprimés par le moteur na
 p=pathlib.Path('languages/es-maint/patches/species_names.py')
 s=importlib.util.spec_from_file_location('species',p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)
 b=bytearray(pathlib.Path(${JSON.stringify(romPath)}).read_bytes()); source=pathlib.Path('input/roms/englishrom.gba').read_bytes()
-m.apply_display(b,source,{0x166caa2:'Fletchinder',0x166d2ab:'Crabominable',0x166d40b:'Código Cero',0x166e06b:'Corviknight'})
+if not ${lot063 ? 'True' : 'False'}: m.apply_display(b,source,{0x166caa2:'Fletchinder',0x166d2ab:'Crabominable',0x166d40b:'Código Cero',0x166e06b:'Corviknight'})
 assert b[m.BASE:m.BASE+m.COUNT*11] == pathlib.Path(${JSON.stringify(romPath)}).read_bytes()[m.BASE:m.BASE+m.COUNT*11]
 pathlib.Path(${JSON.stringify(romPath)}).write_bytes(b)
-print(json.dumps([bytes(m.CHAR_TO_BYTE[c] for c in name).hex()+'ff' for name in ['Fletchinder','Crabominable','Código Cero','Corviknight']]))`], {encoding: 'utf8'}));
+print(json.dumps([bytes(m.CHAR_TO_BYTE[c] for c in name).hex()+'ff' for name in json.loads(${JSON.stringify(JSON.stringify(names))})]))`], {encoding: 'utf8'}));
   fs.readFileSync(romPath).copy(rom);
-  const offsets = [0x166caa2, 0x166d2ab, 0x166d40b, 0x166e06b];
+  const offsets = lot063 ? rows.map(row => Number(row.offset)) : [0x166caa2, 0x166d2ab, 0x166d40b, 0x166e06b];
   const scriptBase = rom.lastIndexOf(Buffer.alloc(128, 255));
   expect(scriptBase).toBeGreaterThan(0x1000000);
   // bufferpokemon 0x7D exécute le lecteur hooké, puis msgbox affiche le buffer.
@@ -133,12 +138,12 @@ end)
     texts.push(execFileSync(ocr, [enlarged], { encoding: 'utf8', timeout: 60_000 }).replace(/\s+/g, ' '));
   }
   console.log(texts);
-  expect(texts[0]).toMatch(/Fletchinder/i);
-  expect(texts[1]).toMatch(/Crabominable/i);
-  // Vision lit parfois le petit glyphe ó comme â ; octets exacts contrôlés avant OCR.
-  expect(texts[2]).toMatch(/C[oóâ]digo Cero/i);
-  expect(texts[3]).toMatch(/Corviknight/i);
-  const proof = path.join(os.tmpdir(), 'f1061-es-species.png');
+  for (let n = 0; n < names.length; n++) {
+    // Vision confond parfois ó avec â ; les octets exacts sont contrôlés en RAM.
+    const pattern = names[n] === 'Código Cero' ? /C[oóâ]digo Cero/i : new RegExp(names[n], 'i');
+    expect(texts[n]).toMatch(pattern);
+  }
+  const proof = path.join(os.tmpdir(), lot063 ? 'f913-es063-species.png' : 'f1061-es-species.png');
   await page.locator('main').screenshot({ path: proof });
   console.log(`Preuve : ${proof}`);
 });
