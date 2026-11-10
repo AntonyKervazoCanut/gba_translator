@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 
 import pytest
+import yaml
 
 from scripts.apply_inline_overrides_fr import (
     FC_ARG_COUNTS,
@@ -53,10 +54,17 @@ def test_qualification_et_valeurs_protegees() -> None:
     """Les 226 décisions incluent exactement les dernières valeurs corrigées."""
     combined, _ = _load_combined(ROOT / "languages/de/combined_de.txt")
     assert len(ROWS) == len({r["offset"] for r in ROWS}) == 226
+    entries = yaml.safe_load((ROOT / "languages/de/protected_entries.yaml").read_text())["entries"]
+    protected = {
+        int(entry["offset"], 16) if isinstance(entry["offset"], str) else entry["offset"]:
+        entry.get("expected") for entry in entries
+    }
     for row in ROWS:
         assert row["decision"] and row["motif"]
         if "proposed" in row:
-            assert combined[int(row["offset"], 16)] == _normalize_text(row["proposed"])
+            offset = int(row["offset"], 16)
+            assert combined[offset] == _normalize_text(row["proposed"])
+            assert protected[offset] == row["proposed"]
 
 
 @pytest.fixture(scope="module")
