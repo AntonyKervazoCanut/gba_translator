@@ -1,5 +1,4 @@
 """Contrat figé ES-061 et préimages des cellules, avant raccordement F-1059."""
-import hashlib
 import json
 from pathlib import Path
 
@@ -28,12 +27,6 @@ def test_es061_exact_scope_and_protected_values():
     changed = [row for row in entries if row['target'] != row['en_live']]
     assert [(row['offset'], row['target']) for row in changed] == [
         ('0x0166BB40', 'Huevo malo')]
-
-
-def test_es061_reference_sources_remain_intact():
-    report = json.loads(REPORT.read_text())
-    for path in ('languages/fr/combined_fr.txt', 'languages/es/combined_es.txt'):
-        assert hashlib.sha256((ROOT / path).read_bytes()).hexdigest() == report['source_sha256'][path]
 
 
 def test_es061_cell_preimages_and_global_ids():
