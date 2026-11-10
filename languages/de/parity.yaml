@@ -470,6 +470,7 @@ de_only_rom_tests:
     - tests/unit/de/test_move_parity_688.py
     - tests/unit/de/test_noms_propres_690.py
     - tests/unit/de/test_dialogue_routing.py
+    - tests/unit/test_de_b1018_paths.py
     - tests/e2e-playwright/specs/de-dialogue-routing.spec.ts
     - tests/unit/de/test_english_toponyms_de.py
     - tests/unit/de/test_f601_content_batches_de.py

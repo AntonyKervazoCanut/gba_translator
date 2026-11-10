@@ -1,0 +1,256 @@
+{
+  "source_sha256": "7aa25bbf568f7cfcf6ee1cf2e9e6ff637350b3d0705c2375cabb6baa7d9739f7",
+  "conclusion": "Puzzle 6x5 ancien, aucune entrée depuis le flux standard canonique; aide lisible si callback forcé mais pas de chemin de jeu raccordé identifié. Non une preuve contre appel arbitraire en RAM.",
+  "script": "7FAEF8 compare var500C,28; goto_if eq 7FAF86; lockall; setvar800D,0; setvar8004,0; fadescreen1; callasm8AC5E1; waitstate; compare800D,1; goto_if eq7FAF23; releaseall; end. 7FAF23..7FAF4F victoire: setvars, special, call7FAF4F (tiles), special, setvar500C,28, releaseall,end. 7FAF4F..7FAF86 setmetatile x6 puis return03; 7FAF86 message puis releaseall/end. Aucun retour/saut vers entry.",
+  "external_pointers": [
+    {
+      "offset": "0x7faf11",
+      "target": "0x88ac5e1"
+    },
+    {
+      "offset": "0x8b1178",
+      "target": "0x88acfdd"
+    },
+    {
+      "offset": "0x1724049",
+      "target": "0x88accab"
+    }
+  ],
+  "script_pointers": [
+    {
+      "offset": "0x740077",
+      "target": "0x87faf4f"
+    },
+    {
+      "offset": "0x7faeff",
+      "target": "0x87faf86"
+    },
+    {
+      "offset": "0x7faf1d",
+      "target": "0x87faf23"
+    },
+    {
+      "offset": "0x7faf3d",
+      "target": "0x87faf4f"
+    }
+  ],
+  "external_bl_motifs": [
+    {
+      "offset": "0x4ad80c",
+      "target": "0x8ad3f4",
+      "hex": "fff3f2fd",
+      "class": "WaveData PCM",
+      "evidence": "header 4AD038 type=0 freq=D10C00 loop=2D23 size=35E8; refs 48A0F8/497E2C/49842C",
+      "context_hex": "6069574e53524c343841292424220ffbfff3f2fddfd2cbccbeaac4af8995a7a48d97a88c8b8c9ea8"
+    },
+    {
+      "offset": "0x4b407e",
+      "target": "0x8ac87c",
+      "hex": "f8f3fdfb",
+      "class": "WaveData PCM",
+      "evidence": "header 4B3BB0 type=0 freq=AC4400 loop=0 size=6E1; refs 48A140/48A2E4/48C438/49EF48/4A2E6C",
+      "context_hex": "0207020c02ff02050909010008f5fb03f8f3fdfbf8f1fcf2f8f7f6f7f7faf1fdfff7fdfcfc00fb02"
+    },
+    {
+      "offset": "0x5bb546",
+      "target": "0x8ad3c8",
+      "hex": "f1f23fff",
+      "class": "WaveData compressed type 1",
+      "evidence": "header 5BA3D4 type=1 freq=A44000 loop=0 samples=236D; refs 19EA190/19EDE38",
+      "context_hex": "0010000000000000000f1f000000f1f1f1f23ffffe020ff0ff0f1f0f1ed111120111111110000100"
+    },
+    {
+      "offset": "0x6a0408",
+      "target": "0x8ad7ee",
+      "hex": "0df2f1f9",
+      "class": "WaveData PCM",
+      "evidence": "header 69FE40 type=0 freq=D10C00 loop=13E6 size=1A8E; refs 48EDE4/49A5B0",
+      "context_hex": "e2d9b8b2b3b7b7bec8d5f109182124270df2f1f9eef7fbfc00fe10261b0b18221506f2e6d6d2e3e1"
+    },
+    {
+      "offset": "0x7d710c",
+      "target": "0x8ac910",
+      "hex": "d5f000fc",
+      "class": "text",
+      "evidence": "Véga: prefix D0 1B DB D5 F0 00 FC 01 08, English dialogue, FF before prefix; opcode motif crosses text/color control",
+      "context_hex": "e3eb00d1d5e6e6dde3e6e7adffd01bdbd5f000fc0108c2e9dcadfbc300dbe9d9e7e700c300dcd5ea"
+    },
+    {
+      "offset": "0x7d7206",
+      "target": "0x8aca0a",
+      "hex": "d5f000fc",
+      "class": "text",
+      "evidence": "Véga: prefix D0 1B DB D5 F0 00 FC 01 08, English dialogue, FF before prefix; opcode motif crosses text/color control",
+      "context_hex": "e0e3e2f000fc0108c9e3daabffd01bdbd5f000fc0108c2d9dcb800e7e3e6e6edb800c300dee9e7e8"
+    },
+    {
+      "offset": "0x7d7270",
+      "target": "0x8aca74",
+      "hex": "d5f000fc",
+      "class": "text",
+      "evidence": "Véga: prefix D0 1B DB D5 F0 00 FC 01 08, English dialogue, FF before prefix; opcode motif crosses text/color control",
+      "context_hex": "d9e2e8b800c7d5e6e0e3e2adffd01bdbd5f000fc0108d3e3e900dfe2e3ebb800c300dcd9d5e6d800"
+    },
+    {
+      "offset": "0x7d7622",
+      "target": "0x8ace26",
+      "hex": "d5f000fc",
+      "class": "text",
+      "evidence": "Véga: prefix D0 1B DB D5 F0 00 FC 01 08, English dialogue, FF before prefix; opcode motif crosses text/color control",
+      "context_hex": "e3eb00d1d5e6e6dde3e6e7adffd01bdbd5f000fc0108c1e6e3e9d8e3e2abfbcddcd5dfd900e8dcd9"
+    },
+    {
+      "offset": "0x821aaa",
+      "target": "0x8ad8ec",
+      "hex": "8bf01fff",
+      "class": "LZ77",
+      "evidence": "821100..821C09, output=2680",
+      "context_hex": "c1b6ff109ef067401fe01cc01f8016608bf01fff001c10838087f01f70b0f01f701e1001ff701f30"
+    },
+    {
+      "offset": "0x8401a4",
+      "target": "0x8acfd0",
+      "hex": "6cf014ff",
+      "class": "compressed-data tail",
+      "evidence": "adjacent LZ77 83F980..84013C output=3C00; repeated F001 control/backreference bytes beyond declared output, no validated covering LZ77; not executable code",
+      "context_hex": "f001fb37f9f001f001f001f00160bfbc6cf014fff001f001f001f001f001f001f001f001fef001f0"
+    },
+    {
+      "offset": "0xc552bc",
+      "target": "0x8ad2be",
+      "hex": "57f4ffff",
+      "class": "LZ77",
+      "evidence": "C5461C..C5572A output=2EA0",
+      "context_hex": "ddddf050f001f00170019001e357f20057f4fffffffb100312f3005a2001005edd0cd611e35e2f00"
+    },
+    {
+      "offset": "0xca9e44",
+      "target": "0x8ad22c",
+      "hex": "03f4f2f9",
+      "class": "WaveData PCM",
+      "evidence": "header CA9360 type=0 freq=AC4E00 loop=AB8 size=1BB8; ref C6BB78",
+      "context_hex": "002635270afe020b1f2c09e5e0f5090c03f4f2f9080efae3d9f3275b4710dbc7cddef7050a061747"
+    }
+  ],
+  "slices": [
+    {
+      "offset": "0x7faef8",
+      "hex": "210c501c00060486af7f0869160d8000001604800000970123e1c58a0827210d800100060123af7f086b0216048003001605800300160680150016078010002536012730044faf7f08258e002f080030160c501c006b02a205000e00fb020100a206000e00fc020100a207000e00fd020100a205000f0003030100a206000f0004030000a207000f0005030100030f0090af7f0809046802"
+    },
+    {
+      "offset": "0x740070",
+      "hex": "210c501c0007044faf7f08"
+    },
+    {
+      "offset": "0x8ac5e0",
+      "hex": "10b5044b180000f081f9c04610bc01bc0047c046c1cb8a08"
+    },
+    {
+      "offset": "0x8ac8ec",
+      "hex": "00b585b00190054b0393019a039b100001f046f8c04605b001bc004745050008"
+    },
+    {
+      "offset": "0x8acbc0",
+      "hex": "10b582b00020fff7a1fe104c104b1800fff798fd03002360002301930d4b01aa1a600d4b094a12681a600c4b0c4a1a60064b1b68093300221a700a4b1800fff775fec04602b010bc01bc0047d0bc030228220000d4000004d8000004dc0000041411008129cc8a0800b583b01023019307e0019b00211800fff710fe019b02330193019b1f2bf4ddfff738fe064b022219000120fff76eff044b1800fff746fec04603b001bc00475c118b0871cc8a0810b5564b1b6809331b78002b3ed1534b1b68083300221a70504b1b68023300221a804e4b1b6800221a804c4a126804321b881380494b1b68073301221a70474a126806321b781370444b1b68093300221a7000f091f800f0ddf8414b1b88180000f01af93e4b1b88180000f0b7f900f059fafff731fd394b1b6809331a7801321a70384b1800fff709fe62e0334b1b68"
+    },
+    {
+      "offset": "0x8acd12",
+      "hex": "2e4b1b6809331b78022b10d100f009fe031e02d100f09dfa4ae0"
+    },
+    {
+      "offset": "0x8ad7f8",
+      "hex": "444b1b6807331a7813005b009b185b001a00404b1b6806331b78d2183d4b1b68d3180a331b78002b59d0424b00211800fff764f9"
+    },
+    {
+      "offset": "0x8ad908",
+      "hex": "6c060202d0bc03023c118b085e0602021e3100034006020244108b086a06020274108b085c108b08d0700302"
+    },
+    {
+      "offset": "0x8b115c",
+      "hex": "e0010000d91100000000000000118b0818118b0800000000fc1c2308ddcf8a08"
+    },
+    {
+      "offset": "0x4ad038",
+      "hex": "00000040000cd100232d0000e8350000"
+    },
+    {
+      "offset": "0x4b3bb0",
+      "hex": "000000000044ac0000000000e1060000"
+    },
+    {
+      "offset": "0x5ba3d4",
+      "hex": "010000000040a400000000006d230000"
+    },
+    {
+      "offset": "0x69fe40",
+      "hex": "00000040000cd100e61300008e1a0000"
+    },
+    {
+      "offset": "0xca9360",
+      "hex": "00000040004eac00b80a0000b81b0000"
+    },
+    {
+      "offset": "0x1723e5c",
+      "hex": "10000800"
+    },
+    {
+      "offset": "0x8b1044",
+      "hex": "f80cc7e3ead90000f800c1e6d5d60000f801cbe9dde8ff00f80cc7c9d0bf0000f800beccc9ca0000f801bfd2c3ceff00f800f801bfd2c3ceff000000"
+    },
+    {
+      "offset": "0x1eef00",
+      "hex": "0505050505050505050405040405050505050505050505050505050505050405040405050506050505050505080708050505050508080705050505050505050505050505050505050505050505050505050505080808080808080407050505050505050505050505050505050505050405050505050505050508080808050505050505050507070505050505050505050505050505050505050505050505050508050505050505050505050405050505050505050505050805080505050505050505050405050505050505050505040505050504050505050505050505040505050505050505050505050505050505080705050505050505050505050505050508080808080808080808080808080808080808080808080805050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505050505080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080805"
+    },
+    {
+      "offset": "0x1ea6cc",
+      "hex": "0000080c0100080c0200100c0400100c0600180c0900180c0c00080c0d00080c0e00080c0f00080c2000080c2100080c2200080c"
+    },
+    {
+      "offset": "0x8acaf4",
+      "hex": "00b587b005900491ff210020fff7a8ff049b012b01d1ca2200e08622059b029300230193054b0093012300210020fff74dffc04607b001bc0047c04640108b08"
+    },
+    {
+      "offset": "0x3e22c0",
+      "hex": "0000001e020b6c00"
+    },
+    {
+      "offset": "0x8acebc",
+      "hex": "44108b08"
+    }
+  ],
+  "scan": "Pointers every byte LE; Thumb BL every even byte h&F800=F000 and l&F800=F800; displacement signed23=((h&7FF)<<12)|((l&7FF)<<1), target=site+4+disp; no linear disassembly shortcut.",
+  "built_guards": [
+    {
+      "offset": "0x7faef8",
+      "hex": "210c501c00060486af7f0869160d8000001604800000970123e1c58a0827210d800100060123af7f086b0216048003001605800300160680150016078010002536012730044faf7f08258e002f080030160c501c006b02a205000e00fb020100a206000e00fc020100a207000e00fd020100a205000f0003030100a206000f0004030000a207000f000503010003"
+    },
+    {
+      "offset": "0x8ac5e0",
+      "hex": "10b5044b180000f081f9c04610bc01bc0047c046c1cb8a08"
+    },
+    {
+      "offset": "0x8ac8ec",
+      "hex": "00b585b00190054b0393019a039b100001f046f8c04605b001bc004745050008"
+    },
+    {
+      "offset": "0x8acbc0",
+      "hex": "10b582b00020fff7a1fe104c104b1800fff798fd03002360002301930d4b01aa1a600d4b094a12681a600c4b0c4a1a60064b1b68093300221a700a4b1800fff775fec04602b010bc01bc0047d0bc030228220000d4000004d8000004dc0000041411008129cc8a0800b583b01023019307e0019b00211800fff710fe019b02330193019b1f2bf4ddfff738fe064b022219000120fff76eff044b1800fff746fec04603b001bc00475c118b0871cc8a0810b5564b1b6809331b78002b3ed1534b1b68083300221a70504b1b68023300221a804e4b1b6800221a804c4a126804321b881380494b1b68073301221a70474a126806321b781370444b1b68093300221a7000f091f800f0ddf8414b1b88180000f01af93e4b1b88180000f0b7f900f059fafff731fd394b1b6809331a7801321a70384b1800fff709fe62e0334b1b68"
+    },
+    {
+      "offset": "0x8acd12",
+      "hex": "2e4b1b6809331b78022b10d100f009fe031e02d100f09dfa4ae0"
+    },
+    {
+      "offset": "0x8ad7f8",
+      "hex": "444b1b6807331a7813005b009b185b001a00404b1b6806331b78d2183d4b1b68d3180a331b78002b59d0424b00211800fff764f9"
+    },
+    {
+      "offset": "0x8ad92c",
+      "hex": "5c108b08"
+    },
+    {
+      "offset": "0x8b1178",
+      "hex": "ddcf8a08"
+    }
+  ]
+}
