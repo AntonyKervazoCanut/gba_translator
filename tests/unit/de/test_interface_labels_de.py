@@ -151,7 +151,7 @@ def test_built_rom_uses_kp_in_every_fixed_hp_surface() -> None:
 
 @pytest.mark.rom
 def test_combat_ui_06_live_cells_and_budgets() -> None:
-    """Les trois corrections atteignent leurs pointeurs avec leurs budgets."""
+    """Les trois corrections et les types B-1014 atteignent leurs consommateurs."""
     german = (ROOT / "output/roms/GenedRom-de.gba").read_bytes()
     pointer_cells = [
         (0x9FA42C, "Gen:", 6, 24),
