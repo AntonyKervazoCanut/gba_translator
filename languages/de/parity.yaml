@@ -473,6 +473,8 @@ de_only_rom_tests:
     - tests/unit/de/test_dialogues_06.py
     - tests/unit/de/test_dialogues_10.py
     - tests/unit/de/test_symbol_help_layout.py
+    - tests/unit/de/test_dialogues_03_675.py
+    - tests/e2e/de/test_dialogues_03_675.py
     - tests/e2e-playwright/specs/de-symbol-help.spec.ts
     - tests/unit/de/test_move_parity_688.py
     - tests/unit/de/test_noms_propres_690.py

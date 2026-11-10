@@ -13133,3 +13133,19 @@ entries:
   name: "B-1024 description objet 94"
   issue: "B-1024"
   expected: 'Ein langes, robustes Seil.\nErmöglicht die sofortige Flucht\naus Höhlen und Dungeons.'
+
+- offset: "0x92078B"
+  name: "B-675 dialogues-03, chaîne vivante"
+  expected: 'Ein unheimlicher Wind\ntrifft das Ziel. Kann\nalle eigenen Werte\nerhöhen.'
+
+- offset: "0x920BAC"
+  name: "B-675 dialogues-03, chaîne vivante"
+  expected: 'Trifft alle Pokémon\nmit Stampfen. Senkt\ndie Initiative der\nGegner.'
+
+- offset: "0x921E55"
+  name: "B-675 dialogues-03, chaîne vivante"
+  expected: 'Gespeicherte Kraft.\nStärke steigt mit\njeder eigenen\nWerterhöhung.'
+
+- offset: "0x96CC1C"
+  name: "B-675 dialogues-03, chaîne vivante"
+  expected: '<0xFD><0x00>s <0xFD><0x16> reagiert\nauf <0xFD><0x39>s <0xFD><0x01>!'
