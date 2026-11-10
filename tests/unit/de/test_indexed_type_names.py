@@ -105,3 +105,21 @@ def test_changed_target_consumer_is_rejected_without_writes():
     with pytest.raises(ValueError, match='Consommateur'):
         IndexedTypeNames(source, ROOT / 'languages/de/combined_de.txt').apply(rom)
     assert rom == before
+
+
+def test_finalizer_restores_aliased_umlaut_and_clobbered_neighbours():
+    """La passe générique peut perdre ä ou écrire un nom trop long : réparer la table."""
+    source = source_rom()
+    patch = IndexedTypeNames(source, ROOT / 'languages/de/combined_de.txt')
+    expected = bytearray(source)
+    patch.apply(expected)
+    damaged = bytearray(expected)
+    damaged[0xA4EAFC:0xA4EB06] = b'\xD5' * 10  # débordement Rock → Bug → Ghost
+    damaged[0xA4EB3D] = 0xC3  # Ice EN résiduel
+    before = damaged[:]
+
+    patch.apply(damaged)
+
+    assert damaged == expected
+    assert damaged[:0xA4EAD4] == before[:0xA4EAD4]
+    assert damaged[0xA4EB7C:] == before[0xA4EB7C:]

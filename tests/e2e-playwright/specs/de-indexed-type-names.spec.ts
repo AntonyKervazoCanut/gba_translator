@@ -88,7 +88,29 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
     const enlarged = path.join(temp, 'readable.png');
     await rendered.screenshot({ path: enlarged });
     const text = execFileSync(ocr, [enlarged], { encoding: 'utf8', timeout: 60_000 });
-    expect(text.replace(/\s+/g, ' ')).toContain(label);
+    // Vision omet parfois les diacritiques sur la police GBA. Contrôler le
+    // mot par OCR et l'umlaut par ses pixels réels, sans correction lexicale.
+    const plain = (value: string) => value.normalize('NFD').replace(/\p{M}/gu, '');
+    expect(plain(text).replace(/\s+/g, ' ')).toContain(plain(label));
+    if (index === 6) {
+      const umlaut = await rendered.evaluate((element: HTMLImageElement) => {
+        const canvas = document.createElement('canvas');
+        canvas.width = element.naturalWidth;
+        canvas.height = element.naturalHeight;
+        const context = canvas.getContext('2d')!;
+        context.drawImage(element, 0, 0);
+        // Deuxième glyphe du mot à (22,124), à la résolution native 240×160.
+        const pixels = context.getImageData(22, 124, 6, 4).data;
+        return Array.from({ length: 4 }, (_, y) =>
+          Array.from({ length: 6 }, (_, x) => pixels[(y * 6 + x) * 4]));
+      });
+      expect(umlaut).toEqual([
+        [99, 214, 255, 255, 99, 214], // deux points et leurs ombres
+        [214, 214, 255, 255, 214, 214],
+        [255, 255, 255, 255, 255, 255], // séparation avec le corps du a
+        [255, 99, 99, 99, 99, 214],
+      ]);
+    }
     expect(text).not.toMatch(/Bug|Ice/);
     const proof = path.join(os.tmpdir(), `b1014-gtype-${index}.png`);
     await page.locator('main').screenshot({ path: proof });

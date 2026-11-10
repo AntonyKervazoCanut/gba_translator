@@ -68,8 +68,10 @@ Le budget horizontal est de 36 pixels (six glyphes de la table originale).
 Le test Playwright vérifie les 24 cellules via les quatre références, puis
 présente les adresses indexées de Käfer et Eis dans le vrai moteur texte mGBA.
 Il utilise une copie temporaire de ROM et de sauvegarde, sans sauvegarde en jeu.
-Les assertions OCR portent sur les pixels rendus avec la police DE réelle ;
-les captures finales sont écrites dans le répertoire temporaire du système.
+Les assertions OCR portent sur le mot rendu avec la police DE réelle ; les
+deux points de l'umlaut sont vérifiés séparément par une assertion de pixels
+(Vision lit parfois « Kafer » malgré les deux points visibles).
+Les captures finales sont écrites dans le répertoire temporaire du système.
 Ce test est une sonde de rendu, pas un parcours des quatre écrans consommateurs.
 B-672 conserve sa qualification indépendante : ce correctif traite le besoin
 séparé d'injection des deux cellules absentes des extractions EN/ES.
