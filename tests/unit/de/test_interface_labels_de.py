@@ -170,6 +170,13 @@ def test_combat_ui_06_live_cells_and_budgets() -> None:
             assert box.count(b"\xfe") == 1
             assert b"\xfa" not in box and b"\xfb" not in box
 
+    # B-1014 résout les deux cellules indexées exclues du correctif texte B-672.
+    for site in (0xD8510, 0x11972C, 0x11977C, 0xA09478):
+        base = struct.unpack_from("<I", german, site)[0] - 0x08000000
+        assert base == 0xA4EAD4
+        assert german[base + 6 * 7:base + 7 * 7] == bytes.fromhex("c5f4dad9e6ffff")
+        assert german[base + 15 * 7:base + 16 * 7] == bytes.fromhex("bfdde7ffffffff")
+
 
 def test_combat_ui_06_qualification_covers_the_exclusive_ticket_scope() -> None:
     """Le rapport ne doit omettre ni dupliquer un des 156 offsets du ticket."""

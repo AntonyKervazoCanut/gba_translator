@@ -23,6 +23,15 @@
 #
 # Voir docs/20_TRANSLATION_PRESERVATION.md §7.
 entries:
+- offset: '0xA48D75'
+  name: 'B-672 règlement de la facture, deux lignes sans défilement'
+  expected: 'Möchten Sie die Rechnung\nbezahlen?'
+- offset: '0xA4CB06'
+  name: 'B-672 précision de la fiche attaque'
+  expected: 'Gen:'
+- offset: '0xA4E081'
+  name: 'B-672 critère de tri du Cube'
+  expected: 'Name'
 - offset: '0xA4EAD4'
   name: 'B-1014 gTypeNames Normal'
   expected: 'Normal'

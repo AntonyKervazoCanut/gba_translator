@@ -76,6 +76,15 @@ Les ajouts inopérants ont été retirés. B-1014 porte le patch de cette table,
 distinct du patch CFRU à 0x3FE890 et des badges graphiques.
 Aucun patch ni ressource de données n’a été modifié dans B-672.
 
+B-1014 est désormais terminé : les commits d00bbe45 et 7474434f sont présents
+dans le worktree de B-672. Le finaliseur DE lit les dernières valeurs de
+combined_de.txt et valide les 24 cellules ainsi que les quatre références.
+Käfer et Eis sont injectés avec leurs terminateurs ; les six cellules réservées
+sont préservées. Le [rapport du patch](../../../docs/analysis/1014_TABLE_TYPES_DE.md)
+documente les voisins et les consommateurs. Les deux besoins de patch du CSV
+restent la qualification initiale du lot ; leur résolution relève de B-1014.
+Ses tests de rendu mGBA vérifient aussi les pixels du tréma de Käfer.
+
 ## Vérification reproductible
 
 Source EN SHA-256 :
