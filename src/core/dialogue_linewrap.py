@@ -102,6 +102,8 @@ _PAGE = '<0xFB>'
 # opens on one of them is a list entry — junction signposts lay out one
 # destination per line ("<0x7B> Tehl Town" / "<0x79> Auburn Waterway").
 _ARROW_LINE_RE = re.compile(r'^\s*<0x7[9ABCabc]>')
+# An extra-symbol glyph followed by a colon introduces a help-list entry.
+_SYMBOL_LIST_LINE_RE = re.compile(r'^\s*<0xF9><0x[0-9A-Fa-f]{2}>\s*:', re.IGNORECASE)
 
 # Characters that close a sentence (the screen may legitimately clear
 # after them). French detached punctuation and closing quotes/brackets
@@ -402,14 +404,16 @@ def rewrap_segment(segment: str, max_width: int = DEFAULT_MAX_LINE_WIDTH) -> str
 
 
 def is_list_layout(page: str) -> bool:
-    """True when ``page`` lays out a list: a line opening on an arrow glyph.
+    """True for a line opening on an arrow or a labelled extra symbol.
 
-    Junction signposts put one destination per line, arrow first. Re-flowing
-    such a page would weld destinations together and strand arrows mid-line,
-    so its line structure must be kept verbatim — only the break *types* may
-    be normalised so stacked ``\\n`` can never overdraw the box.
+    Signposts and symbol-labelled help lists use deliberate line boundaries.
+    Keep those boundaries and indentation, including continuation lines; only
+    the break types may be normalised to avoid overdrawing the dialogue box.
     """
-    return any(_ARROW_LINE_RE.match(line) for line in _BREAK_RE.split(page))
+    return any(
+        _ARROW_LINE_RE.match(line) or _SYMBOL_LIST_LINE_RE.match(line)
+        for line in _BREAK_RE.split(page)
+    )
 
 
 _BREAK_RUN_RE = re.compile(r'(?:(?:<0xF[ABab]>|\n)[ \t]*){2,}')
@@ -611,7 +615,7 @@ def rewrap(text: str, max_width: int = DEFAULT_MAX_LINE_WIDTH) -> str:
         if _PAGE_SPLIT.fullmatch(page):
             out.append(page)
         elif is_list_layout(page):
-            # One entry per line, arrow first (signposts): never re-flow;
+            # List entries and their continuation lines: never re-flow;
             # normalize_breaks below still fixes the break types.
             out.append(page)
         elif not _has_wide_buffer(page):

@@ -491,3 +491,16 @@ class ElidedPronounBufferTests(unittest.TestCase):
         result = rewrap(text)
         # A wide buffer shares the page: source line count is kept.
         self.assertEqual(result.count('\n'), 1)
+
+
+def test_symbol_help_list_preserves_explicit_scroll_and_indentation():
+    text = ('Wirkung auf den Gegner:<0xFB>   <0xF9><0x15>: Pfl/Psy/Unl'
+            '<0xFB>   <0xF9><0x16>: Kam/Flu/Gif/Gei,'
+            '<0xFA>       Sta/Feu/Fee')
+    assert rewrap(text) == text
+    assert rewrap(rewrap(text)) == text
+
+
+def test_inline_symbol_does_not_disable_dialogue_reflow():
+    text = 'Voici <0xF9><0x15> un exemple court<0xFA> et sa suite.'
+    assert '<0xFA>' not in rewrap(text)
