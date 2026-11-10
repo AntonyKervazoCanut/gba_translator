@@ -30,6 +30,9 @@ def test_cells_neighbours_direct_and_indexed_consumers():
     patch.apply(rom)
     for index, expected in {1: 'Kampf', 5: 'Gest.', 6: 'Käfer', 13: 'Elekt.', 17: 'Unl.'}.items():
         assert TextDecoder.decode_pokemon(rom[BASE + index*7:BASE + (index+1)*7]) == expected
+    # L'OCR peut lire Un1. : garder le glyphe l (E0), pas le chiffre 1 (A2),
+    # indépendamment du décodeur afin de détecter aussi une dérive de charmap.
+    assert rom[0x961BC7:0x961BCE].hex() == 'cfe2e0adffffff'
     for index in range(24):
         cell = rom[BASE + index*7:BASE + (index+1)*7]
         assert len(cell) == 7 and 255 in cell

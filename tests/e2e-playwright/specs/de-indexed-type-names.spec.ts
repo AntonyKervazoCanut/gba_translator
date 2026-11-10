@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, type Locator } from '@playwright/test';
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -6,6 +6,20 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
+
+
+async function glyphPixels(image: Locator, x: number, y: number, width: number, height: number): Promise<number[][]> {
+  return image.evaluate((element: HTMLImageElement, region) => {
+    const canvas = document.createElement('canvas');
+    canvas.width = element.naturalWidth;
+    canvas.height = element.naturalHeight;
+    const context = canvas.getContext('2d')!;
+    context.drawImage(element, 0, 0);
+    const pixels = context.getImageData(region.x, region.y, region.width, region.height).data;
+    return Array.from({ length: region.height }, (_, row) =>
+      Array.from({ length: region.width }, (_, column) => pixels[(row * region.width + column) * 4]));
+  }, { x, y, width, height });
+}
 
 const cases = [
   ['B-1014', 0xA4EAD4, 6, 'Käfer', 'c5f4dad9e6ffff'],
@@ -100,19 +114,28 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
     // Vision omet parfois les diacritiques sur la police GBA. Contrôler le
     // mot par OCR et l'umlaut par ses pixels réels, sans correction lexicale.
     const plain = (value: string) => value.normalize('NFD').replace(/\p{M}/gu, '');
-    expect(plain(text).replace(/\s+/g, ' ')).toContain(plain(label));
+    const recognized = plain(text).replace(/\s+/g, ' ');
+    if (ticket === 'B-1019' && index === 17) {
+      // Vision confond le l de cette police avec 1. La forme réelle du l
+      // (hampe sans pied de chiffre) doit donc aussi être vérifiée pixel par pixel.
+      expect(recognized).toMatch(/\bUn[l1]\./);
+      expect(await glyphPixels(rendered, 28, 124, 3, 9)).toEqual([
+        [99, 99, 214],
+        [214, 99, 214],
+        [255, 99, 214],
+        [255, 99, 214],
+        [255, 99, 214],
+        [255, 99, 214],
+        [255, 99, 214],
+        [255, 99, 214],
+        [255, 214, 214],
+      ]);
+    } else {
+      expect(recognized).toContain(plain(label));
+    }
     if (index === 6) {
-      const umlaut = await rendered.evaluate((element: HTMLImageElement) => {
-        const canvas = document.createElement('canvas');
-        canvas.width = element.naturalWidth;
-        canvas.height = element.naturalHeight;
-        const context = canvas.getContext('2d')!;
-        context.drawImage(element, 0, 0);
-        // Deuxième glyphe du mot à (22,124), à la résolution native 240×160.
-        const pixels = context.getImageData(22, 124, 6, 4).data;
-        return Array.from({ length: 4 }, (_, y) =>
-          Array.from({ length: 6 }, (_, x) => pixels[(y * 6 + x) * 4]));
-      });
+      // Deuxième glyphe, à la résolution native 240×160.
+      const umlaut = await glyphPixels(rendered, 22, 124, 6, 4);
       expect(umlaut).toEqual([
         [99, 214, 255, 255, 99, 214], // deux points et leurs ombres
         [214, 214, 255, 255, 214, 214],
