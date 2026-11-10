@@ -33,7 +33,7 @@ def test_es024_covers_the_exact_contract_once():
                if item['id'] == 'ES-024')
     assert [entry['offset'] for entry in report['entries']] == lot['offsets']
     assert len(set(lot['offsets'])) == 393
-    assert report['counts'] == {'traduit': 190, 'importe': 196,
+    assert report['counts'] == {'traduit': 192, 'importe': 194,
                                 'exclu_sans_lecteur': 3, 'conserve_justifie': 4}
     assert report['surfaces'] == {'description d’habilidad': 177, 'nom d’habilidad': 209,
                                   'variante contextuelle de description': 4,
@@ -58,7 +58,7 @@ def test_es024_values_are_protected_encoded_and_within_budget():
         assert not set(bytes.fromhex(entry['source_hex'])[:-1]) & CONTROLS
         assert '\\n' not in text and line_width(text) == entry['largeur_px'] <= entry['budget_px']
         if entry['surface'] == 'nom d’habilidad':
-            assert len(raw) <= 17 and entry['budget_px'] == 120
+            assert len(raw) <= 16 and entry['budget_px'] == 86
         else:
             assert entry['budget_px'] == 186
         if entry['decision'] == 'importe':
@@ -69,7 +69,8 @@ def test_es024_names_follow_the_glossary_and_fix_community_errors():
     names = {entry['ability_ids'][0]: entry.get('texte') for entry in _report()['entries']
              if entry['surface'] == 'nom d’habilidad'}
     assert names[9] == 'Elec. Estát.' and names[10] == 'Absorbe Elec'
-    assert names[4] == 'Armadura Batalla' and names[66] == 'Mar Llamas'
+    assert names[4] == 'Armad. Bat.' and names[66] == 'Mar Llamas'
+    assert names[73] == 'Mandíb. Dragón' and names[169] == 'Guard. Espectro'
     assert names[65] == 'Espesura' and names[67] == 'Torrente'
     assert names[153] == names[154] == 'Unidad Ecuestre'
     assert names[17] == 'Inmunidad' and names[102] == 'Allanamiento'
@@ -116,7 +117,7 @@ def test_es024_name_patch_is_atomic_strict_and_idempotent():
     assert ability_names.apply(rom, source, {drizzle: 'Llovizna'}) == 0
 
     with pytest.raises(ValueError):
-        ability_names.apply(bytearray(source), source, {drizzle: 'Mandíbula Dragónx'})
+        ability_names.apply(bytearray(source), source, {drizzle: 'Mandíbula Dragón'})
     tampered = bytearray(source)
     tampered[stench] = 0xBB
     with pytest.raises(ValueError):

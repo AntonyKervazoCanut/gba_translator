@@ -33,7 +33,7 @@ NAME_STRIDE = 17
 NAME_ACCESSOR = 0x9A9CDC
 VARIANT_READER = 0x9A93FC
 DESC_BUDGET_PX = 186
-NAME_BUDGET_PX = 120
+NAME_BUDGET_PX = 86
 CONTROLS = {0xFC, 0xFD, 0xF8, 0xF9, 0xF7, 0xFA, 0xFB}
 SOURCES = ['input/roms/englishrom.gba', 'input/roms/spanishrom.gba',
            'output/differences/pointer_offset_map.json',
@@ -49,19 +49,21 @@ KEPT_NAMES = {
 }
 # Noms où la référence communautaire est fautive (ID → raison).
 NAME_FIXES = {
-    4: 'Forme complète du glossaire (16 caractères, tient dans la cellule).',
+    4: 'Compacte attestée du glossaire ; Armadura Batalla (16 octets, 91 px) dépasse la borne FD18-FD1B (15 octets, 86 px).',
     9: 'Forme compacte attestée du glossaire ; la complète dépasse 16 octets.',
+    73: 'Décision de budget : Mandíbula Dragón (16 octets, 92 px) dépasse la borne FD18-FD1B (15 octets, 86 px) ; la référence porte « Tipo Dragón », qui n’est pas un nom.',
+    129: 'Décision de budget : Mandíbula Fuerte (16 octets, 92 px) dépasse la borne FD18-FD1B.',
+    175: 'Décision de budget : Guardia Metálica (16 octets, 89 px) dépasse la borne FD18-FD1B.',
     10: 'Forme du glossaire (S2/S5).',
     14: 'Graphie es-ES depuis la génération VI.',
     17: 'Orthographe « Inmunidad » ; la référence porte « Immunidad ».',
     66: 'Glossaire : Mar Llamas ; la référence porte la coquille « Mas Llamas ».',
-    73: 'Nom officiel Mandíbula Dragón ; « Tipo Dragón » n’est pas un nom.',
     102: 'Nom officiel Allanamiento ; la référence garde l’anglais.',
     134: 'Nom officiel Rompeaura.',
     153: 'Nom officiel Unidad Ecuestre ; « Antibalas » est une autre habilidad.',
     154: 'Nom officiel Unidad Ecuestre ; « Antibalas » est une autre habilidad.',
     158: 'Accent de Corrosión.',
-    169: 'Forme complète Guardia Espectro (16 caractères).',
+    169: 'Décision de budget : Guardia Espectro (16 octets, 90 px) dépasse la borne FD18-FD1B ; la référence porte « G. Espectro ».',
 }
 
 

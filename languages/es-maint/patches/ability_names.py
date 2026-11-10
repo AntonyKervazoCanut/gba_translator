@@ -6,9 +6,12 @@ lecteur Thumb 0x9A9CA8, qui multiplie l'ID par 17. Aucun pointeur ne vise une
 cellule : le builder générique ne les atteint donc jamais (constat ES-024 :
 même un nom plus court que l'EN n'est pas écrit). Ce patch lit les seules
 entrées du combined es-maint alignées sur la table, valide tout avant
-d'écrire (lecteur, préimage EN de la ROM propre, encodage strict, 17 octets
-terminateur inclus, aucun contrôle, largeur ≤ 120 px) et refuse
-atomiquement en cas d'anomalie. Il est idempotent.
+d'écrire (lecteur, préimage EN de la ROM propre, encodage strict, aucun
+contrôle) et refuse atomiquement en cas d'anomalie. Il est idempotent.
+
+Les noms servent aussi de buffers FD18–FD1B dans les messages de combat :
+ES-022 borne ces expansions à 15 octets hors FF et 86 px (maximum EN), et
+ses budgets de fenêtres en dépendent. Chaque nom écrit respecte cette borne.
 """
 from __future__ import annotations
 
@@ -27,7 +30,8 @@ TABLE = 0xA36398
 LAST = 0xA376FC
 STRIDE = 17
 ACCESSOR_LITERAL = 0x9A9CDC
-NAME_BUDGET_PX = 120
+NAME_MAX_BYTES = 15  # borne FD18-FD1B d'ES-022, hors terminateur
+NAME_BUDGET_PX = 86
 COMBINED = ROOT / 'languages/es-maint/combined_es-maint.txt'
 SOURCE = ROOT / 'input/roms/englishrom.gba'
 
@@ -41,7 +45,7 @@ def name_cells(combined: dict[int, str]) -> dict[int, str]:
 def encode_cell(text: str) -> bytes:
     """Nom encodé en profil ES, terminateur inclus, refusé hors budget."""
     raw = TextEncoder.encode_pokemon(text, skip_aliases=SPANISH_GLYPH_CHARS, strict=True)
-    if len(raw) > STRIDE or raw[-1] != 0xFF or any(byte >= 0xF7 for byte in raw[:-1]):
+    if len(raw) - 1 > NAME_MAX_BYTES or raw[-1] != 0xFF or any(byte >= 0xF7 for byte in raw[:-1]):
         raise ValueError(f'Nom hors cellule ou avec contrôle : {text!r}')
     if line_width(text) > NAME_BUDGET_PX:
         raise ValueError(f'Nom trop large ({line_width(text)} px) : {text!r}')

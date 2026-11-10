@@ -35,7 +35,7 @@ function hasName(text: string, name: string): boolean {
   }));
 }
 for (const sample of [
-  { id: 73, name: 'Mandíbula Dragón', text: 'Potencia los mov. Dragón.' },
+  { id: 153, name: 'Unidad Ecuestre', text: 'Nerviosismo y Relincho Negro.' },
   { id: 166, name: 'Armadura Prisma', text: 'Debilita los mov. supereficaces.' },
   { id: 157, name: 'Ultraimpulso', text: 'Vencer sube su mejor estadística.' },
 ]) {
@@ -67,7 +67,7 @@ let request = VNRecognizeTextRequest()
 request.recognitionLevel = .accurate
 request.recognitionLanguages = ["es-ES", "en-US"]
 request.usesLanguageCorrection = true
-request.customWords = ["Mandíbula", "Dragón", "Armadura", "Prisma", "Ultraimpulso", "supereficaces"]
+request.customWords = ["Unidad", "Ecuestre", "Relincho", "Armadura", "Prisma", "Ultraimpulso", "supereficaces"]
 if CommandLine.arguments.count > 2 {
  request.regionOfInterest = CGRect(x: 0, y: 0, width: 1, height: 0.14)
 }
