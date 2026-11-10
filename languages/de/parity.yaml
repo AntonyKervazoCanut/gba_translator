@@ -85,6 +85,7 @@ build_steps:
 # Étapes déjà actives dans la recette DE sans étape homonyme côté FR. Les
 # inventorier ici évite qu'un ticket ultérieur les recrée sous un second nom.
 de_only_build_steps:
+  - {source: indexed_type_names, classification: fixed_table, status: excluded, reason: B-1014 localise gTypeNames DE avec son pas de sept octets.}
   - {source: combat_ui_structure, classification: pointer_text, status: excluded, reason: Injection structurée des 67 exclusions B-669 dans B-1013.}
   - {source: item_names_objets02, classification: fixed_table, status: excluded, reason: Raccordement DE exclusif des 104 noms B-1027 depuis combined_de.}
   - {source: ability_names, classification: fixed_table, status: excluded, reason: Déjà couvert directement par la recette DE.}
@@ -435,6 +436,8 @@ rom_test_exclusions:
 de_only_rom_tests:
   reason: Couverture déjà propre à DE sans scénario FR strictement équivalent.
   sources:
+    - tests/unit/de/test_indexed_type_names.py
+    - tests/e2e-playwright/specs/de-indexed-type-names.spec.ts
     - tests/unit/test_dialogues_08_de.py
     - tests/unit/de/test_item_names_objets_01.py
     - tests/e2e/de/test_item_names_objets_01.py
