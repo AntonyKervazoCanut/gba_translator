@@ -73,5 +73,38 @@ def test_built_rom_live_names_and_neighbors():
     for offset in patch.PREIMAGES:
         replay[offset:offset + 14] = before[offset:offset + 14]
     assert replay == before
+    from languages.de.patches.item_names import ALL_NAMES, decode_name
+    preserved = 0
+    for offset in range(START, END, 44):
+        name = decode_name(source, offset)
+        if offset not in patch.PREIMAGES and name in ALL_NAMES:
+            expected = patch.encode(ALL_NAMES[name]) + b'\xff'
+            assert built[offset:offset + len(expected)] == expected
+            preserved += 1
+    assert preserved == 36
     for offset in (0x87D91C, 0x87D9A0):
         assert built[offset:offset + 14] == source[offset:offset + 14]
+    for offset in (0x883A3A, 0x883C3A, 0x883E3A, 0x88403A, 0x887280, 0x8883C8, 0x88B8BC):
+        assert built[offset:offset + 32] == source[offset:offset + 32]
+
+
+def test_scope_exclusions_official_names_and_umlauts():
+    import json
+    from languages.de.item_name_cells import PREIMAGES as first_batch
+    from languages.de.patches.item_names_objets02 import EXPECTED_NAMES as second_batch
+    from scripts import apply_combined_fr, apply_inline_overrides_fr
+
+    texts, _ = load_last_wins(ROOT / 'languages/de/combined_de.txt')
+    rows = json.loads((ROOT / 'docs/analysis/685_OBJETS_03_DE.json').read_text())['entries']
+    assert {int(row['offset'], 16) for row in rows} == set(patch.PREIMAGES)
+    assert not (set(patch.PREIMAGES) & (set(first_batch) | set(second_batch)))
+    assert sum(row['decision'] == 'abréviation v1' for row in rows) == 11
+    for row in rows:
+        assert texts[int(row['offset'], 16)] == row['target']
+    for module in (apply_combined_fr, apply_inline_overrides_fr):
+        assert set(patch.PREIMAGES) <= module._dedicated_offsets_for_combined(
+            ROOT / 'languages/de/combined_de.txt')
+    # Codes natifs DE, sans repli vers u/o/ss.
+    assert patch.encode('ü') == b'\xf6'
+    assert patch.encode('ö') == b'\xf5'
+    assert patch.encode('ß') == b'\x15'

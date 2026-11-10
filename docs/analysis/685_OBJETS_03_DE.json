@@ -575,5 +575,44 @@
       "pickup_pixels": 166,
       "source_hex": "c2dde7e9dd00cce3d7dfffffff00"
     }
-  ]
+  ],
+  "source_sha256": "7aa25bbf568f7cfcf6ee1cf2e9e6ff637350b3d0705c2375cabb6baa7d9739f7",
+  "verified_build_sha256": "5b8243a1a09d3b4c2401994e944ff8111f7b2db892b83f76950dae508b14d6c4",
+  "source_reference": "https://raw.githubusercontent.com/PokeAPI/pokeapi/c0a9bc75af3a455cdfa27dde21e4ec95aedd3f25/data/v2/csv/item_names.csv",
+  "live_consumer": {
+    "routine": "0x9A8CA",
+    "base_literal": "0x9A8D8",
+    "base": "0x876200",
+    "stride": 44,
+    "name_bytes_including_ff": 14,
+    "metadata_preserved": [
+      14,
+      43
+    ],
+    "description_pointer": 20
+  },
+  "visual_proof": {
+    "engine": "mGBA natif Qt offscreen",
+    "playwright": "14 passed",
+    "runtime_ids_checked": 52,
+    "sampled_names": 7,
+    "contexts": [
+      "Cube",
+      "réception"
+    ],
+    "instrumentation": "Copie temporaire : nom/description de Repousse dans le Cube ; vrai ID pour bufferitemname et réception."
+  },
+  "validation": {
+    "make_build_de": "succès (hooks actifs)",
+    "make_test_python": {
+      "passed": 12067,
+      "skipped_existing": 4,
+      "deselected": 5190,
+      "subtests_passed": 96
+    },
+    "targeted_rom_and_integrity_tests": 38,
+    "playwright_headless_passed": 14,
+    "ruff": "succès",
+    "typescript": "succès"
+  }
 }
