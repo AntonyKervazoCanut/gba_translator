@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Route protected ES species names into the indexed 11-byte English table.
+"""Route les noms ES protégés vers les cellules et les lecteurs d'affichage.
 
-Only protected combined entries are eligible. Oversized names remain English and
-are reported for the separate long-name work; individual cells are never moved.
+Les cellules historiques gardent leur limite de dix octets. Le CLI utilise la
+table parallèle pour les noms longs, sans réécrire les surnoms persistants.
 """
 from __future__ import annotations
 
@@ -126,12 +126,31 @@ def audit(source: bytes, offsets: set[int]) -> list[dict]:
     return rows
 
 
+def apply_display(data: bytearray, source: bytes, entries: dict[int, str]) -> dict[str, int]:
+    """Installe les noms complets sur les lecteurs d'espèces explicitement identifiés."""
+    from src.core import species_display
+
+    # Réutiliser toutes les validations historiques, y compris glyphes et offsets.
+    apply(bytearray(source), source, entries)
+    apply(bytearray(data), source, entries)
+    encoded = {(offset - BASE) // STRIDE: bytes(CHAR_TO_BYTE[c] for c in name) + b'\xff'
+               for offset, name in entries.items()}
+    return species_display.apply(data, encoded)
+
+
+def display_pointer(data: bytes | bytearray, species_id: int) -> int:
+    """Résout l'offset vivant d'un nom d'affichage, sans toucher aux surnoms."""
+    from src.core.species_display import pointer
+    return pointer(data, species_id)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--rom', type=Path)
     parser.add_argument('--lot', action='append', choices=['ES-060', 'ES-061', 'ES-062', 'ES-063'])
+    parser.add_argument('--display', action='store_true', help='Activer les lecteurs de noms complets, surnoms inchangés')
     parser.add_argument('--audit', action='store_true', help='JSON EN vivant sur stdout, aucune écriture')
-    parser.add_argument('--strict', action='store_true', help='Refuser atomiquement tout nom trop long')
+    parser.add_argument('--strict', action='store_true', help='Valider strictement les cellules historiques, sans troncature')
     args = parser.parse_args()
     offsets = lot_offsets(args.lot or ['ES-060', 'ES-061', 'ES-062', 'ES-063'])
     source = (ROOT / 'input/roms/englishrom.gba').read_bytes()
@@ -144,7 +163,18 @@ def main() -> int:
     manifest = yaml.safe_load((ROOT / 'languages/es-maint/protected_entries.yaml').read_text(encoding='utf-8'))
     entries = select_entries(combined, manifest['entries'], offsets=offsets)
     data = bytearray(args.rom.read_bytes())
-    count, warnings = apply(data, source, entries, strict=args.strict or bool(args.lot))
+    if args.display or any(len(name) >= STRIDE for name in entries.values()):
+        # Transaction unique : aucune cellule courte n'est écrite si un hook échoue.
+        before = bytes(data)
+        working = bytearray(data)
+        short_entries = {offset: name for offset, name in entries.items() if len(name) < STRIDE}
+        apply(working, source, short_entries, strict=True)
+        result = apply_display(working, source, entries)
+        data[:] = working
+        count, warnings = int(data != before), []
+        print(f"Affichage espèces : {result}")
+    else:
+        count, warnings = apply(data, source, entries, strict=args.strict or bool(args.lot))
     for warning in warnings:
         print('WARN ' + warning, file=sys.stderr)
     if count:

@@ -1,5 +1,8 @@
 # Contrat espèces ES-060 à ES-063 — F-1058
 
+Suite moteur : voir [061_SPECIES_DISPLAY.md](061_SPECIES_DISPLAY.md) pour la
+table parallèle et le CLI des noms longs. Le constat ci-dessous décrit F-1058.
+
 ## Livraison et limites
 
 F-1059 fournit l'injection des cellules de 11 octets. F-1058 ajoute la sélection
