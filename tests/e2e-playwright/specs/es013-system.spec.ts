@@ -9,7 +9,8 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 
 test('ES-013 : commandes livrées, expansion F7 et cinq fenêtres natives', async ({ page }) => {
-  const reportPath = path.join(root, 'output/reports/es013-probe.json');
+  // ES013_REPORT=output/reports/es013-final.json rejoue la sonde sur les traductions finales (F-863).
+  const reportPath = path.join(root, process.env.ES013_REPORT ?? 'output/reports/es013-probe.json');
   const report = JSON.parse(fs.readFileSync(reportPath, 'utf8')) as {
     rom: string; records: { key: number; pointers: number[]; expected_hex: string; target: number }[];
   };

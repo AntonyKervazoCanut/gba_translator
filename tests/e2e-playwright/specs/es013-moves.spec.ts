@@ -14,14 +14,18 @@ const normalize = (text: string): string => text.normalize('NFD').replace(/\p{M}
 
 test('ES-013 : cinq lignes dans le résumé natif', async ({ page }) => {
     const offset = '482874';
-    const text = '¡PRUEBA ES 013!\nNiño y pingüino\nPrimera prueba\nSegunda prueba\n¿ÚLTIMA LÍNEA?';
-    const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'f1044-moves-'));
-    const rom = fs.readFileSync(process.env.ROM_PATH ?? path.join(root, 'output/roms/GenedRom-f1044-sentinel.gba'));
+    // ES013_FINAL=1 contrôle les six descriptions finales de F-863 dans la vraie ROM es-maint.
+    const final = process.env.ES013_FINAL === '1';
+    const report = JSON.parse(fs.readFileSync(path.join(root, 'docs/analysis/es/013_TRAITEMENT.json'), 'utf8')) as { entries: { offset: string; decision: string; traduction?: string; encoded_hex?: string }[] };
+    const sentinel = '¡PRUEBA ES 013!\nNiño y pingüino\nPrimera prueba\nSegunda prueba\n¿ÚLTIMA LÍNEA?';
+    const text = final ? report.entries.find(entry => entry.offset === '0x00482874')!.traduction! : sentinel;
+    const temp = fs.mkdtempSync(path.join(os.tmpdir(), final ? 'es013-final-moves-' : 'f1044-moves-'));
+    const rom = fs.readFileSync(process.env.ROM_PATH ?? path.join(root, final ? 'output/roms/GenedRom-es-maint.gba' : 'output/roms/GenedRom-f1044-sentinel.gba'));
     const encode = (value: string): Buffer => execFileSync(process.env.PYTHON ?? 'python3', ['-c',
       'from src.core.text_codec import TextEncoder, SPANISH_GLYPH_CHARS; import sys; sys.stdout.buffer.write(TextEncoder.encode_pokemon(sys.argv[1], strict=True, skip_aliases=SPANISH_GLYPH_CHARS))', value], { cwd: root });
     const name = encode('Pound');
     const description = encode(text);
-    expect([...description].filter(byte => byte === 0xfe)).toHaveLength(4);
+    expect([...description].filter(byte => byte === 0xfe)).toHaveLength(text.split('\n').length - 1);
     const base = rom.readUInt32LE(0x308a4) - 0x08000000;
     expect(base).toBe(0xa40a10);
     expect(rom.subarray(base + 13, base + 13 + name.length)).toEqual(name);
@@ -39,6 +43,11 @@ test('ES-013 : cinq lignes dans le résumé natif', async ({ page }) => {
       expect(terminator - targets[0]).toBeGreaterThan(0);
       expect(terminator - targets[0]).toBeLessThan(512);
       expect(rom.subarray(targets[0], terminator + 1).toString('hex'), `sentinelle livrée ${entry.offset}`).not.toBe(entry.source_hex);
+      if (final) {
+        const delivered = report.entries.find(row => row.offset.toLowerCase() === entry.offset.toLowerCase())!;
+        expect(delivered.decision).toBe('traduit');
+        expect(rom.subarray(targets[0], terminator + 1).toString('hex'), `traduction finale ${entry.offset}`).toBe(delivered.encoded_hex);
+      }
     }
     const target = rom.readUInt32LE(0x99f198) - 0x08000000;
     expect(rom.subarray(target, target + description.length)).toEqual(description);
@@ -105,7 +114,7 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
       const returned = await capture('returned');
       expect(returned).toContain('pound');
       expect(returned).toContain(normalize(text));
-      const proof = path.join(os.tmpdir(), 'f1044-summary-proof.png');
+      const proof = path.join(os.tmpdir(), final ? 'es013-final-summary-proof.png' : 'f1044-summary-proof.png');
       await page.getByRole('img').screenshot({ path: proof });
       console.log(`Preuve ES-013 : ${proof}`);
     } finally { await client.stop(); }

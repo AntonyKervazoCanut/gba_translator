@@ -12,7 +12,8 @@ interface Entry { key: number; pointers: number[]; expected_hex: string; target:
 interface Observation { id: number; table: number; marker: number; target: number; width0: number; width2: number; buffer: string }
 
 test('ES-013 : 25 ID aux deux tables et copies natives sans débordement', async ({ page }) => {
-  const report = JSON.parse(fs.readFileSync(path.join(root, 'output/reports/es013-probe.json'), 'utf8')) as { records: Entry[]; rom: string };
+  // ES013_REPORT=output/reports/es013-final.json rejoue la sonde sur les traductions finales (F-863).
+  const report = JSON.parse(fs.readFileSync(path.join(root, process.env.ES013_REPORT ?? 'output/reports/es013-probe.json'), 'utf8')) as { records: Entry[]; rom: string };
   const contract = JSON.parse(fs.readFileSync(path.join(root, 'tests/unit/fixtures/es013_surfaces_contract.json'), 'utf8')) as { entries: { offset: string }[] };
   const keys = contract.entries.map(entry => Number(entry.offset));
   const records = keys.map(key => report.records.find(entry => entry.key === key)!);
@@ -84,10 +85,10 @@ test('ES-013 : 25 ID aux deux tables et copies natives sans débordement', async
     expect(maxX).toBeLessThan(42);
     figures.push(`<figure><figcaption>ID ${id} · tables 463E60 / 1FE65F4</figcaption><div><img alt="Nature ID ${id}, deux impressions natives" src="data:image/png;base64,${bytes.toString('base64')}"></div></figure>`);
   }
-  await page.setContent(`<style>body{margin:0;background:#152334;color:white;font:16px monospace}main{display:grid;grid-template-columns:repeat(3,480px);gap:12px;padding:16px;width:max-content}figure{margin:0}figure div{height:96px;overflow:hidden}img{width:480px;height:320px;image-rendering:pixelated}</style><p>ES-013 · 25 ID × deux tables · copies et métriques natives · sentinelles temporaires</p><main>${figures.join('')}</main>`);
+  await page.setContent(`<style>body{margin:0;background:#152334;color:white;font:16px monospace}main{display:grid;grid-template-columns:repeat(3,480px);gap:12px;padding:16px;width:max-content}figure{margin:0}figure div{height:96px;overflow:hidden}img{width:480px;height:320px;image-rendering:pixelated}</style><p>ES-013 · 25 ID × deux tables · copies et métriques natives · ${process.env.ES013_REPORT ? 'traductions finales F-863' : 'sentinelles temporaires'}</p><main>${figures.join('')}</main>`);
   await expect(page.getByRole('img')).toHaveCount(25);
   await page.getByRole('img').evaluateAll(images => Promise.all(images.map(image => (image as HTMLImageElement).decode())));
-  const proof = path.join(os.tmpdir(), 'f1044-natures-proof.png');
+  const proof = path.join(os.tmpdir(), process.env.ES013_REPORT ? 'es013-final-natures-proof.png' : 'f1044-natures-proof.png');
   await page.screenshot({ path: proof, fullPage: true });
   console.log(`Preuve après assertions : ${proof}`);
 });
