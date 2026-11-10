@@ -189,8 +189,8 @@ def _dedicated_offsets_for_combined(path: Path) -> frozenset[int]:
     if path.parent.name.lower() == "fr":
         return GENERIC_TRANSLATION_OFFSETS
     if path.parent.name.lower() == "de":
-        from languages.de.item_name_cells import OFFSETS
-        return OFFSETS
+        from languages.de.item_name_cells import DEDICATED_OFFSETS
+        return DEDICATED_OFFSETS
     return frozenset()
 
 

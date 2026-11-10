@@ -24,6 +24,9 @@ les traductions proviennent exclusivement de `combined_de.txt` (last-wins),
 avec 52 protections exactes dans le même commit. Les offsets sont exclus de
 l'injection générique pour empêcher l'utilisation de fausses références brutes.
 La validation est atomique ; la réapplication est idempotente.
+`OFFSETS` conserve les 122 cellules publiques du lot objets-01 ;
+`DEDICATED_OFFSETS` fournit séparément les 174 exclusions génériques des lots
+objets-01/03. Le test ROM historique du lot objets-01 couvre cette compatibilité.
 
 ## Abréviations v1
 
@@ -93,6 +96,18 @@ jointes montrent notamment Süßer Apfel dans le Cube et Bundeszügel reçu.
 
 Le JSON identifie le SHA256 du build initial validé. La ROM FR principale est restée
 à `74a0b3b13a1b02cebb1519c36df7552dfde8e6a383ff16e17ae46bbdd0830a6e`.
+
+## Vérification après intégration de la base concurrente
+
+Les ajouts concurrents au corpus et aux protections ont été conservés, puis les
+52 clés ajoutées sans remplacer aucune valeur de la nouvelle base. Les nouveaux
+routages de descriptions B-1024 sont disjoints des noms de ce lot. Le build DE
+reconstruit passe ; 968 tests DE, d'intégrité et de routage des descriptions passent,
+ainsi que 59 tests ciblés incluant les trois lots de noms sur la ROM finale.
+Les 14 scénarios mGBA/Playwright repassent, ainsi que Ruff et TypeScript.
+Quinze tests supplémentaires gardent les dispatchs FR/IT/DE/EN/ES/PT/Indie
+et la distinction entre les 122 cellules publiques et les 174 exclusions.
+Le JSON distingue le hash initial et celui du build vérifié après rebase.
 
 ## Non vérifié
 

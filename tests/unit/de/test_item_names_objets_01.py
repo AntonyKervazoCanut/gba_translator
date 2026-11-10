@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 from languages.de.patches import item_names as patch
-from languages.de.item_name_cells import OFFSETS
+from languages.de.item_name_cells import DEDICATED_OFFSETS
 from scripts import apply_combined_fr, apply_inline_overrides_fr
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -77,10 +77,10 @@ def test_generic_injection_excludes_cells_and_never_uses_raw_references():
     exclusions = apply_combined_fr._dedicated_offsets_for_combined(
         ROOT / 'languages/de/combined_de.txt'
     )
-    assert exclusions == OFFSETS
+    assert exclusions == DEDICATED_OFFSETS
     assert apply_inline_overrides_fr._dedicated_offsets_for_combined(
         ROOT / 'languages/de/combined_de.txt'
-    ) == OFFSETS
+    ) == DEDICATED_OFFSETS
     combined = {0x876284: 'Superball', 0x10: 'Unverändert'}
     rows = [{'offset': '0x876284', 'translation': 'ancienne valeur',
              'pointer_offsets': ['0x009AF055']}]
