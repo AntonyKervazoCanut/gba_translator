@@ -141,10 +141,10 @@ def test_internal_boundary_rejects_inline_without_writing(definition):
 @pytest.mark.rom
 def test_relocation_preserves_all_bytes_except_allocations_and_live_pointers():
     """Même les référents internes non prouvés vivants restent intacts."""
-    from src.core.structured_text import StructuredTextPatch
+    from languages.de.patches.combat_ui_structure import CombatUITextPatch
 
     source = (ROOT / 'input/roms/englishrom.gba').read_bytes()
-    patch = StructuredTextPatch(source, STRUCTURE, ROOT / 'languages/de/combined_de.txt')
+    patch = CombatUITextPatch(source, STRUCTURE, ROOT / 'languages/de/combined_de.txt')
     rom = bytearray(source)
     assert patch.apply(rom) == {'verified': 3, 'relocated': 3}
     patch.verify(rom)
@@ -165,3 +165,33 @@ def test_relocation_preserves_all_bytes_except_allocations_and_live_pointers():
         for ref in definition['boundary_candidate_references']:
             assert int.from_bytes(source[ref:ref + 4], 'little') == boundary + 0x08000000
             assert after[ref - 16:ref + 20] == source[ref - 16:ref + 20]
+
+
+@pytest.mark.rom
+def test_finalizer_relocates_even_when_generic_already_wrote_complete_de():
+    """Le finaliseur protège les suffixes quelle que soit la fraîcheur des extractions."""
+    from languages.de.patches.combat_ui_structure import CombatUITextPatch
+
+    source = (ROOT / 'input/roms/englishrom.gba').read_bytes()
+    patch = CombatUITextPatch(source, STRUCTURE, ROOT / 'languages/de/combined_de.txt')
+    rom = bytearray(source)
+    for offset, _, encoded in patch.entries():
+        rom[offset:offset + len(encoded)] = encoded
+    assert patch.apply(rom) == {'verified': 3, 'relocated': 3}
+    patch.verify(rom)
+    assert patch.apply(rom)['relocated'] == 0
+    for offset, refs, _ in patch.entries():
+        assert all(int.from_bytes(rom[p:p + 4], 'little') != offset + 0x08000000 for p in refs)
+
+
+@pytest.mark.rom
+def test_final_pipeline_keeps_original_cells_and_candidate_references():
+    """Contrôle les préimages après toutes les passes, pas seulement le patch isolé."""
+    from languages.de.patches.combat_ui_structure import CombatUITextPatch
+
+    source = (ROOT / 'input/roms/englishrom.gba').read_bytes()
+    built = (ROOT / 'output/roms/GenedRom-de.gba').read_bytes()
+    CombatUITextPatch(source, STRUCTURE, ROOT / 'languages/de/combined_de.txt').verify(built)
+    for definition in STRUCTURE:
+        for ref in definition['boundary_candidate_references']:
+            assert built[ref:ref + 4] == source[ref:ref + 4]

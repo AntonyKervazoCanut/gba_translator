@@ -19,8 +19,9 @@ fragments de Pokédex FR périmés : elles ne remplacent jamais le canon ROM.
   le pointeur moteur `0x308A4` détermine sa base vivante. L’absence de pointeur
   individuel ne signifie donc pas chaîne morte. Les références supplémentaires
   de capacités de terrain sont conservées dans le relevé JSON.
-- Texte uniquement dans `combined_de.txt`, entrées gagnantes relues ; aucune
-  modification des patches, du glossaire, des données officielles, de FR ou IT.
+- Texte uniquement dans `combined_de.txt`, entrées gagnantes relues ; B-1017 ajoute
+  seulement le manifeste technique et son finaliseur DE, sans changement du glossaire,
+  des données officielles, de FR ou IT.
 - Glossaire figé `official_terminology.yaml` : KP/AP, Angriff, Verteidigung,
   Spezialangriff, Spezialverteidigung, Initiative, types et champs ; Lichtschild,
   Reflektor, Wassersäulen/Pflanzensäulen/Feuersäulen, Schwebe, Plus, Minus,
@@ -45,6 +46,8 @@ rééquilibrage de ses cinq lignes. Les trois dernières descriptions sont déso
 Le rejet inline est reproduit par test : `--collision-guard` trie l’union des clés EN, ES et combined ; `bisect_right` choisit la prochaine borne, puis `_apply_translation_at_offset` limite le contenu à `next_offset - offset - 1`. Les bornes 0xA3D33A, 0xA3DE52 et 0xA3E6A3 laissent donc 21, 19 et 41 octets terminateur compris, contre 66, 85 et 68 nécessaires. Le garde reste actif et inchangé.
 
 Qualification prudente des occurrences candidates : aucune n’appartient à la table des descriptions, aucune n’est alignée sur quatre octets. Les fenêtres de 36 octets autour de 0x472A0E et 0x47616A sont identiques (`ccdd3d2895339f300351c300a4ac00d03ad3a308b53f3daa101ef05f53ff23e0f3ff23ff`) ; cela ne prouve pas un lecteur de texte. Les contextes de 0x1B75323 (`42d4d44c43a3ccd33e433e1ed0e4e25e52dea3087bf106a52a7c2296dcf133f5c12b414f`) et de 0xB93AF5 (`a3e6a30000087b00000000f1a3f2a3e5a3e6a3087f000000000000c272c372d872d97200`) ne fournissent pas davantage de lecteur établi. Statut : références binaires possibles, vivacité indéterminée, **pas déclarées mortes**. Aucun changement de bornage, repointage brut ou écrasement de ces sites : les cellules originales et les candidats sont conservés intégralement par le patch, même s’ils étaient vivants.
+
+Une extraction EN fraîche peut aussi permettre au générique d’écrire les textes DE complets sur place avant le finaliseur. Celui-ci restaure donc explicitement les trois préimages EN dans sa copie de travail avant l’injection commune : il relocalise même dans ce cas et vérifie les anciennes cellules après écriture. Le refus reste atomique et la seconde application est idempotente.
 
 Seuls les pointeurs contractuels 0x99FB6C, 0x99FBF0 et 0x99FC64 sont repointés, après validation de leurs préimages EN. Allocation dans l’espace libre, validation de 5 lignes/122 px et vérification des octets complets. Un test compare toute la ROM avant/après, hors allocations et ces trois pointeurs. Les assertions ROM existantes exigent maintenant le DE intégral, sans ignorer les anciennes exceptions.
 
@@ -72,7 +75,7 @@ Seuls les pointeurs contractuels 0x99FB6C, 0x99FBF0 et 0x99FC64 sont repointés,
 | 0xA3D228 | corrigé | 628 | `0x99FB60` | Psychofeld für\nfünf Runden. Stärkt\nPsycho-Attacken\nund blockiert\nPrioritätsattacken. — Absence DE |
 | 0xA3D286 | corrigé | 629 | `0x99FB64` | Mit Wassersäulen\nsteigt die Stärke\nund es entsteht\nein großer Sumpf. — Absence DE |
 | 0xA3D2D5 | corrigé | 630 | `0x99FB68` | Mit Pflanzensäulen\nsteigt die Stärke\nund es entsteht\nein Flammenmeer. — Absence DE |
-| 0xA3D325 | corrigé | 631 | `0x99FB6C` | Mit Feuersäulen\nsteigt die Stärke\nund es entsteht\nein Regenbogen. — B-1017 : relocalisation structurée via B-1013 ; borne interne et références candidates conservées sans écriture |
+| 0xA3D325 | corrigé | 631 | `0x99FB6C` | Mit Feuersäulen\nsteigt die Stärke\nund es entsteht\nein Regenbogen. — B-1017 : relocalisation structurée via B-1013 ; cellule EN restaurée et références candidates conservées |
 | 0xA3D370 | corrigé | 632 | `0x99FB70` | Erzeugt einen Raum,\nin dem langsamere\nPokémon fünf Runden\nlang zuerst\nzum Zug kommen. — Absence DE |
 | 0xA3D3CA | corrigé | 633 | `0x99FB74` | Erzeugt einen Raum,\nin dem getragene\nItems fünf Runden\nlang ihre Wirkung\nverlieren. — Absence DE |
 | 0xA3D424 | corrigé | 634 | `0x99FB78` | Tauscht für fünf\nRunden Verteidigung\nund Spezial-\nverteidigung aller\nPokémon im Kampf. — Absence DE |
@@ -99,7 +102,7 @@ Seuls les pointeurs contractuels 0x99FB6C, 0x99FBF0 et 0x99FC64 sont repointés,
 | 0xA3DD2A | corrigé | 661 | `0x99FBE4` | Lässt den Kopf\nexplodieren und\ntrifft alle ringsum.\nSchadet auch\ndem Anwender. — Absence DE |
 | 0xA3DD88 | corrigé | 662 | `0x99FBE8` | Eine Lichtsäule\ntrifft physisch oder\nspeziell, je nach\ndem höheren Wert\ndes Anwenders. — Absence DE |
 | 0xA3DDE1 | corrigé | 663 | `0x99FBEC` | Trifft mit elektrisch\ngeladenen Fäusten.\nNormal-Attacken\nwerden dadurch zu\nElektro-Attacken. — Absence DE |
-| 0xA3DE3F | corrigé | 664 | `0x99FBF0` | Wird das Ziel vor\nseiner Attacke\nelektrisiert,\nerhält seine Attacke\nden Typ Elektro. — B-1017 : relocalisation structurée via B-1013 ; borne interne et références candidates conservées sans écriture |
+| 0xA3DE3F | corrigé | 664 | `0x99FBF0` | Wird das Ziel vor\nseiner Attacke\nelektrisiert,\nerhält seine Attacke\nden Typ Elektro. — B-1017 : relocalisation structurée via B-1013 ; cellule EN restaurée et références candidates conservées |
 | 0xA3DE9D | corrigé | 665 | `0x99FBF4` | Das Ziel kann keine\nItems nutzen. Sein\nTrainer kann keine\nauf es anwenden. — Absence DE |
 | 0xA3DF4D | corrigé | 667 | `0x99FBFC` | Feuert einen starken\nLichtstrahl aus der\nEwigen Blüte ab.\nSchadet auch\ndem Anwender. — Absence DE |
 | 0xA3DFA5 | corrigé | 668 | `0x99FC00` | Weniger AP machen\ndiese Attacke\nstärker. — Absence DE |
@@ -125,7 +128,7 @@ Seuls les pointeurs contractuels 0x99FB6C, 0x99FBF0 et 0x99FC64 sont repointés,
 | 0xA3E5C8 | corrigé | 690 | `0x99FC58` | Tauscht die Effekte\nbeider Seiten\ndes Kampffeldes. — Absence DE |
 | 0xA3E600 | corrigé | 691 | `0x99FC5C` | Erhöht alle eigenen\nWerte auf Kosten\neines Teils der KP. — Absence DE |
 | 0xA3E63A | corrigé | 692 | `0x99FC60` | Je höher die eigene\nVerteidigung, desto\ngrößer ist\nder Schaden. — Absence DE |
-| 0xA3E67A | corrigé | 693 | `0x99FC64` | Dekoriert das Ziel.\nErhöht dessen\nAngriff und\nSpezialangriff stark. — B-1017 : relocalisation structurée via B-1013 ; borne interne et références candidates conservées sans écriture |
+| 0xA3E67A | corrigé | 693 | `0x99FC64` | Dekoriert das Ziel.\nErhöht dessen\nAngriff und\nSpezialangriff stark. — B-1017 : relocalisation structurée via B-1013 ; cellule EN restaurée et références candidates conservées |
 | 0xA3E6C4 | corrigé | 694 | `0x99FC68` | Greift mit einem\nTrommelschlag an.\nSenkt die Initiative\ndes Ziels. — Absence DE |
 | 0xA3E70B | corrigé | 695 | `0x99FC6C` | Hält das Ziel\nvier bis fünf\nRunden lang in\neiner Fangeisenfalle. — Absence DE |
 | 0xA3E74D | corrigé | 696 | `0x99FC70` | Schleudert einen\nFeuerball auf\ndas Ziel. Kann es\nauch verbrennen. — Absence DE |
