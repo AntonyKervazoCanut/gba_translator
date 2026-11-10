@@ -9,7 +9,11 @@ import { MgbaBridgeClient } from '../../../emulator-web/src/mgba-bridge.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 
-test('les descriptions corrigées tiennent dans la fenêtre réelle des attaques', async ({ page }) => {
+for (const scenario of [
+  { moves: [603, 726, 746, 857], checks: [/Prismen/i, /Gas/i, /Splitter/i, /Venusaur/i], tails: [/Runde aus/i, /Ziels auf/i, /Volltreffer/i, /Schaden zu/i], label: 'b670' },
+  { moves: [631, 664, 693, 857], checks: [/Feuers/i, /elektrisiert/i, /Dekoriert/i, /Venusaur/i], tails: [/Regenbogen/i, /Typ Elektro/i, /stark/i, /Schaden zu/i], label: 'b1017' },
+]) {
+test(`${scenario.label} : les descriptions corrigées tiennent dans la fenêtre réelle des attaques`, async ({ page }) => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'b670-'));
   const romPath = path.join(temp, 'game.gba');
   fs.copyFileSync(path.join(root, 'output/roms/GenedRom-de.gba'), romPath);
@@ -54,7 +58,7 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
     const party = Buffer.from(await client.readMemory(0x02024284, 100));
     expect(party.readUInt16LE(0x20)).toBeGreaterThan(0);
     expect(party.readUInt16LE(0x2c)).toBeLessThan(894);
-    [603, 726, 746, 857].forEach((move, i) => {
+    scenario.moves.forEach((move, i) => {
       party.writeUInt16LE(move, 0x2c + 2 * i);
       party[0x34 + i] = 5;
     });
@@ -72,26 +76,22 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
       await key('RIGHT', 120); await key('RIGHT', 120); await key('A', 120);
       const text = await capture(`candidate-${candidate}`);
       console.log(`Candidat ${candidate}: ${text}`);
-      if (/Laser/i.test(text)) { found = true; break; }
+      if (scenario.checks[0].test(text)) { found = true; break; }
     }
-    expect(found, 'la fenêtre réelle doit afficher la description de Laser Prisme').toBe(true);
-    const laser = await capture('laser');
-    expect(laser).toMatch(/Prismen/i);
-    expect(laser).toMatch(/Runde aus/i); // Last line must remain visible.
-    await key('DOWN', 120);
-    const gas = await capture('gas');
-    expect(gas).toMatch(/Gas/i);
-    expect(gas).toMatch(/Ziels auf/i);
-    await key('DOWN', 120);
-    const axe = await capture('axe');
-    expect(axe).toMatch(/Splitter/i);
-    expect(axe).toMatch(/Volltreffer/i);
-    await key('DOWN', 120);
-    const gmax = await capture('gmax');
-    expect(gmax).toMatch(/Venusaur/i);
-    expect(gmax).toMatch(/Schaden zu/i);
-    const proof = process.env.B670_PROOF ?? path.join(os.tmpdir(), 'b670-combat-ui-04.png');
-    await page.getByRole('img').screenshot({ path: proof });
+    expect(found, 'la fenêtre réelle doit afficher la première description').toBe(true);
+    const captures: string[] = [];
+    for (let index = 0; index < scenario.moves.length; index++) {
+      if (index) await key('DOWN', 120);
+      const text = await capture(`move-${scenario.moves[index]}`);
+      expect(text).toMatch(scenario.checks[index]);
+      expect(text).toMatch(scenario.tails[index]);
+      captures.push(fs.readFileSync(path.join(temp, `move-${scenario.moves[index]}.png`)).toString('base64'));
+    }
+    await page.setContent(`<style>body{margin:0;display:grid;grid-template-columns:480px 480px}img{width:480px;height:320px;image-rendering:pixelated}</style>${captures.map(src => `<img alt="Description vérifiée" src="data:image/png;base64,${src}">`).join('')}`);
+    const proof = path.join(os.tmpdir(), `${scenario.label}-combat-ui-04.png`);
+    await page.screenshot({ path: proof, fullPage: true });
     console.log(`Preuve : ${proof}`);
   } finally { await client.stop(); }
 });
+
+}

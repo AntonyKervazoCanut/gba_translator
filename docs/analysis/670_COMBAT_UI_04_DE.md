@@ -1,8 +1,7 @@
 # B-670 — Qualification DE de combat_ui-04
 
 Périmètre exclusif : 300 offsets du ticket, sans relance de l’audit global.
-149 descriptions effectivement corrigées en ROM et 3 réservées à un patch technique
-séparé. Les 152 textes DE protégés couvrent 120 absences, une entrée trop longue
+152 descriptions effectivement corrigées en ROM et aucune exception après B-1017. Les 152 textes DE protégés couvrent 120 absences, une entrée trop longue
 et 31 descriptions G-Max
 avec noms d’espèces EN et effets reformulés ; 148 noms déjà traités par le patch
 `move_names`, donc aucune traduction ajoutée artificiellement à ces cellules.
@@ -41,16 +40,13 @@ fragments de Pokédex FR périmés : elles ne remplacent jamais le canon ROM.
 Les extractions EN ne contiennent pas les 120 nouvelles descriptions : elles passent
 par l’étape inline. Le premier build réussissait mais 35 valeurs différaient encore.
 31 textes ont été raccourcis au budget natif et un texte a été aligné sur le
-rééquilibrage de ses cinq lignes. Trois descriptions ne peuvent passer sans modifier
-les patches : les bornes internes 0xA3D33A, 0xA3DE52 et 0xA3E6A3 limitent
-respectivement les cellules à 21, 19 et 41 octets. La table des descriptions ne vise aucune de ces bornes ; des occurrences
-binaires candidates existent ailleurs (0x472A0E/0x47616A, 0x1B75323,
-0xB93AF5) et doivent être qualifiées avant de changer la politique de bornage.
-Les débuts des descriptions sont bien vivants via 0x99FB6C, 0x99FBF0 et
-0x99FC64.
-Les traductions complètes sont conservées et protégées ; ces trois exceptions sont
-explicitement contrôlées en anglais en ROM en attendant leur suivi technique,
-sans raccourci qui dénaturerait les effets. Aucun patch modifié dans ce lot.
+rééquilibrage de ses cinq lignes. Les trois dernières descriptions sont désormais relocalisées par B-1017, avec le moteur `StructuredTextPatch` de B-1013 et un manifeste distinct limité aux trois entrées. B-688 conserve la qualification de parité des 229 références ; aucun texte supplémentaire n’est audité ici.
+
+Le rejet inline est reproduit par test : `--collision-guard` trie l’union des clés EN, ES et combined ; `bisect_right` choisit la prochaine borne, puis `_apply_translation_at_offset` limite le contenu à `next_offset - offset - 1`. Les bornes 0xA3D33A, 0xA3DE52 et 0xA3E6A3 laissent donc 21, 19 et 41 octets terminateur compris, contre 66, 85 et 68 nécessaires. Le garde reste actif et inchangé.
+
+Qualification prudente des occurrences candidates : aucune n’appartient à la table des descriptions, aucune n’est alignée sur quatre octets. Les fenêtres de 36 octets autour de 0x472A0E et 0x47616A sont identiques (`ccdd3d2895339f300351c300a4ac00d03ad3a308b53f3daa101ef05f53ff23e0f3ff23ff`) ; cela ne prouve pas un lecteur de texte. Les contextes de 0x1B75323 (`42d4d44c43a3ccd33e433e1ed0e4e25e52dea3087bf106a52a7c2296dcf133f5c12b414f`) et de 0xB93AF5 (`a3e6a30000087b00000000f1a3f2a3e5a3e6a3087f000000000000c272c372d872d97200`) ne fournissent pas davantage de lecteur établi. Statut : références binaires possibles, vivacité indéterminée, **pas déclarées mortes**. Aucun changement de bornage, repointage brut ou écrasement de ces sites : les cellules originales et les candidats sont conservés intégralement par le patch, même s’ils étaient vivants.
+
+Seuls les pointeurs contractuels 0x99FB6C, 0x99FBF0 et 0x99FC64 sont repointés, après validation de leurs préimages EN. Allocation dans l’espace libre, validation de 5 lignes/122 px et vérification des octets complets. Un test compare toute la ROM avant/après, hors allocations et ces trois pointeurs. Les assertions ROM existantes exigent maintenant le DE intégral, sans ignorer les anciennes exceptions.
 
 | Offset | Décision | Index CFRU | Références ROM EN | Valeur DE attendue / motif |
 |---|---|---|---|---|
@@ -76,7 +72,7 @@ sans raccourci qui dénaturerait les effets. Aucun patch modifié dans ce lot.
 | 0xA3D228 | corrigé | 628 | `0x99FB60` | Psychofeld für\nfünf Runden. Stärkt\nPsycho-Attacken\nund blockiert\nPrioritätsattacken. — Absence DE |
 | 0xA3D286 | corrigé | 629 | `0x99FB64` | Mit Wassersäulen\nsteigt die Stärke\nund es entsteht\nein großer Sumpf. — Absence DE |
 | 0xA3D2D5 | corrigé | 630 | `0x99FB68` | Mit Pflanzensäulen\nsteigt die Stärke\nund es entsteht\nein Flammenmeer. — Absence DE |
-| 0xA3D325 | besoin de patch séparé | 631 | `0x99FB6C` | Mit Feuersäulen\nsteigt die Stärke\nund es entsteht\nein Regenbogen. — Borne interne extraite 0xA3D33A, budget artificiel 21 octets ; texte DE protégé mais rejeté en ROM, relocalisation dédiée nécessaire |
+| 0xA3D325 | corrigé | 631 | `0x99FB6C` | Mit Feuersäulen\nsteigt die Stärke\nund es entsteht\nein Regenbogen. — B-1017 : relocalisation structurée via B-1013 ; borne interne et références candidates conservées sans écriture |
 | 0xA3D370 | corrigé | 632 | `0x99FB70` | Erzeugt einen Raum,\nin dem langsamere\nPokémon fünf Runden\nlang zuerst\nzum Zug kommen. — Absence DE |
 | 0xA3D3CA | corrigé | 633 | `0x99FB74` | Erzeugt einen Raum,\nin dem getragene\nItems fünf Runden\nlang ihre Wirkung\nverlieren. — Absence DE |
 | 0xA3D424 | corrigé | 634 | `0x99FB78` | Tauscht für fünf\nRunden Verteidigung\nund Spezial-\nverteidigung aller\nPokémon im Kampf. — Absence DE |
@@ -103,7 +99,7 @@ sans raccourci qui dénaturerait les effets. Aucun patch modifié dans ce lot.
 | 0xA3DD2A | corrigé | 661 | `0x99FBE4` | Lässt den Kopf\nexplodieren und\ntrifft alle ringsum.\nSchadet auch\ndem Anwender. — Absence DE |
 | 0xA3DD88 | corrigé | 662 | `0x99FBE8` | Eine Lichtsäule\ntrifft physisch oder\nspeziell, je nach\ndem höheren Wert\ndes Anwenders. — Absence DE |
 | 0xA3DDE1 | corrigé | 663 | `0x99FBEC` | Trifft mit elektrisch\ngeladenen Fäusten.\nNormal-Attacken\nwerden dadurch zu\nElektro-Attacken. — Absence DE |
-| 0xA3DE3F | besoin de patch séparé | 664 | `0x99FBF0` | Wird das Ziel vor\nseiner Attacke\nelektrisiert,\nerhält seine Attacke\nden Typ Elektro. — Borne interne extraite 0xA3DE52, budget artificiel 19 octets ; texte DE protégé mais rejeté en ROM, relocalisation dédiée nécessaire |
+| 0xA3DE3F | corrigé | 664 | `0x99FBF0` | Wird das Ziel vor\nseiner Attacke\nelektrisiert,\nerhält seine Attacke\nden Typ Elektro. — B-1017 : relocalisation structurée via B-1013 ; borne interne et références candidates conservées sans écriture |
 | 0xA3DE9D | corrigé | 665 | `0x99FBF4` | Das Ziel kann keine\nItems nutzen. Sein\nTrainer kann keine\nauf es anwenden. — Absence DE |
 | 0xA3DF4D | corrigé | 667 | `0x99FBFC` | Feuert einen starken\nLichtstrahl aus der\nEwigen Blüte ab.\nSchadet auch\ndem Anwender. — Absence DE |
 | 0xA3DFA5 | corrigé | 668 | `0x99FC00` | Weniger AP machen\ndiese Attacke\nstärker. — Absence DE |
@@ -129,7 +125,7 @@ sans raccourci qui dénaturerait les effets. Aucun patch modifié dans ce lot.
 | 0xA3E5C8 | corrigé | 690 | `0x99FC58` | Tauscht die Effekte\nbeider Seiten\ndes Kampffeldes. — Absence DE |
 | 0xA3E600 | corrigé | 691 | `0x99FC5C` | Erhöht alle eigenen\nWerte auf Kosten\neines Teils der KP. — Absence DE |
 | 0xA3E63A | corrigé | 692 | `0x99FC60` | Je höher die eigene\nVerteidigung, desto\ngrößer ist\nder Schaden. — Absence DE |
-| 0xA3E67A | besoin de patch séparé | 693 | `0x99FC64` | Dekoriert das Ziel.\nErhöht dessen\nAngriff und\nSpezialangriff stark. — Borne interne extraite 0xA3E6A3, budget artificiel 41 octets ; texte DE protégé mais rejeté en ROM, relocalisation dédiée nécessaire |
+| 0xA3E67A | corrigé | 693 | `0x99FC64` | Dekoriert das Ziel.\nErhöht dessen\nAngriff und\nSpezialangriff stark. — B-1017 : relocalisation structurée via B-1013 ; borne interne et références candidates conservées sans écriture |
 | 0xA3E6C4 | corrigé | 694 | `0x99FC68` | Greift mit einem\nTrommelschlag an.\nSenkt die Initiative\ndes Ziels. — Absence DE |
 | 0xA3E70B | corrigé | 695 | `0x99FC6C` | Hält das Ziel\nvier bis fünf\nRunden lang in\neiner Fangeisenfalle. — Absence DE |
 | 0xA3E74D | corrigé | 696 | `0x99FC70` | Schleudert einen\nFeuerball auf\ndas Ziel. Kann es\nauch verbrennen. — Absence DE |
@@ -365,8 +361,6 @@ rendues par mGBA sont contrôlées par OCR : Laser Prisme, Gaz Corrosif, Hache d
 Pierre et description G-Max de Venusaur. La dernière ligne des descriptions est
 vérifiée ; la capture finale se trouve dans les pièces jointes du ticket.
 
-Les 152 textes sources, y compris les trois réservés au suivi technique, ont
-leur valeur exacte dans `protected_entries.yaml`. Le contrôle ROM distingue
-explicitement ces trois exceptions encore anglaises et ne les ignore pas.
+Les 152 textes sources ont leur valeur exacte dans `protected_entries.yaml`, inchangée par B-1017. Les 152 attentes ROM exigent désormais les textes DE complets. Le test Playwright couvre aussi Feuersäulen, Elektrifizierung et Dekoration dans les fenêtres réelles, dernière ligne comprise ; capture B-1017 hors dépôt.
 La suite standard `make test-python` et `make lint` complètent ces gardes ; les
 résultats de la dernière exécution figurent dans la résolution du ticket.

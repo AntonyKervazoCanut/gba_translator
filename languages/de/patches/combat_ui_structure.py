@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""B-1013 : 49 descriptions et 18 boîtes DE vérifiées, après les passes de réparation."""
+"""B-1013/B-1017 : 52 descriptions et 18 boîtes DE vérifiées, après les passes de réparation."""
 from __future__ import annotations
 
 import argparse
@@ -20,7 +20,8 @@ def main() -> int:
     args = parser.parse_args()
     patch = StructuredTextPatch(
         (ROOT / 'input/roms/englishrom.gba').read_bytes(),
-        json.loads((ROOT / 'languages/de/data/combat_ui_03_structure.json').read_text()),
+        json.loads((ROOT / 'languages/de/data/combat_ui_03_structure.json').read_text())
+        + json.loads((ROOT / 'languages/de/data/combat_ui_04_structure.json').read_text()),
         ROOT / 'languages/de/combined_de.txt',
     )
     original = args.rom.read_bytes()
