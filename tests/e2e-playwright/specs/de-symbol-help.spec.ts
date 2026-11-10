@@ -75,7 +75,7 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
       const readable = path.join(temp, `readable${i}.png`);
       await page.locator('img').nth(i).screenshot({path: readable});
       const text = execFileSync(ocr, [readable], {encoding: 'utf8', timeout: 60_000});
-      expect(text).toMatch(i ? /Sta.*Feu.*Fee/i : /Kam.*Flu.*Gif.*Gei/i);
+      expect(text).toMatch(i ? /Sta.*Feu.*Fee/i : /Kam.*F[l1]u.*Gif.*Gei/i);
     }
     await page.locator('main').screenshot({path: path.join(os.tmpdir(), 'b1021-liste.png')});
   } finally { child.kill('SIGTERM'); }

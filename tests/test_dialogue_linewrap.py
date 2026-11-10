@@ -504,3 +504,8 @@ def test_symbol_help_list_preserves_explicit_scroll_and_indentation():
 def test_inline_symbol_does_not_disable_dialogue_reflow():
     text = 'Voici <0xF9><0x15> un exemple court<0xFA> et sa suite.'
     assert '<0xFA>' not in rewrap(text)
+
+
+def test_symbol_list_recognizes_lowercase_hex_tokens():
+    text = '<0xf9><0x16>: A, B<0xfa> C, D'
+    assert rewrap(text) == text
