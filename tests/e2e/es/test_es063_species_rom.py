@@ -7,10 +7,46 @@ from pathlib import Path
 import pytest
 
 from src.core.font_glyphs import LATIN_FONTS
+from src.core.item_description_routes import SystemTextRoutes
+from src.core.species_display import HOOKS, TABLE, guard_preimage, locate
 from src.text.charmap_data import CHAR_TO_BYTE
 
 ROOT = Path(__file__).resolve().parents[3]
 pytestmark = pytest.mark.rom
+
+
+def test_es063_gardes_systeme_acceptent_uniquement_le_hook_authentifie() -> None:
+    """Le garde système couvre les octets voisins et le hook espèces exact."""
+    source = (ROOT / 'input/roms/englishrom.gba').read_bytes()
+    built = bytearray((ROOT / 'output/roms/GenedRom-es-maint.gba').read_bytes())
+    routes = SystemTextRoutes.load(ROOT / 'languages/es-maint/system_texts.json', source)
+    guard = next(g for g in routes.guards if int(g['offset'], 16) == 0x11B050)
+
+    routes.verify_guards(source, [guard])
+    routes.verify_guards(built, [guard])
+    with pytest.raises(ValueError, match='métadonnées'):
+        routes.verify_guards(built, [{k: v for k, v in guard.items() if k != 'validated_patch'}])
+
+    for address in (0x11B050, 0x11B056, 0x11B060):
+        altered = bytearray(built)
+        altered[address] ^= 1
+        with pytest.raises(ValueError):
+            routes.verify_guards(altered, [guard])
+    wrong_preimage = bytes.fromhex(guard['hex'])[:6] + bytes(10) + bytes.fromhex(guard['hex'])[16:]
+    with pytest.raises(ValueError, match='préimage'):
+        guard_preimage(built, 0x11B050, wrong_preimage)
+    block = locate(built)
+    index = next(i for i, hook in enumerate(HOOKS) if hook.address == 0x11B056)
+    altered = bytearray(built)
+    altered[block + 0x40 + index * 0xC0] ^= 1
+    # Même une empreinte recalculée ne peut légitimer un trampoline différent.
+    altered[block + 16:block + 48] = hashlib.sha256(altered[block + 48:block + 0x8400]).digest()
+    with pytest.raises(ValueError, match='Trampoline'):
+        routes.verify_guards(altered, [guard])
+    altered = bytearray(built)
+    altered[block + TABLE] ^= 1
+    with pytest.raises(ValueError, match='altérée'):
+        routes.verify_guards(altered, [guard])
 
 
 def test_es063_noms_vivants_cellules_preservees_et_idempotence() -> None:

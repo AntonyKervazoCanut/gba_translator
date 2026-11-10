@@ -23,12 +23,22 @@ Les URL individuelles du Pokédex espagnol sont des références de vocabulaire 
 les pages consultées renvoient actuellement une protection iframe et ne sont
 pas présentées comme une nouvelle authentification de chaque nom officiel.
 
-L'extension F-1061 est consommée sans modification de l'infrastructure. Les
+L'extension F-1061 est consommée sans modifier ses hooks ni ses buffers. Les
 13 valeurs sont ajoutées chirurgicalement au combined et à ses protections.
 Les 303 noms déjà conformes restent dans la table native. Les noms longs sont
 résolus par la table parallèle ; aucune cellule historique, aucun stride, surnom,
 checksum ou paquet liaison n'est agrandi. Les autres lots, la référence ES,
 la FR et le glossaire restent inchangés.
+
+Le build complet a révélé un chevauchement avec le garde système `0x11B050` :
+il couvre le hook d'espèces `0x11B056`. Ce seul garde déclare désormais
+`validated_patch: species_display`. Ses octets de source restent obligatoires,
+et la vérification finale projette uniquement la redirection exacte calculée
+depuis la réservation authentifiée. Les octets voisins restent comparés à leur
+préimage ; le trampoline est aussi comparé au code attendu. Une altération du
+hook, des voisins, de la réservation ou même d'un trampoline dont l'empreinte
+aurait été recalculée est refusée. Les gardes sans cette déclaration restent
+stricts et les noms de patch inconnus sont refusés. Aucun garde n'est supprimé.
 
 Chaque chaîne est sans FC/FD/F8/F9/F7/FA/FB ni pagination, terminée par FF,
 au plus 12 octets avec FF et 63 pixels dans les cinq polices mesurées.

@@ -139,9 +139,9 @@ end)
   }
   console.log(texts);
   for (let n = 0; n < names.length; n++) {
-    // Vision confond parfois ó avec â ; les octets exacts sont contrôlés en RAM.
-    const pattern = names[n] === 'Código Cero' ? /C[oóâ]digo Cero/i : new RegExp(names[n], 'i');
-    expect(texts[n]).toMatch(pattern);
+    // Vision sépare parfois Stonjourner et confond ó avec â ; octets exacts contrôlés en RAM.
+    const pattern = names[n] === 'Código Cero' ? /C[oóâ]digoCero/i : new RegExp(names[n].replace(/\s/g, ''), 'i');
+    expect(texts[n].replace(/\s/g, '')).toMatch(pattern);
   }
   const proof = path.join(os.tmpdir(), lot063 ? 'f913-es063-species.png' : 'f1061-es-species.png');
   await page.locator('main').screenshot({ path: proof });

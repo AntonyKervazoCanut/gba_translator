@@ -14,6 +14,18 @@ CONTRACT = ROOT / 'languages/es-maint/item_descriptions.json'
 SENTINEL = '\n'.join(['i' * 32] * 3)
 
 
+def test_gardes_sans_patch_restent_stricts_et_patch_inconnu_refuse():
+    rom = b'\x11\x22\x33\x44'
+    guard = {'offset': '0x1', 'hex': '2233'}
+
+    ItemDescriptionRoutes.verify_guards(rom, [guard])
+
+    with pytest.raises(ValueError, match='métadonnées'):
+        ItemDescriptionRoutes.verify_guards(b'\x11\x00\x33\x44', [guard])
+    with pytest.raises(ValueError, match='inconnu'):
+        ItemDescriptionRoutes.verify_guards(rom, [{**guard, 'validated_patch': 'arbitrary'}])
+
+
 def source_rom():
     fixture = json.loads((ROOT / 'tests/unit/fixtures/item_descriptions_es.json').read_text())
     rom = bytearray(fixture['rom_size'])

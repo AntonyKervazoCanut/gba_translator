@@ -74,6 +74,11 @@ class ItemDescriptionRoutes:
         for guard in guards:
             offset = int(guard['offset'], 16)
             raw = bytes.fromhex(guard['hex'])
+            if guard.get('validated_patch'):
+                if guard['validated_patch'] != 'species_display':
+                    raise ValueError('Patch de garde inconnu')
+                from src.core.species_display import guard_preimage
+                raw = guard_preimage(rom, offset, raw)
             if rom[offset:offset + len(raw)] != raw:
                 raise ValueError(f'0x{offset:X}: racine ou métadonnées modifiées')
 

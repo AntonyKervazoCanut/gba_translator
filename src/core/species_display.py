@@ -315,6 +315,29 @@ def pointer(data: bytes | bytearray, species_id: int) -> int:
     return struct.unpack_from('<I', data, block + TABLE + 4 * species_id)[0] - ROM
 
 
+def guard_preimage(data: bytes | bytearray, offset: int, raw: bytes) -> bytes:
+    """Projette les seuls hooks authentifiés sur un garde de code existant."""
+    block = locate(data)
+    expected = bytearray(raw)
+    for i, hook in enumerate(HOOKS):
+        original = bytes.fromhex(hook.preimage)
+        start = max(offset, hook.address)
+        end = min(offset + len(raw), hook.address + len(original))
+        if start >= end:
+            continue
+        source_slice = slice(start - hook.address, end - hook.address)
+        guard_slice = slice(start - offset, end - offset)
+        if raw[guard_slice] != original[source_slice]:
+            raise ValueError('Garde espèces différent de la préimage du hook')
+        if block is not None:
+            target = block + 0x40 + i * 0xC0
+            code = stub(hook, target, block + TABLE)
+            if data[target:target + len(code)] != code:
+                raise ValueError('Trampoline espèces différent du code attendu')
+            expected[guard_slice] = redirect(hook, target)[source_slice]
+    return bytes(expected)
+
+
 def apply(data: bytearray, encoded: dict[int, bytes]) -> dict[str, int]:
     """Installe atomiquement une réservation et les seuls lecteurs explicites."""
     existing = locate(data)
