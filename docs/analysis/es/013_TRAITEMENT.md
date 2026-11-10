@@ -71,6 +71,20 @@ Pour chaque traduction : séquences de contrôle complètes identiques à la sou
   (résumé natif lu par OCR, 25 natures × deux tables ≤ 42 px, en-tête FC13,
   aide F8 et trois pages F7 expansées).
 
+## Restauration après rebase
+
+Le rebase d'intégration du commit initial a perdu ses deux blocs ajoutés en fin
+de `combined_es-maint.txt` (176 lignes) et de `protected_entries.yaml`
+(174 entrées). Ils sont réappliqués à l'identique depuis le commit d'origine,
+en fin de fichier : aucune autre ligne n'est touchée.
+Témoin es-maint sans ES-013 aux mêmes sources, comparé octet par octet :
+2 620 mots de pointeur modifiés, dont 2 479 vers un texte identique et 141 vers
+une traduction ES-013, 0 autre. Parmi les 26 pointeurs inchangés vers des
+octets modifiés hors emplacements ES-013, 19 désignent de l'espace libre (FF)
+dans la source, donc ce ne sont pas des pointeurs texte, et 7 des tables dont
+les cellules relogées sont validées. Aucun texte hors sélection ne change.
+Le build es-maint est déterministe.
+
 ## Non vérifié
 
 Parcours naturels en Sala Unión (connexion sans fil réelle) : les rendus
