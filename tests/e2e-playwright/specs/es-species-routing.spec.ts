@@ -18,12 +18,7 @@ test('nom ES de la table fixe imprimé par le moteur natif', async ({ page }) =>
   const speciesId = (0x166bb40 - 0x166a98c) / 11;
   expect(Number.isInteger(speciesId)).toBe(true);
   const offset = rom.readUInt32LE(0x11450) - 0x08000000 + speciesId * 11;
-  expect(rom.subarray(offset, offset + 11).equals(Buffer.from('bcd5d800bfdbdbffffffff','hex'))).toBe(true);
-  execFileSync('python3', ['-c', `import importlib.util, pathlib
-p=pathlib.Path('languages/es-maint/patches/species_names.py')
-s=importlib.util.spec_from_file_location('species',p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)
-r=pathlib.Path(${JSON.stringify(romPath)}); b=bytearray(r.read_bytes()); m.apply(b,pathlib.Path('input/roms/englishrom.gba').read_bytes(),{0x166bb40:'Huevo malo'}); r.write_bytes(b)`]);
-  rom.set(fs.readFileSync(romPath));
+  // Valide la ROM construite : aucune injection de traduction dans la sonde.
   expect(rom.subarray(offset, offset + 11).equals(Buffer.from('c2e9d9eae300e1d5e0e3ff','hex'))).toBe(true);
   const offsets = [offset];
   const scriptBase = rom.lastIndexOf(Buffer.alloc(128, 255));

@@ -1,4 +1,4 @@
-# ES-061 — préparation et dépendance technique F-1059
+# ES-061 — traitement et validation après intégration F-1059
 
 Le manifeste ES-061 est utilisé tel quel : 315 offsets, sans sélection par plage
 ni `--skip-existing`. Les 315 décisions, préimages binaires EN/ES, identifiants,
@@ -60,3 +60,55 @@ aux consommateurs vivants, vérifier les voisins et les largeurs en pixels,
 exécuter les assertions Playwright headless puis joindre la capture native.
 La présente préparation ne revendique aucune preuve visuelle ni certification
 de l'injection de `Huevo malo`. Aucun push ni pipeline distant déclenché.
+
+
+## Reprise finale — F-1059 intégré
+
+Les sections précédentes décrivent le checkpoint avant intégration. Le raccordement
+F-1059 (`c61ed344`) est maintenant présent. La reprise a constaté que les commits
+rebasés `d74d6523`/`783bf49f` avaient conservé rapport et tests mais perdu les ajouts
+combined/protections de `31586d99`. Les ajouts exacts de ce commit ont été restaurés
+par insertion, sans réécrire les sources ni toucher d'autre offset : 315 valeurs et
+315 protections, dont la seule traduction nouvelle `Bad Egg` → `Huevo malo`.
+
+Le premier build avec les traductions réelles a révélé deux gardes système ES-013 /
+ES-022 chevauchantes qui figeaient toute la table, dont une commençait à l'ancienne
+base `0x0166A981`. Elles ont été scindées autour de la seule cellule `0x0166BB40`
+(11 octets). Tous les autres octets et toutes les autres gardes sont identiques.
+Le patch F-1059 contrôle la préimage et l'écriture de cette cellule ; le test ROM
+contrôle sa valeur finale. Aucun code partagé, glossaire ou descripteur modifié.
+
+Validation finale exécutée :
+
+- `make build-es-maint` : réussi après ajustement des gardes ; une cellule écrite,
+  zéro dépassement. Les tentatives précédentes sans traductions, puis avec garde
+  incompatible, ne sont pas considérées comme des validations réussies du lot.
+- Huit tests ciblés : contrat ES-061, routage F-1059 et test ROM
+  `tests/e2e/es/test_es061_species_rom.py`, tous réussis. Les 315 cellules sont
+  résolues depuis la référence moteur, identiques aux valeurs attendues, avec
+  terminateur et padding vérifiés. Les références de base et deux cellules voisines
+  restent inchangées. Les cinq tables de largeurs vivantes donnent un maximum de
+  50 / 59 / 59 / 59 / 59 pixels, dans le budget de 60 pixels ; `Huevo malo` atteint
+  ce maximum. Les gardes refusent encore une corruption avant/après la cellule.
+- Playwright headless : un test réussi sur la ROM construite. L'ancienne injection
+  de traduction temporaire de la sonde F-1059 a été retirée : les octets doivent
+  déjà être `c2e9d9eae300e1d5e0e3ff` avant l'émulation. L'imprimante native reçoit
+  l'adresse calculée depuis le pointeur moteur ; OCR `Huevo malo` et capture validés.
+  Seuls les scripts de déclenchement sont ajoutés à une copie temporaire ; aucune
+  sauvegarde en jeu. Capture attachée au ticket :
+  `77ea42cc-4c00-42d5-80e5-9965c61fc315`.
+- Ruff des tests Python et typecheck TypeScript réussis ; `git diff --check` propre.
+- SHA-256 FR avant/après les builds ES :
+  `2c2f602edcbb11e07acad7f078991d22bb742c94388e93b0fd8651259e11c863`.
+  Les ROM sources EN/ES conservent leurs empreintes de référence. Les sources FR,
+  ES de référence, le glossaire et le code partagé ne sont pas modifiés.
+- La suite `make test-python` et les hooks actifs sont exécutés à la reprise ; leurs
+  résultats complets figurent dans la résolution du ticket, avec les commits finaux.
+
+## Non vérifié
+
+La sonde démontre l'affichage natif du seul nom modifié, pas la navigation Pokédex
+ni toutes les interfaces consommant les noms. Les 314 noms conservés ne changent
+pas d'affichage. La certification globale des parcours et des artefacts distribués
+reste à T-914 ; les noms trop longs hors lot restent à F-1058. Aucun push ni pipeline
+distant déclenché ; aucune ROM ou capture ajoutée à Git.
