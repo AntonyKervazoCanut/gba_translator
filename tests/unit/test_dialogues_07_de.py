@@ -10,6 +10,7 @@ import sys
 from pathlib import Path
 
 import pytest
+import yaml
 
 from src.core.dialogue_linewrap import GLYPH_WIDTHS, VARIABLE_WIDTH, line_widths, rewrap
 from src.core.text_codec import GERMAN_UMLAUT_CHARS, TextEncoder
@@ -24,6 +25,19 @@ MODULE = importlib.util.module_from_spec(SPEC)
 sys.modules[SPEC.name] = MODULE
 SPEC.loader.exec_module(MODULE)
 BUILDER = MODULE.TranslatedROMBuilder
+# B-1029 résout le suivi séparé sans réécrire le rapport historique B-679.
+PROTECTED = {
+    int(entry["offset"], 16): entry["expected"]
+    for entry in yaml.safe_load(
+        (ROOT / "languages/de/protected_entries.yaml").read_text()
+    )["entries"] if "expected" in entry
+}
+
+
+def current_text(row):
+    if row["decision"] == "besoin de patch séparé":
+        return PROTECTED[int(row["offset"], 16)]
+    return row["de"]
 
 
 def expanded(text: str) -> str:
@@ -109,21 +123,23 @@ def winning_texts():
 
 @pytest.mark.parametrize("row", ROWS, ids=lambda row: row["offset"])
 def test_winning_text_and_controls(row, winning_texts):
-    assert winning_texts.get(int(row["offset"], 16)) == row["de"]
-    if row["decision"] != "corrigé":
+    text = current_text(row)
+    assert winning_texts.get(int(row["offset"], 16)) == text
+    if row["decision"] not in ("corrigé", "besoin de patch séparé"):
         return
-    expected = bytes.fromhex(row["expected_hex"])
+    expected = (encode(text) if row["decision"] == "besoin de patch séparé"
+                else bytes.fromhex(row["expected_hex"]))
     original = bytes.fromhex(row["source_hex"])
-    assert encode(row["de"]) == expected
+    assert encode(text) == expected
     assert controls(expected) == controls(original)
     assert expected.count(b"\xfb") == original.count(b"\xfb")
-    assert max(line_widths(expanded(row["de"]))) <= 192
+    assert max(line_widths(expanded(text))) <= 192
     rendered = TextEncoder.encode_pokemon(
-        rewrap(expanded(row["de"])),
+        rewrap(expanded(text)),
         skip_aliases=GERMAN_UMLAUT_CHARS,
     )
     assert max(encoded_widths(rendered)) <= 192
-    assert not re.search(r"\{[^}]*\}", row["de"])
+    assert not re.search(r"\{[^}]*\}", text)
 
 
 @pytest.fixture(scope="module")
@@ -150,7 +166,8 @@ def test_live_pointers_and_injected_bytes(row, rom_pair):
     for check in row["rom_checks"]:
         site = int(check["site"], 16)
         target = int.from_bytes(built[site : site + 4], "little") - 0x08000000
-        expected = bytes.fromhex(check["expected_hex"])
+        expected = (encode(current_text(row)) if row["decision"] == "besoin de patch séparé"
+                    else bytes.fromhex(check["expected_hex"]))
         assert 0 <= target < len(built)
         assert built[target : target + len(expected)] == expected
         if row["decision"] == "corrigé":
