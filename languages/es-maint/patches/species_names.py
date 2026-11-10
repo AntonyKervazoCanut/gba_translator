@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import json
 import shutil
 import sys
 from pathlib import Path
@@ -18,7 +19,7 @@ sys.path.insert(0, str(ROOT))
 import yaml
 
 from languages.fr.patches.species_names import _parse_combined
-from src.text.charmap_data import CHAR_TO_BYTE
+from src.text.charmap_data import BYTE_TO_CHAR, CHAR_TO_BYTE
 
 BASE = 0x166A98C
 STRIDE = 11
@@ -27,7 +28,7 @@ SOURCE_SHA256 = '7aa25bbf568f7cfcf6ee1cf2e9e6ff637350b3d0705c2375cabb6baa7d9739f
 REFERENCES = (0x11450, 0x1150C, 0x115A4, 0x116BC)
 
 
-def apply(data: bytearray, source: bytes, entries: dict[int, str]) -> tuple[int, list[str]]:
+def apply(data: bytearray, source: bytes, entries: dict[int, str], *, strict: bool = False) -> tuple[int, list[str]]:
     """Validate all preimages before changing any selected cell."""
     end = BASE + COUNT * STRIDE
     if len(source) < end or len(data) < end:
@@ -48,6 +49,8 @@ def apply(data: bytearray, source: bytes, entries: dict[int, str]) -> tuple[int,
         original = source[offset:offset + STRIDE]
         if 0xFF not in original:
             raise ValueError(f'Préimage sans terminateur : 0x{offset:X}')
+        if not name or any(c in name for c in '{}<>\n\r'):
+            raise ValueError(f'Nom vide ou commande interdite : 0x{offset:X}')
         try:
             encoded = bytes(CHAR_TO_BYTE[c] for c in name)
         except KeyError as exc:
@@ -55,6 +58,8 @@ def apply(data: bytearray, source: bytes, entries: dict[int, str]) -> tuple[int,
         current = bytes(data[offset:offset + STRIDE])
         # ES ü/Ü use the font slots also used by DE, with the ES font patch.
         if len(encoded) >= STRIDE:
+            if strict:
+                raise ValueError(f'0x{offset:X}: {name!r} dépasse 10 octets ; aucune écriture')
             if current != original:
                 raise ValueError(f'Préimage inattendue : 0x{offset:X}')
             warnings.append(f'0x{offset:X}: {name!r} dépasse 10 octets, conservé en anglais')
@@ -71,27 +76,75 @@ def apply(data: bytearray, source: bytes, entries: dict[int, str]) -> tuple[int,
     return len(changes), warnings
 
 
-def select_entries(combined: dict[int, str], protected: list[dict]) -> dict[int, str]:
+def select_entries(combined: dict[int, str], protected: list[dict], *, offsets: set[int] | None = None) -> dict[int, str]:
     """Only protected, exact last-wins values can reach this table."""
     entries = {}
     for item in protected:
         offset = int(str(item['offset']), 0)
-        if BASE <= offset < BASE + COUNT * STRIDE:
+        if BASE <= offset < BASE + COUNT * STRIDE and (offsets is None or offset in offsets):
             if combined.get(offset) != item['expected']:
                 raise ValueError(f'Valeur protégée incohérente : 0x{offset:X}')
             entries[offset] = item['expected']
+    if offsets is not None:
+        missing = (combined.keys() & offsets) - entries.keys()
+        if missing:
+            raise ValueError(f'Valeur non protégée : 0x{min(missing):X}')
     return entries
+
+
+def lot_offsets(lots: list[str]) -> set[int]:
+    """Charge les listes contractuelles, jamais une plage ni un skip-existing."""
+    allowed = {'ES-060', 'ES-061', 'ES-062', 'ES-063'}
+    if not lots or not set(lots) <= allowed:
+        raise ValueError('Lot espèces attendu : ES-060 à ES-063')
+    manifests = json.loads((ROOT / 'docs/analysis/es/lots.json').read_text())
+    selected = [lot for lot in manifests if lot['id'] in lots]
+    if {lot['id'] for lot in selected} != set(lots):
+        raise ValueError('Contrat de lot absent')
+    offsets = {int(o, 16) for lot in selected for o in lot['offsets']}
+    if any(not BASE <= o < BASE + COUNT * STRIDE or (o - BASE) % STRIDE for o in offsets):
+        raise ValueError('Contrat hors table vivante')
+    return offsets
+
+
+def audit(source: bytes, offsets: set[int]) -> list[dict]:
+    """Reconstruit les noms EN et IDs de table depuis la ROM authentifiée."""
+    apply(bytearray(source), source, {})
+    rows = []
+    for offset in sorted(offsets):
+        if not BASE <= offset < BASE + COUNT * STRIDE or (offset - BASE) % STRIDE:
+            raise ValueError('Adresse hors table vivante')
+        cell = source[offset:offset + STRIDE]
+        if 0xFF not in cell:
+            raise ValueError('Cellule sans terminateur')
+        raw = cell[:cell.index(0xFF)]
+        if any(b in (0xFC, 0xFD, 0xF8, 0xF9, 0xF7, 0xFA, 0xFB, 0xFE) for b in raw):
+            raise ValueError('Commande inattendue dans un nom EN')
+        rows.append({'offset': f'0x{offset:08X}', 'table_id': (offset - BASE) // STRIDE,
+                     'english': ''.join(BYTE_TO_CHAR.get(b, f'<0x{b:02X}>') for b in raw),
+                     'preimage': cell.hex()})
+    return rows
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--rom', type=Path, required=True)
+    parser.add_argument('--rom', type=Path)
+    parser.add_argument('--lot', action='append', choices=['ES-060', 'ES-061', 'ES-062', 'ES-063'])
+    parser.add_argument('--audit', action='store_true', help='JSON EN vivant sur stdout, aucune écriture')
+    parser.add_argument('--strict', action='store_true', help='Refuser atomiquement tout nom trop long')
     args = parser.parse_args()
+    offsets = lot_offsets(args.lot or ['ES-060', 'ES-061', 'ES-062', 'ES-063'])
+    source = (ROOT / 'input/roms/englishrom.gba').read_bytes()
+    if args.audit:
+        print(json.dumps(audit(source, offsets), ensure_ascii=False, indent=2))
+        return 0
+    if args.rom is None:
+        parser.error('--rom requis hors --audit')
     combined = _parse_combined(ROOT / 'languages/es-maint/combined_es-maint.txt')
     manifest = yaml.safe_load((ROOT / 'languages/es-maint/protected_entries.yaml').read_text(encoding='utf-8'))
-    entries = select_entries(combined, manifest['entries'])
+    entries = select_entries(combined, manifest['entries'], offsets=offsets)
     data = bytearray(args.rom.read_bytes())
-    count, warnings = apply(data, (ROOT / 'input/roms/englishrom.gba').read_bytes(), entries)
+    count, warnings = apply(data, source, entries, strict=args.strict or bool(args.lot))
     for warning in warnings:
         print('WARN ' + warning, file=sys.stderr)
     if count:
