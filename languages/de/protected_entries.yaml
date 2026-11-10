@@ -23,6 +23,12 @@
 #
 # Voir docs/20_TRANSLATION_PRESERVATION.md §7.
 entries:
+- offset: '0x1FA14C2'
+  name: 'B-1025 Antisis, buffer masculin guy'
+  expected: 'Kerl'
+- offset: '0x1F99AD3'
+  name: 'B-1025 Seaport, formule de politesse féminine miss'
+  expected: 'meine Dame'
 - offset: '0xA48D75'
   name: 'B-672 règlement de la facture, deux lignes sans défilement'
   expected: 'Möchten Sie die Rechnung\nbezahlen?'
