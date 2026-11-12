@@ -4142,3 +4142,608 @@ entries:
   - offset: "0x3E8EEF"
     name: "HI-05 F-697"
     expected: "Haan"
+
+  # HI-04 — F-696
+  - offset: '0x3D5D96'
+    name: HI-04 item_description
+    expected: 'Pokemon ke liye poshak pey.\nEk Pokemon ka mool\nHamlaa badhaataa hai.'
+  - offset: '0x3D5DE5'
+    name: HI-04 item_description
+    expected: 'Pokemon ke liye poshak pey.\nEk Pokemon ki mool\nRakshaa badhaataa hai.'
+  - offset: '0x3D5E35'
+    name: HI-04 item_description
+    expected: 'Pokemon ke liye poshak pey.\nEk Pokemon ki mool\nRaftaar badhaataa hai.'
+  - offset: '0x3D5E83'
+    name: HI-04 item_description
+    expected: 'Pokemon ke liye poshak pey.\nEk Pokemon ka mool\nSp. ATK badhaataa hai.'
+  - offset: '0x3D5ED3'
+    name: HI-04 item_description
+    expected: 'Urjaa se bhari mithai.\nEk Pokemon ka Star\nek badhaati hai.'
+  - offset: '0x3D5F20'
+    name: HI-04 item_description
+    expected: 'Ek Pokemon ki chuni Chaal ke\nadhiktam PP thode badhe.'
+  - offset: '0x3D5F63'
+    name: HI-04 item_description
+    expected: 'Pokemon ke liye poshak pey.\nEk Pokemon ki mool\nSp. DEF badhaataa hai.'
+  - offset: '0x3D5FB3'
+    name: HI-04 item_description
+    expected: 'Ek Pokemon ki chuni Chaal ke\nPP ko adhiktam seemaa tak\nbadhaataa hai.'
+  - offset: '0x3D5FFA'
+    name: HI-04 item_description
+    expected: 'Istemaal ke baad paanch baari\ntak dal ke Pokemon ke aankde\nghatne se roktaa hai.'
+  - offset: '0x3D604D'
+    name: HI-04 item_description
+    expected: 'Ladaai mein Marm-vaar ki\nsambhaavnaa badhe. Pokemon ko\nvaapas bulaane par asar mite.'
+  - offset: '0x3D624F'
+    name: HI-04 item_description
+    expected: 'Ek pyaari gudiyaa.\nKisi bhi jangli Pokemon ki\nladaai se bachne ke liye.'
+  - offset: '0x3D6297'
+    name: HI-04 item_description
+    expected: 'Ek aakarshak vastu.\nKisi bhi jangli Pokemon ki\nladaai se bachne ke liye.'
+  - offset: '0x3D62DF'
+    name: HI-04 item_description
+    expected: 'Kamzor jangli Pokemon ko\n200 kadam tak door rakhe.'
+  - offset: '0x3D6318'
+    name: HI-04 item_description
+    expected: 'Kamzor jangli Pokemon ko\n250 kadam tak door rakhe.'
+  - offset: '0x3D6351'
+    name: HI-04 item_description
+    expected: 'Lambi, tikaaoo rassi.\nGufaa yaa kaalkothri se turant\nnikalne ke liye istemaal karo.'
+  - offset: '0x3D639C'
+    name: HI-04 item_description
+    expected: 'Kamzor jangli Pokemon ko\n100 kadam tak door rakhe.'
+  - offset: '0x3D63D5'
+    name: HI-04 item_description
+    expected: 'Kuchh Pokemon ka vikaas\nkaraanevaalaa anokhaa patthar.\nSooraj jaisaa laal hai.'
+  - offset: '0x3D642D'
+    name: HI-04 item_description
+    expected: 'Kuchh Pokemon ka vikaas\nkaraanevaalaa anokhaa patthar.\nRaat ke aakaash jaisaa kaalaa.'
+  - offset: '0x3D648D'
+    name: HI-04 item_description
+    expected: 'Kuchh Pokemon ka vikaas\nkaraanevaalaa anokhaa patthar.\nIskaa rang naarangi hai.'
+  - offset: '0x3D64E2'
+    name: HI-04 item_description
+    expected: 'Kuchh Pokemon ka vikaas\nkaraanevaalaa anokhaa patthar.\nIs par bijli ka nishaan hai.'
+  - offset: '0x3D653F'
+    name: HI-04 item_description
+    expected: 'Kuchh Pokemon ka vikaas\nkaraanevaalaa anokhaa patthar.\nSaaf, halkaa neelaa hai.'
+  - offset: '0x3D6598'
+    name: HI-04 item_description
+    expected: 'Kuchh Pokemon ka vikaas\nkaraanevaalaa anokhaa patthar.\nIs par patte ka nishaan hai.'
+  - offset: '0x3D65EE'
+    name: HI-04 item_description
+    expected: 'Chhotaa, durlabh kukurmuttaa.\nKuchh logon ko yah\nkaafi pasand hai.'
+  - offset: '0x3D6633'
+    name: HI-04 item_description
+    expected: 'Badaa, durlabh kukurmuttaa.\nKuchh logon ko yah\nbahut pasand hai.'
+  - offset: '0x3D6677'
+    name: HI-04 item_description
+    expected: 'Chhotaa-sa moti, chaandi ke\nsundar rang mein chamkataa hai.\nKam daam mein biktaa hai.'
+  - offset: '0x3D66D0'
+    name: HI-04 item_description
+    expected: 'Kaafi badaa moti, chaandi ke\nsundar rang mein chamkataa hai.\nOonche daam mein biktaa hai.'
+  - offset: '0x3D672C'
+    name: HI-04 item_description
+    expected: 'Sundar laal ret, chhoone mein\ndheeli aur reshmi hai.\nOonche daam mein bikti hai.'
+  - offset: '0x3D6778'
+    name: HI-04 item_description
+    expected: 'Sundar ratn ka tukdaa,\nlaal rang mein chamkataa hai.\nOonche daam mein biktaa hai.'
+  - offset: '0x3D67CE'
+    name: HI-04 item_description
+    expected: 'Shuddh sone ki dali,\ntez chamak chhodti hai.\nOonche daam mein bikti hai.'
+  - offset: '0x3D6825'
+    name: HI-04 item_description
+    expected: 'Dil ke aakaar ka sundar,\nati durlabh shalk. Indradhanush\nke rangon mein dheeme chamke.'
+  - offset: '0x3D6887'
+    name: HI-04 item_description
+    expected: 'Pyaare Zigzagoon ki chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D68D8'
+    name: HI-04 item_description
+    expected: 'Pyaare Wingull ki chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D6927'
+    name: HI-04 item_description
+    expected: 'Pyaare Pikachu ki chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D6976'
+    name: HI-04 item_description
+    expected: 'Pyaare Magnemite ki chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D69C7'
+    name: HI-04 item_description
+    expected: 'Pyaare Slakoth ki chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D6A16'
+    name: HI-04 item_description
+    expected: 'Pyaare Wailmer ki chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D6A65'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ke liye\nMail. Is par ise pakadnevaale\nPokemon ki chhaap hogi.'
+  - offset: '0x3D6AC0'
+    name: HI-04 item_description
+    expected: 'Pyaare Duskull ki chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D6B0F'
+    name: HI-04 item_description
+    expected: 'Pyaare Bellossom ki chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D6B60'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ke liye\nMail. Is par ise pakadnevaale\nPokemon ki chhaap hogi.'
+  - offset: '0x3D6BBB'
+    name: HI-04 item_description
+    expected: 'Shaandaar, bhavya chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D6C13'
+    name: HI-04 item_description
+    expected: 'Teen pyaare Pokemon ki chhaap\nvaalaa Mail.\nPokemon ko pakdaane ke liye.'
+  - offset: '0x3D6C6B'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ka\nlakvaa ladaai mein theek kare.'
+  - offset: '0x3D6CB0'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ko\nladaai mein neend se jagaaye.'
+  - offset: '0x3D6CEE'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ka\nzahar ladaai mein door kare.'
+  - offset: '0x3D6D30'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ki\njalan ladaai mein theek kare.'
+  - offset: '0x3D6DB4'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ke\n10 PP ladaai mein lautaaye.'
+  - offset: '0x3D6DF8'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ke\n10 HP ladaai mein lautaaye.'
+  - offset: '0x3D6E3C'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ki\nuljhan ladaai mein door kare.'
+  - offset: '0x3D6E81'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ki har\nsthiti ladaai mein theek kare.'
+  - offset: '0x3D6F0C'
+    name: HI-04 item_description
+    expected: 'Pakdi vastu HP lautaaye par\nistemaal se uljhan ho sakti hai.'
+  - offset: '0x3D6F4C'
+    name: HI-04 item_description
+    expected: 'Pakdi vastu HP lautaaye par\nistemaal se uljhan ho sakti hai.'
+  - offset: '0x3D6F8C'
+    name: HI-04 item_description
+    expected: 'Pakdi vastu HP lautaaye par\nistemaal se uljhan ho sakti hai.'
+  - offset: '0x3D6FCC'
+    name: HI-04 item_description
+    expected: 'Pakdi vastu HP lautaaye par\nistemaal se uljhan ho sakti hai.'
+  - offset: '0x3D700C'
+    name: HI-04 item_description
+    expected: 'Pakdi vastu HP lautaaye par\nistemaal se uljhan ho sakti hai.'
+  - offset: '0x3D7524'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ka\nHamlaa sankat mein badhaaye.'
+  - offset: '0x3D7562'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ki\nRakshaa sankat mein badhaaye.'
+  - offset: '0x3D75A1'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ki\nRaftaar sankat mein badhaaye.'
+  - offset: '0x3D75DE'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ka\nSp. ATK sankat mein badhaaye.'
+  - offset: '0x3D761D'
+    name: HI-04 item_description
+    expected: 'Pakadnevaale Pokemon ki\nSp. DEF sankat mein badhaaye.'
+  - offset: '0x3D765C'
+    name: HI-04 item_description
+    expected: 'Sankat mein pakadnevaale ki\nMarm-vaar sambhaavnaa badhe.'
+  - offset: '0x3D76A1'
+    name: HI-04 item_description
+    expected: 'Sankat mein pakadnevaale ka\nek aankdaa bahut badhe.'
+  - offset: '0x3D76E0'
+    name: HI-04 item_description
+    expected: 'Peeskar chooran banaa sakte ho,\njo davaa ke kaam aaye.'
+  - offset: '0x3D771E'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nChakaachaundh se pratidvandvi\nka Nishaanaa ghate.'
+  - offset: '0x3D777C'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nLadaai mein ghate aankde\nlautaaye. Sirf ek baar chale.'
+  - offset: '0x3D77DF'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nVikaas badhaaye, par pakadne\npar Raftaar ghataaye.'
+  - offset: '0x3D783D'
+    name: HI-04 item_description
+    expected: 'Ise chaaloo karne par dal ke\nsabhi Pokemon ko ladaai se\nAnubhav ank milenge.'
+  - offset: '0x3D789F'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka halkaa,\ntez panjaa. Pakadnevaalaa\nshaayad pahle vaar kar sake.'
+  - offset: '0x3D7900'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki ghanti.\nMeethi dhun se pakadnevaalaa\nshaant aur dost banaa rahe.'
+  - offset: '0x3D7969'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nPakadnevaale ka moh door kare.\nSirf ek baar chale.'
+  - offset: '0x3D79C7'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nEk Chaal ki Taakat badhe, par\nsirf vahi Chaal chal sake.'
+  - offset: '0x3D7A22'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nNuksaan milne par pratidvandvi\nhichkichaa saktaa hai.'
+  - offset: '0x3D7A76'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka chaandi\nsaa chamkeelaa chooran.\nKeet Chaalon ki Taakat badhe.'
+  - offset: '0x3D7B36'
+    name: HI-04 item_description
+    expected: 'Pakdi hui vastu. Pokemon dal\nmein pahle ho to jangli\nPokemon door rahein.'
+  - offset: '0x3D7BE5'
+    name: HI-04 item_description
+    expected: 'Clamperl ko pakdaane ke liye\nchaandi-saa chamkeelaa daant.\nSp. ATK badhaataa hai.'
+  - offset: '0x3D7C45'
+    name: HI-04 item_description
+    expected: 'Clamperl ko pakdaane ke liye\nhalkaa gulaabi chamkataa shalk.\nSp. DEF badhaataa hai.'
+  - offset: '0x3D7CA4'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nPakadnevaalaa har jangli\nPokemon se zaroor bach nikle.'
+  - offset: '0x3D7D02'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nPakadnevaale Pokemon ka\nvikaas rok deti hai.'
+  - offset: '0x3D7D53'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nPakadnevaalaa shaayad vaar sah\nle aur sirf 1 HP bach jaaye.'
+  - offset: '0x3D7DB1'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ke liye\nkhushiyon se bharaa andaa.\nLadaai mein adhik Anubhav de.'
+  - offset: '0x3D7E17'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka lens.\nPakadnevaale ki Marm-vaar\nki sambhaavnaa badhaataa hai.'
+  - offset: '0x3D7E7A'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki\nkhaas dhaatu ki parat.\nIspaat Chaalon ki Taakat badhe.'
+  - offset: '0x3D7EDE'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nPakadnevaale ke HP ladaai\nmein dheere-dheere lautein.'
+  - offset: '0x3D7F37'
+    name: HI-04 item_description
+    expected: 'Motaa aur mazboot shalk.\nKoi Dragon Pokemon ise\npakde hue ho saktaa hai.'
+  - offset: '0x3D7F79'
+    name: HI-04 item_description
+    expected: 'Pikachu ko pakdaane ka golaa,\nhamle ke aankde badhe. Chhoone\nse jhatkaa lag saktaa hai.'
+  - offset: '0x3D7FD5'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki dheeli,\nreshmi ret. Zameen Chaalon ki\nTaakat badhaati hai.'
+  - offset: '0x3D8036'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ke liye\natoot patthar. Chattaan Chaalon\nki Taakat badhaataa hai.'
+  - offset: '0x3D8096'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ke liye\njeevan-bharaa beej. Ghaas\nChaalon ki Taakat badhe.'
+  - offset: '0x3D80FA'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka\nrahasyamay chashmaa. Andheraa\nChaalon ki Taakat badhe.'
+  - offset: '0x3D8158'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka pattaa.\nSankalp aur Ladaai Chaalon\nki Taakat badhaataa hai.'
+  - offset: '0x3D81B3'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka\ntaakatvar chumbak. Bijli\nChaalon ki Taakat badhe.'
+  - offset: '0x3D8214'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka aansoo\njaisaa ratn. Paani Chaalon\nki Taakat badhaataa hai.'
+  - offset: '0x3D8276'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki lambi,\ntez chonch. Udaan Chaalon ki\nTaakat badhaati hai.'
+  - offset: '0x3D82D6'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka chhotaa\nzahareelaa kaantaa. Zahar\nChaalon ki Taakat badhe.'
+  - offset: '0x3D833B'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki barf\njo garmi roke aur Barf\nChaalon ki Taakat badhaaye.'
+  - offset: '0x3D8397'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka ashubh,\ndaraavnaa taabeez. Bhoot\nChaalon ki Taakat badhe.'
+  - offset: '0x3D83EC'
+    name: HI-04 item_description
+    expected: 'Maansik shakti ka chammach,\nPokemon ko pakdaao. Maansik\nChaalon ki Taakat badhe.'
+  - offset: '0x3D844E'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ke liye\njalansheel eendhan. Aag\nChaalon ki Taakat badhe.'
+  - offset: '0x3D84AC'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka sakht,\ntez daant. Dragon Chaalon ki\nTaakat badhaataa hai.'
+  - offset: '0x3D850F'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ka\nshaandaar scarf. Saadhaaran\nChaalon ki Taakat badhe.'
+  - offset: '0x3D856E'
+    name: HI-04 item_description
+    expected: 'Har tarah ke data se bharaa\npaaradarshi yantra.\nSilph Co. ne banaayaa hai.'
+  - offset: '0x3D85BA'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nPratidvandvi par vaar se iske\nkuchh HP laut aate hain.'
+  - offset: '0x3D8616'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nPaani Chaalon ki Taakat\nthodi badhaati hai.'
+  - offset: '0x3D8669'
+    name: HI-04 item_description
+    expected: 'Pokemon ko pakdaane ki vastu.\nUlajhaati mahak se pratidvandvi\nka Nishaanaa thodaa ghate.'
+  - offset: '0x3D86C0'
+    name: HI-04 item_description
+    expected: 'Chansey ko pakdaane ke liye\ndastaanaa. Chansey ki Marm-vaar\nki sambhaavnaa badhaataa hai.'
+  - offset: '0x3D8709'
+    name: HI-04 item_description
+    expected: 'Ditto ko pakdaane ke liye\nbaareek, sakht chooran.\nDitto ki Rakshaa badhaataa hai.'
+  - offset: '0x3D8754'
+    name: HI-04 item_description
+    expected: 'Cubone yaa Marowak ko\npakdaane ki sakht haddi.\nHamlaa badhaati hai.'
+  - offset: '0x3D87AB'
+    name: HI-04 item_description
+    expected: 'Farfetch''d ko pakdaane ka leek.\nFarfetch''d ki Marm-vaar\nki sambhaavnaa badhaataa hai.'
+  - offset: '0x3D89D7'
+    name: HI-04 item_description
+    expected: 'Mudnevaali cycle, paidal se\nkam-se-kam dugni tez.'
+  - offset: '0x3D8ACC'
+    name: HI-04 item_description
+    expected: 'Puraani, tooti-phooti chhad.\nPaani ke paas istemaal karke\njangli Pokemon pakdo.'
+  - offset: '0x3D8B23'
+    name: HI-04 item_description
+    expected: 'Nayi, achchhi machhli ki chhad.\nPaani ke paas istemaal karke\njangli Pokemon pakdo.'
+  - offset: '0x3D8B7B'
+    name: HI-04 item_description
+    expected: 'Shaandaar, aadhunik chhad.\nPaani ke paas istemaal karke\njangli Pokemon pakdo.'
+  - offset: '0x3D8BD4'
+    name: HI-04 item_description
+    expected: 'West aur East Borrius ke\nbeech jalyaatraa ka ticket.\nIs par jahaaz ki tasveer hai.'
+  - offset: '0x3D8C8A'
+    name: HI-04 item_description
+    expected: 'Paani dene ka badhiyaa bartan.\nNaram mitti ki Berry ka\nachchhaa vikaas karaaye.'
+  - offset: '0x3D8D37'
+    name: HI-04 item_description
+    expected: 'Gahri raakh par chalte samay\njvaalaamukhi ki raakh apne aap\njamaa karne ka thailaa.'
+  - offset: '0x3D8D85'
+    name: HI-04 item_description
+    expected: 'MAUVILLE CITY ke neeche\nbane NEW MAUVILLE ki\nchaabi.'
+  - offset: '0x3D8E68'
+    name: HI-04 item_description
+    expected: 'DEVON CORPORATION ke\nPRESIDENT se STEVEN ke liye\nek behad zaroori chitthi.'
+  - offset: '0x3D8EBD'
+    name: HI-04 item_description
+    expected: 'Door dakshini dweep tak\nnaav se jaane ka ticket.\nIs par dweep ki tasveer hai.'
+  - offset: '0x3D8F2A'
+    name: HI-04 item_description
+    expected: 'Laal chamaktaa golaa.\nKahte hain ismein praacheen\nkaal ki adbhut shakti hai.'
+  - offset: '0x3D8F7F'
+    name: HI-04 item_description
+    expected: 'Neelaa chamaktaa golaa.\nKahte hain ismein praacheen\nkaal ki adbhut shakti hai.'
+  - offset: '0x3D9025'
+    name: HI-04 item_description
+    expected: 'Surakshaa ka chashmaa.\nTrainer ko registaan ki ret\nki aandhi mein bhi chalne de.'
+  - offset: '0x3D9083'
+    name: HI-04 item_description
+    expected: 'Bahut pahle antariksh se\nCrater Town mein gire\nulkaapind ka tukdaa.\n'
+  - offset: '0x3D90D7'
+    name: HI-04 item_description
+    expected: 'Thundercap Mt. mein\nShadows ki bijli ki baadhaa\nhataanevaali chaabi.'
+  - offset: '0x3D9139'
+    name: HI-04 item_description
+    expected: 'Card jaisi chaabi, Shadows ke\nadde mein star 2 ki anumati\nvaale darvaaze kholti hai.'
+  - offset: '0x3D919B'
+    name: HI-04 item_description
+    expected: 'Card jaisi chaabi, Shadows ke\nadde mein star 3 ki anumati\nvaale darvaaze kholti hai.'
+  - offset: '0x3D91FD'
+    name: HI-04 item_description
+    expected: 'Card jaisi chaabi, Shadows ke\nadde mein star 1 ki anumati\nvaale darvaaze kholti hai.'
+  - offset: '0x3D925F'
+    name: HI-04 item_description
+    expected: 'ABANDONED SHIP ka bhandaar\nkholne ki chaabi. Puraani hai,\naasaani se toot sakti hai.'
+  - offset: '0x3D92BF'
+    name: HI-04 item_description
+    expected: 'Samudra tal ke praacheen\nPokemon ka jeevaashm. Jaise\npaudhe ki jad ka tukdaa.'
+  - offset: '0x3D931A'
+    name: HI-04 item_description
+    expected: 'Samudra tal ke praacheen\nPokemon ka jeevaashm. Panje ka\nhissaa lagtaa hai.'
+  - offset: '0x3D936F'
+    name: HI-04 item_description
+    expected: 'Devon Corp. ka banaayaa scope,\njo adrishya Pokemon ki\nmaujoodgi ka sanket detaa hai.'
+  - offset: '0x3DA7D1'
+    name: HI-04 item_description
+    expected: 'Bellin Town ke Pokemon Mart\nse Prof. Log ko pahunchaane\nke liye parcel.'
+  - offset: '0x3DA866'
+    name: HI-04 item_description
+    expected: 'Antisis City Sewers mein\nmile maile moze.'
+  - offset: '0x3DA8B4'
+    name: HI-04 item_description
+    expected: 'Tumhaare pratidvandvi ke liye\nPokedex vaalaa packet.'
+  - offset: '0x3DA907'
+    name: HI-04 item_description
+    expected: 'Mega Stone pakadnevaale\nPokemon ko ladaai mein Mega\nEvolve karaane ki angoothi.'
+  - offset: '0x3DA95A'
+    name: HI-04 item_description
+    expected: 'Amber ka saaf, laal-sa tukdaa.\nIsmein praacheen Pokemon ke\njeen hain.'
+  - offset: '0x3DA9BB'
+    name: HI-04 item_description
+    expected: 'Card-chaabi, The Shadow mein\nstar 1 ke darvaaze khole.'
+  - offset: '0x3DAA64'
+    name: HI-04 item_description
+    expected: 'Samudra tal ke praacheen\nPokemon ka jeevaashm. Seep ka\nhissaa lagtaa hai.'
+  - offset: '0x3DAABD'
+    name: HI-04 item_description
+    expected: 'Samudra tal ke praacheen\nPokemon ka jeevaashm. Khol ka\nhissaa lagtaa hai.'
+  - offset: '0x3DAB9F'
+    name: HI-04 item_description
+    expected: 'Suvidhaajanak nakshaa, kabhi\nbhi dekh sakte ho. Tumhaari\nmaujoodaa jagah bhi dikhaaye.'
+  - offset: '0x3DABF7'
+    name: HI-04 item_description
+    expected: 'Ladaai chaahnevaale Trainer\ndikhaane ka yantra. Chalte\nsamay iski battery bharti hai.'
+  - offset: '0x3DACA5'
+    name: HI-04 item_description
+    expected: 'TM aur HM rakhne ka dibbaa.\nCube ke zaroori vastuon\nvaale hisse mein rakhaa hai.'
+  - offset: '0x3DAD01'
+    name: HI-04 item_description
+    expected: 'Berry rakhne ki thaili.\nCube ke zaroori vastuon\nvaale hisse mein rakhi hai.'
+  - offset: '0x3DAF52'
+    name: HI-04 item_description
+    expected: 'BERRY CRUSHER se bane BERRY\nPOWDER ko rakhne ka martabaan.'
+  - offset: '0x3E7F35'
+    name: HI-04 easy_chat
+    expected: 'Pakad liyaa'
+  - offset: '0x3E7F3C'
+    name: HI-04 easy_chat
+    expected: 'Adlaa-badli'
+  - offset: '0x3E7F4B'
+    name: HI-04 easy_chat
+    expected: 'Vikaas karo'
+  - offset: '0x3E7F52'
+    name: HI-04 easy_chat
+    expected: 'Vishvakosh'
+  - offset: '0x3E7F5F'
+    name: HI-04 easy_chat
+    expected: 'Svabhaav'
+  - offset: '0x3E7F66'
+    name: HI-04 easy_chat
+    expected: 'Kendra'
+  - offset: '0x3E7F71'
+    name: HI-04 easy_chat
+    expected: 'Jod'
+  - offset: '0x3E7F76'
+    name: HI-04 easy_chat
+    expected: 'Kshamtaa'
+  - offset: '0x3E7F8A'
+    name: HI-04 easy_chat
+    expected: 'Sanskaran'
+  - offset: '0x3E7F92'
+    name: HI-04 easy_chat
+    expected: 'PokeNav'
+  - offset: '0x3E7F9A'
+    name: HI-04 easy_chat
+    expected: 'Pokemon'
+  - offset: '0x3E7FA6'
+    name: HI-04 easy_chat
+    expected: 'Pokedex'
+  - offset: '0x3E7FB3'
+    name: HI-04 easy_chat
+    expected: 'Star'
+  - offset: '0x3E7FBD'
+    name: HI-04 easy_chat
+    expected: 'Haraa'
+  - offset: '0x3E7FC7'
+    name: HI-04 easy_chat
+    expected: 'Lapat'
+  - offset: '0x3E7FD2'
+    name: HI-04 easy_chat
+    expected: 'Pattaa'
+  - offset: '0x3E8160'
+    name: HI-04 easy_chat
+    expected: 'Rang'
+  - offset: '0x3E8166'
+    name: HI-04 easy_chat
+    expected: 'Alag rang'
+  - offset: '0x3E8171'
+    name: HI-04 easy_chat
+    expected: 'Chattaan'
+  - offset: '0x3E8176'
+    name: HI-04 easy_chat
+    expected: 'Sundar'
+  - offset: '0x3E8180'
+    name: HI-04 easy_chat
+    expected: 'Sundartaa'
+  - offset: '0x3E8190'
+    name: HI-04 easy_chat
+    expected: 'Maansik'
+  - offset: '0x3E81A5'
+    name: HI-04 easy_chat
+    expected: 'Ladaai'
+  - offset: '0x3E81B9'
+    name: HI-04 easy_chat
+    expected: 'Chatur'
+  - offset: '0x3E81BF'
+    name: HI-04 easy_chat
+    expected: 'Chaturaai'
+  - offset: '0x3E81D5'
+    name: HI-04 easy_chat
+    expected: 'Shaandaar'
+  - offset: '0x3E81DA'
+    name: HI-04 easy_chat
+    expected: 'Shaan'
+  - offset: '0x3E81F0'
+    name: HI-04 easy_chat
+    expected: 'Pyaaraa'
+  - offset: '0x3E81F5'
+    name: HI-04 easy_chat
+    expected: 'Pyaaraapan'
+  - offset: '0x3E8212'
+    name: HI-04 easy_chat
+    expected: 'Ghaas'
+  - offset: '0x3E822B'
+    name: HI-04 easy_chat
+    expected: 'Bhoot'
+  - offset: '0x3E8231'
+    name: HI-04 easy_chat
+    expected: 'Barf'
+  - offset: '0x3E8263'
+    name: HI-04 easy_chat
+    expected: 'Zameen'
+  - offset: '0x3E82DB'
+    name: HI-04 easy_chat
+    expected: 'Prakaar'
+  - offset: '0x3E82E0'
+    name: HI-04 easy_chat
+    expected: 'Mazboot'
+  - offset: '0x3E82E6'
+    name: HI-04 easy_chat
+    expected: 'Mazbooti'
+  - offset: '0x3E831E'
+    name: HI-04 easy_chat
+    expected: 'Bijli'
+  - offset: '0x3E833D'
+    name: HI-04 easy_chat
+    expected: 'Zahar'
+  - offset: '0x3E838F'
+    name: HI-04 easy_chat
+    expected: 'Saadhaaran'
+  - offset: '0x3E8396'
+    name: HI-04 easy_chat
+    expected: 'Ispaat'
+  - offset: '0x3E83B9'
+    name: HI-04 easy_chat
+    expected: 'Chamak'
+  - offset: '0x3E83BF'
+    name: HI-04 easy_chat
+    expected: 'Udaan'
+  - offset: '0x3E8457'
+    name: HI-04 easy_chat
+    expected: 'Aag'
+  - offset: '0x3E8483'
+    name: HI-04 easy_chat
+    expected: 'Paani'
+  - offset: '0x3E8494'
+    name: HI-04 easy_chat
+    expected: 'Keet'
+  - offset: '0x3E84BF'
+    name: HI-04 easy_chat
+    expected: 'Namoonaa'
+  - offset: '0x3E8A32'
+    name: HI-04 easy_chat
+    expected: 'Tay karo'
+  - offset: '0x3E8A39'
+    name: HI-04 easy_chat
+    expected: 'Mujhe jitaao'
+  - offset: '0x3E8A44'
+    name: HI-04 easy_chat
+    expected: 'Jeet'
+  - offset: '0x3E8A51'
+    name: HI-04 easy_chat
+    expected: 'Jeetoon to'
+  - offset: '0x3E8A5A'
+    name: HI-04 easy_chat
+    expected: 'Jab jeetoon'
+  - offset: '0x3E8A65'
+    name: HI-04 easy_chat
+    expected: 'Jeet nahin'
+  - offset: '0x3E8A6F'
+    name: HI-04 easy_chat
+    expected: 'Jeet sambhav'
+  - offset: '0x3E8A77'
+    name: HI-04 easy_chat
+    expected: 'Bejod'
+  - offset: '0x3E8A80'
+    name: HI-04 easy_chat
+    expected: 'Hauslaa'
+  - offset: '0x3E8A87'
+    name: HI-04 easy_chat
+    expected: 'Tay huaa'
+  - offset: '0x3E8A8F'
+    name: HI-04 easy_chat
+    expected: 'Turup pattaa'
+  - offset: '0x3E8A9A'
+    name: HI-04 easy_chat
+    expected: 'Yah lo'

@@ -26,7 +26,9 @@ void run(void) {
         results[n * 4 + 2] = lines;
         results[n * 4 + 3] = length + 1;
         if (width > (int)params[3 + n * 3] || lines != params[4 + n * 3]
-            || lines > 3 || length == 512) {
+            /* Un FE terminal conserve une quatrième ligne strictement vide. */
+            || lines > 4 || (lines == 4 && text[length - 1] != 0xfe)
+            || length == 512) {
             *(volatile u32 *)0x202f000 = 0xbad;
             *(volatile u32 *)0x202f004 = n;
             for (;;) {}

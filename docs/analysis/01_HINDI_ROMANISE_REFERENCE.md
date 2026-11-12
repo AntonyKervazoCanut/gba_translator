@@ -1,6 +1,6 @@
 # Hindi romanisé — référence HI-LATIN-1
 
-Version **1.4.0**, 12 novembre 2026, extensions HI-01 à HI-05 de D-692, suite de [A-665](audit_langue_indie.md).
+Version **1.5.0**, 12 novembre 2026, extensions HI-01 à HI-05 de D-692, suite de [A-665](audit_langue_indie.md).
 La version 1.2.0 réunit les neuf termes de HI-01 et les 41 termes de HI-02
 sans changer les graphies 1.0.0.
 Les noms de modes de liaison, classes Agent/Idol/ACE TRAINER/Nurse/Skier et
@@ -9,7 +9,7 @@ formes électroménagères de Rotom sont conservés comme libellés EN éditoria
 Applicable à **HI-01 à HI-64**, code technique `indie`. Cette convention éditoriale
 unique prime sur les anciennes seeds ; elle ne revendique aucune homologation.
 Le [glossaire machine versionné](../../languages/indie/data/glossary_v1.json)
-contient 648 entrées EN → HI, leur domaine, forme courte et provenance. Il n'est
+contient 686 entrées EN → HI, leur domaine, forme courte et provenance. Il n'est
 pas injecté automatiquement dans le jeu. Le livrable initial D-692 ne
 modifiait aucun `combined_*`, manifeste, patch, police ou rendu ; les lots
 d'application sont documentés séparément.
@@ -234,3 +234,7 @@ et Actions. Les graphies existantes restent inchangées ; les onomatopées
 EN conservées sont identifiées `editorial-retained-en`. Les formes verbales
 sont des fragments lexicaux combinables, pas des attributions de genre à un
 personnage. Voir [le bilan HI-05](05_HINDI_HI05.md).
+
+Extension HI-04 : version cumulative 1.5.0, 38 termes supplémentaires
+(lexique Easy Chat, vikaas, aankdaa, Mail), sans modifier les termes HI-05
+ni les formes précédentes. Voir [le bilan HI-04](04_HINDI_HI04.md).

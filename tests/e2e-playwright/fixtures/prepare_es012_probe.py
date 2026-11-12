@@ -34,7 +34,7 @@ def prepare(destination: Path, report: Path, selected: int) -> None:
     params = [len(records), selected]
     for record in records:
         params.extend([0x8000000 + int(record['references'][0], 16),
-                       record['budget_px'], len(record['texte'].splitlines())])
+                       record['budget_px'], len(record['texte'].split('\n'))])
     lua = f'''
 local frames=0
 callbacks:add('frame', function()
