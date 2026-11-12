@@ -1,6 +1,6 @@
 # Hindi romanisé — référence HI-LATIN-1
 
-Version **1.2.0**, 6 novembre 2026, extensions HI-01 et HI-02 de D-692, suite de [A-665](audit_langue_indie.md).
+Version **1.4.0**, 12 novembre 2026, extensions HI-01 à HI-05 de D-692, suite de [A-665](audit_langue_indie.md).
 La version 1.2.0 réunit les neuf termes de HI-01 et les 41 termes de HI-02
 sans changer les graphies 1.0.0.
 Les noms de modes de liaison, classes Agent/Idol/ACE TRAINER/Nurse/Skier et
@@ -9,9 +9,10 @@ formes électroménagères de Rotom sont conservés comme libellés EN éditoria
 Applicable à **HI-01 à HI-64**, code technique `indie`. Cette convention éditoriale
 unique prime sur les anciennes seeds ; elle ne revendique aucune homologation.
 Le [glossaire machine versionné](../../languages/indie/data/glossary_v1.json)
-contient 189 entrées EN → HI, leur domaine, forme courte et provenance. Il n'est
-pas injecté automatiquement dans le jeu. Aucun `combined_*`, manifeste de
-protection, patch, police ou rendu n'est modifié par ce ticket.
+contient 648 entrées EN → HI, leur domaine, forme courte et provenance. Il n'est
+pas injecté automatiquement dans le jeu. Le livrable initial D-692 ne
+modifiait aucun `combined_*`, manifeste, patch, police ou rendu ; les lots
+d'application sont documentés séparément.
 
 Extension F-693 du 6 novembre 2026 : glossaire **1.2.0**, neuf termes communs
 ajoutés pour HI-01 ; convention HI-LATIN-1 inchangée. Voir
@@ -226,3 +227,10 @@ l'absence des artefacts privés EN/DE dans le worktree neuf ; après mise à
 disposition des artefacts locaux, la suite complète ci-dessus est verte.
 SHA-256 de la ROM FR de référence, inchangé avant/après les travaux :
 `74a0b3b13a1b02cebb1519c36df7552dfde8e6a383ff16e17ae46bbdd0830a6e`.
+
+Extension F-697 / HI-05 : version 1.4.0, lexèmes Easy Chat des groupes
+Combat, Salutations, Personnes, Voix, Discours, Connecteurs, Émotions, État
+et Actions. Les graphies existantes restent inchangées ; les onomatopées
+EN conservées sont identifiées `editorial-retained-en`. Les formes verbales
+sont des fragments lexicaux combinables, pas des attributions de genre à un
+personnage. Voir [le bilan HI-05](05_HINDI_HI05.md).
