@@ -18,7 +18,7 @@ native_name: Hindi romanisé
 builder_language: indie            # value passed to the generic builder --language
 status: in_progress                # complete | in_progress
 build: generic                     # dedicated (make build-fr) | generic (build_language.py)
-structured_text_patches: [batch_02, hi03, hi05, hi04]
+structured_text_patches: [batch_02, hi03, hi05, hi04, hi06]
 
 combined: languages/indie/combined_indie.txt
 critical: languages/indie/critical_strings_indie.txt   # optional; created when needed
@@ -74,3 +74,4 @@ patches:
   - hi03
   - hi05
   - hi04
+  - hi06
