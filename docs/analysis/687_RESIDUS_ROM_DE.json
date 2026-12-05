@@ -976,15 +976,15 @@
       }
     ],
     "persistant": true,
-    "de": null,
+    "de": "ist",
     "source_modified": false,
-    "decision": "patch séparé",
-    "motif": "Buffer verbal is : consommateur 0x1F1F9DC du lot B-679 omet FD02. Corriger ensemble ist/war, le placeholder et Sandslash ; aucune réédition hors lot ici.",
+    "decision": "corrigé par B-1029",
+    "motif": "Buffer verbal livré et protégé par B-1029 avec FD02 et Sandslash dans le dialogue commun ; commandes, pointeur vivant et rendu mGBA vérifiés.",
     "follow_up": "B-1029",
     "rom_checks": [
       {
         "site": "0x1E76D7B",
-        "hex": "dde7ff"
+        "hex": "dde7e8ff"
       }
     ]
   },
@@ -1004,15 +1004,15 @@
       }
     ],
     "persistant": true,
-    "de": null,
+    "de": "war",
     "source_modified": false,
-    "decision": "patch séparé",
-    "motif": "Buffer verbal was : consommateur 0x1F1F9DC du lot B-679 omet FD02. Corriger ensemble ist/war, le placeholder et Sandslash ; aucune réédition hors lot ici.",
+    "decision": "corrigé par B-1029",
+    "motif": "Buffer verbal livré et protégé par B-1029 avec FD02 et Sandslash dans le dialogue commun ; commandes, pointeur vivant et rendu mGBA vérifiés.",
     "follow_up": "B-1029",
     "rom_checks": [
       {
         "site": "0x1E76E95",
-        "hex": "ebd5e7ff"
+        "hex": "ebd5e6ff"
       }
     ]
   },

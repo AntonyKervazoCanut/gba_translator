@@ -121,3 +121,14 @@ def test_croagunk_descriptors_in_the_live_consumer():
         descriptor = encode(row['de'])[:-1]
         expanded = consumer.replace(b'\xfd\x03', descriptor)
         assert max(rendered_widths(expanded)) <= 192, row['offset']
+
+
+def test_archeologie_follow_up_is_integrated():
+    """Le bilan du lot suit les deux buffers livrés par le suivi B-1029."""
+    rows = {row['offset']: row for row in ROWS}
+    for offset, value in [('0x1F204FA', 'ist'), ('0x1F204FD', 'war')]:
+        row = rows[offset]
+        assert row['follow_up'] == 'B-1029'
+        assert row['decision'] == 'corrigé par B-1029'
+        assert row['de'] == value
+        assert bytes.fromhex(row['rom_checks'][0]['hex']) == encode(value)

@@ -515,6 +515,8 @@ de_only_rom_tests:
     - tests/unit/test_dialogues_01_de.py
     - tests/unit/test_dialogues_07_de.py
     - tests/unit/test_dialogues_09_de.py
+    - tests/unit/test_residus_rom_de.py
+    - tests/e2e-playwright/specs/de-residus-rom.spec.ts
 
 scope_guard:
   forbidden_prefixes:
