@@ -1,0 +1,1637 @@
+{
+  "ticket": "B-685",
+  "scope_count": 97,
+  "decisions": {
+    "déjà patché": 36,
+    "corrigé par B-1028": 52,
+    "nom officiel identique": 2,
+    "fragment graphique exclu": 7
+  },
+  "technical_child": "B-1028",
+  "child_report": "685_OBJETS_03_DE.json",
+  "entries": [
+    {
+      "offset": "0x87CE74",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Dream Ball",
+        "fr": null
+      },
+      "english_canonical": "Dream Ball",
+      "target": "Traumball",
+      "decision": "déjà patché",
+      "item_id": 631,
+      "encoded_bytes": 10,
+      "bag_pixels": 51,
+      "pickup_pixels": 160,
+      "source_name_hex": "bee6d9d5e100bcd5e0e0ffffff00",
+      "description_pointer_source": "0x8eb2c66"
+    },
+    {
+      "offset": "0x87CEA0",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Oval Charm",
+        "fr": null
+      },
+      "english_canonical": "Oval Charm",
+      "target": "Ovalpin",
+      "decision": "déjà patché",
+      "item_id": 632,
+      "encoded_bytes": 8,
+      "bag_pixels": 38,
+      "pickup_pixels": 147,
+      "source_name_hex": "c9ead5e000bddcd5e6e1ff000000",
+      "description_pointer_source": "0x8eb3737"
+    },
+    {
+      "offset": "0x87CECC",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Shiny Charm",
+        "fr": null
+      },
+      "english_canonical": "Shiny Charm",
+      "target": "Schillerpin",
+      "decision": "déjà patché",
+      "item_id": 633,
+      "encoded_bytes": 12,
+      "bag_pixels": 58,
+      "pickup_pixels": 167,
+      "source_name_hex": "cddcdde2ed00bddcd5e6e1ff0000",
+      "description_pointer_source": "0x8eb378e"
+    },
+    {
+      "offset": "0x87CEF8",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Burn Drive",
+        "fr": null
+      },
+      "english_canonical": "Burn Drive",
+      "target": "Flammenmodul",
+      "decision": "déjà patché",
+      "item_id": 634,
+      "encoded_bytes": 13,
+      "bag_pixels": 69,
+      "pickup_pixels": 178,
+      "source_name_hex": "bce9e6e200bee6ddead9ff000000",
+      "description_pointer_source": "0x8eb5007"
+    },
+    {
+      "offset": "0x87CF24",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Douse Drive",
+        "fr": null
+      },
+      "english_canonical": "Douse Drive",
+      "target": "Aquamodul",
+      "decision": "déjà patché",
+      "item_id": 635,
+      "encoded_bytes": 10,
+      "bag_pixels": 53,
+      "pickup_pixels": 162,
+      "source_name_hex": "bee3e9e7d900bee6ddead9ff0000",
+      "description_pointer_source": "0x8eb5057"
+    },
+    {
+      "offset": "0x87CF50",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Shock Drive",
+        "fr": null
+      },
+      "english_canonical": "Shock Drive",
+      "target": "Blitzmodul",
+      "decision": "déjà patché",
+      "item_id": 636,
+      "encoded_bytes": 11,
+      "bag_pixels": 55,
+      "pickup_pixels": 164,
+      "source_name_hex": "cddce3d7df00bee6ddead9ff0000",
+      "description_pointer_source": "0x8eb50a8"
+    },
+    {
+      "offset": "0x87CF7C",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Chill Drive",
+        "fr": null
+      },
+      "english_canonical": "Chill Drive",
+      "target": "Gefriermodul",
+      "decision": "déjà patché",
+      "item_id": 637,
+      "encoded_bytes": 13,
+      "bag_pixels": 66,
+      "pickup_pixels": 175,
+      "source_name_hex": "bddcdde0e000bee6ddead9ff0000",
+      "description_pointer_source": "0x8eb50fc"
+    },
+    {
+      "offset": "0x87CFA8",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Fist Memory",
+        "fr": null
+      },
+      "english_canonical": "Fist Memory",
+      "target": "Kampf-Disc",
+      "decision": "déjà patché",
+      "item_id": 638,
+      "encoded_bytes": 11,
+      "bag_pixels": 56,
+      "pickup_pixels": 165,
+      "source_name_hex": "c0dde7e800c7d9e1e3e6edffff00",
+      "description_pointer_source": "0x8eb514b"
+    },
+    {
+      "offset": "0x87CFD4",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Sky Memory",
+        "fr": null
+      },
+      "english_canonical": "Sky Memory",
+      "target": "Flug-Disc",
+      "decision": "déjà patché",
+      "item_id": 639,
+      "encoded_bytes": 10,
+      "bag_pixels": 50,
+      "pickup_pixels": 159,
+      "source_name_hex": "cddfed00c7d9e1e3e6edffe6ff00",
+      "description_pointer_source": "0x8eb51a4"
+    },
+    {
+      "offset": "0x87D000",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Toxic Memory",
+        "fr": null
+      },
+      "english_canonical": "Toxic Memory",
+      "target": "Gift-Disc",
+      "decision": "déjà patché",
+      "item_id": 640,
+      "encoded_bytes": 10,
+      "bag_pixels": 47,
+      "pickup_pixels": 156,
+      "source_name_hex": "cee3ecddd700c7d9e1e3e6edff00",
+      "description_pointer_source": "0x8eb51fb"
+    },
+    {
+      "offset": "0x87D02C",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Earth Memory",
+        "fr": null
+      },
+      "english_canonical": "Earth Memory",
+      "target": "Boden-Disc",
+      "decision": "déjà patché",
+      "item_id": 641,
+      "encoded_bytes": 11,
+      "bag_pixels": 56,
+      "pickup_pixels": 165,
+      "source_name_hex": "bfd5e6e8dc00c7d9e1e3e6edff00",
+      "description_pointer_source": "0x8eb5252"
+    },
+    {
+      "offset": "0x87D058",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Rock Memory",
+        "fr": null
+      },
+      "english_canonical": "Rock Memory",
+      "target": "Gesteins-Disc",
+      "decision": "déjà patché",
+      "item_id": 642,
+      "encoded_bytes": 14,
+      "bag_pixels": 69,
+      "pickup_pixels": 178,
+      "source_name_hex": "cce3d7df00c7d9e1e3e6edff0000",
+      "description_pointer_source": "0x8eb52a9"
+    },
+    {
+      "offset": "0x87D084",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Bug Memory",
+        "fr": null
+      },
+      "english_canonical": "Bug Memory",
+      "target": "Käfer-Disc",
+      "decision": "déjà patché",
+      "item_id": 643,
+      "encoded_bytes": 11,
+      "bag_pixels": 55,
+      "pickup_pixels": 164,
+      "source_name_hex": "bce9db00c7d9e1e3e6edff000000",
+      "description_pointer_source": "0x8eb52fe"
+    },
+    {
+      "offset": "0x87D0B0",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Ghost Memory",
+        "fr": null
+      },
+      "english_canonical": "Ghost Memory",
+      "target": "Geister-Disc",
+      "decision": "déjà patché",
+      "item_id": 644,
+      "encoded_bytes": 13,
+      "bag_pixels": 64,
+      "pickup_pixels": 173,
+      "source_name_hex": "c1dce3e7e800c7d9e1e3e6edff00",
+      "description_pointer_source": "0x8eb5352"
+    },
+    {
+      "offset": "0x87D0DC",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Steel Memory",
+        "fr": null
+      },
+      "english_canonical": "Steel Memory",
+      "target": "Stahl-Disc",
+      "decision": "déjà patché",
+      "item_id": 645,
+      "encoded_bytes": 11,
+      "bag_pixels": 55,
+      "pickup_pixels": 164,
+      "source_name_hex": "cde8d9d9e000c7d9e1e3e6edff00",
+      "description_pointer_source": "0x8eb53a8"
+    },
+    {
+      "offset": "0x87D108",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Fire Memory",
+        "fr": null
+      },
+      "english_canonical": "Fire Memory",
+      "target": "Feuer-Disc",
+      "decision": "déjà patché",
+      "item_id": 646,
+      "encoded_bytes": 11,
+      "bag_pixels": 56,
+      "pickup_pixels": 165,
+      "source_name_hex": "c0dde6d900c7d9e1e3e6edff0000",
+      "description_pointer_source": "0x8eb53fe"
+    },
+    {
+      "offset": "0x87D134",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Water Memory",
+        "fr": null
+      },
+      "english_canonical": "Water Memory",
+      "target": "Wasser-Disc",
+      "decision": "déjà patché",
+      "item_id": 647,
+      "encoded_bytes": 12,
+      "bag_pixels": 60,
+      "pickup_pixels": 169,
+      "source_name_hex": "d1d5e8d9e600c7d9e1e3e6edff00",
+      "description_pointer_source": "0x8eb5453"
+    },
+    {
+      "offset": "0x87D160",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Grass Memory",
+        "fr": null
+      },
+      "english_canonical": "Grass Memory",
+      "target": "Pflanzen-Disc",
+      "decision": "déjà patché",
+      "item_id": 648,
+      "encoded_bytes": 14,
+      "bag_pixels": 71,
+      "pickup_pixels": 180,
+      "source_name_hex": "c1e6d5e7e700c7d9e1e3e6edff00",
+      "description_pointer_source": "0x8eb54a9"
+    },
+    {
+      "offset": "0x87D18C",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Zap Memory",
+        "fr": null
+      },
+      "english_canonical": "Zap Memory",
+      "target": "Elektro-Disc",
+      "decision": "déjà patché",
+      "item_id": 649,
+      "encoded_bytes": 13,
+      "bag_pixels": 65,
+      "pickup_pixels": 174,
+      "source_name_hex": "d4d5e400c7d9e1e3e6edffe1ff00",
+      "description_pointer_source": "0x8eb54ff"
+    },
+    {
+      "offset": "0x87D1B8",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Psych Memory",
+        "fr": null
+      },
+      "english_canonical": "Psych Memory",
+      "target": "Psycho-Disc",
+      "decision": "déjà patché",
+      "item_id": 650,
+      "encoded_bytes": 12,
+      "bag_pixels": 62,
+      "pickup_pixels": 171,
+      "source_name_hex": "cae7edd7dc00c7d9e1e3e6edff00",
+      "description_pointer_source": "0x8eb5558"
+    },
+    {
+      "offset": "0x87D1E4",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Ice Memory",
+        "fr": null
+      },
+      "english_canonical": "Ice Memory",
+      "target": "Eis-Disc",
+      "decision": "déjà patché",
+      "item_id": 651,
+      "encoded_bytes": 9,
+      "bag_pixels": 42,
+      "pickup_pixels": 151,
+      "source_name_hex": "c3d7d900c7d9e1e3e6edff000000",
+      "description_pointer_source": "0x8eb55b0"
+    },
+    {
+      "offset": "0x87D210",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Draco Memory",
+        "fr": null
+      },
+      "english_canonical": "Draco Memory",
+      "target": "Drachen-Disc",
+      "decision": "déjà patché",
+      "item_id": 652,
+      "encoded_bytes": 13,
+      "bag_pixels": 67,
+      "pickup_pixels": 176,
+      "source_name_hex": "bee6d5d7e300c7d9e1e3e6edff00",
+      "description_pointer_source": "0x8eb5604"
+    },
+    {
+      "offset": "0x87D23C",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Dark Memory",
+        "fr": null
+      },
+      "english_canonical": "Dark Memory",
+      "target": "Unlicht-Disc",
+      "decision": "déjà patché",
+      "item_id": 653,
+      "encoded_bytes": 13,
+      "bag_pixels": 64,
+      "pickup_pixels": 173,
+      "source_name_hex": "bed5e6df00c7d9e1e3e6edff0000",
+      "description_pointer_source": "0x8eb565b"
+    },
+    {
+      "offset": "0x87D268",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Fairy Memory",
+        "fr": null
+      },
+      "english_canonical": "Fairy Memory",
+      "target": "Feen-Disc",
+      "decision": "déjà patché",
+      "item_id": 654,
+      "encoded_bytes": 10,
+      "bag_pixels": 50,
+      "pickup_pixels": 159,
+      "source_name_hex": "c0d5dde6ed00c7d9e1e3e6edff00",
+      "description_pointer_source": "0x8eb56b0"
+    },
+    {
+      "offset": "0x87D294",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Rainbow Wing",
+        "fr": null
+      },
+      "english_canonical": "Rainbow Wing",
+      "target": "Buntschwinge",
+      "decision": "déjà patché",
+      "item_id": 655,
+      "encoded_bytes": 13,
+      "bag_pixels": 66,
+      "pickup_pixels": 175,
+      "source_name_hex": "ccd5dde2d6e3eb00d1dde2dbff00",
+      "description_pointer_source": "0x8eb5706"
+    },
+    {
+      "offset": "0x87D2C0",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Silver Wing",
+        "fr": null
+      },
+      "english_canonical": "Silver Wing",
+      "target": "Silberflügel",
+      "decision": "déjà patché",
+      "item_id": 656,
+      "encoded_bytes": 13,
+      "bag_pixels": 65,
+      "pickup_pixels": 174,
+      "source_name_hex": "cddde0ead9e600d1dde2dbff0000",
+      "description_pointer_source": "0x8eb5730"
+    },
+    {
+      "offset": "0x87D2EC",
+      "corpus_last_wins": {
+        "de": "Necrosol",
+        "en": "N-Solarizer",
+        "fr": null
+      },
+      "english_canonical": "N-Solarizer",
+      "target": "Necrosol",
+      "decision": "corrigé par B-1028",
+      "item_id": 657,
+      "encoded_bytes": 9,
+      "bag_pixels": 45,
+      "pickup_pixels": 154,
+      "source_name_hex": "c8aecde3e0d5e6ddeed9e6ff0000",
+      "description_pointer_source": "0x8eb575a"
+    },
+    {
+      "offset": "0x87D318",
+      "corpus_last_wins": {
+        "de": "Necrolun",
+        "en": "N-Lunarizer",
+        "fr": null
+      },
+      "english_canonical": "N-Lunarizer",
+      "target": "Necrolun",
+      "decision": "corrigé par B-1028",
+      "item_id": 658,
+      "encoded_bytes": 9,
+      "bag_pixels": 45,
+      "pickup_pixels": 154,
+      "source_name_hex": "c8aec6e9e2d5e6ddeed9e6ff0000",
+      "description_pointer_source": "0x8eb5797"
+    },
+    {
+      "offset": "0x87D344",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Sun Flute",
+        "fr": null
+      },
+      "english_canonical": "Sun Flute",
+      "target": "Sonnenflöte",
+      "decision": "déjà patché",
+      "item_id": 659,
+      "encoded_bytes": 12,
+      "bag_pixels": 60,
+      "pickup_pixels": 169,
+      "source_name_hex": "cde9e200c0e0e9e8d9ff00000000",
+      "description_pointer_source": "0x8eb57d2"
+    },
+    {
+      "offset": "0x87D370",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Moon Flute",
+        "fr": null
+      },
+      "english_canonical": "Moon Flute",
+      "target": "Mondflöte",
+      "decision": "déjà patché",
+      "item_id": 660,
+      "encoded_bytes": 10,
+      "bag_pixels": 50,
+      "pickup_pixels": 159,
+      "source_name_hex": "c7e3e3e200c0e0e9e8d9ff000000",
+      "description_pointer_source": "0x8eb57d2"
+    },
+    {
+      "offset": "0x87D39C",
+      "corpus_last_wins": {
+        "de": "Lichtstein",
+        "en": "Light Stone",
+        "fr": null
+      },
+      "english_canonical": "Light Stone",
+      "target": "Lichtstein",
+      "decision": "corrigé par B-1028",
+      "item_id": 661,
+      "encoded_bytes": 11,
+      "bag_pixels": 52,
+      "pickup_pixels": 161,
+      "source_name_hex": "c6dddbdce800cde8e3e2d9ff0000",
+      "description_pointer_source": "0x8eb5827"
+    },
+    {
+      "offset": "0x87D3C8",
+      "corpus_last_wins": {
+        "de": "Dunkelstein",
+        "en": "Dark Stone",
+        "fr": null
+      },
+      "english_canonical": "Dark Stone",
+      "target": "Dunkelstein",
+      "decision": "corrigé par B-1028",
+      "item_id": 662,
+      "encoded_bytes": 12,
+      "bag_pixels": 58,
+      "pickup_pixels": 167,
+      "source_name_hex": "bed5e6df00cde8e3e2d9ff000000",
+      "description_pointer_source": "0x8eb5887"
+    },
+    {
+      "offset": "0x87D3F4",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Relic Copper",
+        "fr": null
+      },
+      "english_canonical": "Relic Copper",
+      "target": "Alter Heller",
+      "decision": "déjà patché",
+      "item_id": 663,
+      "encoded_bytes": 13,
+      "bag_pixels": 66,
+      "pickup_pixels": 175,
+      "source_name_hex": "ccd9e0ddd700bde3e4e4d9e6ff00",
+      "description_pointer_source": "0x8eb5a55"
+    },
+    {
+      "offset": "0x87D420",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Relic Silver",
+        "fr": null
+      },
+      "english_canonical": "Relic Silver",
+      "target": "Alter Taler",
+      "decision": "déjà patché",
+      "item_id": 664,
+      "encoded_bytes": 12,
+      "bag_pixels": 61,
+      "pickup_pixels": 170,
+      "source_name_hex": "ccd9e0ddd700cddde0ead9e6ff00",
+      "description_pointer_source": "0x8eb5a99"
+    },
+    {
+      "offset": "0x87D44C",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Relic Gold",
+        "fr": null
+      },
+      "english_canonical": "Relic Gold",
+      "target": "Alter Dukat",
+      "decision": "déjà patché",
+      "item_id": 665,
+      "encoded_bytes": 12,
+      "bag_pixels": 61,
+      "pickup_pixels": 170,
+      "source_name_hex": "ccd9e0ddd700c1e3e0d8ff000000",
+      "description_pointer_source": "0x8eb5add"
+    },
+    {
+      "offset": "0x87D478",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Relic Vase",
+        "fr": null
+      },
+      "english_canonical": "Relic Vase",
+      "target": "Alte Vase",
+      "decision": "déjà patché",
+      "item_id": 666,
+      "encoded_bytes": 10,
+      "bag_pixels": 51,
+      "pickup_pixels": 160,
+      "source_name_hex": "ccd9e0ddd700d0d5e7d9ff000000",
+      "description_pointer_source": "0x8eb5b1f"
+    },
+    {
+      "offset": "0x87D4A4",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Relic Band",
+        "fr": null
+      },
+      "english_canonical": "Relic Band",
+      "target": "Alter Reif",
+      "decision": "déjà patché",
+      "item_id": 667,
+      "encoded_bytes": 11,
+      "bag_pixels": 54,
+      "pickup_pixels": 163,
+      "source_name_hex": "ccd9e0ddd700bcd5e2d8ff000000",
+      "description_pointer_source": "0x8eb5b64"
+    },
+    {
+      "offset": "0x87D4D0",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Relic Statue",
+        "fr": null
+      },
+      "english_canonical": "Relic Statue",
+      "target": "Alte Statue",
+      "decision": "déjà patché",
+      "item_id": 668,
+      "encoded_bytes": 12,
+      "bag_pixels": 62,
+      "pickup_pixels": 171,
+      "source_name_hex": "ccd9e0ddd700cde8d5e8e9d9ff00",
+      "description_pointer_source": "0x8eb5bab"
+    },
+    {
+      "offset": "0x87D4FC",
+      "corpus_last_wins": {
+        "de": "Alte Krone",
+        "en": "Relic Crown",
+        "fr": null
+      },
+      "english_canonical": "Relic Crown",
+      "target": "Alte Krone",
+      "decision": "corrigé par B-1028",
+      "item_id": 669,
+      "encoded_bytes": 11,
+      "bag_pixels": 56,
+      "pickup_pixels": 165,
+      "source_name_hex": "ccd9e0ddd700bde6e3ebe2ff0000",
+      "description_pointer_source": "0x8eb5bf2"
+    },
+    {
+      "offset": "0x87D528",
+      "corpus_last_wins": {
+        "de": "Normium Z",
+        "en": "Normalium Z",
+        "fr": null
+      },
+      "english_canonical": "Normalium Z",
+      "target": "Normium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 670,
+      "encoded_bytes": 10,
+      "bag_pixels": 51,
+      "pickup_pixels": 160,
+      "source_name_hex": "c8e3e6e1d5e0dde9e100d4ff0000",
+      "description_pointer_source": "0x8eb6c11"
+    },
+    {
+      "offset": "0x87D554",
+      "corpus_last_wins": {
+        "de": "Battalium Z",
+        "en": "Fightinium Z",
+        "fr": null
+      },
+      "english_canonical": "Fightinium Z",
+      "target": "Battalium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 671,
+      "encoded_bytes": 12,
+      "bag_pixels": 61,
+      "pickup_pixels": 170,
+      "source_name_hex": "c0dddbdce8dde2dde9e100d4ff00",
+      "description_pointer_source": "0x8eb6c63"
+    },
+    {
+      "offset": "0x87D580",
+      "corpus_last_wins": {
+        "de": "Aerium Z",
+        "en": "Flyinium Z",
+        "fr": null
+      },
+      "english_canonical": "Flyinium Z",
+      "target": "Aerium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 672,
+      "encoded_bytes": 9,
+      "bag_pixels": 45,
+      "pickup_pixels": 154,
+      "source_name_hex": "c0e0eddde2dde9e100d4ff000000",
+      "description_pointer_source": "0x8eb6cb7"
+    },
+    {
+      "offset": "0x87D5AC",
+      "corpus_last_wins": {
+        "de": "Toxium Z",
+        "en": "Poisonium Z",
+        "fr": null
+      },
+      "english_canonical": "Poisonium Z",
+      "target": "Toxium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 673,
+      "encoded_bytes": 9,
+      "bag_pixels": 46,
+      "pickup_pixels": 155,
+      "source_name_hex": "cae3dde7e3e2dde9e100d4ff0000",
+      "description_pointer_source": "0x8eb6d09"
+    },
+    {
+      "offset": "0x87D5D8",
+      "corpus_last_wins": {
+        "de": "Terrium Z",
+        "en": "Groundium Z",
+        "fr": null
+      },
+      "english_canonical": "Groundium Z",
+      "target": "Terrium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 674,
+      "encoded_bytes": 10,
+      "bag_pixels": 50,
+      "pickup_pixels": 159,
+      "source_name_hex": "c1e6e3e9e2d8dde9e100d4ff0000",
+      "description_pointer_source": "0x8eb6d5b"
+    },
+    {
+      "offset": "0x87D604",
+      "corpus_last_wins": {
+        "de": "Petrium Z",
+        "en": "Rockium Z",
+        "fr": null
+      },
+      "english_canonical": "Rockium Z",
+      "target": "Petrium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 675,
+      "encoded_bytes": 10,
+      "bag_pixels": 50,
+      "pickup_pixels": 159,
+      "source_name_hex": "cce3d7dfdde9e100d4ffd4ff0000",
+      "description_pointer_source": "0x8eb6dad"
+    },
+    {
+      "offset": "0x87D630",
+      "corpus_last_wins": {
+        "de": "Insectium Z",
+        "en": "Buginium Z",
+        "fr": null
+      },
+      "english_canonical": "Buginium Z",
+      "target": "Insectium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 676,
+      "encoded_bytes": 12,
+      "bag_pixels": 61,
+      "pickup_pixels": 170,
+      "source_name_hex": "bce9dbdde2dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb6dfd"
+    },
+    {
+      "offset": "0x87D65C",
+      "corpus_last_wins": {
+        "de": "Phantomium Z",
+        "en": "Ghostium Z",
+        "fr": null
+      },
+      "english_canonical": "Ghostium Z",
+      "target": "Phantomium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 677,
+      "encoded_bytes": 13,
+      "bag_pixels": 68,
+      "pickup_pixels": 177,
+      "source_name_hex": "c1dce3e7e8dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb6e4c"
+    },
+    {
+      "offset": "0x87D688",
+      "corpus_last_wins": {
+        "de": "Metallium Z",
+        "en": "Steelium Z",
+        "fr": null
+      },
+      "english_canonical": "Steelium Z",
+      "target": "Metallium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 678,
+      "encoded_bytes": 12,
+      "bag_pixels": 61,
+      "pickup_pixels": 170,
+      "source_name_hex": "cde8d9d9e0dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb6e9d"
+    },
+    {
+      "offset": "0x87D6B4",
+      "corpus_last_wins": {
+        "de": "Pyrium Z",
+        "en": "Firium Z",
+        "fr": null
+      },
+      "english_canonical": "Firium Z",
+      "target": "Pyrium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 679,
+      "encoded_bytes": 9,
+      "bag_pixels": 45,
+      "pickup_pixels": 154,
+      "source_name_hex": "c0dde6dde9e100d4ff00d4ff0000",
+      "description_pointer_source": "0x8eb6eee"
+    },
+    {
+      "offset": "0x87D6E0",
+      "corpus_last_wins": {
+        "de": "Aquium Z",
+        "en": "Waterium Z",
+        "fr": null
+      },
+      "english_canonical": "Waterium Z",
+      "target": "Aquium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 680,
+      "encoded_bytes": 9,
+      "bag_pixels": 46,
+      "pickup_pixels": 155,
+      "source_name_hex": "d1d5e8d9e6dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb6f3e"
+    },
+    {
+      "offset": "0x87D70C",
+      "corpus_last_wins": {
+        "de": "Botanium Z",
+        "en": "Grassium Z",
+        "fr": null
+      },
+      "english_canonical": "Grassium Z",
+      "target": "Botanium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 681,
+      "encoded_bytes": 11,
+      "bag_pixels": 56,
+      "pickup_pixels": 165,
+      "source_name_hex": "c1e6d5e7e7dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb6f8f"
+    },
+    {
+      "offset": "0x87D738",
+      "corpus_last_wins": {
+        "de": "Voltium Z",
+        "en": "Electrium Z",
+        "fr": null
+      },
+      "english_canonical": "Electrium Z",
+      "target": "Voltium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 682,
+      "encoded_bytes": 10,
+      "bag_pixels": 50,
+      "pickup_pixels": 159,
+      "source_name_hex": "bfe0d9d7e8e6dde9e100d4ff0000",
+      "description_pointer_source": "0x8eb6fe0"
+    },
+    {
+      "offset": "0x87D764",
+      "corpus_last_wins": {
+        "de": "Psium Z",
+        "en": "Psychium Z",
+        "fr": null
+      },
+      "english_canonical": "Psychium Z",
+      "target": "Psium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 683,
+      "encoded_bytes": 8,
+      "bag_pixels": 39,
+      "pickup_pixels": 148,
+      "source_name_hex": "cae7edd7dcdde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb7034"
+    },
+    {
+      "offset": "0x87D790",
+      "corpus_last_wins": {
+        "de": "Glacium Z",
+        "en": "Icium Z",
+        "fr": null
+      },
+      "english_canonical": "Icium Z",
+      "target": "Glacium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 684,
+      "encoded_bytes": 10,
+      "bag_pixels": 51,
+      "pickup_pixels": 160,
+      "source_name_hex": "c3d7dde9e100d4ffe100d4ff0000",
+      "description_pointer_source": "0x8eb7087"
+    },
+    {
+      "offset": "0x87D7BC",
+      "corpus_last_wins": {
+        "de": "Dracium Z",
+        "en": "Dragonium Z",
+        "fr": null
+      },
+      "english_canonical": "Dragonium Z",
+      "target": "Dracium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 685,
+      "encoded_bytes": 10,
+      "bag_pixels": 51,
+      "pickup_pixels": 160,
+      "source_name_hex": "bee6d5dbe3e2dde9e100d4ff0000",
+      "description_pointer_source": "0x8eb70d6"
+    },
+    {
+      "offset": "0x87D7E8",
+      "corpus_last_wins": {
+        "de": "Noctium Z",
+        "en": "Darkinium Z",
+        "fr": null
+      },
+      "english_canonical": "Darkinium Z",
+      "target": "Noctium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 686,
+      "encoded_bytes": 10,
+      "bag_pixels": 51,
+      "pickup_pixels": 160,
+      "source_name_hex": "bed5e6dfdde2dde9e100d4ff0000",
+      "description_pointer_source": "0x8eb7128"
+    },
+    {
+      "offset": "0x87D814",
+      "corpus_last_wins": {
+        "de": "Sylphium Z",
+        "en": "Fairium Z",
+        "fr": null
+      },
+      "english_canonical": "Fairium Z",
+      "target": "Sylphium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 687,
+      "encoded_bytes": 11,
+      "bag_pixels": 57,
+      "pickup_pixels": 166,
+      "source_name_hex": "c0d5dde6dde9e100d4ffd4ff0000",
+      "description_pointer_source": "0x8eb7178"
+    },
+    {
+      "offset": "0x87D840",
+      "corpus_last_wins": {
+        "de": "A-Raichun. Z",
+        "en": "Alorichium Z",
+        "fr": null
+      },
+      "english_canonical": "Alorichium Z",
+      "target": "A-Raichun. Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 688,
+      "encoded_bytes": 13,
+      "bag_pixels": 68,
+      "pickup_pixels": 177,
+      "source_name_hex": "bbe0e3e6ddd7dcdde9e100d4ff00",
+      "description_pointer_source": "0x8eb71c9"
+    },
+    {
+      "offset": "0x87D86C",
+      "corpus_last_wins": {
+        "de": "Silvarron. Z",
+        "en": "Decidium Z",
+        "fr": null
+      },
+      "english_canonical": "Decidium Z",
+      "target": "Silvarron. Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 689,
+      "encoded_bytes": 13,
+      "bag_pixels": 65,
+      "pickup_pixels": 174,
+      "source_name_hex": "bed9d7ddd8dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb7226"
+    },
+    {
+      "offset": "0x87D898",
+      "corpus_last_wins": {
+        "de": "Evolium Z",
+        "en": "Eevium Z",
+        "fr": null
+      },
+      "english_canonical": "Eevium Z",
+      "target": "Evolium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 690,
+      "encoded_bytes": 10,
+      "bag_pixels": 51,
+      "pickup_pixels": 160,
+      "source_name_hex": "bfd9eadde9e100d4ff00d4ff0000",
+      "description_pointer_source": "0x8eb727f"
+    },
+    {
+      "offset": "0x87D8C4",
+      "corpus_last_wins": {
+        "de": "Fuegronium Z",
+        "en": "Incinium Z",
+        "fr": null
+      },
+      "english_canonical": "Incinium Z",
+      "target": "Fuegronium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 691,
+      "encoded_bytes": 13,
+      "bag_pixels": 68,
+      "pickup_pixels": 177,
+      "source_name_hex": "c3e2d7dde2dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb72d4"
+    },
+    {
+      "offset": "0x87D8F0",
+      "corpus_last_wins": {
+        "de": "Grandiras. Z",
+        "en": "Kommonium Z",
+        "fr": null
+      },
+      "english_canonical": "Kommonium Z",
+      "target": "Grandiras. Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 692,
+      "encoded_bytes": 13,
+      "bag_pixels": 65,
+      "pickup_pixels": 174,
+      "source_name_hex": "c5e3e1e1e3e2dde9e100d4ff0000",
+      "description_pointer_source": "0x8eb732e"
+    },
+    {
+      "offset": "0x87D91C",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Lunalium Z",
+        "fr": null
+      },
+      "english_canonical": "Lunalium Z",
+      "target": "Lunalium Z",
+      "decision": "nom officiel identique",
+      "item_id": 693,
+      "encoded_bytes": 11,
+      "bag_pixels": 56,
+      "pickup_pixels": 165,
+      "source_name_hex": "c6e9e2d5e0dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb7386"
+    },
+    {
+      "offset": "0x87D948",
+      "corpus_last_wins": {
+        "de": "Wolwerock. Z",
+        "en": "Lycanium Z",
+        "fr": null
+      },
+      "english_canonical": "Lycanium Z",
+      "target": "Wolwerock. Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 694,
+      "encoded_bytes": 13,
+      "bag_pixels": 68,
+      "pickup_pixels": 177,
+      "source_name_hex": "c6edd7d5e2dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb73db"
+    },
+    {
+      "offset": "0x87D974",
+      "corpus_last_wins": {
+        "de": "Marshadown. Z",
+        "en": "Marshadium Z",
+        "fr": null
+      },
+      "english_canonical": "Marshadium Z",
+      "target": "Marshadown. Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 695,
+      "encoded_bytes": 14,
+      "bag_pixels": 74,
+      "pickup_pixels": 183,
+      "source_name_hex": "c7d5e6e7dcd5d8dde9e100d4ff00",
+      "description_pointer_source": "0x8eb7432"
+    },
+    {
+      "offset": "0x87D9A0",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Mewnium Z",
+        "fr": null
+      },
+      "english_canonical": "Mewnium Z",
+      "target": "Mewnium Z",
+      "decision": "nom officiel identique",
+      "item_id": 696,
+      "encoded_bytes": 10,
+      "bag_pixels": 51,
+      "pickup_pixels": 160,
+      "source_name_hex": "c7d9ebe2dde9e100d4ffd4ff0000",
+      "description_pointer_source": "0x8eb748b"
+    },
+    {
+      "offset": "0x87D9CC",
+      "corpus_last_wins": {
+        "de": "Mimigmium Z",
+        "en": "Mimikium Z",
+        "fr": null
+      },
+      "english_canonical": "Mimikium Z",
+      "target": "Mimigmium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 697,
+      "encoded_bytes": 12,
+      "bag_pixels": 60,
+      "pickup_pixels": 169,
+      "source_name_hex": "c7dde1dddfdde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb74da"
+    },
+    {
+      "offset": "0x87D9F8",
+      "corpus_last_wins": {
+        "de": "Pikachium Z",
+        "en": "Pikanium Z",
+        "fr": null
+      },
+      "english_canonical": "Pikanium Z",
+      "target": "Pikachium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 698,
+      "encoded_bytes": 12,
+      "bag_pixels": 61,
+      "pickup_pixels": 170,
+      "source_name_hex": "cadddfd5e2dde9e100d4ff00ff00",
+      "description_pointer_source": "0x8eb7530"
+    },
+    {
+      "offset": "0x87DA24",
+      "corpus_last_wins": {
+        "de": "Ash-Pikach. Z",
+        "en": "Pikasunium Z",
+        "fr": null
+      },
+      "english_canonical": "Pikasunium Z",
+      "target": "Ash-Pikach. Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 699,
+      "encoded_bytes": 14,
+      "bag_pixels": 73,
+      "pickup_pixels": 182,
+      "source_name_hex": "cadddfd5e7e9e2dde9e100d4ff00",
+      "description_pointer_source": "0x8eb7587"
+    },
+    {
+      "offset": "0x87DA50",
+      "corpus_last_wins": {
+        "de": "Primarenium Z",
+        "en": "Primarium Z",
+        "fr": null
+      },
+      "english_canonical": "Primarium Z",
+      "target": "Primarenium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 700,
+      "encoded_bytes": 14,
+      "bag_pixels": 71,
+      "pickup_pixels": 180,
+      "source_name_hex": "cae6dde1d5e6dde9e100d4ff0000",
+      "description_pointer_source": "0x8eb75ea"
+    },
+    {
+      "offset": "0x87DA7C",
+      "corpus_last_wins": {
+        "de": "Relaxonium Z",
+        "en": "Snorlium Z",
+        "fr": null
+      },
+      "english_canonical": "Snorlium Z",
+      "target": "Relaxonium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 701,
+      "encoded_bytes": 13,
+      "bag_pixels": 68,
+      "pickup_pixels": 177,
+      "source_name_hex": "cde2e3e6e0dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb7644"
+    },
+    {
+      "offset": "0x87DAA8",
+      "corpus_last_wins": {
+        "de": "Solgalium Z",
+        "en": "Solganium Z",
+        "fr": null
+      },
+      "english_canonical": "Solganium Z",
+      "target": "Solgalium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 702,
+      "encoded_bytes": 12,
+      "bag_pixels": 62,
+      "pickup_pixels": 171,
+      "source_name_hex": "cde3e0dbd5e2dde9e100d4ff0000",
+      "description_pointer_source": "0x8eb769b"
+    },
+    {
+      "offset": "0x87DAD4",
+      "corpus_last_wins": {
+        "de": "Kapium Z",
+        "en": "Tapunium Z",
+        "fr": null
+      },
+      "english_canonical": "Tapunium Z",
+      "target": "Kapium Z",
+      "decision": "corrigé par B-1028",
+      "item_id": 703,
+      "encoded_bytes": 9,
+      "bag_pixels": 46,
+      "pickup_pixels": 155,
+      "source_name_hex": "ced5e4e9e2dde9e100d4ffff0000",
+      "description_pointer_source": "0x8eb76f7"
+    },
+    {
+      "offset": "0x87DB00",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Eject Pack",
+        "fr": null
+      },
+      "english_canonical": "Eject Pack",
+      "target": "Fluchttasche",
+      "decision": "déjà patché",
+      "item_id": 704,
+      "encoded_bytes": 13,
+      "bag_pixels": 68,
+      "pickup_pixels": 177,
+      "source_name_hex": "bfded9d7e800cad5d7dfff000000",
+      "description_pointer_source": "0x8eb8a01"
+    },
+    {
+      "offset": "0x87DB2C",
+      "corpus_last_wins": {
+        "de": "Bizarroserv.",
+        "en": "Room Service",
+        "fr": null
+      },
+      "english_canonical": "Room Service",
+      "target": "Bizarroserv.",
+      "decision": "corrigé par B-1028",
+      "item_id": 705,
+      "encoded_bytes": 13,
+      "bag_pixels": 65,
+      "pickup_pixels": 174,
+      "source_name_hex": "cce3e3e100cdd9e6eaddd7d9ff00",
+      "description_pointer_source": "0x8eb8a65"
+    },
+    {
+      "offset": "0x87DB84",
+      "corpus_last_wins": {
+        "de": "Plateauschuhe",
+        "en": "Heavy Boots",
+        "fr": null
+      },
+      "english_canonical": "Heavy Boots",
+      "target": "Plateauschuhe",
+      "decision": "corrigé par B-1028",
+      "item_id": 707,
+      "encoded_bytes": 14,
+      "bag_pixels": 75,
+      "pickup_pixels": 184,
+      "source_name_hex": "c2d9d5eaed00bce3e3e8e7ffff00",
+      "description_pointer_source": "0x8eb8b20"
+    },
+    {
+      "offset": "0x87DBDC",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "Throat Spray",
+        "fr": null
+      },
+      "english_canonical": "Throat Spray",
+      "target": "Halsspray",
+      "decision": "déjà patché",
+      "item_id": 709,
+      "encoded_bytes": 10,
+      "bag_pixels": 50,
+      "pickup_pixels": 159,
+      "source_name_hex": "cedce6e3d5e800cde4e6d5edff00",
+      "description_pointer_source": "0x8eb8be5"
+    },
+    {
+      "offset": "0x87DC60",
+      "corpus_last_wins": {
+        "de": "Süßer Apfel",
+        "en": "Sweet Apple",
+        "fr": null
+      },
+      "english_canonical": "Sweet Apple",
+      "target": "Süßer Apfel",
+      "decision": "corrigé par B-1028",
+      "item_id": 712,
+      "encoded_bytes": 12,
+      "bag_pixels": 63,
+      "pickup_pixels": 172,
+      "source_name_hex": "cdebd9d9e800bbe4e4e0d9ff0000",
+      "description_pointer_source": "0x8eb8213"
+    },
+    {
+      "offset": "0x87DC8C",
+      "corpus_last_wins": {
+        "de": "Saurer Apfel",
+        "en": "Tart Apple",
+        "fr": null
+      },
+      "english_canonical": "Tart Apple",
+      "target": "Saurer Apfel",
+      "decision": "corrigé par B-1028",
+      "item_id": 713,
+      "encoded_bytes": 13,
+      "bag_pixels": 68,
+      "pickup_pixels": 177,
+      "source_name_hex": "ced5e6e800bbe4e4e0d9ff000000",
+      "description_pointer_source": "0x8eb8271"
+    },
+    {
+      "offset": "0x87DCB8",
+      "corpus_last_wins": {
+        "de": "Rissige Kanne",
+        "en": "Cracked Pot",
+        "fr": null
+      },
+      "english_canonical": "Cracked Pot",
+      "target": "Rissige Kanne",
+      "decision": "corrigé par B-1028",
+      "item_id": 714,
+      "encoded_bytes": 14,
+      "bag_pixels": 70,
+      "pickup_pixels": 179,
+      "source_name_hex": "bde6d5d7dfd9d800cae3e8ff0000",
+      "description_pointer_source": "0x8eb82ce"
+    },
+    {
+      "offset": "0x87DCE4",
+      "corpus_last_wins": {
+        "de": "Löchr. Kanne",
+        "en": "Chipped Pot",
+        "fr": null
+      },
+      "english_canonical": "Chipped Pot",
+      "target": "Löchr. Kanne",
+      "decision": "corrigé par B-1028",
+      "item_id": 715,
+      "encoded_bytes": 13,
+      "bag_pixels": 68,
+      "pickup_pixels": 177,
+      "source_name_hex": "bddcdde4e4d9d800cae3e8ff0000",
+      "description_pointer_source": "0x8eb82ce"
+    },
+    {
+      "offset": "0x87DD3C",
+      "corpus_last_wins": {
+        "de": "Zucker-Beere",
+        "en": "Berry Sweet",
+        "fr": null
+      },
+      "english_canonical": "Berry Sweet",
+      "target": "Zucker-Beere",
+      "decision": "corrigé par B-1028",
+      "item_id": 717,
+      "encoded_bytes": 13,
+      "bag_pixels": 69,
+      "pickup_pixels": 178,
+      "source_name_hex": "bcd9e6e6ed00cdebd9d9e8ff0000",
+      "description_pointer_source": "0x8eb8384"
+    },
+    {
+      "offset": "0x87DD68",
+      "corpus_last_wins": {
+        "de": "Zucker-Herz",
+        "en": "Love Sweet",
+        "fr": null
+      },
+      "english_canonical": "Love Sweet",
+      "target": "Zucker-Herz",
+      "decision": "corrigé par B-1028",
+      "item_id": 718,
+      "encoded_bytes": 12,
+      "bag_pixels": 63,
+      "pickup_pixels": 172,
+      "source_name_hex": "c6e3ead900cdebd9d9e8ff000000",
+      "description_pointer_source": "0x8eb83cf"
+    },
+    {
+      "offset": "0x87DD94",
+      "corpus_last_wins": {
+        "de": "Zucker-Klee",
+        "en": "Clover Sweet",
+        "fr": null
+      },
+      "english_canonical": "Clover Sweet",
+      "target": "Zucker-Klee",
+      "decision": "corrigé par B-1028",
+      "item_id": 719,
+      "encoded_bytes": 12,
+      "bag_pixels": 63,
+      "pickup_pixels": 172,
+      "source_name_hex": "bde0e3ead9e600cdebd9d9e8ff00",
+      "description_pointer_source": "0x8eb841a"
+    },
+    {
+      "offset": "0x87DDC0",
+      "corpus_last_wins": {
+        "de": "Zucker-Blume",
+        "en": "Flower Sweet",
+        "fr": null
+      },
+      "english_canonical": "Flower Sweet",
+      "target": "Zucker-Blume",
+      "decision": "corrigé par B-1028",
+      "item_id": 720,
+      "encoded_bytes": 13,
+      "bag_pixels": 69,
+      "pickup_pixels": 178,
+      "source_name_hex": "c0e0e3ebd9e600cdebd9d9e8ff00",
+      "description_pointer_source": "0x8eb8466"
+    },
+    {
+      "offset": "0x87DDEC",
+      "corpus_last_wins": {
+        "de": "Zucker-Schl.",
+        "en": "Ribbon Sweet",
+        "fr": null
+      },
+      "english_canonical": "Ribbon Sweet",
+      "target": "Zucker-Schl.",
+      "decision": "corrigé par B-1028",
+      "item_id": 721,
+      "encoded_bytes": 13,
+      "bag_pixels": 68,
+      "pickup_pixels": 177,
+      "source_name_hex": "ccddd6d6e3e200cdebd9d9e8ff00",
+      "description_pointer_source": "0x8eb84b2"
+    },
+    {
+      "offset": "0x87DE18",
+      "corpus_last_wins": {
+        "de": "Zucker-Stern",
+        "en": "Star Sweet",
+        "fr": null
+      },
+      "english_canonical": "Star Sweet",
+      "target": "Zucker-Stern",
+      "decision": "corrigé par B-1028",
+      "item_id": 722,
+      "encoded_bytes": 13,
+      "bag_pixels": 67,
+      "pickup_pixels": 176,
+      "source_name_hex": "cde8d5e600cdebd9d9e8ff000000",
+      "description_pointer_source": "0x8eb84fe"
+    },
+    {
+      "offset": "0x87DE9C",
+      "corpus_last_wins": {
+        "de": "Bundeszügel",
+        "en": "Reins of Uni",
+        "fr": null
+      },
+      "english_canonical": "Reins of Uni",
+      "target": "Bundeszügel",
+      "decision": "corrigé par B-1028",
+      "item_id": 725,
+      "encoded_bytes": 12,
+      "bag_pixels": 63,
+      "pickup_pixels": 172,
+      "source_name_hex": "ccd9dde2e700e3da00cfe2ddff00",
+      "description_pointer_source": "0x83db020"
+    },
+    {
+      "offset": "0x87DEF4",
+      "corpus_last_wins": {
+        "de": "Torfblock",
+        "en": "Peat Block",
+        "fr": null
+      },
+      "english_canonical": "Peat Block",
+      "target": "Torfblock",
+      "decision": "corrigé par B-1028",
+      "item_id": 727,
+      "encoded_bytes": 10,
+      "bag_pixels": 50,
+      "pickup_pixels": 159,
+      "source_name_hex": "cad9d5e800bce0e3d7dfffddff00",
+      "description_pointer_source": "0x8eb866d"
+    },
+    {
+      "offset": "0x87DF20",
+      "corpus_last_wins": {
+        "de": "Hisui-Stein",
+        "en": "Hisui Rock",
+        "fr": null
+      },
+      "english_canonical": "Hisui Rock",
+      "target": "Hisui-Stein",
+      "decision": "corrigé par B-1028",
+      "item_id": 728,
+      "encoded_bytes": 12,
+      "bag_pixels": 57,
+      "pickup_pixels": 166,
+      "source_name_hex": "c2dde7e9dd00cce3d7dfffffff00",
+      "description_pointer_source": "0x8eb86ce"
+    },
+    {
+      "offset": "0x883A3A",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "kR:RRR",
+        "fr": "kR:RRR"
+      },
+      "decision": "fragment graphique exclu",
+      "reason": "Tuiles 4bpp, pas un nom ni une chaîne de texte ; préserver octets et références graphiques.",
+      "source_hex_32": "dfccf0cccccc0000000000000000000000000000000000000000ff0f0000ccfd",
+      "raw_absolute_references": [],
+      "evidence": "docs/analysis/32_PT32_OBJETS_COMBAT.md"
+    },
+    {
+      "offset": "0x883C3A",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "kR:RRR",
+        "fr": "kR:RRR"
+      },
+      "decision": "fragment graphique exclu",
+      "reason": "Tuiles 4bpp, pas un nom ni une chaîne de texte ; préserver octets et références graphiques.",
+      "source_hex_32": "dfccf0cccccc0000000000000000000000000000000000000000ff0f0000ccfd",
+      "raw_absolute_references": [],
+      "evidence": "docs/analysis/32_PT32_OBJETS_COMBAT.md"
+    },
+    {
+      "offset": "0x883E3A",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "SR:RRR",
+        "fr": "SR:RRR"
+      },
+      "decision": "fragment graphique exclu",
+      "reason": "Tuiles 4bpp, pas un nom ni une chaîne de texte ; préserver octets et références graphiques.",
+      "source_hex_32": "cdccf0cccccc0000000000000000000000000000000000000000ff000000dcff",
+      "raw_absolute_references": [],
+      "evidence": "docs/analysis/32_PT32_OBJETS_COMBAT.md"
+    },
+    {
+      "offset": "0x88403A",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "SR:RRR",
+        "fr": "SR:RRR"
+      },
+      "decision": "fragment graphique exclu",
+      "reason": "Tuiles 4bpp, pas un nom ni une chaîne de texte ; préserver octets et références graphiques.",
+      "source_hex_32": "cdccf0cccccc0000000000000000000000000000000000000000ff000000dcff",
+      "raw_absolute_references": [],
+      "evidence": "docs/analysis/32_PT32_OBJETS_COMBAT.md"
+    },
+    {
+      "offset": "0x887280",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "i  VRiVRRRVRhA Sy",
+        "fr": "i  VRiVRRRVRhA Sy"
+      },
+      "decision": "fragment graphique exclu",
+      "reason": "Tuiles 4bpp, pas un nom ni une chaîne de texte ; préserver octets et références graphiques.",
+      "source_hex_32": "0000dd0000d0ccddd0ccccccd0ccdcbb00cdedff00cdfbff00cdfbaf00cdfdaa",
+      "raw_absolute_references": [
+        "0x888480"
+      ],
+      "evidence": "docs/analysis/32_PT32_OBJETS_COMBAT.md"
+    },
+    {
+      "offset": "0x8883C8",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "SRR VRi  i             <0x34><0x93><0x97><0x72>",
+        "fr": "SRR VRi  i             {LV}"
+      },
+      "decision": "fragment graphique exclu",
+      "reason": "Tuiles 4bpp, pas un nom ni une chaîne de texte ; préserver octets et références graphiques.",
+      "source_hex_32": "00cdcccc00d0ccdd0000dd0000000000000000000000000034939772ffffffff",
+      "raw_absolute_references": [],
+      "evidence": "docs/analysis/32_PT32_OBJETS_COMBAT.md"
+    },
+    {
+      "offset": "0x88B8BC",
+      "corpus_last_wins": {
+        "de": null,
+        "en": "LRx R",
+        "fr": "LRx R"
+      },
+      "decision": "fragment graphique exclu",
+      "reason": "Tuiles 4bpp, pas un nom ni une chaîne de texte ; préserver octets et références graphiques.",
+      "source_hex_32": "00000000c6ccec00ccff0e0022ee0000ee1201002e22010022120100ffff0000",
+      "raw_absolute_references": [],
+      "evidence": "docs/analysis/32_PT32_OBJETS_COMBAT.md"
+    }
+  ]
+}
