@@ -3574,24 +3574,23 @@
    ],
    "source_hex": "fd0f00d7d5e2b4e800e9e7d9fee7e3e9e2d800e1e3ead9e700d5dae8d9e600e8dcd900cedce6e3d5e800bddce3e4abff",
    "decision": "traduit",
-   "texte": "¡<0xFD><0x0F> no puede usar\nmovimientos de sonido<0xFA>por el Golpe Mordaza!",
-   "encoded_hex": "52fd0f00e2e300e4e9d9d8d900e9e7d5e6fee1e3eadde1ddd9e2e8e3e700d8d900e7e3e2ddd8e3fae4e3e600d9e000c1e3e0e4d900c7e3e6d8d5eed5abff",
+   "texte": "¡<0xFD><0x0F> no usa ataques\nsonoros por el Golpe Mordaza!",
+   "encoded_hex": "52fd0f00e2e300e9e7d500d5e8d5e5e9d9e7fee7e3e2e3e6e3e700e4e3e600d9e000c1e3e0e4d900c7e3e6d8d5eed5abff",
    "references": [
     "0x00965DF8"
    ],
    "surface": "script de combat CFRU : setword vers le chargeur de chaînes 0x0203E020/0x0203E028",
    "budget_px": 195,
    "largeurs_px": [
-    141,
-    115,
-    122
+    146,
+    166
    ],
    "fa_fb_en": [
     0,
     0
    ],
    "fa_fb_es": [
-    1,
+    0,
     0
    ],
    "justification": "Traduction es-ES depuis la préimage EN vivante (D-849); ES communautaire identique à l’EN."
@@ -3724,24 +3723,23 @@
    ],
    "source_hex": "d1dcd9e200e8dcd900dae0d5e1d900e8e3e9d7dcd9d800e8dcd900e4e3ebd8d9e600e3e2fefd0fb800dde800d9ece4e0e3d8d9d8abff",
    "decision": "traduit",
-   "texte": "¡Al tocar la llama el polvo\nque cubría a <0xFD><0x0F>,<0xFA>este ha explotado!",
-   "encoded_hex": "52bbe000e8e3d7d5e600e0d500e0e0d5e1d500d9e000e4e3e0eae3fee5e9d900d7e9d6e66fd500d500fd0fb8fad9e7e8d900dcd500d9ece4e0e3e8d5d8e3abff",
+   "texte": "¡La llama hizo estallar\nel polvo sobre <0xFD><0x0F>!",
+   "encoded_hex": "52c6d500e0e0d5e1d500dcddeee300d9e7e8d5e0e0d5e6fed9e000e4e3e0eae300e7e3d6e6d900fd0fabff",
    "references": [
     "0x00965E81"
    ],
    "surface": "script de combat CFRU : setword vers le chargeur de chaînes 0x0203E020/0x0203E028",
    "budget_px": 208,
    "largeurs_px": [
-    154,
-    136,
-    104
+    129,
+    146
    ],
    "fa_fb_en": [
     0,
     0
    ],
    "fa_fb_es": [
-    1,
+    0,
     0
    ],
    "justification": "Traduction es-ES depuis la préimage EN vivante (D-849); ES communautaire identique à l’EN."
@@ -5025,8 +5023,8 @@
    ],
    "source_hex": "d1e3e2d8d9e600cce3e3e100ebe3e6d900e3dadab800d5e2d800e8dcd900bed9dad9e2e7d9fed5e2d800cde4ad00bed9daad00e7e8d5e8e700e6d9e8e9e6e2d9d800e8e300e2e3e6e1d5e0abff",
    "decision": "traduit",
-   "texte": "¡Zona Extraña se ha disipado y la\nDefensa y la Def. Esp. han vuelto<0xFA>a la normalidad!",
-   "encoded_hex": "52d4e3e2d500bfece8e6d529d500e7d900dcd500d8dde7dde4d5d8e300ed00e0d5febed9dad9e2e7d500ed00e0d500bed9daad00bfe7e4ad00dcd5e200eae9d9e0e8e3fad500e0d500e2e3e6e1d5e0ddd8d5d8abff",
+   "texte": "¡Cesó Zona Extraña! Defensa y\nDef. Esp. vuelven a la normalidad.",
+   "encoded_hex": "52bdd9e72300d4e3e2d500bfece8e6d529d5ab00bed9dad9e2e7d500edfebed9daad00bfe7e4ad00eae9d9e0ead9e200d500e0d500e2e3e6e1d5e0ddd8d5d8adff",
    "references": [
     "0x009671BB",
     "0x009B756C"
@@ -5034,16 +5032,15 @@
    "surface": "littéral de pool Thumb / table CFRU de chaînes de combat (0x009B756C) ; script de combat CFRU : setword vers le chargeur de chaînes 0x0203E020/0x0203E028",
    "budget_px": 212,
    "largeurs_px": [
-    188,
-    187,
-    90
+    167,
+    191
    ],
    "fa_fb_en": [
     0,
     0
    ],
    "fa_fb_es": [
-    1,
+    0,
     0
    ],
    "justification": "Traduction es-ES depuis la préimage EN vivante (D-849); candidat communautaire relu, non retenu (anglais résiduel, corruption, accord ou terme non officiel)."
@@ -5064,8 +5061,8 @@
    ],
    "source_hex": "c7d5dbddd700cce3e3e100ebe3e6d900e3dadab800d5e2d800dcd9e0d800dde8d9e1e7b4fed9dadad9d7e8e700e6d9e8e9e6e2d9d800e8e300e2e3e6e1d5e0abff",
    "decision": "traduit",
-   "texte": "¡Zona Mágica se ha disipado y los\nobjetos equipados vuelven a<0xFA>funcionar!",
-   "encoded_hex": "52d4e3e2d500c717dbddd7d500e7d900dcd500d8dde7dde4d5d8e300ed00e0e3e7fee3d6ded9e8e3e700d9e5e9dde4d5d8e3e700eae9d9e0ead9e200d5fadae9e2d7dde3e2d5e6abff",
+   "texte": "¡Cesó Zona Mágica! Los objetos\nequipados vuelven a funcionar.",
+   "encoded_hex": "52bdd9e72300d4e3e2d500c717dbddd7d5ab00c6e3e700e3d6ded9e8e3e7fed9e5e9dde4d5d8e3e700eae9d9e0ead9e200d500dae9e2d7dde3e2d5e6adff",
    "references": [
     "0x009671C9",
     "0x009B7574"
@@ -5073,16 +5070,15 @@
    "surface": "littéral de pool Thumb / table CFRU de chaînes de combat (0x009B7574) ; script de combat CFRU : setword vers le chargeur de chaînes 0x0203E020/0x0203E028",
    "budget_px": 201,
    "largeurs_px": [
-    187,
-    155,
-    54
+    173,
+    168
    ],
    "fa_fb_en": [
     0,
     0
    ],
    "fa_fb_es": [
-    1,
+    0,
     0
    ],
    "justification": "Traduction es-ES depuis la préimage EN vivante (D-849); ES communautaire identique à l’EN."
@@ -6528,16 +6524,15 @@
    ],
    "source_hex": "bb00e6d5dde2d6e3eb00d5e4e4d9d5e6d9d800dde200e8dcd900e7dfedfee3e200fd3600e8d9d5e1b4e700e7ddd8d9abff",
    "decision": "traduit",
-   "texte": "¡Un arcoíris ha aparecido en el\ncielo del lado<0xFA>del equipo <0xFD><0x36>!",
-   "encoded_hex": "52cfe200d5e6d7e36fe6dde700dcd500d5e4d5e6d9d7ddd8e300d9e200d9e0fed7ddd9e0e300d8d9e000e0d5d8e3fad8d9e000d9e5e9dde4e300fd36abff",
+   "texte": "¡Salió un arcoíris del lado\ndel equipo <0xFD><0x36>!",
+   "encoded_hex": "52cdd5e0dd2300e9e200d5e6d7e36fe6dde700d8d9e000e0d5d8e3fed8d9e000d9e5e9dde4e300fd36abff",
    "references": [
     "0x009B72F8"
    ],
    "surface": "littéral de pool Thumb / table CFRU de chaînes de combat (0x009B72F8)",
    "budget_px": 192,
    "largeurs_px": [
-    175,
-    79,
+    151,
     123
    ],
    "fa_fb_en": [
@@ -6545,7 +6540,7 @@
     0
    ],
    "fa_fb_es": [
-    1,
+    0,
     0
    ],
    "justification": "Traduction es-ES depuis la préimage EN vivante (D-849); ES communautaire identique à l’EN."
@@ -7456,24 +7451,23 @@
    ],
    "source_hex": "fd00b4e700fd1600dde700e6d9d5d7e8dde2dbfee8e300fd39b4e700fd01abff",
    "decision": "traduit",
-   "texte": "¡<0xFD><0x00> y su\n<0xFD><0x16> reaccionan ante<0xFA><0xFD><0x39> y su <0xFD><0x01>!",
-   "encoded_hex": "52fd0000ed00e7e9fefd1600e6d9d5d7d7dde3e2d5e200d5e2e8d9fafd3900ed00e7e900fd01abff",
+   "texte": "¡<0xFD><0x00>: <0xFD><0x16> reacciona\nante <0xFD><0x39>: <0xFD><0x01>!",
+   "encoded_hex": "52fd00f000fd1600e6d9d5d7d7dde3e2d5fed5e2e8d900fd39f000fd01abff",
    "references": [
     "0x0096CB29"
    ],
    "surface": "script de combat CFRU : setword vers le chargeur de chaînes 0x0203E020/0x0203E028",
    "budget_px": 192,
    "largeurs_px": [
-    89,
-    143,
-    149
+    181,
+    153
    ],
    "fa_fb_en": [
     0,
     0
    ],
    "fa_fb_es": [
-    1,
+    0,
     0
    ],
    "justification": "Traduction es-ES depuis la préimage EN vivante (D-849); texte absent de l’inventaire reconstruit depuis la ROM (lecteur 0x96CB29)."
@@ -7603,24 +7597,23 @@
    ],
    "source_hex": "fd1300e6d9dbd5dde2d9d800dde8e7fee8e6e9d900e4e3ebd9e600e8dce6e3e9dbdc00cfe0e8e6d500bce9e6e7e8abff",
    "decision": "traduit",
-   "texte": "¡<0xFD><0x13> ha recuperado\nsu verdadero poder<0xFA>con la Ultraexplosión!",
-   "encoded_hex": "52fd1300dcd500e6d9d7e9e4d9e6d5d8e3fee7e900ead9e6d8d5d8d9e6e300e4e3d8d9e6fad7e3e200e0d500cfe0e8e6d5d9ece4e0e3e7dd23e2abff",
+   "texte": "¡<0xFD><0x13> recobró su\npoder con la Ultraexplosión!",
+   "encoded_hex": "52fd1300e6d9d7e3d6e62300e7e9fee4e3d8d9e600d7e3e200e0d500cfe0e8e6d5d9ece4e0e3e7dd23e2abff",
    "references": [
     "0x0096CB84"
    ],
    "surface": "script de combat CFRU : setword vers le chargeur de chaînes 0x0203E020/0x0203E028",
    "budget_px": 192,
    "largeurs_px": [
-    142,
-    104,
-    122
+    123,
+    157
    ],
    "fa_fb_en": [
     0,
     0
    ],
    "fa_fb_es": [
-    1,
+    0,
     0
    ],
    "justification": "Traduction es-ES depuis la préimage EN vivante (D-849); candidat communautaire relu, non retenu (anglais résiduel, corruption, accord ou terme non officiel)."
@@ -7755,17 +7748,16 @@
    ],
    "source_hex": "fd1300d7d5e2b4e800e9e7d900cde3e9e2d800e1e3ead9e7fed5dae8d9e600e8dcd900cedce6e3d5e800bddce3e4abfbff",
    "decision": "traduit",
-   "texte": "¡<0xFD><0x13> no puede usar\nmovimientos de sonido<0xFA>por el Golpe Mordaza!<0xFB>",
-   "encoded_hex": "52fd1300e2e300e4e9d9d8d900e9e7d5e6fee1e3eadde1ddd9e2e8e3e700d8d900e7e3e2ddd8e3fae4e3e600d9e000c1e3e0e4d900c7e3e6d8d5eed5abfbff",
+   "texte": "¡<0xFD><0x13> no usa ataques\nsonoros por el Golpe Mordaza!<0xFB>",
+   "encoded_hex": "52fd1300e2e300e9e7d500d5e8d5e5e9d9e7fee7e3e2e3e6e3e700e4e3e600d9e000c1e3e0e4d900c7e3e6d8d5eed5abfbff",
    "references": [
     "0x0096CD38"
    ],
    "surface": "script de combat CFRU : setword vers le chargeur de chaînes 0x0203E020/0x0203E028",
    "budget_px": 192,
    "largeurs_px": [
-    141,
-    115,
-    122,
+    146,
+    166,
     0
    ],
    "fa_fb_en": [
@@ -7773,7 +7765,7 @@
     1
    ],
    "fa_fb_es": [
-    1,
+    0,
     1
    ],
    "justification": "Traduction es-ES depuis la préimage EN vivante (D-849); ES communautaire identique à l’EN."
@@ -8054,24 +8046,23 @@
    ],
    "source_hex": "fd1300d6e3e3e7e8d9d800dde8e7fefd0000fd01e9e7dde2db00dde8e700d4aecae3ebd9e6abff",
    "decision": "traduit",
-   "texte": "¡<0xFD><0x13> ha\naumentado su <0xFD><0x00><0xFA><0xFD><0x01>con el Poder Z!",
-   "encoded_hex": "52fd1300dcd5fed5e9e1d9e2e8d5d8e300e7e900fd00fafd01d7e3e200d9e000cae3d8d9e600d4abff",
+   "texte": "¡<0xFD><0x13> aumentó su <0xFD><0x00>\n<0xFD><0x01> con el Poder Z!",
+   "encoded_hex": "52fd1300d5e9e1d9e2e82300e7e900fd00fefd0100d7e3e200d9e000cae3d8d9e600d4abff",
    "references": [
     "0x0096DC71"
    ],
    "surface": "script de combat CFRU : setword vers le chargeur de chaînes 0x0203E020/0x0203E028",
    "budget_px": 213,
    "largeurs_px": [
-    78,
-    129,
-    141
+    183,
+    147
    ],
    "fa_fb_en": [
     0,
     0
    ],
    "fa_fb_es": [
-    1,
+    0,
     0
    ],
    "justification": "Traduction es-ES depuis la préimage EN vivante (D-849); candidat communautaire relu, non retenu (anglais résiduel, corruption, accord ou terme non officiel)."

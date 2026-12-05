@@ -88,7 +88,8 @@ le combat, les menus ou l’interface.
 ## Commandes, pagination, budgets
 
 Les séquences FC/FD/F8/F9/F7 et leurs arguments sont identiques à l’EN, dans
-le même ordre, et le nombre de FB est conservé. Les valeurs livrées sont un
+le même ordre, y compris les commandes FA/FB. Neuf messages ont été
+reformulés pour tenir sur deux lignes sans ajouter de FA. Les valeurs livrées sont un
 point fixe du normaliseur du builder, ce que vérifie une garde de test.
 
 Pour la largeur, la limite est max(192 px, largeur EN), avec 54 px réservés par
