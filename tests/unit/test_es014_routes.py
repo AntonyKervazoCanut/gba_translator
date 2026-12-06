@@ -116,11 +116,22 @@ def test_exact_selection_and_production_contract():
     assert {e['offset'] for e in fixture['entries'] + fixture['excluded']} == set(keys)
     superseded = json.loads((ROOT / 'docs/analysis/es/013_MOVES.json').read_text())['superseded_guards']
     assert {int(g['offset'], 16) for g in superseded} == {0x99F198, 0x99F19C, 0x99F1A0, 0x99F1A4, 0x99F1A8, 0x99F1AC}
+    # ES-025 prend en charge les cellules de la table active qui pointent
+    # vers ses descriptions. Toute garde remplacée doit garder le même
+    # consommateur et la même préimage de pointeur.
+    es025_keys = {int(offset, 16) for lot in lots if lot['id'] == 'ES-025'
+                  for offset in lot['offsets']}
     selected = {int(e['offset'], 16): e for e in production['entries']}
     for guard in fixture['guards']:
-        if guard in superseded:
-            target = int.from_bytes(bytes.fromhex(guard['hex']), 'little') - 0x08000000
-            assert int(guard['offset'], 16) in selected[target]['pointer_offsets']
+        site = int(guard['offset'], 16)
+        raw = bytes.fromhex(guard['hex'])
+        target = int.from_bytes(raw, 'little') - 0x08000000
+        route = selected.get(target, {})
+        es025_move = (len(raw) == 4 and 0x99F194 <= site < 0x99FB2C
+                      and target in es025_keys and route.get('lot') == 'ES-025'
+                      and route.get('move_ids') == [(site - 0x99F190) // 4])
+        if guard in superseded or es025_move:
+            assert site in route['pointer_offsets']
             assert guard not in production['guards']
         else:
             assert guard in production['guards']
