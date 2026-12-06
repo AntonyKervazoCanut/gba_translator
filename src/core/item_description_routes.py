@@ -74,6 +74,9 @@ class ItemDescriptionRoutes:
         entries = {}
         spans = []
         used = set()
+        frozen = [(int(g['offset'], 16), len(bytes.fromhex(g['hex'])))
+                  for g in data.get('guards', []) if not g.get('routed_literals')
+                  and not g.get('validated_patch')]
         for entry in data['entries']:
             offset = int(entry['offset'], 16)
             raw = bytes.fromhex(entry['source_hex'])
@@ -87,7 +90,13 @@ class ItemDescriptionRoutes:
                 actual.append(pos)
                 pos = source.find(needle, pos + 1)
             pcm = cls.pcm_sites(entry, offset, source, pcm_guards)
-            if not refs or sorted([*refs, *pcm]) != actual or used.intersection(refs):
+            # Un mot dans un échantillon PCM peut égaler un pointeur ROM.
+            # Toute exception doit appartenir à des octets gelés jusqu'au build final.
+            non_readers = entry.get('non_reader_offsets', [])
+            if any(not any(start <= pos and pos + 4 <= start + size for start, size in frozen)
+                   for pos in non_readers):
+                raise ValueError(f'0x{offset:X}: coïncidence hors des données gelées')
+            if not refs or sorted([*refs, *pcm, *non_readers]) != actual or used.intersection(refs):
                 raise ValueError(f'0x{offset:X}: consommateurs ambigus ou différents')
             cls.validate_consumers(entry, source)
             entries[offset] = entry
@@ -314,7 +323,7 @@ class SystemTextRoutes(ItemDescriptionRoutes):
             metadata = {'category': 'description', 'strict_encoded_layout': True, 'layout': entry['layout']}
         if entry and 'trainerbattle_0a' in entry:
             metadata['trainerbattle_0a'] = entry['trainerbattle_0a']
-        for field in ('force_relocation', 'preserve_control_flow', 'es029_deferred', 'es052_deferred'):
+        for field in ('force_relocation', 'preserve_control_flow', 'es029_deferred', 'es052_deferred', 'strict_encoding'):
             if entry and field in entry:
                 if not isinstance(entry[field], bool):
                     raise ValueError(f'{field}: opt-in booléen requis')
@@ -334,8 +343,13 @@ class SystemTextRoutes(ItemDescriptionRoutes):
             if target is None:
                 if len(matches) != 1 or matches[0].get('status') != 'only_in_english' or matches[0].get('spanish_offset') is not None:
                     raise ValueError(f'0x{offset:X}: absence de correspondance ES non confirmée')
-                continue
-            if len(matches) != 1 or matches[0].get('status') != 'matched' or matches[0].get('spanish_offset') != target:
+                target = entry.get('relocated_spanish_offset')
+                if target is None:
+                    continue
+                pointer = (ROM_BASE + target).to_bytes(4, 'little')
+                if any(source[site:site + 4] != pointer for site in entry['pointer_offsets']):
+                    raise ValueError(f'0x{offset:X}: lecteur espagnol relogé différent')
+            elif len(matches) != 1 or matches[0].get('status') != 'matched' or matches[0].get('spanish_offset') != target:
                 raise ValueError(f'0x{offset:X}: correspondance ES différente ou ambiguë')
             raw = bytes.fromhex(entry['spanish_raw_hex'])
             if not raw.endswith(b'\xff') or source[target:target + len(raw)] != raw:

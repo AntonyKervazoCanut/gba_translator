@@ -19,6 +19,7 @@ def prepare(destination: Path, report_path: Path, all_records: bool = False, lot
                     '-ffreestanding', '-fno-builtin', '-c',
                     *(['-DPROBE_BUFFER_LENGTH=3', '-DPROBE_SECOND_BUFFER=1'] if lot == 'es018' else []),
                     *(['-DPROBE_RIVAL=1'] if lot == 'es020' else []),
+                    *(['-DPROBE_FIXED_WINDOW=1'] if lot == 'es050' else []),
                     str(Path(__file__).with_name('es015-routing-probe.c')),
                     '-o', str(obj)], check=True)
     data = obj.read_bytes()
@@ -55,9 +56,26 @@ end''')
         if row.get('displacement', 0):
             set_reference = (f'emu:write32(0x202f010,read32({reference})+{row["displacement"]})\n'
                              '  emu:write32(0x202f000,0x202f010)')
+        setup = ''
+        expanded = ''
+        if lot == 'es050':
+            # Configure la hauteur, la largeur et l'origine du panneau de la mire.
+            for j, value in enumerate([*row['window'], row.get('tablet_start', 0)]):
+                setup += f'emu:write32({0x202f00c + 4*j},{value})\n  '
+            for address, raw in row['buffers'].items():
+                for j, value in enumerate(bytes.fromhex(raw)):
+                    setup += f'emu:write8({int(address) + j},{value})\n  '
+            buffer_address = 0x2022c64 if row.get('tablet_start') else 0x202a000
+            expanded = f"""local out=assert(io.open({json.dumps(str(destination / f'expanded-{index}.bin'))},'wb'))
+  for j=0,511 do
+   local b=emu:read8({buffer_address}+j)
+   out:write(string.char(b))
+   if b==255 then break end
+  end
+  out:close()"""
         cases.append(f'''
  if frames=={300+index*60} then
-  {set_reference}
+  {setup}{set_reference}
   emu:write32(0x202f004,{row.get('font_id', 2)})
   emu:write32(0x202f008,{int(row.get('buffer_fixture', False))})
   emu:write32(0x202e000,0)
@@ -69,6 +87,7 @@ end''')
   local widths={{}}
   local count=emu:read32(0x202e008)
   for j=0,count-1 do table.insert(widths,emu:read32(0x202e010+j*4)) end
+  {expanded}
   table.insert(renders,'{{"key":{row['key']},"marker":'..emu:read32(0x202e000)..',"target":'..emu:read32(0x202e004)..',"widths":['..table.concat(widths,',')..']}}')
   emu:screenshot({json.dumps(str(destination / f'render-{index}.png'))})
  end''')
@@ -102,6 +121,6 @@ if __name__ == '__main__':
     parser.add_argument('destination', type=Path)
     parser.add_argument('report', type=Path)
     parser.add_argument('--all-records', action='store_true')
-    parser.add_argument('--lot', choices=['es015', 'es016', 'es018', 'es020'], default='es015')
+    parser.add_argument('--lot', choices=['es015', 'es016', 'es018', 'es020', 'es050'], default='es015')
     args = parser.parse_args()
     prepare(args.destination, args.report, args.all_records, args.lot)

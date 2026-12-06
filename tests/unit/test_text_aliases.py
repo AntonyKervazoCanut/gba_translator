@@ -22,6 +22,7 @@ ES021 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es021.json').
 ES020 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es020.json').read_text())
 ES023 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es023.json').read_text())
 ES029 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es029.json').read_text())
+ES050 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es050.json').read_text())
 ES049 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es049.json').read_text())
 ES039 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es039.json').read_text())
 ES042 = json.loads((ROOT / 'docs/analysis/es/042_TRAITEMENT.json').read_text())['traitement']
@@ -31,6 +32,7 @@ ES028 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es028.json').
 for language in ('english', 'spanish'):
     FIXTURE[language].extend(ES029[language])
     FIXTURE[language].append(ES028['set_flag'])
+    FIXTURE[language].extend(ES050[language])
     FIXTURE[language].extend(ES049[language])
     FIXTURE[language].extend(ES039[language])
     FIXTURE[language].extend(ES018[language])
@@ -75,7 +77,7 @@ def rom_fixture():
         offset = int(guard['offset'], 16)
         raw = bytes.fromhex(guard['hex'])
         rom[offset:offset + len(raw)] = raw
-    for part in ES015["slices"] + ES017["slices"] + ES016["slices"] + ES019["slices"] + ES018["slices"] + ES021["slices"] + ES020["slices"] + ES023["slices"] + ES028["slices"] + ES029["slices"] + ES039["slices"]:
+    for part in ES015["slices"] + ES017["slices"] + ES016["slices"] + ES019["slices"] + ES018["slices"] + ES021["slices"] + ES020["slices"] + ES023["slices"] + ES028["slices"] + ES029["slices"] + ES039["slices"] + ES050["slices"]:
         start = part["offset"]
         raw = bytes.fromhex(part["hex"])
         rom[start:start+len(raw)] = raw
@@ -92,7 +94,7 @@ def rom_fixture():
 
 def test_real_preimages_resolve_all_contract_keys():
     aliases = TextAliases.load(CONTRACT, rom_fixture())
-    assert len(aliases.entries) == 142
+    assert len(aliases.entries) == 143
     assert aliases.entries[0xA438EF]['live_offset'] == 0xA438F0
     assert aliases.entries[0xA43FBB]['live_offset'] == 0xA43FBC
     assert aliases.entries[0x24F3C1]['live_offset'] == 0x24F3C4

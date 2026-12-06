@@ -12,6 +12,7 @@
       "spanish_offset": "0x0017FF4A",
       "spanish_raw_hex": "c300dee9e7e800d7d5e2b4e800e7e8e3e400e7dce3e4e4dde2dbabfbcedcd9e6d9b4e700e7e300e1e9d7dc00ead5e6ddd9e8ed00d5e800e8dcd9fefc0106bed9dcd5e6d500bed9e4d5e6e8e1d9e2e800cde8e3e6d9fc0104abff"
     },
+    {"lot": "ES-050", "contract_offset": "0x01F646F7", "live_offset": "0x01F646F8", "prefix_hex": "00", "english_raw_hex": "cce3e9e8d900a7ff", "pointer_offsets": ["0x01E613E0", "0x01E93A7C", "0x01EAFA04", "0x01EAFA14"], "spanish_offset": "0x01F646F8", "spanish_raw_hex": "cce9e8d500a7ff", "strict_encoding": true, "layout": {"font": "normal", "max_bytes": 512, "max_width": 180, "max_lines": 1}},
     {
       "contract_offset": "0x0018EA44",
       "live_offset": "0x0018EA45",
@@ -3676,6 +3677,7 @@
     }
   ],
   "preserved_sources": [
+    {"lot": "ES-050", "offset": "0x01F646F7", "english_raw_hex": "00cce3e9e8d900a7ff", "direct_references": [], "interior_references": [{"offset": "0x01E613E0", "context_start": "0x01E613DC", "context_hex": "69000000f846f609b875f509", "text_reader": true, "target": "0x01F646F8"}, {"offset": "0x01E93A7C", "context_start": "0x01E93A78", "context_hex": "69000000f846f60929ffef09", "text_reader": true, "target": "0x01F646F8"}, {"offset": "0x01EAFA04", "context_start": "0x01EAFA00", "context_hex": "83000000f846f6096e92f809", "text_reader": true, "target": "0x01F646F8"}, {"offset": "0x01EAFA14", "context_start": "0x01EAFA10", "context_hex": "6a000000f846f609c592f809", "text_reader": true, "target": "0x01F646F8"}], "pointer_offsets": ["0x01E613E0", "0x01E93A7C", "0x01EAFA04", "0x01EAFA14"]},
     {
       "lot": "ES-039",
       "offset": "0x01EFDADE",

@@ -300,13 +300,15 @@ class TranslatedROMBuilder:
 
     @classmethod
     def _extract_control_sequences_from_raw(
-        cls, raw_bytes: bytes, *, include_breaks: bool = False
+        cls, raw_bytes: bytes, *, include_breaks: bool = False, strict_terminator: bool = False
     ) -> List[List[int]]:
         sequences: List[List[int]] = []
         i = 0
         while i < len(raw_bytes):
             value = raw_bytes[i]
             if value == 0xFF:
+                if strict_terminator and i != len(raw_bytes) - 1:
+                    raise ValueError('Fin de texte prématurée')
                 break
             if value == 0xFC:
                 if i + 1 < len(raw_bytes):
@@ -765,10 +767,14 @@ class TranslatedROMBuilder:
             if not english_raw_bytes:
                 raise ValueError(f"0x{offset:X}: source canonique requise pour les commandes")
             encoded = TextEncoder.encode_pokemon(
-                translation_text, skip_aliases=self._skip_encode_aliases()
+                translation_text, skip_aliases=self._skip_encode_aliases(),
+                strict=item.get('strict_encoding', False),
             )
             source = bytes.fromhex(english_raw_bytes)
-            if self._extract_control_sequences_from_raw(encoded) != self._extract_control_sequences_from_raw(source):
+            commands = self._extract_control_sequences_from_raw(
+                encoded, strict_terminator=item.get('strict_encoding', False)
+            )
+            if commands != self._extract_control_sequences_from_raw(source):
                 raise ValueError(f"0x{offset:X}: commandes ou arguments différents")
             if len(encoded) > 512:
                 raise ValueError(f"0x{offset:X}: plafond de 512 octets dépassé")
@@ -1354,7 +1360,10 @@ class TranslatedROMBuilder:
                 stats['fixed_table'] += 1
                 continue
 
-            if item.get('modified') is False:
+            # Un lecteur contractuel doit être repointé même pour un nom
+            # officiel identique à sa préimage anglaise.
+            relocate = item.get('force_relocation', False)
+            if not relocate and item.get('modified') is False:
                 stats['unchanged'] += 1
                 continue
 
@@ -1362,7 +1371,7 @@ class TranslatedROMBuilder:
             translation_text = item.get('translation') or item.get('text') or ''
 
             english_raw = item.get('english_raw_bytes')
-            if raw_bytes and english_raw and raw_bytes == english_raw:
+            if not relocate and raw_bytes and english_raw and raw_bytes == english_raw:
                 stats['unchanged'] += 1
                 continue
 
@@ -1374,7 +1383,7 @@ class TranslatedROMBuilder:
                 })
                 continue
 
-            if translation_text and self.english_texts:
+            if not relocate and translation_text and self.english_texts:
                 english_text = self.english_texts.get(offset, {}).get('decoded_text')
                 if english_text and translation_text == english_text and raw_bytes is None:
                     stats['unchanged'] += 1

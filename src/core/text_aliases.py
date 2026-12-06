@@ -218,6 +218,8 @@ class TextAliases:
                         max_length=len(bytes.fromhex(entry['english_raw_hex'])),
                         allow_fallback=False, allow_truncate=False, preserve_control_flow=True,
                         spanish_offset=entry['spanish_offset'])
+            if entry.get('strict_encoding'):
+                item['strict_encoding'] = True
             if entry.get('es029_deferred'):
                 item['es029_deferred'] = True
             if 'layout' in entry:
@@ -254,7 +256,7 @@ class TextAliases:
             # JSON intermédiaire a perdu sa traduction ou ses garde-fous.
             item = dict(next(item for item in items if item.get('contract_offset') == key))
             item.update(translation=combined[key], english_raw_bytes=entry['english_raw_hex'],
-                        preserve_control_flow=True)
+                        preserve_control_flow=True, strict_encoding=entry.get('strict_encoding', False))
             if 'layout' in entry:
                 item.update(layout=entry['layout'], strict_encoded_layout=True)
             normalized = ItemDescriptionRoutes.normalize(item)
