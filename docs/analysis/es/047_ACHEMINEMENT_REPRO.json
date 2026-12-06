@@ -1,0 +1,30 @@
+{
+  "entree_sonde": {
+    "offset": 32822760,
+    "original_length": 27,
+    "translation": "Le echo de menos.<0xFC><0x08><0x50>\nDe verdad que le echo de menos.",
+    "length": 51,
+    "too_long": true,
+    "category": "dialogue"
+  },
+  "lecteurs": [
+    {
+      "site": "0x011383A0",
+      "avant": "e8d5f409",
+      "apres": "0c0cd108"
+    },
+    {
+      "site": "0x01E8D721",
+      "avant": "e8d5f409",
+      "apres": "0c0cd108"
+    }
+  ],
+  "texte_final_hex": "c6d900d9d7dce300d8d900e1d9e2e3e7adfc085000bed900ead9e6d8d5d800e5e9d9fee0d900d9d7dce300d8d900e1d9e2e3e7adff",
+  "commandes_finales": [
+    [
+      252,
+      8,
+      80
+    ]
+  ]
+}
