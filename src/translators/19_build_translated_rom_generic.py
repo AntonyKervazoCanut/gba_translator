@@ -61,6 +61,7 @@ from src.core.dialogue_linewrap import (
     rewrap as rewrap_dialogue,
     rewrap_multiline,
 )
+from src.core.es047_preservation import PCM_READERS
 from src.core.fixed_tables import in_fixed_table
 from src.core.text_codec import TextDecoder, TextEncoder, GERMAN_UMLAUT_CHARS, SPANISH_GLYPH_CHARS
 from src.core.text_reinserter import SmartReinserter
@@ -841,6 +842,12 @@ class TranslatedROMBuilder:
         pointer_offsets = item.get('pointer_offsets')
         if pointer_offsets is None and self.english_texts:
             pointer_offsets = self.english_texts.get(offset, {}).get('pointer_offsets')
+
+        # Le scan brut inclut des mots alignés dans les échantillons WaveData.
+        config = getattr(self, 'config', None)
+        if (offset in PCM_READERS and getattr(config, 'language', None) == 'spanish'
+                and config.collision_guard):
+            pointer_offsets = [PCM_READERS[offset]]
 
         original_length = item.get('original_length')
         if original_length is None:

@@ -23,7 +23,7 @@ def generic_inputs(config, path: Path | None, root: Path):
     generic_rows = []
     deferred = []
     for row in payload['translations']:
-        if row.get('es029_deferred') or row.get('es052_deferred'):
+        if row.get('es029_deferred') or row.get('es052_deferred') or row.get('es047_deferred'):
             deferred.append(row)
         else:
             generic_rows.append(row)
@@ -31,7 +31,8 @@ def generic_inputs(config, path: Path | None, root: Path):
         yield config, path, []
         return
     keys = {row.get('contract_offset', row['offset']) for row in deferred}
-    with TemporaryDirectory(prefix='gba-es029-') as tmp:
+    keys.update(row['suffix_offset'] for row in deferred if 'suffix_offset' in row)
+    with TemporaryDirectory(prefix='gba-es-deferred-') as tmp:
         generic = Path(tmp) / 'generic.json'
         combined = Path(tmp) / 'es-maint' / 'combined_es-maint.txt'
         combined.parent.mkdir()
@@ -43,7 +44,10 @@ def generic_inputs(config, path: Path | None, root: Path):
                 match = LINE_RE.match(line)
                 if not match or int(match[1], 16) not in keys:
                     target.write(line)
-        yield replace(config, combined=str(combined)), generic, deferred
+        # ES-047 livre ses propres lecteurs après tous les finaliseurs de langue.
+        yield replace(config, combined=str(combined)), generic, [
+            row for row in deferred if not row.get('es047_deferred')
+        ]
 
 
 class DeferredES029Patch(StructuredTextPatch):

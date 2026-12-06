@@ -22,6 +22,7 @@ system_texts: languages/es-maint/system_texts.json
 item_descriptions: languages/es-maint/item_descriptions.json
 structured_text_patches:
   - batch_036
+  - batch_047
   - batch_049
 patches:
   - inline
@@ -38,6 +39,7 @@ patches:
   # Propriétaire final des cellules de 17 octets et gardien de leurs lecteurs.
   - ability_names
   - batch_036
+  - batch_047
   - batch_049
   - es027_move_names
   - es028_move_names

@@ -156,6 +156,11 @@ class StructuredTextRoutes:
                     'allow_truncate': False,
                 }
 
+                if definition.get('es047_deferred'):
+                    self.routes[offset]['es047_deferred'] = True
+                if 'suffix_offset' in definition:
+                    self.routes[offset]['suffix_offset'] = definition['suffix_offset']
+
     def enrich(self, payload: dict) -> dict:
         """Retourne un nouveau JSON canonique, sans modifier le JSON d'entrée."""
         import copy
@@ -163,6 +168,9 @@ class StructuredTextRoutes:
         result = copy.deepcopy(payload)
         items = {item['offset']: item for item in result['translations']}
         for offset, route in self.routes.items():
+            suffix = route.get('suffix_offset')
+            if suffix in items:
+                result['translations'].remove(items.pop(suffix))
             if offset not in items:
                 items[offset] = {}
                 result['translations'].append(items[offset])
