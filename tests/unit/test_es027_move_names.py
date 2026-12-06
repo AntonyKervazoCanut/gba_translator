@@ -5,7 +5,13 @@ from pathlib import Path
 
 import pytest
 
+from src.i18n import load_registry
+
 ROOT = Path(__file__).resolve().parents[2]
+
+
+def test_generic_spanish_build_runs_move_name_finalizer() -> None:
+    assert "es027_move_names" in load_registry().get("es-maint").patches
 
 
 def test_cell_encoding_limits():
