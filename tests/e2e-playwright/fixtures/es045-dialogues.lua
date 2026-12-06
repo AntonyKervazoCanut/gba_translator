@@ -11,6 +11,17 @@ local function start(c)
   -- Cette amorce RAM exécute la commande call réelle, puis rejoint le lecteur
   -- réel directement, sans rejouer les mouvements et les dialogues intermédiaires.
   local entry = c.script
+  if c.selection ~= nil then
+    -- Injecter le résultat de menu dans le même tick de script que le callasm.
+    entry=0x0203f800
+    for j,b in ipairs({0x16,0x0d,0x80,c.selection,0,5}) do emu:write8(entry+j-1,b) end
+    for j=0,3 do emu:write8(entry+6+j,math.floor(c.script/256^j)%256) end
+  end
+  if c.test_buffers then
+    for _,buffer in ipairs({0x02021cd0,0x02021cf0}) do
+      for j,b in ipairs({0xc6,0xbf,0xc9,0xff}) do emu:write8(buffer+j-1,b) end
+    end
+  end
   if c.producer then
     entry = 0x0203f800
     for i=0,4 do emu:write8(entry+i,emu:read8(c.producer+i)) end

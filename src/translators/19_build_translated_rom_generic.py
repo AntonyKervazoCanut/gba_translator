@@ -787,7 +787,8 @@ class TranslatedROMBuilder:
             if not english_raw_bytes:
                 raise ValueError(f"0x{offset:X}: source canonique requise pour la structure")
             encoded = TextEncoder.encode_pokemon(
-                translation_text, skip_aliases=(SPANISH_GLYPH_CHARS if getattr(getattr(self, 'config', None), 'preserve_spanish_glyphs', False) else GERMAN_UMLAUT_CHARS)
+                translation_text, skip_aliases=(SPANISH_GLYPH_CHARS if getattr(getattr(self, 'config', None), 'preserve_spanish_glyphs', False) else GERMAN_UMLAUT_CHARS),
+                strict=bool(item.get("es037_deferred")),
             )
             if layout.get('require_trailing_space') and (
                 len(encoded) < 3 or not encoded.endswith(b'\x00\xff') or encoded[-3] == 0
@@ -799,7 +800,10 @@ class TranslatedROMBuilder:
             include_breaks = layout.get('preserve_line_count', True)
             if self._extract_control_sequences_from_raw(encoded, include_breaks=include_breaks) != self._extract_control_sequences_from_raw(source, include_breaks=include_breaks):
                 raise ValueError(f"0x{offset:X}: commandes ou ruptures différentes")
-            if item.get('strict_encoded_layout'):
+            if layout.get('source_window'):
+                from src.core.es037_routes import validate_window
+                validate_window(source, encoded, layout['engine_fonts'])
+            elif item.get('strict_encoded_layout'):
                 widths = self._encoded_layout_widths(encoded, layout)
                 if (not layout.get('paged_dialogue') and len(widths) > layout['max_lines']) or max(widths) > layout['max_width']:
                     raise ValueError(f"0x{offset:X}: budget de fenêtre encodée dépassé")

@@ -852,6 +852,12 @@ def main() -> int:
         if "batch_047" in config.structured_text_patches:
             run([PYTHON, _lang_patch_script("batch_047", config.code),
                  "--rom", out_rom, "--combined", config.combined_path(REPO_ROOT)])
+        rows = [row for row in json.loads(translation_json.read_text())["translations"]
+                if row.get("es037_deferred")]
+        if rows:
+            working = bytearray(out_rom.read_bytes())
+            DeferredES029Patch(rows, working).apply(working)
+            out_rom.write_bytes(working)
         from src.core.es047_preservation import verify_preserved_regions
         verify_preserved_regions(ENGLISH_ROM.read_bytes(), out_rom.read_bytes())
 

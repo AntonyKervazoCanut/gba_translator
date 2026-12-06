@@ -265,6 +265,9 @@ class SystemTextRoutes(ItemDescriptionRoutes):
         data = json.loads(path.read_text(encoding='utf-8'))
         if data.get('source_sha256') and hashlib.sha256(source).hexdigest() != data['source_sha256']:
             raise ValueError('empreinte de la ROM source différente')
+        if data.get('es037_source_windows'):
+            from src.core.es037_routes import add_routes
+            add_routes(data, source)
         if data.get('es052_pcm_routes'):
             cls._add_es052_routes(data)
         routes = cls._load(data, source)
@@ -323,7 +326,8 @@ class SystemTextRoutes(ItemDescriptionRoutes):
             metadata = {'category': 'description', 'strict_encoded_layout': True, 'layout': entry['layout']}
         if entry and 'trainerbattle_0a' in entry:
             metadata['trainerbattle_0a'] = entry['trainerbattle_0a']
-        for field in ('force_relocation', 'preserve_control_flow', 'es029_deferred', 'es052_deferred', 'strict_encoding'):
+        for field in ('force_relocation', 'preserve_control_flow', 'es029_deferred', 'es037_deferred',
+                      'es052_deferred', 'strict_encoding'):
             if entry and field in entry:
                 if not isinstance(entry[field], bool):
                     raise ValueError(f'{field}: opt-in booléen requis')
