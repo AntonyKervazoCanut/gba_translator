@@ -8,7 +8,9 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 test('ES-041 affiche la sentinelle par la commande originale de Nouvelle Partie +', async ({ page }) => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'es041-'));
-  execFileSync('python3', ['tests/e2e/es/test_es041_full_delivery.py', temp], {
+  if (process.env.ES041_TRANSLATED === '1') {
+    fs.copyFileSync(path.join(root, 'output/roms/GenedRom-es-maint.gba'), path.join(temp, 'game.gba'));
+  } else execFileSync('python3', ['tests/e2e/es/test_es041_full_delivery.py', temp], {
     cwd: root, env: { ...process.env, PYTHONPATH: root },
   });
   const save = fs.readFileSync(path.join(root, 'tests/fixtures/saves/party_hp_bar_fr.sav'));
@@ -71,7 +73,12 @@ end)
   const enlarged = path.join(temp, 'dialogue-3x.png');
   await image.screenshot({ path: enlarged });
   const text = execFileSync(ocr, [enlarged], { encoding: 'utf8' });
-  expect(text).toMatch(/CENTINEL/i);
-  expect(text).toMatch(/start a new game/i);
-  await image.screenshot({ path: path.join(os.tmpdir(), 'b1081-es041.png') });
+  if (process.env.ES041_TRANSLATED === '1') {
+    expect(text).toMatch(/Nueva partida/i);
+    expect(text).toMatch(/empezar otra partida/i);
+  } else {
+    expect(text).toMatch(/CENTINEL/i);
+    expect(text).toMatch(/start a new game/i);
+  }
+  await image.screenshot({ path: path.join(os.tmpdir(), process.env.ES041_TRANSLATED === '1' ? 'f891-es041.png' : 'b1081-es041.png') });
 });

@@ -47,3 +47,11 @@ Ce relevé précède les décisions linguistiques, le build et les preuves
 en émulateur. Les fichiers de traduction et l'infrastructure partagée
 restent intacts. Le ticket d'acheminement doit permettre de traiter
 le texte intégral de Nouvelle Partie + avant de certifier ES-041.
+
+## Première traduction intégrée
+
+La clé 0x01F0F004 traduit le dialogue complet de Nouvelle Partie +.
+Le script utilise le champ 0x01E70293. La traduction rétablit la
+restriction du mode Sandbox et les conditions du transfert des objets.
+Le relevé JSON conserve les préimages et les constats de préparation.
+Les 396 autres décisions restent à qualifier.
