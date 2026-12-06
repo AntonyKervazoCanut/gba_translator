@@ -8,7 +8,13 @@ import { PNG } from 'pngjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const base = 0x08000000;
-const surfaces = [
+interface Surface {
+  key: number;
+  label: string;
+  lines: number;
+  tabletStart?: number;
+}
+const windowSurfaces: Surface[] = [
   { key: 0x1f6af07, label: 'Mission · faim', lines: 3 },
   { key: 0x1f6af5b, label: 'Mission · concombre de mer', lines: 3 },
   { key: 0x1f6afbd, label: 'Mission · moustache', lines: 3 },
@@ -19,16 +25,24 @@ const surfaces = [
   { key: 0x1f6822d, label: 'HUD Safari · 99 Balls', lines: 1 },
   { key: 0x1f6834c, label: 'HUD Safari · Wepear Berry', lines: 1 },
 ];
+const additionalSurfaces: Surface[] = [
+  { key: 0x1f6402a, label: 'Dialogue · route 6', lines: 2 },
+  { key: 0x1f674a5, label: 'Dialogue · lecteur distinct du PCM', lines: 1 },
+  { key: 0x1f681a0, label: 'Carte · Zone Safari', lines: 4 },
+  { key: 0x1f692af, label: 'Libellé · astillero', lines: 1 },
+  { key: 0x1f6aef7, label: 'Titre de mission', lines: 1 },
+];
 interface Record {
   key: number; pointers: number[]; expected_hex: string; selected: boolean;
   layout: { max_width: number; initial_font: number;
     engine_fonts: { [id: number]: { hex: string } }; keypad_widths?: number[] };
 }
 
-test('ES-050 · huit fenêtres aux lecteurs relogés et deux expansions natives', async ({ page }) => {
+test('ES-050 · fenêtres aux lecteurs relogés et expansions natives', async ({ page }) => {
   const reportPath = process.env.ES050_ROUTING_REPORT ??
     path.join(process.env.ES050_PROBE_DIR ?? path.join(os.tmpdir(), 'es050-b1072-probe'), 'report.json');
   const input = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+  const surfaces = input.published_texts ? [...windowSurfaces, ...additionalSurfaces] : windowSurfaces;
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'es050-mgba-'));
   const romPath = path.resolve(path.dirname(reportPath), input.rom);
   const game = path.join(dir, 'game.gba');
@@ -57,7 +71,7 @@ test('ES-050 · huit fenêtres aux lecteurs relogés et deux expansions natives'
     expect(maxWidth).toBeGreaterThan(0);
     if ([0x1f6af07, 0x1f6af5b, 0x1f6afbd].includes(key)) expect(maxWidth).toBe(172);
     if (hud) expect(maxWidth).toBe(237);
-    const map = key === 0x1f67eca;
+    const map = key === 0x1f67eca || key === 0x1f681a0;
     const menu = key === 0x1f6837d;
     expect(row.layout.initial_font).toBe(hud ? 0 : map ? 2 : 1);
     if (menu) expect(maxWidth).toBe(56);
@@ -84,7 +98,13 @@ test('ES-050 · huit fenêtres aux lecteurs relogés et deux expansions natives'
       font_id: row.layout.initial_font, window };
   });
   const subset = path.join(dir, 'surfaces.json');
-  fs.writeFileSync(subset, JSON.stringify({ records }));
+  const renderedKeys = new Set(records.map(row => row.key));
+  const otherReaders = input.published_texts
+    ? input.records.filter((row: Record) => !renderedKeys.has(row.key))
+      .map((row: Record) => ({ ...row, observe_only: true }))
+    : [];
+  const observed = [...records, ...otherReaders];
+  fs.writeFileSync(subset, JSON.stringify({ records: observed }));
   execFileSync('python3', ['tests/e2e-playwright/fixtures/prepare_es015_routing_probe.py',
     dir, subset, '--all-records', '--lot', 'es050'], { cwd: root });
   const log = fs.openSync(path.join(dir, 'mgba.log'), 'w');
@@ -102,7 +122,7 @@ test('ES-050 · huit fenêtres aux lecteurs relogés et deux expansions natives'
       return fs.existsSync(path.join(dir, 'result.json'));
     }, { timeout: 90_000 }).toBe(true);
     const result = JSON.parse(fs.readFileSync(path.join(dir, 'result.json'), 'utf8'));
-    expect(result.observations).toEqual(records.flatMap((r, index) => r.pointers.map(pointer =>
+    expect(result.observations).toEqual(observed.flatMap((r: Record, index) => r.pointers.map(pointer =>
       ({ index, pointer, target: rom.readUInt32LE(pointer), raw: r.expected_hex }))));
     expect(result.renders).toHaveLength(records.length);
     const panels: string[] = [];
@@ -175,7 +195,7 @@ test('ES-050 · huit fenêtres aux lecteurs relogés et deux expansions natives'
     await page.setContent(`<style>body{font:16px system-ui;margin:16px;color:#18253d}main{display:grid;
       grid-template-columns:repeat(2,480px);gap:12px}figure{margin:0;border:1px solid #bbb}
       figure div{overflow:hidden}figcaption,small{display:block;padding:5px 8px}img{width:480px;image-rendering:pixelated}</style>
-      <h1>ES-050 · Fenêtres structurées</h1><p>Sentinelles temporaires imprimées par le moteur GBA. Mesures après expansion des tampons.</p>
+      <h1>ES-050 · Fenêtres structurées</h1><p>${input.published_texts ? 'Textes es-maint' : 'Sentinelles temporaires'} imprimés par le moteur GBA. Mesures après expansion des tampons.</p>
       <main>${panels.join('')}</main>`);
     await expect(page.getByRole('img')).toHaveCount(surfaces.length);
     for (const image of await page.getByRole('img').all()) {
@@ -183,7 +203,7 @@ test('ES-050 · huit fenêtres aux lecteurs relogés et deux expansions natives'
       await expect(image).toBeVisible();
     }
     expect(fs.readFileSync(game).equals(rom)).toBe(true);
-    const proof = path.join(dir, 'b1072-es050-fenetres.png');
+    const proof = path.join(dir, input.published_texts ? 'f900-es050-fenetres.png' : 'b1072-es050-fenetres.png');
     await page.screenshot({ path: proof, fullPage: true });
     console.log(proof);
   } finally {

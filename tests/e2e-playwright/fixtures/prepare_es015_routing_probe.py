@@ -14,6 +14,7 @@ def prepare(destination: Path, report_path: Path, all_records: bool = False, lot
     records = json.loads(report_path.read_text())['records']
     aliases = records if all_records or lot == 'es016' else [row for row in records if row['key'] in ALIAS_KEYS]
     assert all_records or len(aliases) == 9
+    aliases = [row for row in aliases if not row.get('observe_only')]
     obj = destination / 'probe.o'
     subprocess.run(['clang', '--target=armv4t-none-eabi', '-mthumb', '-Os',
                     '-ffreestanding', '-fno-builtin', '-c',

@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 
 from scripts import build_language as driver
+from scripts.apply_combined_fr import _load_combined
 from scripts.apply_inline_overrides_fr import (
     FC_ARG_COUNTS,
     RAW_ARG_PREFIXES,
@@ -136,13 +137,19 @@ def sentinel(key, raw, index):
 
 
 @pytest.mark.slow
-def test_sentinels_from_csv_to_final_rom(tmp_path, monkeypatch):
+@pytest.mark.parametrize("published_texts", [False, True], ids=["sentinelles", "traduction"])
+def test_es050_from_csv_to_final_rom(tmp_path, monkeypatch, published_texts: bool):
     cfg = driver.load_registry().get('es-maint')
     source = driver.ENGLISH_ROM.read_bytes()
     rows = pt_rows()
     selected = {k: sentinel(k, bytes.fromhex(r['source_hex']), i) for i, (k, r) in enumerate(rows.items()) if k not in REFUSED}
+    if published_texts:
+        maintained, _ = _load_combined(ROOT / cfg.combined)
+        assert rows.keys() & maintained.keys() == rows.keys() - REFUSED
+        selected = {key: maintained[key] for key in selected}
     combined = tmp_path / 'combined.txt'
-    combined.write_text(''.join(f'0x{k:08X}: {v}\n' for k, v in selected.items()))
+    escaped = {key: value.replace('\n', r'\n') for key, value in selected.items()}
+    combined.write_text(''.join(f'0x{k:08X}: {v}\n' for k, v in escaped.items()), encoding='utf-8')
     cfg = replace(cfg, combined=str(combined), output_rom=str(tmp_path / 'sentinel.gba'),
                   text_aliases=str(ROOT / cfg.text_aliases), system_texts=str(ROOT / cfg.system_texts),
                   item_descriptions=str(ROOT / cfg.item_descriptions))
@@ -215,7 +222,9 @@ def test_sentinels_from_csv_to_final_rom(tmp_path, monkeypatch):
         proof.mkdir(parents=True, exist_ok=True)
         rom = proof / 'sentinel.gba'
         shutil.copyfile(output, rom)
-        (proof / 'report.json').write_text(json.dumps({'rom': str(rom), 'records': observations}) + '\n')
+        (proof / 'report.json').write_text(json.dumps({
+            'rom': str(rom), 'records': observations, 'published_texts': published_texts,
+        }) + '\n')
 
 
 def test_categories_before_contract_enrichment(tmp_path):
