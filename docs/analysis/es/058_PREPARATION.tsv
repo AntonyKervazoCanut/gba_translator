@@ -1,0 +1,398 @@
+offset	audit_PT	surface	scene	decision	lecteur_EN	faux_lecteur_EN	canonique_EN	taille_EN	map_ES	cible_ES	taille_ES	alertes	commandes_EN	commandes_ES	rewrap_dialogue_temoin	budget_px	note
+0x01FA7652	87	buffer		à traiter	0x01E70A08 0x01EAB92A 0x01EAB936		0x01FA7652	4	matched	0x01FA7652	4				identique	192	—
+0x01FA7656	87	buffer		à traiter	0x01EAB923		0x01FA7656	4	matched	0x01FA7656	4				identique	192	—
+0x01FA765A	87	dialogue		à traiter	0x01EABB1F		0x01FA765A	45	matched	0x01FA765A	40		FC0102	FC0102	identique	192	—
+0x01FA7687	87	dialogue		exclu clé fantôme ou texte sans lecteur	0x01EABB28 0x01EABC5A 0x01EABCBB 0x01EABD9E 0x01EABFF8 0x01EAC146	0x01DA81F9	0x01FA7688	17	matched	0x01FA7687	16					192	Clé fantôme commençant dans le bourrage 00 avant le titre vivant 0x1fa7688. Le seul motif direct 0x1da81f9 est dans le delta-PCM 0x1da6298..0x1da8568, référencé par les instruments 0x19ec928 et 0x19f05d0 ; les six consommateurs texte visent 0x1fa7688, traduit séparément.
+0x01FA7698	87	name		à traiter	0x01EABED3		0x01FA7698	9	matched	0x01FA7698	9				identique	172	—
+0x01FA76A1	87	name		à traiter	0x01EABEB2 0x01EABF35 0x01EAC005		0x01FA76A1	6	only_in_english						identique	172	—
+0x01FA76A7	87	name		conservé nom propre	0x01EABF8E 0x01EAC10B 0x01EAC228 0x01EAC24E 0x01EAC276 0x01EAC28D 0x01EAC2E2 0x01EAC328 0x01EAC3A9		0x01FA76A7	7	matched	0x01FA76A7	7					172	Consommateur texte de script ou table de mission identifié dans la ROM anglaise ; source intégrale comparée à la référence FR.
+0x01FA76AE	87	dialogue		exclu clé fantôme ou texte sans lecteur			0x01FA76AE	6	absent de la carte							192	Nom Bullo mort : aucun pointeur direct 0x09fa76ae et aucun pointeur intérieur vers 0x1fa76af..0x1fa76b3 dans la ROM anglaise. Nom propre anglais conservé dans les dialogues vivants qui le mentionnent ; pas de nouvelle ligne de traduction pour cette cellule non référencée.
+0x01FA76B4	87	mission_description		à traiter	0x01EABB40 0x01EABB44		0x01FA76B4	88	matched	0x01FA76B4	79				identique	172	—
+0x01FA770C	87	mission_description		à traiter	0x01EABB48		0x01FA770C	90	matched	0x01FA770C	87				identique	172	—
+0x01FA7766	87	mission_description		à traiter	0x01EABB4C 0x01EABB54		0x01FA7766	64	matched	0x01FA7766	45				identique	172	—
+0x01FA77A6	87	mission_description		à traiter	0x01EABB50		0x01FA77A6	103	matched	0x01FA77A6	85				identique	172	—
+0x01FA780D	87	mission_description		à traiter	0x01EABB58		0x01FA780D	101	matched	0x01FA780D	95				identique	172	—
+0x01FA7872	87	mission_description		à traiter	0x01EABB5C		0x01FA7872	94	matched	0x01FA7872	81				identique	172	—
+0x01FA78D0	87	mission_description		à traiter	0x01EABB60		0x01FA78D0	45	matched	0x01FA78D0	45				identique	172	—
+0x01FA78FD	87	dialogue		à traiter	0x01EABC71		0x01FA78FD	63	matched	0x01FA78FD	63		FB	FB	identique	192	—
+0x01FA793C	87	dialogue		à traiter	0x01EABC3A		0x01FA793C	304	matched	0x01FA793C	276	marqueurs_differents_a_verifier	FB FA FB FB FB FB FB	FA FB FB FB FB	identique	192	—
+0x01FA7A6C	87	dialogue		à traiter	0x01EABC4D		0x01FA7A6C	52	matched	0x01FA7A6C	39	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA7AA0	87	dialogue		à traiter	0x01EABC66		0x01FA7AA0	90	matched	0x01FA7AA0	84		FB	FB	identique	192	—
+0x01FA7AFA	87	dialogue		à traiter	0x01EABCD1		0x01FA7AFA	78	matched	0x01FA7AFA	58	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA7B48	87	dialogue		à traiter	0x01EABC7A		0x01FA7B48	174	matched	0x01FA7B48	162	marqueurs_differents_a_verifier	FB FB FB FB FB	FB FB FB FB	identique	192	—
+0x01FA7BF6	87	dialogue		à traiter	0x01EABC96		0x01FA7BF6	135	matched	0x01FA7BF6	118		FB FB	FB FB	identique	192	—
+0x01FA7C7D	87	dialogue		à traiter	0x01EABCC8		0x01FA7C7D	75	matched	0x01FA7C7D	73		FB	FB	identique	192	—
+0x01FA7CC8	87	dialogue		à traiter	0x01EABD45		0x01FA7CC8	115	matched	0x01FA7CC8	115		FB FA	FB FA	identique	192	—
+0x01FA7D3B	87	dialogue		à traiter	0x01EABD57		0x01FA7D3B	331	matched	0x01FA7D3B	319	marqueurs_differents_a_verifier	FD02 FB FB FA FB FB FB	FA FB FA FB FB FB	identique	192	—
+0x01FA7E86	87	dialogue		à traiter	0x01EABD76		0x01FA7E86	169	matched	0x01FA7E86	169		FB FB	FB FB	modifiée	192	—
+0x01FA7F2F	87	dialogue		à traiter	0x01EABD89		0x01FA7F2F	116	matched	0x01FA7F2F	102		FB FB	FB FB	identique	192	—
+0x01FA7FA3	87	dialogue		à traiter	0x01EABDAA		0x01FA7FA3	67	matched	0x01FA7FA3	51	marqueurs_differents_a_verifier	FB FB		identique	192	—
+0x01FA7FE6	87	dialogue		à traiter	0x01EABDBC		0x01FA7FE6	104	matched	0x01FA7FE6	100		FB	FB	identique	192	—
+0x01FA804E	87	dialogue		à traiter	0x01EABDCA		0x01FA804E	115	matched	0x01FA804E	91	marqueurs_differents_a_verifier	FD02 FB FA	FD01 FB	identique	192	—
+0x01FA80C1	87	dialogue		à traiter	0x01EABDF5		0x01FA80C1	193	matched	0x01FA80C1	190	marqueurs_differents_a_verifier	FB FB FB FB	FB FA FB FB	identique	192	—
+0x01FA8182	87	dialogue		à traiter	0x01EABE08		0x01FA8182	41	matched	0x01FA8182	37				identique	192	—
+0x01FA81AB	87	dialogue		à traiter	0x01EABE11		0x01FA81AB	191	matched	0x01FA81AB	190		FB FA FB FA	FB FA FB FA	identique	192	—
+0x01FA826A	87	dialogue		à traiter	0x01EABE23		0x01FA826A	75	matched	0x01FA826A	68	marqueurs_differents_a_verifier	FA		identique	192	—
+0x01FA82B5	87	dialogue		à traiter	0x01EABD38		0x01FA82B5	192	matched	0x01FA82B5	176	marqueurs_differents_a_verifier	FA FB FA FA FB	FB FA FB	identique	192	—
+0x01FA8375	87	dialogue		à traiter	0x01EAC431		0x01FA8375	102	matched	0x01FA8375	89		FB	FB	identique	192	—
+0x01FA83DB	87	dialogue		à traiter	0x01EABE9C		0x01FA83DB	51	matched	0x01FA83DB	49		FC0108	FC0108	identique	192	—
+0x01FA840E	87	dialogue		à traiter	0x01EABEBD		0x01FA840E	108	matched	0x01FA840E	103		FC0108 FB	FC0108 FB	identique	192	—
+0x01FA847A	87	dialogue		à traiter	0x01EABEDE		0x01FA847A	51	matched	0x01FA847A	49		FC0108	FC0108	identique	192	—
+0x01FA84AD	87	dialogue		à traiter	0x01EABF40 0x01EAC010		0x01FA84AD	71	matched	0x01FA84AD	70	marqueurs_differents_a_verifier	FC0108 FB	FC0108	identique	192	—
+0x01FA84F4	87	dialogue		à traiter	0x01EABF61 0x01EAC033		0x01FA84F4	64	matched	0x01FA84F4	45		FC0108	FC0108	identique	192	—
+0x01FA8534	87	dialogue		à traiter	0x01EABF85 0x01EAC074		0x01FA8534	44	matched	0x01FA8534	33				identique	192	—
+0x01FA8560	87	dialogue		à traiter	0x01EABF75 0x01EAC043		0x01FA8560	39	matched	0x01FA8560	24				identique	192	—
+0x01FA8587	87	dialogue		à traiter	0x01EAC05C		0x01FA8587	73	matched	0x01FA8587	73	marqueurs_differents_a_verifier	FC0108 FB	FC0108 FA	identique	192	—
+0x01FA85D0	87	dialogue		à traiter	0x01EABF99		0x01FA85D0	108	matched	0x01FA85D0	97	marqueurs_differents_a_verifier	FC0108 FB	FC0108 FA	identique	192	—
+0x01FA863C	87	dialogue		à traiter	0x01EABFC7		0x01FA863C	142	matched	0x01FA863C	142		FC0108 FB FB	FC0108 FB FB	identique	192	—
+0x01FA86CA	87	dialogue		à traiter	0x01EABFEB		0x01FA86CA	124	matched	0x01FA86CA	119	marqueurs_differents_a_verifier	FC0108 FB	FC0108 FB FA	modifiée	192	—
+0x01FA8746	87	dialogue		à traiter	0x01EAC0BE		0x01FA8746	72	matched	0x01FA8746	61		FB	FB	identique	192	—
+0x01FA878E	87	dialogue		à traiter	0x01EAC116		0x01FA878E	239	matched	0x01FA878E	217	marqueurs_differents_a_verifier	FC0108 FB FA FC0106 FC0108 FB FC0106 FC0108 FC0106 FC0108 FB	FC0108 FB FC0106 FA FC0108 FB FC0106 FC0108 FC0106 FC0108 FB	modifiée	192	—
+0x01FA887D	87	dialogue		à traiter	0x01EAC448		0x01FA887D	68	matched	0x01FA887D	67				identique	192	—
+0x01FA88C1	87	dialogue		à traiter	0x01EAC233		0x01FA88C1	103	matched	0x01FA88C1	94		FB FB	FB FB	identique	192	—
+0x01FA8928	87	dialogue		à traiter	0x01EAC259		0x01FA8928	140	matched	0x01FA8928	136	marqueurs_differents_a_verifier	FB FB	FB FA FB	modifiée	192	—
+0x01FA89B4	87	dialogue		à traiter	0x01EAC298		0x01FA89B4	101	matched	0x01FA89B4	95		FB	FB	identique	192	—
+0x01FA8A19	87	dialogue		à traiter	0x01EAC281		0x01FA8A19	145	matched	0x01FA8A19	145		FB FC0106 FC0108 FC0106 FC0108 FB	FB FC0106 FC0108 FC0106 FC0108 FB	identique	192	—
+0x01FA8AAA	87	dialogue		à traiter	0x01EAC2ED		0x01FA8AAA	185	matched	0x01FA8AAA	155	marqueurs_differents_a_verifier	FC0108 FB FA FB FB	FC0108 FB FB FB	identique	192	—
+0x01FA8B63	87	dialogue		à traiter	0x01EAC31D 0x01EAC3C3		0x01FA8B63	44	matched	0x01FA8B63	8				identique	192	—
+0x01FA8B8F	87	dialogue		à traiter	0x01EAC310 0x01EAC38D		0x01FA8B8F	48	matched	0x01FA8B8F	45	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA8BBF	87	dialogue		à traiter	0x01EAC3B4		0x01FA8BBF	65	matched	0x01FA8BBF	53		FB	FB	identique	192	—
+0x01FA8C00	87	dialogue		à traiter	0x01EAC333		0x01FA8C00	161	matched	0x01FA8C00	121	marqueurs_differents_a_verifier	FB FB FA	FB FB	identique	192	—
+0x01FA8CA1	87	dialogue		à traiter	0x01EAC40A		0x01FA8CA1	180	matched	0x01FA8CA1	160	marqueurs_differents_a_verifier	FB FB FD02 FB	FB FB FB	identique	192	—
+0x01FA8D55	87	dialogue		à traiter	0x01EAC4C0		0x01FA8D55	98	matched	0x01FA8D55	79		FB	FB	identique	192	—
+0x01FA8DB7	87	dialogue		à traiter	0x01EAC4C4		0x01FA8DB7	28	matched	0x01FA8DB7	23				identique	192	—
+0x01FA8DD3	87	dialogue		à traiter	0x01EAC4CA		0x01FA8DD3	52	matched	0x01FA8DD3	50				identique	192	—
+0x01FA8E07	87	dialogue		à traiter	0x01EAC4D7		0x01FA8E07	46	matched	0x01FA8E07	31				identique	192	—
+0x01FA8E35	87	dialogue		à traiter	0x01EAC4DB		0x01FA8E35	19	matched	0x01FA8E35	16				identique	192	—
+0x01FA8E48	87	dialogue		à traiter	0x01EAC4E1		0x01FA8E48	60	matched	0x01FA8E48	49				identique	192	—
+0x01FA8E84	87	dialogue		à traiter	0x01EAC4F2 0x01EAC521		0x01FA8E84	64	matched	0x01FA8E84	39				identique	192	—
+0x01FA8EC4	87	dialogue		à traiter	0x01EAC4FA 0x01EAC529		0x01FA8EC4	43	matched	0x01FA8EC4	33				identique	192	—
+0x01FA8EEF	87	dialogue		à traiter	0x01EAC50C		0x01FA8EEF	68	matched	0x01FA8EEF	57				modifiée	192	—
+0x01FA8F33	87	dialogue		à traiter	0x01EAC502 0x01EAC531		0x01FA8F33	105	matched	0x01FA8F33	105		FB	FB	identique	192	—
+0x01FA8F9C	87	dialogue		à traiter	0x01EAC544		0x01FA8F9C	49	matched	0x01FA8F9C	26	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA8FCD	87	dialogue		à traiter	0x01EAC548		0x01FA8FCD	28	matched	0x01FA8FCD	27				identique	192	—
+0x01FA8FE9	87	dialogue		à traiter	0x01EAC54E		0x01FA8FE9	67	matched	0x01FA8FE9	20	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA902C	87	dialogue		à traiter	0x01EAC55B		0x01FA902C	52	matched	0x01FA902C	40				identique	192	—
+0x01FA9060	87	dialogue		à traiter	0x01EAC55F		0x01FA9060	27	matched	0x01FA9060	20				identique	192	—
+0x01FA907B	87	dialogue		à traiter	0x01EAC565		0x01FA907B	48	matched	0x01FA907B	44				identique	192	—
+0x01FA90AB	87	dialogue		à traiter	0x01EAC572		0x01FA90AB	59	matched	0x01FA90AB	35				identique	192	—
+0x01FA90E6	87	dialogue		à traiter	0x01EAC576		0x01FA90E6	48	matched	0x01FA90E6	13				identique	192	—
+0x01FA9116	87	dialogue		à traiter	0x01EAC57C		0x01FA9116	63	matched	0x01FA9116	27				identique	192	—
+0x01FA9155	87	dialogue		à traiter	0x01EAC4F6 0x01EAC51D		0x01FA9155	104	matched	0x01FA9155	44	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA91BD	87	dialogue		à traiter	0x01EAC4FE 0x01EAC525		0x01FA91BD	15	matched	0x01FA91BD	10				identique	192	—
+0x01FA91CC	87	dialogue		à traiter	0x01EAC537		0x01FA91CC	54	matched	0x01FA91CC	35				identique	192	—
+0x01FA9202	87	dialogue		à traiter	0x01EAC506 0x01EAC52D		0x01FA9202	118	matched	0x01FA9202	95	marqueurs_differents_a_verifier	FB FA	FB	identique	192	—
+0x01FA9278	87	dialogue		à traiter	0x01EAC589		0x01FA9278	37	matched	0x01FA9278	24				identique	192	—
+0x01FA929D	87	dialogue		à traiter	0x01EAC58D		0x01FA929D	23	matched	0x01FA929D	20				identique	192	—
+0x01FA92B4	87	dialogue		à traiter	0x01EAC593		0x01FA92B4	52	matched	0x01FA92B4	39				identique	192	—
+0x01FA92E8	87	mission_title		à traiter	0x01EAC59C 0x01EAC638 0x01EACA74		0x01FA92E8	15	matched	0x01FA92E8	13				identique	172	—
+0x01FA92F7	87	mission_description		à traiter	0x01EAC5A8		0x01FA92F7	92	matched	0x01FA92F7	91				identique	172	—
+0x01FA9353	87	dialogue		à traiter	0x01EAC5D6		0x01FA9353	277	matched	0x01FA9353	268	marqueurs_differents_a_verifier	FB FB FA FA FB FB	FB FA FA FB FB	identique	192	—
+0x01FA9468	87	dialogue		à traiter	0x01EAC5E9		0x01FA9468	83	matched	0x01FA9468	79	marqueurs_differents_a_verifier	FB FC0106 FC0108 FB	FC0106 FC0108 FB	identique	192	—
+0x01FA94BB	87	dialogue		à traiter	0x01EAC601		0x01FA94BB	130	matched	0x01FA94BB	97		FB FB	FB FB	identique	192	—
+0x01FA953D	87	dialogue		à traiter	0x01EAC614		0x01FA953D	115	matched	0x01FA953D	105		FB	FB	identique	192	—
+0x01FA95B0	87	dialogue		à traiter	0x01EAC620		0x01FA95B0	22	matched	0x01FA95B0	20				identique	192	—
+0x01FA95C6	87	dialogue		à traiter	0x01EAC626		0x01FA95C6	29	matched	0x01FA95C6	25				identique	192	—
+0x01FA95E3	87	dialogue		à traiter	0x01EAC6F0		0x01FA95E3	62	matched	0x01FA95E3	55		FC0106 FC0108	FC0106 FC0108	identique	192	—
+0x01FA9621	87	dialogue		à traiter	0x01EAC6F9		0x01FA9621	48	matched	0x01FA9621	46		FB	FB	identique	192	—
+0x01FA9651	87	dialogue		à traiter	0x01EAC702		0x01FA9651	84	matched	0x01FA9651	82		FB FC0106 FC0108 FC0106 FC0108 FC0106 FC0108	FB FC0106 FC0108 FC0106 FC0108 FC0106 FC0108	modifiée	192	—
+0x01FA96A5	87	dialogue		à traiter	0x01EAC70B		0x01FA96A5	53	matched	0x01FA96A5	40				identique	192	—
+0x01FA96DA	87	dialogue		à traiter	0x01EAC7A8		0x01FA96DA	205	matched	0x01FA96DA	205		FB FB FB FB	FB FB FB FB	identique	192	—
+0x01FA97A7	87	dialogue		à traiter	0x01EAC754		0x01FA97A7	50	matched	0x01FA97A7	49				identique	192	—
+0x01FA97D9	87	dialogue		à traiter	0x01EAC75D		0x01FA97D9	60	matched	0x01FA97D9	53	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA9815	87	dialogue		à traiter	0x01EAC766		0x01FA9815	47	matched	0x01FA9815	46				identique	192	—
+0x01FA9844	87	dialogue		à traiter	0x01EAC76F		0x01FA9844	35	matched	0x01FA9844	35		FB	FB	identique	192	—
+0x01FA9867	87	dialogue		à traiter	0x01EAC778		0x01FA9867	57	matched	0x01FA9867	45				identique	192	—
+0x01FA98A0	87	dialogue		à traiter	0x01EAC7D7		0x01FA98A0	26	matched	0x01FA98A0	21				identique	192	—
+0x01FA98BA	87	dialogue		à traiter	0x01EAC7F9		0x01FA98BA	100	matched	0x01FA98BA	92		FB	FB	identique	192	—
+0x01FA991E	87	dialogue		à traiter	0x01EAC826		0x01FA991E	35	matched	0x01FA991E	35				identique	192	—
+0x01FA9941	87	dialogue		à traiter	0x01EAC864		0x01FA9941	73	matched	0x01FA9941	73		FB	FB	identique	192	—
+0x01FA998A	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EAC891		0x01FA998A	43	matched	0x01FA998A	40				identique	192	—
+0x01FA99B5	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EAC8CF		0x01FA99B5	126	matched	0x01FA99B5	123		FB	FB	identique	192	—
+0x01FA9A33	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EAC8E4		0x01FA9A33	85	matched	0x01FA9A33	73		FB FB	FB FB	identique	192	—
+0x01FA9A88	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EAC9BE		0x01FA9A88	54	matched	0x01FA9A88	53	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA9ABE	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EAC9D7		0x01FA9ABE	12	matched	0x01FA9ABE	12				identique	192	—
+0x01FA9ACA	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EAC9E2		0x01FA9ACA	52	matched	0x01FA9ACA	43	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA9AFE	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACA01		0x01FA9AFE	26	matched	0x01FA9AFE	26				identique	192	—
+0x01FA9B18	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACA0E		0x01FA9B18	14	matched	0x01FA9B18	14		FC0106	FC0106	identique	192	—
+0x01FA9B26	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACA3D		0x01FA9B26	81	matched	0x01FA9B26	75		FB	FB	identique	192	—
+0x01FA9B77	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACA51		0x01FA9B77	69	matched	0x01FA9B77	61		FC0106 FC0108 FB	FC0106 FC0108 FB	identique	192	—
+0x01FA9BBC	88	title	Ruines / Nine Tails of Snow	à traiter	0x01EACA98 0x01EACB26 0x01EACB86		0x01FA9BBC	19	matched	0x01FA9BBC	12				identique	192	—
+0x01FA9BCF	88	mission	Ruines / Nine Tails of Snow	à traiter	0x01EACAA4		0x01FA9BCF	99	matched	0x01FA9BCF	73				identique	172	—
+0x01FA9C32	88	title	Ruines / Nine Tails of Snow	à traiter	0x01EABE91 0x01EABF56 0x01EAC028 0x01EAC051 0x01EACC96 0x01EACCB6 0x01EACCEA 0x01EACD0D 0x01EACD27 0x01EACD65 0x01EACD8D 0x01EACE19		0x01FA9C32	8	matched	0x01FA9C32	7				identique	192	—
+0x01FA9C3A	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACB06		0x01FA9C3A	150	matched	0x01FA9C3A	140		FB FB FB	FB FB FB	identique	192	—
+0x01FA9CD0	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACB1E		0x01FA9CD0	145	matched	0x01FA9CD0	144	marqueurs_differents_a_verifier	FB FB FB	FB FB	identique	192	—
+0x01FA9D61	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACB36		0x01FA9D61	108	matched	0x01FA9D61	42	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA9DCD	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACB43		0x01FA9DCD	74	matched	0x01FA9DCD	71		FB	FB	identique	192	—
+0x01FA9E17	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACB50		0x01FA9E17	201	matched	0x01FA9E17	182	marqueurs_differents_a_verifier	FB FB FB FC0106 FC0104	FB FB FB FC0106 FC0104 FB	identique	192	—
+0x01FA9EE0	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACB96		0x01FA9EE0	52	matched	0x01FA9EE0	36	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FA9F14	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACB77		0x01FA9F14	35	matched	0x01FA9F14	34	marqueurs_differents_a_verifier		FC0106 FC0102	identique	192	—
+0x01FA9F37	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACBA3		0x01FA9F37	29	matched	0x01FA9F37	22				identique	192	—
+0x01FA9F54	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACCA1		0x01FA9F54	255	matched	0x01FA9F54	237		FB FB FB FB FB	FB FB FB FB FB	identique	192	—
+0x01FAA053	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACCB0		0x01FAA053	32	matched	0x01FAA053	16				identique	192	—
+0x01FAA073	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACCC1		0x01FAA073	230	matched	0x01FAA073	226	marqueurs_differents_a_verifier	FB FB FC0818 FC0818 FC0818 FB FB	FB FB FC0818 FC0818 FB FC0818 FB FB	identique	192	—
+0x01FAA159	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACCF5		0x01FAA159	49	matched	0x01FAA159	47	marqueurs_differents_a_verifier	FB FB	FB	identique	192	—
+0x01FAA18A	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACD18		0x01FAA18A	30	matched	0x01FAA18A	28				identique	192	—
+0x01FAA1A8	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACD32		0x01FAA1A8	22	matched	0x01FAA1A8	19				identique	192	—
+0x01FAA1BE	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACD70		0x01FAA1BE	95	matched	0x01FAA1BE	67	marqueurs_differents_a_verifier	FB FB	FB	identique	192	—
+0x01FAA222	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01E6D34D 0x01EACDB5		0x01FAA222	25	matched	0x01FAA222	25		FC0106	FC0106	identique	192	—
+0x01FAA23B	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACE24		0x01FAA23B	180	matched	0x01FAA23B	168	marqueurs_differents_a_verifier	FB FB FB FB	FB FB FB	identique	192	—
+0x01FAA2EF	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01E6D3BE		0x01FAA2EF	26	matched	0x01FAA2EF	25		FC0102 FD02	FC0102 FD02	identique	192	—
+0x01FAA309	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01E6D399		0x01FAA309	34	matched	0x01FAA309	30		FC0102 FD02	FC0102 FD02	identique	192	—
+0x01FAA32B	88	dialogue	Ruines / Nine Tails of Snow	à traiter	0x01EACEA4		0x01FAA32B	14	matched	0x01FAA32B	14		FC0106	FC0106	identique	192	—
+0x01FAA339	88	dialogue	Portal Purge	exclu clé fantôme ou texte sans lecteur	0x01E6D710 0x01EACEB0 0x01EAD0D4		0x01FAA33C	16	absent de la carte							208	Clé d’extraction dans bourrage/alignement sans lecteur propre. Les consommateurs ciblent la chaîne suivante du même lot, qui assure la traduction ; aucune double injection.
+0x01FAA349	88	mission	Portal Purge	à traiter	0x01EACEC0		0x01FAA349	68	matched	0x01FAA349	61				identique	172	—
+0x01FAA38D	88	mission	Portal Purge	à traiter	0x01EACEC8 0x01EACED8		0x01FAA38D	81	matched	0x01FAA38D	67				identique	172	—
+0x01FAA3DE	88	mission	Portal Purge	à traiter	0x01EACEE8		0x01FAA3DE	90	matched	0x01FAA3DE	82				identique	172	—
+0x01FAA438	88	mission	Portal Purge	à traiter	0x01EACEF8 0x01EACF08		0x01FAA438	84	matched	0x01FAA438	67				identique	172	—
+0x01FAA48C	88	mission	Portal Purge	à traiter	0x01EACF18		0x01FAA48C	45	matched	0x01FAA48C	36				identique	172	—
+0x01FAA4B9	88	mission	Portal Purge	à traiter	0x01EACF28		0x01FAA4B9	39	matched	0x01FAA4B9	38				identique	172	—
+0x01FAA4E0	88	mission	Portal Purge	à traiter	0x01EACF38		0x01FAA4E0	46	matched	0x01FAA4E0	36				identique	172	—
+0x01FAA50E	88	mission	Portal Purge	à traiter	0x01EACF48		0x01FAA50E	59	matched	0x01FAA50E	58				identique	172	—
+0x01FAA549	88	mission	Portal Purge	à traiter	0x01EACF58		0x01FAA549	80	matched	0x01FAA549	75				identique	172	—
+0x01FAA599	88	mission	Portal Purge	à traiter	0x01EACF68		0x01FAA599	77	matched	0x01FAA599	67				identique	172	—
+0x01FAA5E6	88	mission	Portal Purge	à traiter	0x01EACF78		0x01FAA5E6	77	matched	0x01FAA5E6	68				identique	172	—
+0x01FAA633	88	mission	Portal Purge	à traiter	0x01EACF88		0x01FAA633	63	matched	0x01FAA633	42				identique	172	—
+0x01FAA672	88	mission	Portal Purge	à traiter	0x01EACF98		0x01FAA672	68	matched	0x01FAA672	41				identique	172	—
+0x01FAA6B6	88	mission	Portal Purge	à traiter	0x01EACFA8		0x01FAA6B6	74	matched	0x01FAA6B6	65				identique	172	—
+0x01FAA700	88	mission	Portal Purge	à traiter	0x01EBF194		0x01FAA700	70	matched	0x01FAA700	69				identique	172	—
+0x01FAA746	88	mission	Portal Purge	à traiter	0x01EACFB8		0x01FAA746	59	matched	0x01FAA746	52				identique	172	—
+0x01FAA781	88	mission	Portal Purge	à traiter	0x01EACFC8		0x01FAA781	89	matched	0x01FAA781	78				identique	172	—
+0x01FAA7DA	88	mission	Portal Purge	à traiter	0x01EACFD8		0x01FAA7DA	60	matched	0x01FAA7DA	47				identique	172	—
+0x01FAA816	88	mission	Portal Purge	à traiter	0x01EACFE8		0x01FAA816	79	matched	0x01FAA816	74				identique	172	—
+0x01FAA865	88	mission	Portal Purge	à traiter	0x01EACFF8		0x01FAA865	96	matched	0x01FAA865	90				identique	172	—
+0x01FAA8C5	88	mission	Portal Purge	à traiter	0x01EAD008		0x01FAA8C5	70	matched	0x01FAA8C5	68				modifiée	172	—
+0x01FAA90B	88	mission	Portal Purge	à traiter	0x01EAD018		0x01FAA90B	67	matched	0x01FAA90B	53				identique	172	—
+0x01FAA94E	88	mission	Portal Purge	à traiter	0x01EAD028		0x01FAA94E	56	matched	0x01FAA94E	51				identique	172	—
+0x01FAA986	88	mission	Portal Purge	à traiter	0x01EAD038		0x01FAA986	86	matched	0x01FAA986	71				identique	172	—
+0x01FAA9DC	88	mission	Portal Purge	à traiter	0x01EAD048		0x01FAA9DC	68	matched	0x01FAA9DC	52				identique	172	—
+0x01FAAA20	88	dialogue	Portal Purge	à traiter	0x01EAD097		0x01FAAA20	262	matched	0x01FAAA20	254	marqueurs_differents_a_verifier	FD01 FB FB FB FB FB FB FA FB	FB FB FB FB FB FA FB	modifiée	192	—
+0x01FAAB26	88	dialogue	Portal Purge	à traiter	0x01EAD0C4		0x01FAAB26	199	matched	0x01FAAB26	198	marqueurs_differents_a_verifier	FB FA FA FB	FA FA FA FA FB	identique	192	—
+0x01FAABED	88	dialogue	Portal Purge	à traiter	0x01EAD11F		0x01FAABED	134	matched	0x01FAABED	124	marqueurs_differents_a_verifier	FB FB FB	FB FB	identique	192	—
+0x01FAAC73	88	dialogue	Portal Purge	à traiter	0x01E79D0D		0x01FAAC73	85	matched	0x01FAAC73	85		FB	FB	identique	192	—
+0x01FAACC8	88	dialogue	Portal Purge	à traiter	0x01E79CF6		0x01FAACC8	89	matched	0x01FAACC8	74		FB	FB	modifiée	192	—
+0x01FAAD21	88	dialogue	Portal Purge	à traiter	0x01EAD172		0x01FAAD21	47	matched	0x01FAAD21	46		FC0102	FC0102	identique	192	—
+0x01FAAD50	88	title	Terror Granbull / Swampert	à traiter	0x01EAD1B0 0x01EAD28C 0x01EAD779		0x01FAAD50	23	matched	0x01FAAD50	16				identique	192	—
+0x01FAAD67	88	mission	Terror Granbull / Swampert	à traiter	0x01EAD1BC		0x01FAAD67	101	matched	0x01FAAD67	94				identique	172	—
+0x01FAADCC	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD23D		0x01FAADCC	564	matched	0x01FAADCC	559	marqueurs_differents_a_verifier;plafond_extraction_512	FD01 FB FA FB FA FB FA FA FB FA FB FB	FD01 FB FA FB FA FA FB FA FA FB FA FA FB FB	identique	192	—
+0x01FAB000	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD256		0x01FAB000	32	matched	0x01FAB000	30	marqueurs_differents_a_verifier	FC0102 FD01	FC0102	identique	192	—
+0x01FAB020	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD26A		0x01FAB020	142	matched	0x01FAB020	137		FB FB	FB FB	identique	192	—
+0x01FAB0AE	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD298		0x01FAB0AE	100	matched	0x01FAB0AE	95		FC0102 FC0106 FC0102 FA	FC0102 FC0106 FC0102 FA	identique	192	—
+0x01FAB112	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD2B8		0x01FAB112	110	matched	0x01FAB112	53	marqueurs_differents_a_verifier	FB FB	FB	identique	192	—
+0x01FAB180	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD2DD		0x01FAB180	143	matched	0x01FAB180	142		FA FB	FA FB	identique	192	—
+0x01FAB20F	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD2F4 0x01EAD3C2		0x01FAB20F	80	matched	0x01FAB20F	78		FD01 FA	FD01 FA	modifiée	192	—
+0x01FAB25F	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD339		0x01FAB25F	67	matched	0x01FAB25F	51	marqueurs_differents_a_verifier	FC0104 FB	FC0104	identique	192	—
+0x01FAB2A2	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD36C		0x01FAB2A2	69	matched	0x01FAB2A2	59	marqueurs_differents_a_verifier	FC0104 FB	FC0104	identique	192	—
+0x01FAB2E7	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD38D		0x01FAB2E7	69	matched	0x01FAB2E7	52	marqueurs_differents_a_verifier	FC0104 FB	FC0104	identique	192	—
+0x01FAB32C	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD446		0x01FAB32C	95	matched	0x01FAB32C	91		FC0104 FA	FC0104 FA	identique	192	—
+0x01FAB38B	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD498		0x01FAB38B	102	matched	0x01FAB38B	102		FC0104 FB	FC0104 FB	identique	192	—
+0x01FAB3F1	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD535		0x01FAB3F1	89	matched	0x01FAB3F1	82		FC0104 FB	FC0104 FB	identique	192	—
+0x01FAB44A	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD566		0x01FAB44A	172	matched	0x01FAB44A	162		FC0108 FB FA FA	FC0108 FB FA FA	identique	192	—
+0x01FAB4F6	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD5B1		0x01FAB4F6	208	matched	0x01FAB4F6	202	marqueurs_differents_a_verifier	FC0104 FB FA FB FB	FC0104 FB FB FB	identique	192	—
+0x01FAB5C6	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD5E1		0x01FAB5C6	315	matched	0x01FAB5C6	309	marqueurs_differents_a_verifier	FC0108 FA FA FA FB FA FB FB	FC0108 FA FA FA FA FB FA FB	identique	192	—
+0x01FAB712	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD686		0x01FAB712	275	matched	0x01FAB712	259	marqueurs_differents_a_verifier	FC0108 FB FA FB FA FB FA	FC0108 FB FA FB FB FA	identique	192	—
+0x01FAB825	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD6DF		0x01FAB825	115	matched	0x01FAB825	115	marqueurs_differents_a_verifier	FC0108 FB FB FB	FC0108 FB FA FB	identique	192	—
+0x01FAB898	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD716		0x01FAB898	350	matched	0x01FAB898	348	marqueurs_differents_a_verifier	FC0104 FB FB FB FA FA FB FA FB	FC0104 FB FB FA FA FB FA FB	modifiée	192	—
+0x01FAB9F6	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD731		0x01FAB9F6	168	matched	0x01FAB9F6	156	marqueurs_differents_a_verifier	FC0104 FD01 FA FB FB	FC0104 FD01 FB FB	modifiée	192	—
+0x01FABA9E	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD753		0x01FABA9E	68	matched	0x01FABA9E	65		FC0104 FD01 FB	FC0104 FD01 FB	identique	192	—
+0x01FABAE2	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD878		0x01FABAE2	88	matched	0x01FABAE2	76		FB	FB	identique	192	—
+0x01FABB3A	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD87C		0x01FABB3A	49	matched	0x01FABB3A	39				identique	192	—
+0x01FABB6B	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD882		0x01FABB6B	65	matched	0x01FABB6B	61				identique	192	—
+0x01FABBAC	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD88F		0x01FABBAC	53	matched	0x01FABBAC	48	marqueurs_differents_a_verifier	FB FB		identique	192	—
+0x01FABBE1	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD893		0x01FABBE1	65	matched	0x01FABBE1	43				identique	192	—
+0x01FABC22	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD899		0x01FABC22	29	matched	0x01FABC22	27	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FABC3F	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8A6		0x01FABC3F	83	matched	0x01FABC3F	79		FA	FA	identique	192	—
+0x01FABC92	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8AA		0x01FABC92	53	matched	0x01FABC92	41				identique	192	—
+0x01FABCC7	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8B0		0x01FABCC7	73	matched	0x01FABCC7	62	marqueurs_differents_a_verifier	FA		identique	192	—
+0x01FABD10	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8BD		0x01FABD10	94	matched	0x01FABD10	80		FA	FA	identique	192	—
+0x01FABD6E	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8C1		0x01FABD6E	67	matched	0x01FABD6E	53	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FABDB1	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8C7		0x01FABDB1	67	matched	0x01FABDB1	67				identique	192	—
+0x01FABDF4	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8D4		0x01FABDF4	42	matched	0x01FABDF4	38				identique	192	—
+0x01FABE1E	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8D8		0x01FABE1E	55	matched	0x01FABE1E	42				identique	192	—
+0x01FABE55	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8DE		0x01FABE55	64	matched	0x01FABE55	48	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FABE95	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8EB		0x01FABE95	65	matched	0x01FABE95	34	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FABED6	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8EF		0x01FABED6	54	matched	0x01FABED6	42				identique	192	—
+0x01FABF0C	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD8F5		0x01FABF0C	67	matched	0x01FABF0C	56				identique	192	—
+0x01FABF4F	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD902		0x01FABF4F	57	matched	0x01FABF4F	45				identique	192	—
+0x01FABF88	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD906		0x01FABF88	59	matched	0x01FABF88	31				identique	192	—
+0x01FABFC3	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD90C		0x01FABFC3	97	matched	0x01FABFC3	76		FA	FA	identique	192	—
+0x01FAC024	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD919		0x01FAC024	87	matched	0x01FAC024	78	marqueurs_differents_a_verifier	FB	FB FB	identique	192	—
+0x01FAC07B	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD91D		0x01FAC07B	64	matched	0x01FAC07B	62				identique	192	—
+0x01FAC0BB	88	dialogue	Terror Granbull / Swampert	à traiter	0x01EAD923		0x01FAC0BB	55	matched	0x01FAC0BB	53				identique	192	—
+0x01FAC104	88	mission	A Rift in Space / Palkia	à traiter	0x01EAD938		0x01FAC104	98	matched	0x01FAC104	88				identique	172	—
+0x01FAC166	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADA00		0x01FAC166	188	matched	0x01FAC166	188		FB FB FB	FB FB FB	identique	192	—
+0x01FAC222	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EAD99C		0x01FAC222	196	matched	0x01FAC222	189		FB FC0106 FC0108 FB FA FB	FB FC0106 FC0108 FB FA FB	modifiée	192	—
+0x01FAC2E6	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EAD9AF		0x01FAC2E6	133	matched	0x01FAC2E6	131	marqueurs_differents_a_verifier	FB FB FC0106 FC0108	FB FB FC0106 FC0108 FA	modifiée	192	—
+0x01FAC36B	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADA0D		0x01FAC36B	64	matched	0x01FAC36B	45		FB	FB	identique	192	—
+0x01FAC3AB	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADA1A		0x01FAC3AB	131	matched	0x01FAC3AB	121	marqueurs_differents_a_verifier	FC0106 FC0108 FB	FB FC0106 FC0108 FA	identique	192	—
+0x01FAC42E	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EAD9CC		0x01FAC42E	135	matched	0x01FAC42E	122		FB FB FB	FB FB FB	identique	192	—
+0x01FAC4B5	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EAD98F		0x01FAC4B5	149	matched	0x01FAC4B5	133		FA FB	FA FB	identique	192	—
+0x01FAC54A	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADAB6		0x01FAC54A	68	matched	0x01FAC54A	56				modifiée	192	—
+0x01FAC58E	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADAC3		0x01FAC58E	144	matched	0x01FAC58E	135	marqueurs_differents_a_verifier	FB FA FB	FB FA FA FB	identique	192	—
+0x01FAC61E	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADB0B		0x01FAC61E	52	matched	0x01FAC61E	49		FB	FB	identique	192	—
+0x01FAC652	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADB44		0x01FAC652	32	matched	0x01FAC652	24		FC0102	FC0102	identique	192	—
+0x01FAC672	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADB5C		0x01FAC672	86	matched	0x01FAC672	85		FB FB FB	FB FB FB	identique	192	—
+0x01FAC6C8	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADBD6		0x01FAC6C8	75	matched	0x01FAC6C8	70		FB	FB	identique	192	—
+0x01FAC713	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADC49		0x01FAC713	127	matched	0x01FAC713	121		FB FB	FB FB	identique	192	—
+0x01FAC792	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADD40		0x01FAC792	42	matched	0x01FAC792	32	marqueurs_differents_a_verifier	FC0102 FD01	FC0102	identique	192	—
+0x01FAC7BC	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADD1E		0x01FAC7BC	79	matched	0x01FAC7BC	79		FB	FB	identique	192	—
+0x01FAC80B	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADD27		0x01FAC80B	54	matched	0x01FAC80B	54		FB	FB	identique	192	—
+0x01FAC841	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADD15		0x01FAC841	75	matched	0x01FAC841	72		FB	FB	identique	192	—
+0x01FAC88C	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADE39		0x01FAC88C	70	matched	0x01FAC88C	65		FB	FB	identique	192	—
+0x01FAC8D2	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADAA9		0x01FAC8D2	63	matched	0x01FAC8D2	57				identique	192	—
+0x01FAC911	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADA49		0x01FAC911	140	matched	0x01FAC911	137		FB FA	FB FA	identique	192	—
+0x01FAC99D	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADA3C		0x01FAC99D	115	matched	0x01FAC99D	107		FB FA	FB FA	identique	192	—
+0x01FACA10	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADA56		0x01FACA10	244	matched	0x01FACA10	242		FB FA FB FB	FB FA FB FB	identique	192	—
+0x01FACB04	88	dialogue	A Rift in Space / Palkia	à traiter	0x01E82B73 0x01EADB19 0x01EADC13		0x01FACB04	15	matched	0x01FACB04	15		FC0106	FC0106	identique	192	—
+0x01FACB13	88	dialogue	A Rift in Space / Palkia	à traiter	0x01EADC05		0x01FACB13	67	matched	0x01FACB13	66		FC0102	FC0102	identique	192	—
+0x01FACB77	88	dialogue	The Rogue Electivire	exclu clé fantôme ou texte sans lecteur	0x01E6C811 0x01E6C8A6 0x01EADE64 0x01EADFE5 0x01EAE3F2 0x01EAE50D		0x01FACB78	22	absent de la carte							208	Clé d’extraction dans bourrage/alignement sans lecteur propre. Les consommateurs ciblent la chaîne suivante du même lot, qui assure la traduction ; aucune double injection.
+0x01FACB8D	88	trainer_name	The Rogue Electivire	à traiter	0x0023E6EB		0x01FACB8D	16	matched	0x01FACB8D	12				identique	104	—
+0x01FACB9D	88	title	The Rogue Electivire	à traiter	0x01E618F9 0x01EADEEB 0x01EADF1A 0x01EADF55 0x01EADF95 0x01EADFB8 0x01EADFFE 0x01EAE052 0x01EAE06B 0x01EAE08C 0x01EAE107 0x01EAE1FD 0x01EAE23D 0x01EAE382 0x01EAE39D 0x01EAE3B6 0x01EAE3D7 0x01EAE402 0x01EAE41D 0x01EAE438 0x01EAE474 0x01EAE4DA 0x01EAE51D 0x01EAE538		0x01FACB9D	5	matched	0x01FACB9D	5				identique	192	—
+0x01FACBA2	88	mission	The Rogue Electivire	à traiter	0x01EADE7C		0x01FACBA2	77	matched	0x01FACBA2	75				identique	172	—
+0x01FACBEF	88	mission	The Rogue Electivire	à traiter	0x01EADE80		0x01FACBEF	96	matched	0x01FACBEF	96				identique	172	—
+0x01FACC4F	88	mission	The Rogue Electivire	à traiter	0x01EADE84 0x01EADE94		0x01FACC4F	47	matched	0x01FACC4F	47				identique	172	—
+0x01FACC7E	88	mission	The Rogue Electivire	à traiter	0x01EADE88 0x01EADE8C		0x01FACC7E	90	matched	0x01FACC7E	90				identique	172	—
+0x01FACCD8	88	mission	The Rogue Electivire	à traiter	0x01EADE90		0x01FACCD8	106	matched	0x01FACCD8	106				identique	172	—
+0x01FACD42	88	dialogue	The Rogue Electivire	à traiter	0x01EADEF6		0x01FACD42	54	matched	0x01FACD42	52				identique	192	—
+0x01FACD81	88	dialogue	The Rogue Electivire	à traiter	0x01EADF25		0x01FACD81	80	matched	0x01FACD81	76		FB	FB	identique	192	—
+0x01FACDD1	88	dialogue	The Rogue Electivire	à traiter	0x01EADF60		0x01FACDD1	53	matched	0x01FACDD1	48				identique	192	—
+0x01FACE06	88	dialogue	The Rogue Electivire	à traiter	0x01EADFA0		0x01FACE06	48	matched	0x01FACE06	40				identique	192	—
+0x01FACE36	88	dialogue	The Rogue Electivire	à traiter	0x01EADFC3		0x01FACE36	52	matched	0x01FACE36	45	marqueurs_differents_a_verifier	FB FB		identique	192	—
+0x01FACE6A	88	dialogue	The Rogue Electivire	à traiter	0x01EADFD1		0x01FACE6A	21	only_in_english				FC0102		identique	192	—
+0x01FACE7F	88	dialogue	The Rogue Electivire	à traiter	0x01EAE009		0x01FACE7F	107	matched	0x01FACE7F	102	marqueurs_differents_a_verifier	FB	FA	identique	192	—
+0x01FACEEA	88	dialogue	The Rogue Electivire	à traiter	0x01EAE05D		0x01FACEEA	23	matched	0x01FACEEA	23				identique	192	—
+0x01FACF01	88	dialogue	The Rogue Electivire	à traiter	0x01EAE076		0x01FACF01	18	matched	0x01FACF01	16		FC0108	FC0108	identique	192	—
+0x01FACF13	88	dialogue	The Rogue Electivire	à traiter	0x01EAE097 0x01EAE112		0x01FACF13	114	matched	0x01FACF13	73	marqueurs_differents_a_verifier	FC0108 FA FB	FC0108 FB	identique	192	—
+0x01FACF85	88	dialogue	The Rogue Electivire	à traiter	0x01EAE208		0x01FACF85	65	matched	0x01FACF85	64		FB	FB	identique	192	—
+0x01FACFC6	88	dialogue	The Rogue Electivire	à traiter	0x01EAE248		0x01FACFC6	161	matched	0x01FACFC6	158	marqueurs_differents_a_verifier	FB FC0106 FA FC0108 FA	FB FA FC0106 FC0108 FA	identique	192	—
+0x01FAD067	88	dialogue	The Rogue Electivire	à traiter	0x01EAE275		0x01FAD067	87	matched	0x01FAD067	80		FC0104 FB	FC0104 FB	identique	192	—
+0x01FAD0BE	88	dialogue	The Rogue Electivire	à traiter	0x01EAE3A8	0x004D50B4	0x01FAD0BE	160	matched	0x01FAD0BE	150	marqueurs_differents_a_verifier	FC0108 FB FB FA FA FB	FC0108 FB FA FA FB	identique	192	—
+0x01FAD15E	88	dialogue	The Rogue Electivire	à traiter	0x01EAE3C1		0x01FAD15E	215	matched	0x01FAD15E	198		FA FB FB	FA FB FB	identique	192	—
+0x01FAD235	88	dialogue	The Rogue Electivire	à traiter	0x01EAE3E2		0x01FAD235	72	matched	0x01FAD235	70		FB	FB	identique	192	—
+0x01FAD27D	88	dialogue	The Rogue Electivire	à traiter	0x01EAE40D		0x01FAD27D	36	matched	0x01FAD27D	32				identique	192	—
+0x01FAD2A1	88	dialogue	The Rogue Electivire	à traiter	0x01EAE428		0x01FAD2A1	165	matched	0x01FAD2A1	163	marqueurs_differents_a_verifier	FB FC0106 FA FC0108 FB	FB FC0106 FC0108 FA FB	modifiée	192	—
+0x01FAD346	88	dialogue	The Rogue Electivire	à traiter	0x01EAE443		0x01FAD346	92	matched	0x01FAD346	92		FB	FB	identique	192	—
+0x01FAD3A2	88	dialogue	The Rogue Electivire	à traiter	0x01EAE5E2		0x01FAD3A2	40	matched	0x01FAD3A2	35				identique	192	—
+0x01FAD3CA	88	dialogue	The Rogue Electivire	à traiter	0x01EAE580		0x01FAD3CA	58	matched	0x01FAD3CA	58				identique	192	—
+0x01FAD404	88	dialogue	The Rogue Electivire	à traiter	0x01EAE577		0x01FAD404	87	matched	0x01FAD404	86		FB FC0106 FD02 FC0108	FB FC0106 FD02 FC0108	modifiée	192	—
+0x01FAD45B	88	dialogue	The Rogue Electivire	à traiter	0x01EAE59F		0x01FAD45B	60	only_in_english				FB		identique	192	—
+0x01FAD497	88	dialogue	The Rogue Electivire	à traiter	0x01EAE5D9		0x01FAD497	103	matched	0x01FAD497	94		FB	FB	identique	192	—
+0x01FAD4FE	88	dialogue	The Rogue Electivire	à traiter	0x01EAE5EC		0x01FAD4FE	26	matched	0x01FAD4FE	24				identique	192	—
+0x01FAD518	88	dialogue	The Rogue Electivire	à traiter	0x01EAE62B		0x01FAD518	29	matched	0x01FAD518	26				identique	192	—
+0x01FAD535	88	dialogue	The Rogue Electivire	à traiter	0x01EAE666		0x01FAD535	322	matched	0x01FAD535	289	marqueurs_differents_a_verifier	FC0820 FB FB FB FB FB FA FB FB	FC0820 FB FB FB FB FB FA FA FB	modifiée	192	—
+0x01FAD677	88	dialogue	The Rogue Electivire	à traiter	0x01EAE680		0x01FAD677	33	matched	0x01FAD677	20				identique	192	—
+0x01FAD6AA	88	dialogue	The Rogue Electivire	à traiter	0x01EAE6BA		0x01FAD6AA	141	matched	0x01FAD6AA	120	marqueurs_differents_a_verifier	FB FB FB FB	FB FB FB	identique	192	—
+0x01FAD737	88	dialogue	The Rogue Electivire	à traiter	0x01EAE6E8		0x01FAD737	166	matched	0x01FAD737	160		FB FB FB FB	FB FB FB FB	identique	192	—
+0x01FAD7DD	88	dialogue	The Rogue Electivire	à traiter	0x01EAE7CD		0x01FAD7DD	57	matched	0x01FAD7DD	57		FC0102	FC0102	identique	192	—
+0x01FAD816	88	dialogue	The Rogue Electivire	à traiter	0x01EAE7E0		0x01FAD816	545	matched	0x01FAD816	545	plafond_extraction_512	FC0102 FA FA FB FA FA FB F804 FA FB FA FB FA FA FC0106 FC0102 FB	FC0102 FA FA FB FA FA FB F804 FA FB FA FB FA FA FC0106 FC0102 FB	identique	192	—
+0x01FADA37	88	dialogue	The Rogue Electivire	à traiter	0x01EAE760		0x01FADA37	181	matched	0x01FADA37	169	marqueurs_differents_a_verifier	FB FB FB FB FB	FB FB FB FB	identique	192	—
+0x01FADAEC	88	dialogue	The Rogue Electivire	à traiter	0x01EAE788		0x01FADAEC	52	matched	0x01FADAEC	39				identique	192	—
+0x01FADB20	88	dialogue	The Rogue Electivire	à traiter	0x01EAE8E2		0x01FADB20	47	matched	0x01FADB20	35				identique	192	—
+0x01FADB4F	88	dialogue	The Rogue Electivire	à traiter	0x01EAE7A6		0x01FADB4F	294	matched	0x01FADB4F	263	marqueurs_differents_a_verifier	FB FA FB FA FB FB	FB FB FA FA FB FB	modifiée	192	—
+0x01FADC75	88	dialogue	The Rogue Electivire	à traiter	0x01EAE936		0x01FADC75	84	matched	0x01FADC75	82		FC0102 FB	FC0102 FB	identique	192	—
+0x01FADCC9	88	dialogue	The Rogue Electivire	à traiter	0x01EAE95F		0x01FADCC9	122	matched	0x01FADCC9	117		FC0102 FB	FC0102 FB	identique	192	—
+0x01FADD43	88	dialogue	The Rogue Electivire	à traiter	0x01EAE47F		0x01FADD43	205	matched	0x01FADD43	204	marqueurs_differents_a_verifier	FB FB FB FA	FB FB FA	identique	192	—
+0x01FADE10	88	dialogue	The Rogue Electivire	à traiter	0x01EAE4E5		0x01FADE10	20	matched	0x01FADE10	20				identique	192	—
+0x01FADE24	88	dialogue	The Rogue Electivire	à traiter	0x01EAE4FE		0x01FADE24	35	matched	0x01FADE24	31				identique	192	—
+0x01FADE47	88	dialogue	The Rogue Electivire	à traiter	0x01EAE528		0x01FADE47	90	matched	0x01FADE47	80		FA	FA	identique	192	—
+0x01FADEA1	88	dialogue	The Rogue Electivire	à traiter	0x01EAE543		0x01FADEA1	86	matched	0x01FADEA1	76		FA	FA	identique	192	—
+0x01FADEF7	88	dialogue	The Rogue Electivire	à traiter	0x01EAE38D		0x01FADEF7	63	matched	0x01FADEF7	53		FC0106 FC0108 FC0106 FC0108	FC0106 FC0108 FC0106 FC0108	identique	192	—
+0x01FADF36	88	dialogue	Swords of Justice	exclu clé fantôme ou texte sans lecteur	0x01EAE970 0x01EAE9EF 0x01EAEA45 0x01EAEAE2		0x01FADF38	20	absent de la carte							208	Clé d’extraction dans bourrage/alignement sans lecteur propre. Les consommateurs ciblent la chaîne suivante du même lot, qui assure la traduction ; aucune double injection.
+0x01FADF4A	88	mission	Swords of Justice	à traiter	0x01EAE984		0x01FADF4A	93	matched	0x01FADF4A	81				identique	172	—
+0x01FADFA7	88	mission	Swords of Justice	à traiter	0x01EAE988		0x01FADFA7	97	matched	0x01FADFA7	97				identique	172	—
+0x01FAE008	88	mission	Swords of Justice	à traiter	0x01EAE98C		0x01FAE008	75	matched	0x01FAE008	75				identique	172	—
+0x01FAE053	88	dialogue	Swords of Justice	à traiter	0x01EAEAEF		0x01FAE053	126	matched	0x01FAE053	126		FB FB FB FB	FB FB FB FB	identique	192	—
+0x01FAE0D1	88	dialogue	Swords of Justice	à traiter	0x01EAE9C6		0x01FAE0D1	159	matched	0x01FAE0D1	159		FB FB FB	FB FB FB	identique	192	—
+0x01FAE170	88	dialogue	Swords of Justice	à traiter	0x01EAEAFC		0x01FAE170	143	matched	0x01FAE170	143		FA FB	FA FB	identique	192	—
+0x01FAE1FF	88	dialogue	Swords of Justice	à traiter	0x01EAE9D9		0x01FAE1FF	105	matched	0x01FAE1FF	105		FB FC0106 FC0108	FB FC0106 FC0108	identique	192	—
+0x01FAE268	88	dialogue	Swords of Justice	exclu clé fantôme ou texte sans lecteur			0x01FAE268	37	absent de la carte							208	Chaîne inactive sans lecteur direct ni intérieur dans la ROM EN ; aucun membre de table fixe identifié. Les consommateurs des chaînes voisines ciblent des adresses distinctes. Aucune injection.
+0x01FAE28D	88	dialogue	Swords of Justice	à traiter	0x01EAEB09		0x01FAE28D	331	matched	0x01FAE28D	331		FB FC0106 FC0108 FB FA FB FB FA	FB FC0106 FC0108 FB FA FB FB FA	identique	192	—
+0x01FAE3D8	88	dialogue	Swords of Justice	à traiter	0x01EAEA2A		0x01FAE3D8	141	matched	0x01FAE3D8	141		FB FB FC0106 FC0108 FB	FB FB FC0106 FC0108 FB	identique	192	—
+0x01FAE465	88	dialogue	Swords of Justice	à traiter	0x01EAEB16		0x01FAE465	100	matched	0x01FAE465	100		FB FB	FB FB	identique	192	—
+0x01FAE4C9	88	dialogue	Swords of Justice	à traiter	0x01EAEA61		0x01FAE4C9	172	matched	0x01FAE4C9	172		FB FA FB FA	FB FA FB FA	identique	192	—
+0x01FAE575	88	dialogue	Swords of Justice	à traiter	0x01EAEA7A		0x01FAE575	49	matched	0x01FAE575	49		FC0102	FC0102	identique	192	—
+0x01FAE5A6	88	dialogue	Swords of Justice	à traiter	0x01EAEAAA		0x01FAE5A6	239	matched	0x01FAE5A6	239		FB FA FA FA FB	FB FA FA FA FB	identique	192	—
+0x01FAE695	88	dialogue	Swords of Justice	à traiter	0x01EAEACA		0x01FAE695	43	matched	0x01FAE695	43				identique	192	—
+0x01FAE6C0	88	dialogue	Swords of Justice	à traiter	0x01EAEBD6		0x01FAE6C0	51	matched	0x01FAE6C0	51		FC0102	FC0102	identique	192	—
+0x01FAE6F3	88	trainer_name	The Terror Granbull	conservé nom propre au lecteur +1	0x0023E60E		0x01FAE6F4	17	absent de la carte							104	Clé commençant dans le bourrage 00. Le nom de Dresseur vivant Terror Granbull est ciblé à 0x1fae6f4 par le pointeur 0x23e60e ; conserver le nom anglais canonique, finaliser ce consommateur et préserver le préfixe.
+0x01FAE704	88	title	The Terror Granbull	à traiter	0x01E6C6ED 0x01EAEC20 0x01EAECCB 0x01EAEF3E 0x01EAF048 0x01EAF07D 0x01EAF28D 0x01EAF46B		0x01FAE704	20	matched	0x01FAE704	16				identique	192	—
+0x01FAE718	88	mission	The Terror Granbull	à traiter	0x01EAEC34 0x01EAEC38		0x01FAE718	101	matched	0x01FAE718	95				identique	172	—
+0x01FAE77D	88	mission	The Terror Granbull	à traiter	0x01EAEC3C		0x01FAE77D	103	matched	0x01FAE77D	91				identique	172	—
+0x01FAE7E4	88	mission	The Terror Granbull	à traiter	0x01EAEC40		0x01FAE7E4	103	matched	0x01FAE7E4	91				identique	172	—
+0x01FAE84B	88	mission	The Terror Granbull	à traiter	0x01EAEC44		0x01FAE84B	103	matched	0x01FAE84B	91				identique	172	—
+0x01FAE8B2	88	mission	The Terror Granbull	à traiter	0x01EAEC48		0x01FAE8B2	103	matched	0x01FAE8B2	91				identique	172	—
+0x01FAE919	88	mission	The Terror Granbull	à traiter	0x01EAEC4C		0x01FAE919	101	matched	0x01FAE919	93				identique	172	—
+0x01FAE97E	88	title	The Terror Granbull	à traiter	0x01E884AF 0x01EA759B 0x01EA7C2E 0x01EA7C48 0x01EA7C96 0x01EA7CE4 0x01EA7EC4 0x01EA7EE4 0x01EA95C7 0x01EA9639 0x01EAEFA4 0x01EAF0CC 0x01EAF13C		0x01FAE97E	5	only_in_english						identique	192	—
+0x01FAE983	88	title	The Terror Granbull	à traiter	0x01E7299F 0x01E729BC 0x01E729FC 0x01E88428 0x01EA76D7 0x01EA77B5 0x01EA82DF 0x01EA8334 0x01EA836E 0x01EA83C3 0x01EA840B 0x01EA8445 0x01EA848C 0x01EA84E1 0x01EAB640 0x01EAB69D 0x01EAD55B 0x01EAD5D6 0x01EAD67B 0x01EAED82 0x01EAEDF1		0x01FAE983	7	only_in_english						identique	192	—
+0x01FAE98A	88	title	The Terror Granbull	à traiter	0x01E729DC 0x01E72A1C 0x01E88448 0x01EA76AF 0x01EA771B 0x01EA779C 0x01EA8302 0x01EA8357 0x01EA8391 0x01EA83E6 0x01EA842E 0x01EA8468 0x01EA84AF 0x01EA8504 0x01EAB6E9 0x01EAD6D4 0x01EAEDA6 0x01EAEE81		0x01FAE98A	7	only_in_english						identique	192	—
+0x01FAE991	88	title	The Terror Granbull	à traiter	0x01EA780C 0x01EA7865 0x01EAEE1F 0x01EAEF22 0x01EAEFFD 0x01EAF032 0x01EAF064 0x01EAF1A0 0x01EAF242 0x01EAF277 0x01EAF2C7 0x01EAF330 0x01EAF417 0x01EAF43A		0x01FAE991	8	matched	0x01FAE991	8				identique	192	—
+0x01FAE999	88	title	The Terror Granbull	à traiter	0x01E6C793 0x01EAB4C6 0x01EAB4E4 0x01EAB52B 0x01EAB576 0x01EAB5D0 0x01EAB674 0x01EAB739 0x01EAB7BA 0x01EAB7FA 0x01EAB83A 0x01EAB85E 0x01EAF2E5 0x01EAF354 0x01EAF3B9		0x01FAE999	6	matched	0x01FAE999	6				identique	192	—
+0x01FAE99F	88	dialogue	The Terror Granbull	à traiter	0x01EAEC6A		0x01FAE99F	21	matched	0x01FAE99F	19				identique	192	—
+0x01FAE9B4	88	dialogue	The Terror Granbull	à traiter	0x01EAECFE		0x01FAE9B4	118	matched	0x01FAE9B4	118		FB FD02 FB	FB FD02 FB	modifiée	192	—
+0x01FAEA2A	88	dialogue	The Terror Granbull	à traiter	0x01EAED20		0x01FAEA2A	63	matched	0x01FAEA2A	63				identique	192	—
+0x01FAEA69	88	dialogue	The Terror Granbull	à traiter	0x01EAEC98		0x01FAEA69	121	matched	0x01FAEA69	108		FB	FB	identique	192	—
+0x01FAEAE2	88	dialogue	The Terror Granbull	à traiter	0x01EAECAB		0x01FAEAE2	523	matched	0x01FAEAE2	502		FB FA FA FC0106 FC0108 FB FA FA FA FB FA FA FB FA FA	FB FA FA FC0106 FC0108 FB FA FA FA FB FA FA FB FA FA	modifiée	192	—
+0x01FAECED	88	dialogue	The Terror Granbull	à traiter	0x01EAECBE		0x01FAECED	195	matched	0x01FAECED	184	marqueurs_differents_a_verifier	FB FC0106 FC0108 FA FB	FB FC0106 FC0108 FA FA FB	modifiée	192	—
+0x01FAEDB0	88	dialogue	The Terror Granbull	à traiter	0x01EAED38		0x01FAEDB0	124	matched	0x01FAEDB0	67	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FAEE2C	88	dialogue	The Terror Granbull	à traiter	0x01EAED8D		0x01FAEE2C	139	matched	0x01FAEE2C	130	marqueurs_differents_a_verifier	FB FB FD03 FD02	FB FA FB	modifiée	192	—
+0x01FAEEB7	88	dialogue	The Terror Granbull	à traiter	0x01EAEDB1		0x01FAEEB7	58	matched	0x01FAEEB7	41				identique	192	—
+0x01FAEEF1	88	dialogue	The Terror Granbull	à traiter	0x01EAEDFC		0x01FAEEF1	207	matched	0x01FAEEF1	205	marqueurs_differents_a_verifier	FB FB FB FC0106 FC0106	FB FA FB FB FC0106 FC0108	identique	192	—
+0x01FAEFC0	88	dialogue	The Terror Granbull	à traiter	0x01EAEE2A		0x01FAEFC0	82	matched	0x01FAEFC0	79		FB	FB	identique	192	—
+0x01FAF012	88	dialogue	The Terror Granbull	à traiter	0x01EAEE8C		0x01FAF012	38	matched	0x01FAF012	37	marqueurs_differents_a_verifier	FB		identique	192	—
+0x01FAF038	88	dialogue	The Terror Granbull	à traiter	0x01EAEEDD		0x01FAF038	141	matched	0x01FAF038	133	marqueurs_differents_a_verifier	FB FB	FA FB	identique	192	—
+0x01FAF0C5	88	dialogue	The Terror Granbull	à traiter	0x01EAEF2D		0x01FAF0C5	167	matched	0x01FAF0C5	164		FB FA FB	FB FA FB	identique	192	—
+0x01FAF16C	88	dialogue	The Terror Granbull	à traiter	0x01EAF008 0x01EAF1AB 0x01EAF24D		0x01FAF16C	116	matched	0x01FAF16C	107	marqueurs_differents_a_verifier	FB	FB FB	identique	192	—
+0x01FAF1E0	88	dialogue	The Terror Granbull	à traiter	0x01EAF03D 0x01EAF282		0x01FAF1E0	160	matched	0x01FAF1E0	151		FD01 FB FB FD02 FB	FD01 FB FB FD02 FB	identique	192	—
+0x01FAF280	88	dialogue	The Terror Granbull	à traiter	0x01EAF06F 0x01EAF2A9		0x01FAF280	161	matched	0x01FAF280	153		FD01 FB FB FC0106 FC0108	FD01 FB FB FC0106 FC0108	modifiée	192	—
+0x01FAF321	88	dialogue	The Terror Granbull	à traiter	0x01EAEFAF		0x01FAF321	208	matched	0x01FAF321	186		FB FB FB	FB FB FB	identique	192	—
+0x01FAF3F1	88	dialogue	The Terror Granbull	à traiter	0x01EAEFBE		0x01FAF3F1	47	matched	0x01FAF3F1	40				identique	192	—
+0x01FAF420	88	dialogue	The Terror Granbull	à traiter	0x01EAF0D7		0x01FAF420	134	matched	0x01FAF420	129	marqueurs_differents_a_verifier	FB FA	FB	identique	192	—
+0x01FAF4A6	88	dialogue	The Terror Granbull	à traiter	0x01EAF0E6		0x01FAF4A6	36	matched	0x01FAF4A6	28				identique	192	—
+0x01FAF4CA	88	dialogue	The Terror Granbull	à traiter	0x01EAF147		0x01FAF4CA	155	matched	0x01FAF4CA	143		FB FB	FB FB	identique	192	—
+0x01FAF565	88	dialogue	The Terror Granbull	à traiter	0x01EAF156		0x01FAF565	62	matched	0x01FAF565	60				identique	192	—
+0x01FAF5A3	88	dialogue	The Terror Granbull	à traiter	0x01EAF1F7		0x01FAF5A3	126	matched	0x01FAF5A3	125	marqueurs_differents_a_verifier	FB FB FB	FB FB	identique	192	—
+0x01FAF621	88	dialogue	The Terror Granbull	à traiter	0x01EAF203		0x01FAF621	46	matched	0x01FAF621	39				identique	192	—
+0x01FAF64F	88	dialogue	The Terror Granbull	à traiter	0x01EAF2D2		0x01FAF64F	228	matched	0x01FAF64F	211	marqueurs_differents_a_verifier	FD01 FB FA FB FB FB	FD01 FB FA FB FB FA	identique	192	—
+0x01FAF733	88	dialogue	The Terror Granbull	à traiter	0x01EAF2F0		0x01FAF733	137	matched	0x01FAF733	133		FB FA FA	FB FA FA	identique	192	—
+0x01FAF7BC	88	dialogue	The Terror Granbull	à traiter	0x01EAF33B		0x01FAF7BC	123	matched	0x01FAF7BC	118		FB FA	FB FA	identique	192	—
+0x01FAF837	88	dialogue	The Terror Granbull	à traiter	0x01EAF35F		0x01FAF837	386	matched	0x01FAF837	352	marqueurs_differents_a_verifier	FB FC0818 FA FB FA FB FB FB	FB FA FB FA FB FB FA	modifiée	192	—
+0x01FAF9B9	88	dialogue	The Terror Granbull	à traiter	0x01EAF48E		0x01FAF9B9	38	matched	0x01FAF9B9	32				identique	192	—
+0x01FAF9DF	88	dialogue	The Terror Granbull	à traiter	0x01EAF3C4		0x01FAF9DF	271	matched	0x01FAF9DF	263	marqueurs_differents_a_verifier	FB FB FA FB FB	FB FB FB FA	identique	192	—
+0x01FAFAEE	88	dialogue	The Terror Granbull	à traiter	0x01EAF422		0x01FAFAEE	307	matched	0x01FAFAEE	297	marqueurs_differents_a_verifier	FB FD01 FB FB FB	FB FD01 FB FA FB FB	modifiée	192	—
+0x01FAFC21	88	dialogue	The Terror Granbull	à traiter	0x01EAF445		0x01FAFC21	113	matched	0x01FAFC21	99	marqueurs_differents_a_verifier	FB FB	FB	identique	192	—
+0x01FAFCA0	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF500		0x01FAFCA0	102	matched	0x01FAFCA0	90				identique	172	—
+0x01FAFD06	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF504		0x01FAFD06	89	matched	0x01FAFD06	89				identique	172	—
+0x01FAFD5F	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF508		0x01FAFD5F	73	matched	0x01FAFD5F	73				identique	172	—
+0x01FAFDA8	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF50C		0x01FAFDA8	73	matched	0x01FAFDA8	73				identique	172	—
+0x01FAFDF1	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF510		0x01FAFDF1	73	matched	0x01FAFDF1	73				identique	172	—
+0x01FAFE3A	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF514		0x01FAFE3A	73	matched	0x01FAFE3A	73				identique	172	—
+0x01FAFE83	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF518		0x01FAFE83	100	matched	0x01FAFE83	81				identique	172	—
+0x01FAFEE7	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF538		0x01FAFEE7	86	matched	0x01FAFEE7	79				identique	172	—
+0x01FAFF3D	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF548		0x01FAFF3D	84	matched	0x01FAFF3D	76				identique	172	—
+0x01FAFF91	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF558		0x01FAFF91	79	matched	0x01FAFF91	61				identique	172	—
+0x01FAFFE0	88	mission	Too Much TV / Dream Research Lab	à traiter	0x01EAF568		0x01FAFFE0	95	matched	0x01FAFFE0	87				identique	172	—
+0x01FB003F	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EB599C		0x01FB003F	19	only_in_english				FC0104 FC0102		identique	192	—
+0x01FB0052	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EB59CC		0x01FB0052	33	matched	0x01FB0052	20		FC0104 FC0102	FC0104 FC0102	identique	192	—
+0x01FB0073	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EB59B4		0x01FB0073	24	matched	0x01FB0073	24		FC0104 FC0102	FC0104 FC0102	identique	192	—
+0x01FB008B	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF5C8		0x01FB008B	29	matched	0x01FB008B	29		FC0102 FC0106 FD02	FC0102 FC0106 FD02	identique	192	—
+0x01FB00A8	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF69C		0x01FB00A8	242	matched	0x01FB00A8	239		FC0820 FB FB FC0820 FB FB FB	FC0820 FB FB FC0820 FB FB FB	identique	192	—
+0x01FB019A	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF6B4 0x01EAF6CC		0x01FB019A	209	matched	0x01FB019A	199	marqueurs_differents_a_verifier	FB FB FB	FB FB FB FA	identique	192	—
+0x01FB026B	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF6D9		0x01FB026B	54	matched	0x01FB026B	33				identique	192	—
+0x01FB02A1	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF6E6		0x01FB02A1	213	matched	0x01FB02A1	197		FB FB FB FA FB	FB FB FB FA FB	identique	192	—
+0x01FB0376	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF777		0x01FB0376	58	matched	0x01FB0376	55				identique	192	—
+0x01FB03B0	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF76A		0x01FB03B0	137	matched	0x01FB03B0	131		FA FA FB	FA FA FB	identique	192	—
+0x01FB0439	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF78F		0x01FB0439	81	matched	0x01FB0439	78		FC0102 FB	FC0102 FB	identique	192	—
+0x01FB048A	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF799		0x01FB048A	98	matched	0x01FB048A	91		FB	FB	identique	192	—
+0x01FB04EC	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF7E0		0x01FB04EC	64	matched	0x01FB04EC	58				identique	192	—
+0x01FB052C	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF7F5		0x01FB052C	722	matched	0x01FB052C	696	marqueurs_differents_a_verifier;plafond_extraction_512	FB FA FB FB FA FA FB FA FA FB FB FB FD02 FB FA FA FB FC0106 FD03 FC0108 FB FA	FB FA FB FB FA FA FB FA FA FB FB FD02 FB FA FA FB FC0106 FD03 FC0108 FB	identique	192	—
+0x01FB07FE	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF820	0x01285745	0x01FB07FE	286	matched	0x01FB07FE	285	marqueurs_differents_a_verifier	FC0106 FD02 FC0108 FA FB FA FA FB FA	FC0106 FD02 FC0108 FA FB FA FA FB	modifiée	192	—
+0x01FB091C	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF82D		0x01FB091C	100	matched	0x01FB091C	99		FA FB	FA FB	identique	192	—
+0x01FB0980	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF83C		0x01FB0980	324	matched	0x01FB0980	309	marqueurs_differents_a_verifier	FB FB FA FB FA FB	FB FB FA FB FB	modifiée	192	—
+0x01FB0AC4	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF851		0x01FB0AC4	119	matched	0x01FB0AC4	119		FB	FB	identique	192	—
+0x01FB0B3B	88	dialogue	Too Much TV / Dream Research Lab	à traiter	0x01EAF897		0x01FB0B3B	129	matched	0x01FB0B3B	127		FC0102 FB FB FC0106 FD02 FC0102	FC0102 FB FB FC0106 FD02 FC0102	identique	192	—
+0x01FB3869	88	dialogue	Données non textuelles	exclu clé fantôme ou texte sans lecteur			0x01FB3869	6	absent de la carte							208	Chaîne inactive sans lecteur direct ni intérieur dans la ROM EN ; aucun membre de table fixe identifié. Les consommateurs des chaînes voisines ciblent des adresses distinctes. Aucune injection.
+0x01FD233C	88	dialogue	Données non textuelles	exclu graphique 4bpp			0x01FD233C	29	absent de la carte							208	Faux texte issu de motifs graphiques bruts 4bpp : source 0x1fd226c référencée par le littéral 0x1ed48fc. La routine 0x1ed4882 multiplie l’index par 0xC0, ajoute cette base et appelle le blitter via 0x0841b9 ; aucun pointeur texte direct ou intérieur. Aucune injection.
+0x01FD235A	88	dialogue	Données non textuelles	exclu graphique 4bpp			0x01FD235A	7	absent de la carte							208	Faux texte issu de motifs graphiques bruts 4bpp : source 0x1fd226c référencée par le littéral 0x1ed48fc. La routine 0x1ed4882 multiplie l’index par 0xC0, ajoute cette base et appelle le blitter via 0x0841b9 ; aucun pointeur texte direct ou intérieur. Aucune injection.
+0x01FD2369	88	dialogue	Données non textuelles	exclu graphique 4bpp			0x01FD2369	55	absent de la carte							208	Faux texte issu de motifs graphiques bruts 4bpp : source 0x1fd226c référencée par le littéral 0x1ed48fc. La routine 0x1ed4882 multiplie l’index par 0xC0, ajoute cette base et appelle le blitter via 0x0841b9 ; aucun pointeur texte direct ou intérieur. Aucune injection.
+0x01FD23A0	88	dialogue	Données non textuelles	exclu graphique 4bpp			0x01FD23A0	13	absent de la carte							208	Faux texte issu de motifs graphiques bruts 4bpp : source 0x1fd226c référencée par le littéral 0x1ed48fc. La routine 0x1ed4882 multiplie l’index par 0xC0, ajoute cette base et appelle le blitter via 0x0841b9 ; aucun pointeur texte direct ou intérieur. Aucune injection.
+0x01FD23BE	88	dialogue	Données non textuelles	exclu graphique 4bpp			0x01FD23BE	62	absent de la carte							208	Faux texte issu de motifs graphiques bruts 4bpp : source 0x1fd226c référencée par le littéral 0x1ed48fc. La routine 0x1ed4882 multiplie l’index par 0xC0, ajoute cette base et appelle le blitter via 0x0841b9 ; aucun pointeur texte direct ou intérieur. Aucune injection.
