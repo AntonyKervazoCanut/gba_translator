@@ -2269,7 +2269,30 @@
         "buffer_widths": {}
       }
     },
-    {"contract_offset": "0x01F138D3", "live_offset": "0x01F138D4", "prefix_hex": "00", "english_raw_hex": "c1e9e6e9e200cee3ebe2ff", "pointer_offsets": ["0x01E61480", "0x01EAFC84"], "english_only": true}
+    {"contract_offset": "0x01F138D3", "live_offset": "0x01F138D4", "prefix_hex": "00", "english_raw_hex": "c1e9e6e9e200cee3ebe2ff", "pointer_offsets": ["0x01E61480", "0x01EAFC84"], "english_only": true},
+    {
+      "contract_offset": "0x00A43FBB",
+      "live_offset": "0x00A43FBC",
+      "prefix_hex": "00",
+      "english_raw_hex": "cddde2dbe0d900bcd5e8e8e0d900ccd9d7e3e6d8ff",
+      "pointer_offsets": [
+        "0x00A6B87C"
+      ],
+      "spanish_offset": "0x00A43FBC",
+      "spanish_raw_hex": "ccd9e7e9e0e8d5d8e3e7ff",
+      "es029_deferred": true,
+      "layout": {
+        "max_lines": 1,
+        "max_width": 144,
+        "max_bytes": 25,
+        "length_alignment": {
+          "reference_pointer": "0x009E97E4",
+          "pixels_per_character": 5
+        },
+        "preserve_line_count": true,
+        "font": "normal"
+      }
+    }
   ],
   "fonts": {
     "small": {
@@ -2289,7 +2312,44 @@
     "offset": "0x001EA6CC",
     "hex": "0000080c0100080c0200100c0400100c0600180c0900180c0c00080c0d00080c0e00080c0f00080c2000080c2100080c2200080c"
   },
+  "reserved_keys": [
+    "0x00A43D8E",
+    "0x00A43D93",
+    "0x00A44C9F"
+  ],
   "guards": [
+    {
+      "offset": "0x009E9634",
+      "hex": "6a4f6b48069300f0cdfb0500069800f0c9fb052301212d1a1a006a43069b0293584b1206120e009308000623019400f0"
+    },
+    {
+      "offset": "0x00A6B8F4",
+      "hex": "000c0012030f1f00"
+    },
+    {
+      "offset": "0x00A43D8E",
+      "hex": "bde9d6d9ff00"
+    },
+    {
+      "offset": "0x00A44C9F",
+      "hex": "00c6ddd5e1ff"
+    },
+    {
+      "offset": "0x00A76484",
+      "hex": "a04ca408"
+    },
+    {
+      "offset": "0x009E97B8",
+      "hex": "70b8a608"
+    },
+    {
+      "offset": "0x009E97C0",
+      "hex": "28b8a608"
+    },
+    {
+      "offset": "0x009E962C",
+      "hex": "1b7a9b00ed186b6d"
+    },
     {
       "offset": "0x000F2754",
       "hex": "34c24008"

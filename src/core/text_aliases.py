@@ -29,7 +29,10 @@ class TextAliases:
         ItemDescriptionRoutes.verify_guards(english_rom, guards)
         entries = {}
         targets = set()
-        excluded = set()
+        excluded = {int(key, 16) for key in data.get('reserved_keys', [])}
+        if any(int(r['contract_offset'], 16) in excluded or int(r['live_offset'], 16) in excluded
+               for r in data['aliases']):
+            raise ValueError('Reserved key overlaps an injection alias')
         for record in data.get('excluded', []):
             for field in ('contract_offset', 'live_offset'):
                 excluded.add(int(record[field], 16))
@@ -98,7 +101,7 @@ class TextAliases:
     def check_keys(self, keys: set[int]) -> None:
         """Refuse deux traductions revendiquant le même texte, même identiques."""
         for key, entry in self.entries.items():
-            if key in keys and entry['live_offset'] in keys:
+            if entry['live_offset'] in keys and (key in keys or entry.get('es029_deferred')):
                 raise ValueError(f'0x{key:08X}: translation key collision')
         if keys & self.excluded:
             raise ValueError('Clé exclue : table dormante sans consommateur moteur actuel')
@@ -191,6 +194,8 @@ class TextAliases:
                         max_length=len(bytes.fromhex(entry['english_raw_hex'])),
                         allow_fallback=False, allow_truncate=False, preserve_control_flow=True,
                         spanish_offset=entry['spanish_offset'])
+            if entry.get('es029_deferred'):
+                item['es029_deferred'] = True
             if 'layout' in entry:
                 item.update(layout=entry['layout'], strict_encoded_layout=True, category='description')
             from src.core.item_description_routes import ItemDescriptionRoutes
@@ -230,6 +235,20 @@ class TextAliases:
                 item.update(layout=entry['layout'], strict_encoded_layout=True)
             normalized = ItemDescriptionRoutes.normalize(item)
             encoded = TextEncoder.encode_pokemon(normalized['translation'], skip_aliases=SPANISH_GLYPH_CHARS)
+            layout = entry.get('layout', {})
+            if alignment := layout.get('length_alignment'):
+                # La routine native soustrait deux StringLength, puis multiplie par cinq.
+                site = int(alignment['reference_pointer'], 16)
+                reference = int.from_bytes(rom[site:site + 4], 'little') - 0x08000000
+                if not 0 <= reference < len(rom):
+                    raise ValueError(f'0x{key:08X}: référence de centrage hors ROM')
+                end = rom.find(b'\xff', reference, reference + 512)
+                if end < 0:
+                    raise ValueError(f'0x{key:08X}: référence de centrage sans terminateur')
+                origin = (end - reference - (len(encoded) - 1)) * alignment['pixels_per_character']
+                widths = bytes.fromhex(layout['glyph_widths_hex'])
+                if origin < 0 or origin + sum(widths[b] for b in encoded[:-1]) > layout['max_width']:
+                    raise ValueError(f'0x{key:08X}: titre hors fenêtre après alignement')
             for ref in entry['pointer_offsets']:
                 target = int.from_bytes(rom[ref:ref + 4], 'little') - 0x08000000
                 if target < 0 or rom[target:target + len(encoded)] != encoded:

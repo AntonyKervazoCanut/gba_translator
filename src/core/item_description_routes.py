@@ -246,7 +246,7 @@ class SystemTextRoutes(ItemDescriptionRoutes):
         metadata = {'category': 'dialogue', 'preserve_control_flow': True}
         if entry and 'layout' in entry:
             metadata = {'category': 'description', 'strict_encoded_layout': True, 'layout': entry['layout']}
-        for field in ('force_relocation', 'preserve_control_flow'):
+        for field in ('force_relocation', 'preserve_control_flow', 'es029_deferred'):
             if entry and field in entry:
                 if not isinstance(entry[field], bool):
                     raise ValueError(f'{field}: opt-in booléen requis')

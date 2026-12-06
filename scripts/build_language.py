@@ -33,6 +33,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
+from src.core.es029_routes import DeferredES029Patch, generic_inputs
 from src.core.structured_text import StructuredTextRoutes
 from src.i18n import LanguageConfig, RegistryError, load_registry
 
@@ -304,6 +305,11 @@ def structured_text_routes(config: LanguageConfig) -> StructuredTextRoutes | Non
 
 
 def build_rom(config, translation_json: Path) -> Path:
+    with generic_inputs(config, translation_json, REPO_ROOT) as (base_config, base_json, _):
+        return _build_rom(base_config, base_json)
+
+
+def _build_rom(config, translation_json: Path) -> Path:
     out_rom = config.output_rom_path(REPO_ROOT)
     out_rom.parent.mkdir(parents=True, exist_ok=True)
     cmd = [
@@ -411,6 +417,19 @@ def apply_patches(config, out_rom: Path, translation_json: Path | None = None,
     NOT FOR SALE version display with ``<CODE>.2.1.<build_number>`` (e.g.
     ``IT.2.1.42`` for the Italian build).
     """
+    with generic_inputs(config, translation_json, REPO_ROOT) as (base_config, base_json, deferred):
+        _apply_patches(base_config, out_rom, base_json, build_number)
+        if deferred:
+            original = out_rom.read_bytes()
+            working = bytearray(original)
+            stats = DeferredES029Patch(deferred, original).apply(working)
+            if original != working:
+                Path(str(out_rom) + ".bak").write_bytes(original)
+                out_rom.write_bytes(working)
+            print(f"ES-029 : {stats}")
+
+
+def _apply_patches(config, out_rom: Path, translation_json: Path | None, build_number: int) -> None:
     combined = config.combined_path(REPO_ROOT)
     for step in config.patches:
         # A language-specific wrapper (languages/<code>/patches/<step>.py) takes
