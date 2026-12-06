@@ -280,6 +280,9 @@ class SystemTextRoutes(ItemDescriptionRoutes):
         data = json.loads(path.read_text(encoding='utf-8'))
         if data.get('source_sha256') and hashlib.sha256(source).hexdigest() != data['source_sha256']:
             raise ValueError('empreinte de la ROM source différente')
+        if data.get('es035_pokedex'):
+            from src.core.es035_pokedex import add_routes
+            add_routes(data, source)
         if data.get('es037_source_windows'):
             from src.core.es037_routes import add_routes
             add_routes(data, source)
@@ -370,6 +373,10 @@ class SystemTextRoutes(ItemDescriptionRoutes):
                     raise ValueError(f'0x{offset:X}: lecteur espagnol relogé différent')
             elif len(matches) != 1 or matches[0].get('status') != 'matched' or matches[0].get('spanish_offset') != target:
                 raise ValueError(f'0x{offset:X}: correspondance ES différente ou ambiguë')
+            if entry.get('es035_pokedex'):
+                pointer = (ROM_BASE + target).to_bytes(4, 'little')
+                if any(source[site:site + 4] != pointer for site in entry['pointer_offsets']):
+                    raise ValueError(f'0x{offset:X}: champ espagnol du Pokédex différent')
             raw = bytes.fromhex(entry['spanish_raw_hex'])
             if not raw.endswith(b'\xff') or source[target:target + len(raw)] != raw:
                 raise ValueError(f'0x{offset:X}: préimage espagnole différente')
