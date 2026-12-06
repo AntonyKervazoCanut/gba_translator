@@ -2407,6 +2407,21 @@
         "max_width": 104,
         "max_lines": 1
       }
+    },
+    {
+      "contract_offset": "0x01EFECF6",
+      "pcm_matches": [
+        {"site": "0x0141EB2B", "wave": "0x0141E618", "instrument_pointer": "0x0105369C"}
+      ],
+      "live_offset": "0x01EFECF8",
+      "spanish_offset": "0x01EFECF8",
+      "prefix_hex": "c046",
+      "english_raw_hex": "bedde7e8e3e6e8dde3e200d1e3e6e0d8ff",
+      "spanish_raw_hex": "c7e9e2d8e300bedde7e8e3e6e7dd23e2ff",
+      "pointer_offsets": [
+        "0x01FB2E40",
+        "0x01FB3EAC"
+      ]
     }
   ],
   "fonts": {
@@ -3661,6 +3676,25 @@
     }
   ],
   "preserved_sources": [
+    {
+      "lot": "ES-039",
+      "offset": "0x01EFDADE",
+      "pcm_matches": [
+        {"site": "0x00CBB02D", "wave": "0x00CB92E0", "instrument_pointer": "0x00CD7780"}
+      ],
+      "english_raw_hex": "c3e8b4e700e8dde1d900dae3e600d500d8e3e9d6e0d900d6d9d5e8d8e3ebe2abff",
+      "direct_references": [
+        {
+          "offset": "0x01E641C3",
+          "context_start": "0x01E641BD",
+          "context_hex": "5c0e1d000000dedaef09"
+        }
+      ],
+      "interior_references": [],
+      "pointer_offsets": [
+        "0x01E641C3"
+      ]
+    },
     {"offset": "0x01F128C6", "english_raw_hex": "cedcd900d8d9e7d9e6e800e0dddad900dcd9e6d900dde700e8dce6ddeadde2dbabff", "direct_references": [], "interior_references": [], "pointer_offsets": ["0x01E71446", "0x01E7146D"]},
     {"offset": "0x01F128E8", "english_raw_hex": "d3e3e900d5e6d900e8dce6ddeadde2db00d5e700ebd9e0e0abff", "direct_references": [], "interior_references": [], "pointer_offsets": ["0x01E7144A", "0x01E71471"]},
     {"offset": "0x01F12902", "english_raw_hex": "bcd9d7d5e9e7d900e3da00e1ed00d9dadae3e6e8e7b800e8dcdde700d8d9e7d9e6e8fedde700e0dddfd900d500e4d5e6d5d8dde7d900dae3e600cae3df1be1e3e2abfbc3e800dde700e8e6e9e0ed00d500dbe6d9d5e800d8d9e7d9e6e8abff", "direct_references": [], "interior_references": [], "pointer_offsets": ["0x01E71460", "0x01E71477"]},

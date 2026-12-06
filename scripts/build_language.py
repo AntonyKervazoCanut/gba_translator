@@ -841,6 +841,10 @@ def main() -> int:
     if routes is not None:
         routes.verify(out_rom.read_bytes())
         print("Finaliseurs structurés : livraison intégrale vérifiée")
+    if config.code == "es-maint":
+        from src.core.es032_routes import finalize
+        finalize(out_rom, ENGLISH_ROM, config.combined_path(REPO_ROOT))
+
     if getattr(config, "text_aliases", None):
         from src.core.text_aliases import TextAliases
         aliases = TextAliases.load(REPO_ROOT / config.text_aliases, ENGLISH_ROM.read_bytes())
@@ -857,10 +861,6 @@ def main() -> int:
         routes.validate_spanish(SPANISH_ROM.read_bytes(), json.loads(OFFSET_MAP.read_text(encoding='utf-8')))
         routes.verify(out_rom.read_bytes(), translation_json,
                       _load_module(APPLY_COMBINED_SCRIPT)._load_combined(config.combined_path(REPO_ROOT))[0])
-
-    if config.code == "es-maint":
-        from src.core.es032_routes import finalize
-        finalize(out_rom, ENGLISH_ROM, config.combined_path(REPO_ROOT))
 
     print("\n" + "=" * 70)
     print(f"✓ {config.name} ROM built: {out_rom.relative_to(REPO_ROOT)}")

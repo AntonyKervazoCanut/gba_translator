@@ -15,6 +15,25 @@ class TextAliases:
         self.excluded = excluded or set()
         self.preservation = None
 
+    @staticmethod
+    def _pcm_sites(record: dict, key: int, english_rom: bytes, guards: list[dict]) -> set[int]:
+        from src.core.item_description_routes import ItemDescriptionRoutes
+        sites = set()
+        for match in record.get('pcm_matches', []):
+            site, wave, instrument = (int(match[field], 16) for field in
+                                           ('site', 'wave', 'instrument_pointer'))
+            size = int.from_bytes(english_rom[wave + 12:wave + 16], 'little')
+            if (english_rom[instrument:instrument + 4] != (0x08000000 + wave).to_bytes(4, 'little')
+                    or english_rom[wave:wave + 2] != bytes(2)
+                    or not wave + 16 <= site <= wave + 16 + size - 4
+                    or wave + 16 + size > len(english_rom)):
+                raise ValueError(f'0x{site:08X}: invalid PCM range')
+            guard = {'offset': match['site'], 'hex': (0x08000000 + key).to_bytes(4, 'little').hex()}
+            ItemDescriptionRoutes.verify_guards(english_rom, [guard])
+            guards.append(guard)
+            sites.add(site)
+        return sites
+
     @classmethod
     def load(cls, path: Path, english_rom: bytes) -> TextAliases:
         """Charge le contrat et refuse toute dérive de texte ou de pointeur EN."""
@@ -65,7 +84,12 @@ class TextAliases:
             if english_rom[key:live + len(raw)] != prefix + raw:
                 raise ValueError(f'0x{key:08X}: alias preimage mismatch')
             false_pointer = (0x08000000 + key).to_bytes(4, 'little')
-            if false_pointer in english_rom:
+            allowed = cls._pcm_sites(record, key, english_rom, guards)
+            entry['prefixed_csv'] = bool(allowed)
+            pos = english_rom.find(false_pointer)
+            while pos in allowed:
+                pos = english_rom.find(false_pointer, pos + 1)
+            if pos >= 0:
                 raise ValueError(f'0x{key:08X}: contractual start has a direct pointer')
             pointers = [int(p, 16) for p in entry['pointer_offsets']]
             needle = (0x08000000 + live).to_bytes(4, 'little')
@@ -98,6 +122,8 @@ class TextAliases:
         if any(end > start for (_, end), (start, _) in zip(spans, spans[1:])):  # noqa: RUF007
             raise ValueError('Overlapping text aliases')
         result = cls({key: entry for key, entry in entries.items() if key not in excluded}, guards, excluded)
+        for record in data.get('preserved_sources', []):
+            cls._pcm_sites(record, int(record['offset'], 16), english_rom, result.guards)
         if data.get('preserved_sources'):
             from src.core.text_source_preservation import TextSourcePreservation
             result.preservation = TextSourcePreservation(data['preserved_sources'], result.entries, english_rom)
@@ -108,6 +134,8 @@ class TextAliases:
         for key, entry in self.entries.items():
             if entry['live_offset'] in keys and (key in keys or entry.get('es029_deferred')):
                 raise ValueError(f'0x{key:08X}: translation key collision')
+            if entry.get('prefixed_csv') and entry['live_offset'] in keys:
+                raise ValueError(f'0x{key:08X}: contractual key required')
         if keys & self.excluded:
             raise ValueError('Clé exclue : table dormante sans consommateur moteur actuel')
 
@@ -129,6 +157,7 @@ class TextAliases:
         """Crée une vue contractuelle du CSV sans modifier les sources ni les lots."""
         self.check_keys(keys)
         mapping = json.loads(offset_map.read_text(encoding='utf-8'))['offset_map']
+        from src.core.text_codec import TextDecoder
         english = self._extracted_map(english_extract, {e['live_offset'] for e in self.entries.values()})
         spanish = self._extracted_map(spanish_extract, {e['spanish_offset'] for e in self.entries.values()})
         with source.open(encoding='utf-8-sig', newline='') as handle:
@@ -164,6 +193,15 @@ class TextAliases:
                     raise ValueError(f'0x{key:08X}: Spanish extraction mismatch')
             if key not in keys:
                 continue
+            if entry['prefixed_csv'] and key in by_offset:
+                candidates = by_offset.pop(key)
+                raw = bytes.fromhex(entry['prefix_hex'] + entry['english_raw_hex'])
+                if (len(candidates) != 1
+                        or candidates[0]['original_text'] != TextDecoder.decode_pokemon(raw, preserve_unknown=True)
+                        or candidates[0]['original_length'] != str(len(raw))
+                        or candidates[0].get('translation')):
+                    raise ValueError(f'0x{key:08X}: prefixed CSV preimage mismatch')
+                rows.remove(candidates[0])
             if key in by_offset or len(by_offset.get(live, [])) != 1:
                 raise ValueError(f'0x{key:08X}: ambiguous CSV source')
             row = by_offset[live][0]

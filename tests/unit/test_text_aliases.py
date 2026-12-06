@@ -23,6 +23,7 @@ ES020 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es020.json').
 ES023 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es023.json').read_text())
 ES029 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es029.json').read_text())
 ES049 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es049.json').read_text())
+ES039 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es039.json').read_text())
 ES042 = json.loads((ROOT / 'docs/analysis/es/042_TRAITEMENT.json').read_text())['traitement']
 GURUN = next(row for row in ES042 if row['offset'] == '0x01F138D3')
 ENGLISH_ONLY_ALIASES = {0x416104, int(GURUN['offset_vivant'], 16)}
@@ -31,6 +32,7 @@ for language in ('english', 'spanish'):
     FIXTURE[language].extend(ES029[language])
     FIXTURE[language].append(ES028['set_flag'])
     FIXTURE[language].extend(ES049[language])
+    FIXTURE[language].extend(ES039[language])
     FIXTURE[language].extend(ES018[language])
     FIXTURE[language].extend(ES021[language])
     FIXTURE[language].extend(ES020[language])
@@ -73,7 +75,7 @@ def rom_fixture():
         offset = int(guard['offset'], 16)
         raw = bytes.fromhex(guard['hex'])
         rom[offset:offset + len(raw)] = raw
-    for part in ES015["slices"] + ES017["slices"] + ES016["slices"] + ES019["slices"] + ES018["slices"] + ES021["slices"] + ES020["slices"] + ES023["slices"] + ES028["slices"] + ES029["slices"]:
+    for part in ES015["slices"] + ES017["slices"] + ES016["slices"] + ES019["slices"] + ES018["slices"] + ES021["slices"] + ES020["slices"] + ES023["slices"] + ES028["slices"] + ES029["slices"] + ES039["slices"]:
         start = part["offset"]
         raw = bytes.fromhex(part["hex"])
         rom[start:start+len(raw)] = raw
@@ -90,7 +92,7 @@ def rom_fixture():
 
 def test_real_preimages_resolve_all_contract_keys():
     aliases = TextAliases.load(CONTRACT, rom_fixture())
-    assert len(aliases.entries) == 141
+    assert len(aliases.entries) == 142
     assert aliases.entries[0xA438EF]['live_offset'] == 0xA438F0
     assert aliases.entries[0xA43FBB]['live_offset'] == 0xA43FBC
     assert aliases.entries[0x24F3C1]['live_offset'] == 0x24F3C4
@@ -116,9 +118,10 @@ def test_contract_and_live_key_cannot_coexist():
         aliases.check_keys({0x17FF49, 0x17FF4A})
 
 
-def test_new_direct_pointer_to_false_start_is_rejected():
+@pytest.mark.parametrize('key', [0x17FF49, 0x1EFECF6])
+def test_new_direct_pointer_to_false_start_is_rejected(key):
     rom = bytearray(rom_fixture())
-    rom[16:20] = (0x08000000 + 0x17FF49).to_bytes(4, 'little')
+    rom[16:20] = (0x08000000 + key).to_bytes(4, 'little')
     with pytest.raises(ValueError):
         TextAliases.load(CONTRACT, bytes(rom))
 
@@ -487,3 +490,49 @@ def test_es008_rejects_width_lines_and_internal_terminator(tmp_path, text):
     path.write_text(json.dumps({'translations': [{'offset': 0x4160F9, 'translation': text}]}))
     with pytest.raises(ValueError):
         aliases.resolve_json(path, {0x4160F9})
+
+
+def test_prefixed_csv_row_requires_exact_preimage(tmp_path):
+    import csv
+
+    aliases = TextAliases.load(CONTRACT, rom_fixture())
+    base, mapping, rom, es, en = csv_fixture(tmp_path)
+    live = ES039['english'][0]
+    raw = dict(live, offset=0x1EFECF6, text='F<0x46>Distortion World',
+               raw_bytes='c046' + live['raw_bytes'])
+    with pytest.raises(ValueError, match='contractual key required'):
+        aliases.check_keys({live['offset']})
+    with base.open() as handle:
+        reader = csv.DictReader(handle)
+        fields = reader.fieldnames
+        rows = list(reader)
+    row = dict(next(r for r in rows if int(r['offset'], 16) == live['offset']),
+               offset='0x01EFECF6', original_length='19', original_text=raw['text'])
+    output = tmp_path / 'out.csv'
+    for text in (raw['text'], 'Distortion World'):
+        with base.open('w', newline='') as handle:
+            writer = csv.DictWriter(handle, fieldnames=fields)
+            writer.writeheader()
+            writer.writerows([*rows, dict(row, original_text=text)])
+        if text == raw['text']:
+            aliases.prepare_csv(base, output, {raw['offset']}, mapping, rom, es, en)
+            with output.open() as handle:
+                selected = [r for r in csv.DictReader(handle)
+                            if int(r['offset'], 16) in (raw['offset'], live['offset'])]
+            assert len(selected) == 1
+            assert selected[0]['original_text'] == 'Distortion World'
+            assert selected[0]['spanish_text'] == 'Mundo Distorsión'
+        else:
+            with pytest.raises(ValueError, match='prefixed CSV preimage'):
+                aliases.prepare_csv(base, output, {raw['offset']}, mapping, rom, es, en)
+
+
+@pytest.mark.parametrize('site', [0x141EB2B, 0xCBB02D])
+def test_final_verification_rejects_modified_pcm(tmp_path, site):
+    rom = bytearray(rom_fixture())
+    aliases = TextAliases.load(CONTRACT, rom)
+    path = tmp_path / 'ready.json'
+    path.write_text('{"translations": []}')
+    rom[site] ^= 1
+    with pytest.raises(ValueError):
+        aliases.verify(rom, path, {})
