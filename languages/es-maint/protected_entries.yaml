@@ -15786,3 +15786,507 @@ entries:
 - offset: "0x0166257d"
   name: "ES-034 : 0x0166257D"
   expected: "Ni los picos de las aves\\narañan su robusto cuerpo. Si\\nse defiende, escupe polvo."
+- offset: '0x01edcd7f'
+  name: 'ES-036 : 0x01edcd7f'
+  expected: <0xFD><0x02> desapareció.
+- offset: '0x01edcd8c'
+  name: 'ES-036 : 0x01edcd8c'
+  expected: Ciudad Antisis
+- offset: '0x01edcd99'
+  name: 'ES-036 : 0x01edcd99'
+  expected: Ciudad Antisis D
+- offset: '0x01edcda8'
+  name: 'ES-036 : 0x01edcda8'
+  expected: Ciudad Antisis N
+- offset: '0x01edcdb7'
+  name: 'ES-036 : 0x01edcdb7'
+  expected: Puerto Antisis
+- offset: '0x01edcdc4'
+  name: 'ES-036 : 0x01edcdc4'
+  expected: ¡Esto es Ciudad Antisis!<0xFB>¡Aquí la dicha no existe!
+- offset: '0x01edcdf8'
+  name: 'ES-036 : 0x01edcdf8'
+  expected: ¡Los Black Ferrothorn eran la\nbanda más temible de la ciudad<0xFA>hasta que llegamos nosotros!<0xFB>¡Los Black <0xFD><0x01>!
+- offset: '0x01edce5a'
+  name: 'ES-036 : 0x01edce5a'
+  expected: ¡Somos los Black Ferrothorn!\n¡Aquí mandamos nosotros!
+- offset: '0x01edce88'
+  name: 'ES-036 : 0x01edce88'
+  expected: ¡Somos los Black Ferrothorn!\n¡Quita de en medio!
+- offset: '0x01edceb9'
+  name: 'ES-036 : 0x01edceb9'
+  expected: ¿Qué te crees que haces,\nchaval?<0xFB>¡Es territorio Black Ferrothorn!\n¡Aquí no eres bienvenido!
+- offset: '0x01edcf1b'
+  name: 'ES-036 : 0x01edcf1b'
+  expected: ¡Eh!\n¿Qué pasa ahí dentro?<0xFB>¿Te hace gracia dejarme\nfuera? ¿Eh?
+- offset: '0x01edcf64'
+  name: 'ES-036 : 0x01edcf64'
+  expected: Me da miedo entrar en la ciudad…<0xFB>¡Hay gente mala por todas partes!
+- offset: '0x01edcfa9'
+  name: 'ES-036 : 0x01edcfa9'
+  expected: Vine con mi nieto a mostrarle\nla ciudad donde crecí, pero<0xFA>le da mucho miedo entrar.<0xFB>Tras mudarme, la ciudad se\nllenó de maleantes.
+- offset: '0x01edd048'
+  name: 'ES-036 : 0x01edd048'
+  expected: ¿Sabes quiénes somos?\n¡Somos los Black <0xFD><0x01>!
+- offset: '0x01edd084'
+  name: 'ES-036 : 0x01edd084'
+  expected: No me lo creo…<0xFB>La leyenda…<0xFC><0x08><0x20> quien nos venció…<0xFC><0x08><0x20>\n¡<0xFD><0x01>!
+- offset: '0x01edd0bd'
+  name: 'ES-036 : 0x01edd0bd'
+  expected: ¿Quieres líos con los Black\nFerrothorn, chaval?
+- offset: '0x01edd0ec'
+  name: 'ES-036 : 0x01edd0ec'
+  expected: ¡No te metas con nosotros!
+- offset: '0x01edd100'
+  name: 'ES-036 : 0x01edd100'
+  expected: <0x00><0x00>BRUM   BRUM<0xFB>¡Los Black Ferrothorn!
+- offset: '0x01edd126'
+  name: 'ES-036 : 0x01edd126'
+  expected: ¡Soy de los Black\nFerrothorn!<0xFB>¡Si sigues mirándome, te voy\na pinchar!
+- offset: '0x01edd174'
+  name: 'ES-036 : 0x01edd174'
+  expected: Esos Black <0xFD><0x01> siempre\nse meten por medio…<0xFB>¡Eh!\n¡Deja de mirarme!
+- offset: '0x01edd1b1'
+  name: 'ES-036 : 0x01edd1b1'
+  expected: ¡Somos los Black Ferrothorn!\n¡Nadie va a tumbarnos!
+- offset: '0x01edd1ef'
+  name: 'ES-036 : 0x01edd1ef'
+  expected: ¡Acabamos de echar de la ciudad\na la antigua banda!<0xFB>¡Ahora mandamos nosotros!\n¡Somos los Black Ferrothorn!
+- offset: '0x01edd25a'
+  name: 'ES-036 : 0x01edd25a'
+  expected: Un día echaremos de la ciudad\na esos Black <0xFD><0x01>…<0xFB>¡Eh!\n¡Deja de mirarme!
+- offset: '0x01edd2a8'
+  name: 'ES-036 : 0x01edd2a8'
+  expected: ¡Acabamos de echar de la ciudad\na la nueva banda!<0xFB>¡Se acabaron los Black <0xFD><0x01>!\n¡Somos los Black Ferrothorn!
+- offset: '0x01edd316'
+  name: 'ES-036 : 0x01edd316'
+  expected: La papelera está vacía.
+- offset: '0x01edd32e'
+  name: 'ES-036 : 0x01edd32e'
+  expected: Es un contenedor.\n¿Quieres abrirlo?
+- offset: '0x01edd348'
+  name: 'ES-036 : 0x01edd348'
+  expected: El contenedor de basura está vacío.
+- offset: '0x01edd35f'
+  name: 'ES-036 : 0x01edd35f'
+  expected: Hay un Pokémon comiendo\ndel contenedor de basura.<0xFB>¡El Pokémon te ha atacado!
+- offset: '0x01edd3b0'
+  name: 'ES-036 : 0x01edd3b0'
+  expected: <0xFD><0x02> rebuscó más en\nel contenedor.
+- offset: '0x01edd3d5'
+  name: 'ES-036 : 0x01edd3d5'
+  expected: Hay palabras tachadas.<0xFB>Ahora parece que pone:\nSede de los Black <0xFD><0x01>
+- offset: '0x01edd415'
+  name: 'ES-036 : 0x01edd415'
+  expected: El texto está desvaído.<0xFB>Parece que pone:\nSede de los Black <0xFD><0x01>
+- offset: '0x01edd44a'
+  name: 'ES-036 : 0x01edd44a'
+  expected: El texto está desvaído.<0xFB>Parece que pone:\nSede de los Terror Granbull
+- offset: '0x01edd486'
+  name: 'ES-036 : 0x01edd486'
+  expected: Hay montones de cajas de cartón\nllenas de electrodomésticos.
+- offset: '0x01edd4c7'
+  name: 'ES-036 : 0x01edd4c7'
+  expected: Vaya, parece que <0xFD><0x02>\nquiere examinar los motores<0xFA>de los electrodomésticos.
+- offset: '0x01edd511'
+  name: 'ES-036 : 0x01edd511'
+  expected: ¿En qué motor debería meterse\n<0xFD><0x02>?
+- offset: '0x01edd53a'
+  name: 'ES-036 : 0x01edd53a'
+  expected: <0xFD><0x02> se metió en el motor.
+- offset: '0x01edd550'
+  name: 'ES-036 : 0x01edd550'
+  expected: ¿Qué movimiento debe olvidar?
+- offset: '0x01edd570'
+  name: 'ES-036 : 0x01edd570'
+  expected: <0xFD><0x02> salió del motor.
+- offset: '0x01edd58b'
+  name: 'ES-036 : 0x01edd58b'
+  expected: <0xFD><0x02> no aprendió\n<0xFD><0x03>.
+- offset: '0x01edd59f'
+  name: 'ES-036 : 0x01edd59f'
+  expected: <0xFD><0x02> ya está en este motor.
+- offset: '0x01edd5bc'
+  name: 'ES-036 : 0x01edd5bc'
+  expected: <0xFD><0x02> no está en este motor.
+- offset: '0x01edd5d5'
+  name: 'ES-036 : 0x01edd5d5'
+  expected: ¡Estás en la comisaría de\nCiudad Antisis!<0xFB>Bueno… En realidad, ahora\nes solo mi casa.<0xFB>Las bandas…<0xFC><0x08><0x18> esto…<0xFC><0x08><0x18>\nnos «pidieron» que nos fuéramos.<0xFA>Desde entonces, apenas queda<0xFA>policía por aquí.<0xFB>Ya ves adónde nos ha\nllevado eso.<0xFB>Anarquía total. Aquí no hay ley.
+- offset: '0x01edd6e0'
+  name: 'ES-036 : 0x01edd6e0'
+  expected: Me alegra que alguien de tu edad\nse dedique al sano oficio<0xFA>de Entrenador Pokémon.<0xFB>Has elegido mucho mejor\nque si te unes a una banda.<0xFB>Créeme, sé lo que digo.<0xFB>Veo lo que se cuece por aquí.\nMejor no meterse en eso.
+- offset: '0x01edd7b8'
+  name: 'ES-036 : 0x01edd7b8'
+  expected: Qué pena que alguien de tu edad\nse meta en una banda.<0xFB>Podrías haber llegado muy lejos,\npero así no vas a ninguna parte.
+- offset: '0x01edd831'
+  name: 'ES-036 : 0x01edd831'
+  expected: Está casi…<0xFC><0x08><0x18> demasiado en calma.<0xFB>¡Ya no lo soporto más!<0xFB>Me hace falta…<0xFC><0x08><0x18> alguna\n<0xFC><0x01><0x06>Onda Anómala<0xFC><0x01><0x08> que me sacuda…
+- offset: '0x01edd8c2'
+  name: 'ES-036 : 0x01edd8c2'
+  expected: ¡Tu <0xFD><0x02> me ha dado\nescalofríos!<0xFB>Su Onda Anómala me recuerda\na mis tiempos de<0xFA>Ornitólogo.<0xFB>El poder del tipo Eléctrico\nme animó a entrenar<0xFA>Pokémon de otro tipo.<0xFB>Como ya no me sirve de nada,\nquiero que te lo quedes.
+- offset: '0x01edd9d2'
+  name: 'ES-036 : 0x01edd9d2'
+  expected: <0xFC><0x01><0x06>Acróbata<0xFC><0x01><0x08> pega muy fuerte\nsi tu Pokémon no lleva<0xFA>ningún objeto.<0xFB>No tiene nada de anómalo,\npero los de tipo Lucha saldrán<0xFA>corriendo del miedo.
+- offset: '0x01edda75'
+  name: 'ES-036 : 0x01edda75'
+  expected: Ciudad Antisis es donde hay\nmás crimen de todo Borrius.<0xFB>Pero eso atrae a casi todos\nlos maleantes de la región<0xFA>y hace que baje la delincuencia<0xFA>en los demás sitios.<0xFB>Por eso la policía no se resistió\ncuando los echaron por la fuerza<0xFA>durante los disturbios.<0xFB>Aunque ellos nunca te lo dirán.<0xFB>Para que Ciudad Antisis siga\ncomo está, la policía tiene que<0xFA>hacer la vista gorda ante los<0xFA>delitos que no sean muy graves.<0xFB>Pero si algo se desmadra por\naquí, aparece Big Mo<0xFA>y toma el control.
+- offset: '0x01eddcb0'
+  name: 'ES-036 : 0x01eddcb0'
+  expected: Yo era de los Terror Granbull,\nla banda que mandaba<0xFA>en este sitio. ¡A mucha honra!<0xFB>Éramos los mejores hasta\nque aparecieron los Black<0xFA>Ferrothorn.<0xFB>Nos pillaron por sorpresa:\natacaron la base por las<0xFA>alcantarillas.<0xFB>Ahora vuelvo a ser un don nadie\nque vive con su madre.<0xFB>Y como ya casi no combato,\npoca falta me hace<0xFA>esto.
+- offset: '0x01edde12'
+  name: 'ES-036 : 0x01edde12'
+  expected: No dejes que te pase lo mismo\nque a mí, chaval.<0xFB>Aléjate de las bandas y\n¡no dejes los estudios!
+- offset: '0x01edde6f'
+  name: 'ES-036 : 0x01edde6f'
+  expected: Qué alegría cuando mi hijo\nse unió a los Terror Granbull.<0xFB>Sí, sé que meterse en una banda\nno es el mejor oficio, pero<0xFA>¡al menos tenía uno!<0xFB>Ahora es un maleante más.<0xFB>¿Cuándo tendrá un trabajo de\nverdad y se irá otra vez de casa?
+- offset: '0x01eddf5f'
+  name: 'ES-036 : 0x01eddf5f'
+  expected: Esos pringados creen que Antisis\nestá a salvo ahora que se han<0xFA>ido los Terror Granbull.<0xFB>¡Ja, ja!<0xFB>¡No se pueden equivocar más!
+- offset: '0x01eddfda'
+  name: 'ES-036 : 0x01eddfda'
+  expected: ¡Mi novio es fuerte y\nmuy duro!<0xFB>¡En toda la ciudad no hay\nnadie como él!<0xFB>Bueno, salvo Big Mo, claro.
+- offset: '0x01ede068'
+  name: 'ES-036 : 0x01ede068'
+  expected: ¿Quieres demostrar lo fuerte\nque eres, <0xFD><0x02>?<0xFB>Pues enfréntate a Big Mo.<0xFB>Es el más grande y duro\nde toda Ciudad Antisis.
+- offset: '0x01ede0e9'
+  name: 'ES-036 : 0x01ede0e9'
+  expected: Mmm…<0xFB>Debes de ser muy fuerte para\nhaber vencido a Big Mo.<0xFB>No es nada fácil.<0xFB>¿Sabes qué? Toma, así te\nfelicito por tu victoria.
+- offset: '0x01ede162'
+  name: 'ES-036 : 0x01ede162'
+  expected: Usa esas Poké Balls para atrapar\nmás Pokémon fuertes.
+- offset: '0x01ede194'
+  name: 'ES-036 : 0x01ede194'
+  expected: chico
+- offset: '0x01ede199'
+  name: 'ES-036 : 0x01ede199'
+  expected: chica
+- offset: '0x01ede19f'
+  name: 'ES-036 : 0x01ede19f'
+  expected: Eh… ¿Qué quieres?
+- offset: '0x01ede1b1'
+  name: 'ES-036 : 0x01ede1b1'
+  expected: No vuelvas.
+- offset: '0x01ede1ca'
+  name: 'ES-036 : 0x01ede1ca'
+  expected: ¡Ten cuidado, Entrenador!<0xFB>¡Vas a entrar en Ciudad Antisis!\n¡Es muy peligrosa!<0xFB>Si vienes de allí… Bueno,\neste paso es de sentido único.
+- offset: '0x01ede263'
+  name: 'ES-036 : 0x01ede263'
+  expected: Necesitas tener algún tipo de\nidentificación válida si deseas<0xFA>acceder al puerto.
+- offset: '0x01ede2be'
+  name: 'ES-036 : 0x01ede2be'
+  expected: Ni se te ocurra traer mercancía\nilegal a<0xFA>Ciudad Antisis.<0xFB>Si lo intentas, me enteraré.
+- offset: '0x01ede32c'
+  name: 'ES-036 : 0x01ede32c'
+  expected: ¡Hola, <0xFD><0x01>!<0xFB>Puedes entrar y salir\ncuando quieras.<0xFB>Con una Ficha de Entrenador\ncomo la tuya, está claro que<0xFA>puedo fiarme de ti.
+- offset: '0x01ede3ac'
+  name: 'ES-036 : 0x01ede3ac'
+  expected: ¡Buaaah!\nQué duros son estos madrugones…<0xFB>No sé cómo os las arregláis\nlos de Borrius…
+- offset: '0x01ede3fb'
+  name: 'ES-036 : 0x01ede3fb'
+  expected: Tengo un envío para… Eh…\n¿Swomoli?<0xFB>Uf… A veces cuesta leer\nestos nombres.
+- offset: '0x01ede452'
+  name: 'ES-036 : 0x01ede452'
+  expected: ¡Acaba de llegar un lote de\n<0xFC><0x01><0x06>Honor Ball<0xFC><0x01><0x08>!<0xFB>¿Por qué no te llevas algunas?\nNi se darán cuenta…
+- offset: '0x01ede4b9'
+  name: 'ES-036 : 0x01ede4b9'
+  expected: Siempre he pedido que se den más\nHonor Ball por cada Poké Ball.<0xFB>¿Diez por una? ¿En serio?\n¿Quién compra diez Poké Ball?<0xFB>Al menos en Borrius las dan con\ncualquier tipo de Poké Ball.
+- offset: '0x01ede57f'
+  name: 'ES-036 : 0x01ede57f'
+  expected: Es mucho mejor repartir de noche\nque de día.<0xFB>¿Por qué?<0xFB>Para empezar, ¡hay menos\ntráfico marítimo!
+- offset: '0x01ede5e6'
+  name: 'ES-036 : 0x01ede5e6'
+  expected: ¿Has probado la <0xFC><0x01><0x06>Galleta Lava<0xFC><0x01><0x08>?<0xFB>¡Si te la tomas, no necesitarás\nAntiquemar!
+- offset: '0x01ede63b'
+  name: 'ES-036 : 0x01ede63b'
+  expected: Disculpa…<0xFB>¿Te apetece una <0xFC><0x01><0x06>Barrita Plus<0xFC><0x01><0x08>?<0xFB>Oui, oui, claro que sí.
+- offset: '0x01ede688'
+  name: 'ES-036 : 0x01ede688'
+  expected: ¡Rápido!<0xFB>¡Toma un <0xFC><0x01><0x06>Porcehelado<0xFC><0x01><0x08> antes de\nque se derrita!
+- offset: '0x01ede6ba'
+  name: 'ES-036 : 0x01ede6ba'
+  expected: La ciudad de luz y galletas…<0xFB>Toma un recuerdo de Luminalia,\nuna <0xFC><0x01><0x06>Crêpe Luminalia<0xFC><0x01><0x08>.
+- offset: '0x01ede717'
+  name: 'ES-036 : 0x01ede717'
+  expected: Siente la megaevolución\nal darle un mordisco a esta<0xFA><0xFC><0x01><0x06>Galleta Yantra<0xFC><0x01><0x08>.
+- offset: '0x01ede76e'
+  name: 'ES-036 : 0x01ede76e'
+  expected: ¿Has probado alguna vez\nla <0xFC><0x01><0x06>Malasada Maxi<0xFC><0x01><0x08>?<0xFB>Dicen que es buenísima\npara el corazón.<0xFB>¡Pruébala! Viene directamente\nde la región de Alola.
+- offset: '0x01ede7e9'
+  name: 'ES-036 : 0x01ede7e9'
+  expected: Dale <0xFC><0x01><0x06><0xFD><0x02><0xFC><0x01><0x08> a un Pokémon\ncon un problema de estado.<0xFB>¡Se pondrá bien así,\nsin más!
+- offset: '0x01ede847'
+  name: 'ES-036 : 0x01ede847'
+  expected: Lo siento, chaval. Hoy solo\ntraigo mercancía local.<0xFB>Si vienes otro día de la semana,\nquizá tenga recuerdos de otras<0xFA>regiones para regalarte.
+- offset: '0x01ede8dd'
+  name: 'ES-036 : 0x01ede8dd'
+  expected: Esta mañana, al hacer recuento\nde los envíos de Bayas, he visto<0xFA>que sobran, como siempre.<0xFB>¿Por qué no te llevas una Baya?
+- offset: '0x01ede957'
+  name: 'ES-036 : 0x01ede957'
+  expected: Tropius Berries Inc. suele enviar\nunas cuantas Bayas de más.<0xFB>Puede que sobren también\nen el envío de mañana.<0xFB>No sé cómo se las apañan\npara no perder dinero…
+- offset: '0x01ede9f0'
+  name: 'ES-036 : 0x01ede9f0'
+  expected: ¡Cáspita!<0xFB>¡Voy a llegar tarde\nal próximo encargo!<0xFB>¡Volveré mañana por la mañana,\ncomo siempre!
+- offset: '0x01edea49'
+  name: 'ES-036 : 0x01edea49'
+  expected: Sí, yo llevo los suministros a\nCiudad Fallshore de día.<0xFB>Es muy peligroso llevarlos\npor Ciudad Antisis. Por eso<0xFA>existe este trabajo.
+- offset: '0x01edeae3'
+  name: 'ES-036 : 0x01edeae3'
+  expected: Si no fuera por nosotros,\nlos policías, esas bandas<0xFA>ya habrían arrasado el puerto.
+- offset: '0x01edeb42'
+  name: 'ES-036 : 0x01edeb42'
+  expected: ¿Estás tramando algo?<0xFB>…<0xFB>Solo me aseguraba.<0xFB>Nunca se sabe cuándo se colará\nun maleante por el control.
+- offset: '0x01edebac'
+  name: 'ES-036 : 0x01edebac'
+  expected: Vigilo este puerto desde que\nCiudad Antisis vivía sus<0xFA>tiempos de gloria…<0xFB>Este puerto es todo lo que\nqueda de aquella ciudad…
+- offset: '0x01edec2b'
+  name: 'ES-036 : 0x01edec2b'
+  expected: Este faro antaño era un símbolo\nde esperanza para los turistas.<0xFB>Pero Ciudad Antisis se convirtió\nen un nido de delincuencia<0xFA>y los turistas dejaron<0xFA>de venir a este puerto.
+- offset: '0x01edeccf'
+  name: 'ES-036 : 0x01edeccf'
+  expected: A diferencia de Ciudad Seaport,\nel Puerto de Antisis se usa más<0xFA>para importar carga de fuera.<0xFB>Una vez descargadas, se llevan\na Ciudad Fallshore,<0xFA>desde donde se distribuyen<0xFA>por todo Borrius.
+- offset: '0x01ededa6'
+  name: 'ES-036 : 0x01ededa6'
+  expected: A lo largo del día, se cambian\nde sitio las barreras amarillas<0xFA>según van llegando<0xFA>las distintas mercancías.<0xFB>Si quieres entrar en una zona\nque está cerrada, tendrás que<0xFA>volver más tarde.
+- offset: '0x01edee70'
+  name: 'ES-036 : 0x01edee70'
+  expected: ¿Sabes qué no es justo?<0xFB>¡Que tenga que pasar\nun control tan estricto<0xFA>para entrar en el puerto<0xFA>a currar todos los días!<0xFB>Si no fuera por esos idiotas\nde Ciudad Antisis, no haría<0xFA>falta nada de esto.
+- offset: '0x01edef4a'
+  name: 'ES-036 : 0x01edef4a'
+  expected: ¡Alto!<0xFB>¡Identifícate!
+- offset: '0x01edef63'
+  name: 'ES-036 : 0x01edef63'
+  expected: Solo eres un crío…
+- offset: '0x01edef72'
+  name: 'ES-036 : 0x01edef72'
+  expected: ¿Eres un maleante?
+- offset: '0x01edef85'
+  name: 'ES-036 : 0x01edef85'
+  expected: No.\nNo luchas como uno.
+- offset: '0x01edefa5'
+  name: 'ES-036 : 0x01edefa5'
+  expected: ¡Verás por qué no conviene\nliarla en el Puerto de Antisis!
+- offset: '0x01edefe8'
+  name: 'ES-036 : 0x01edefe8'
+  expected: Por eso…
+- offset: '0x01edeff4'
+  name: 'ES-036 : 0x01edeff4'
+  expected: Alcantarillas de Antisis
+- offset: '0x01edf003'
+  name: 'ES-036 : 0x01edf003'
+  expected: Una red de alcantarillas que\ncruza las dos mitades de Antisis.\nHay quien fabrica medicamentos\ncon las aguas residuales\ntodos los días.
+- offset: '0x01edf08e'
+  name: 'ES-036 : 0x01edf08e'
+  expected: ¡Jo, jo, jo!\n¡Apesta, apesta!<0xFB>¡Qué peste, qué peste!<0xFB>Que me asalte las narices…\n¡Es necesario!
+- offset: '0x01edf0f2'
+  name: 'ES-036 : 0x01edf0f2'
+  expected: ¡Buaaa!\n¡Apesta, apesta!
+- offset: '0x01edf10b'
+  name: 'ES-036 : 0x01edf10b'
+  expected: ¡Buaaa!\n¡Todavía apesta, apesta!
+- offset: '0x01edf12a'
+  name: 'ES-036 : 0x01edf12a'
+  expected: ¡Aaaah!<0xFB>La peste se ha disipado…\nTe doy las gracias.
+- offset: '0x01edf169'
+  name: 'ES-036 : 0x01edf169'
+  expected: Hasta que las dulces fragancias\nnos vuelvan a reunir, yo<0xFA>me despido de ti.
+- offset: '0x01edf1b5'
+  name: 'ES-036 : 0x01edf1b5'
+  expected: En las alcantarillas se acumulan\nmuchas toxinas.<0xFB>¡Creo que sirven para fabricar\nmedicamentos!<0xFB>¡Por eso estoy experimentando!<0xFB>Si funciona, quizá pueda usar\nel veneno de los Pokémon de tipo<0xFA>Veneno para fabricar distintos<0xFA>medicamentos. ¡Qué emoción!<0xFB>Bueno, bueno…<0xFB>El resultado del experimento\nde hoy ha sido…
+- offset: '0x01edf2cf'
+  name: 'ES-036 : 0x01edf2cf'
+  expected: ¡Guau! ¡El experimento de hoy\nha sido todo un éxito!<0xFB>¡Toma! Acepta mi regalo:\n¡<0xFD><0x02>! Lo he hecho yo.
+- offset: '0x01edf320'
+  name: 'ES-036 : 0x01edf320'
+  expected: ¡Haré experimentos a diario!\nLo importante es insistir.<0xFB>¡Vuelve a ver qué tal me va!
+- offset: '0x01edf384'
+  name: 'ES-036 : 0x01edf384'
+  expected: Big Mo me contrató para limpiar\nlas alcantarillas.
+- offset: '0x01edf3ac'
+  name: 'ES-036 : 0x01edf3ac'
+  expected: La verdad es que me gusta.
+- offset: '0x01edf3ca'
+  name: 'ES-036 : 0x01edf3ca'
+  expected: Me encanta limpiar. ¡Es como\nsi no trabajara ni un día!
+- offset: '0x01edf40c'
+  name: 'ES-036 : 0x01edf40c'
+  expected: No habrás visto a algún bicho\ncorreteando por aquí, ¿verdad?
+- offset: '0x01edf44b'
+  name: 'ES-036 : 0x01edf44b'
+  expected: Supongo que no…
+- offset: '0x01edf45a'
+  name: 'ES-036 : 0x01edf45a'
+  expected: A veces, los <0xFC><0x01><0x06>Whirlipede<0xFC><0x01><0x08> invaden\nlas alcantarillas.<0xFB>Les gusta armar toda clase\nde follones por aquí.
+- offset: '0x01edf4c3'
+  name: 'ES-036 : 0x01edf4c3'
+  expected: Sigue hacia el sur y llegarás\na otra zona del alcantarillado.
+- offset: '0x01edf504'
+  name: 'ES-036 : 0x01edf504'
+  expected: Que te diviertas al llegar...
+- offset: '0x01edf521'
+  name: 'ES-036 : 0x01edf521'
+  expected: Puedes gatear por una tubería\npara ir a las alcantarillas bajo<0xFA>la mitad sur de Ciudad Antisis.
+- offset: '0x01edf580'
+  name: 'ES-036 : 0x01edf580'
+  expected: La gente necesita alcantarillas.\n¿Y los Pokémon?<0xFB>¡Piensa en ello mientras\ncombates conmigo!
+- offset: '0x01edf5e8'
+  name: 'ES-036 : 0x01edf5e8'
+  expected: ¡No hay nada que separe\na tus Pokémon de ti!
+- offset: '0x01edf625'
+  name: 'ES-036 : 0x01edf625'
+  expected: Construimos esta alcantarilla\ny vinieron Pokémon de todo tipo.
+- offset: '0x01edf664'
+  name: 'ES-036 : 0x01edf664'
+  expected: La Sociedad Científica me mandó\na estudiar el olor de este sitio.
+- offset: '0x01edf6a7'
+  name: 'ES-036 : 0x01edf6a7'
+  expected: Si el desencanto tuviera\nun olor, sería tan desagradable<0xFA>como el de un Gloom.
+- offset: '0x01edf6fe'
+  name: 'ES-036 : 0x01edf6fe'
+  expected: Un olor que nos da asco\npuede ser perfume para Pokémon.
+- offset: '0x01edf747'
+  name: 'ES-036 : 0x01edf747'
+  expected: ¡Seno! ¡Coseno! ¡Tangente!
+- offset: '0x01edf75e'
+  name: 'ES-036 : 0x01edf75e'
+  expected: Mmm... Trigonometría...
+- offset: '0x01edf771'
+  name: 'ES-036 : 0x01edf771'
+  expected: ¡Menudo desastre de teorema!
+- offset: '0x01edf7a0'
+  name: 'ES-036 : 0x01edf7a0'
+  expected: ¡Uh, ju, ju, ju!\n¡Encontraste al viejo payaso!<0xFB>Creí que la lluvia se llevaría\nmis lágrimas para siempre.<0xFB>Por eso tienes mi gratitud.
+- offset: '0x01edf821'
+  name: 'ES-036 : 0x01edf821'
+  expected: Hasta que la lluvia nos reúna\nde nuevo, yo me despido.
+- offset: '0x01edf85c'
+  name: 'ES-036 : 0x01edf85c'
+  expected: El agua de este lago...<0xFB>¡Es tan clara!
+- offset: '0x01edf883'
+  name: 'ES-036 : 0x01edf883'
+  expected: Tan clara como tu victoria...
+- offset: '0x01edf89d'
+  name: 'ES-036 : 0x01edf89d'
+  expected: Prefiero nadar en un lago\ntranquilo que en el mar.
+- offset: '0x01edf8d9'
+  name: 'ES-036 : 0x01edf8d9'
+  expected: Mira mis labios...\n¡Del color de las bayas Aranja!
+- offset: '0x01edf90e'
+  name: 'ES-036 : 0x01edf90e'
+  expected: El frío del lago y la frialdad\nde la derrota...
+- offset: '0x01edf942'
+  name: 'ES-036 : 0x01edf942'
+  expected: Brr... Empiezo a tener frío.\n¡Una victoria me calentaría!
+- offset: '0x01edf987'
+  name: 'ES-036 : 0x01edf987'
+  expected: ¡Hola, Entrenador surfista!\n¿Qué tal un combate en el lago?
+- offset: '0x01edf9c0'
+  name: 'ES-036 : 0x01edf9c0'
+  expected: Sí que me has dado una lección.
+- offset: '0x01edf9dc'
+  name: 'ES-036 : 0x01edf9dc'
+  expected: Quizá yo también debería\npasarme al surf...
+- offset: '0x01edfa03'
+  name: 'ES-036 : 0x01edfa03'
+  expected: ¡Hola!\n¿No vas a nadar?
+- offset: '0x01edfa2b'
+  name: 'ES-036 : 0x01edfa2b'
+  expected: ¿Qué es más salado?\nMis lágrimas o el lago...
+- offset: '0x01edfa51'
+  name: 'ES-036 : 0x01edfa51'
+  expected: En Borrius puedes nadar por\nmuchas rutas acuáticas.<0xFB>¡Ya quisiera la región de Hoenn!
+- offset: '0x01edfaaf'
+  name: 'ES-036 : 0x01edfaaf'
+  expected: ¡Ah! ¡Justo ahora!\n¡Estaba a punto de sacarlo!
+- offset: '0x01edfae4'
+  name: 'ES-036 : 0x01edfae4'
+  expected: Deberías mostrar más respeto\npor un pescador...
+- offset: '0x01edfb13'
+  name: 'ES-036 : 0x01edfb13'
+  expected: Adelante.<0xFB>No te cortes al hablar con\npescadores solitarios.<0xFB>Pero a mí déjame en paz.
+- offset: '0x01edfb75'
+  name: 'ES-036 : 0x01edfb75'
+  expected: ¡Futuro Campeón!<0xFB>¿O debería decir Campeón?<0xFB>¡Cuánto tiempo!<0xFB>Mis consejos te sirvieron,\n¿eh?<0xFB>¡Bienvenido al Battleground!<0xFB>Aquí puedes combatir con los\nmejores de Borrius.<0xFB>¡Disfruta, que tú también eres\nuno de ellos!<0xFB>Si quieres participar en el\n<0xFC><0x01><0x06>Desafío de Líderes<0xFC><0x01><0x08>, búscame.
+- offset: '0x01edfcc5'
+  name: 'ES-036 : 0x01edfcc5'
+  expected: <0xFC><0x01><0x02>Ponte enfrente de <0xFD><0x02>\nal otro lado para combatir.
+- offset: '0x01edfd0c'
+  name: 'ES-036 : 0x01edfd0c'
+  expected: ¿Quieres comenzar la batalla?
+- offset: '0x01edfd2f'
+  name: 'ES-036 : 0x01edfd2f'
+  expected: ¡Eh, Campeón!<0xFB>¿Te interesa participar en el\n<0xFC><0x01><0x06>Desafío de Líderes<0xFC><0x01><0x08>?
+- offset: '0x01edfd74'
+  name: 'ES-036 : 0x01edfd74'
+  expected: ¡Eh, Campeón!<0xFB>Si quieres participar en el\n<0xFC><0x01><0x06>Desafío de Líderes<0xFC><0x01><0x08>, despídete<0xFA>primero del tipo que te sigue.
+- offset: '0x01edfdec'
+  name: 'ES-036 : 0x01edfdec'
+  expected: ¿Quieres participar en el\n<0xFC><0x01><0x06>Desafío de Líderes<0xFC><0x01><0x08>?
+- offset: '0x01edfe25'
+  name: 'ES-036 : 0x01edfe25'
+  expected: Necesitas al menos <0xFC><0x01><0x06>2 Pokémon<0xFC><0x01><0x08>\npara participar en este desafío.
+- offset: '0x01edfe72'
+  name: 'ES-036 : 0x01edfe72'
+  expected: Perdona, Campeón. Nivel <0xFC><0x01><0x06>Extremo<0xFC><0x01><0x08>\ndel Desafío Clásico está cerrado.<0xFB>Primero supera el nivel <0xFC><0x01><0x06>Experto<0xFC><0x01><0x08>\ndel Desafío Clásico de Líderes.<0xFB>Abre el menú de <0xFC><0x01><0x06>Opciones<0xFC><0x01><0x08> y baja\nla <0xFC><0x01><0x06>dificultad de combate<0xFC><0x01><0x08>.
+- offset: '0x01edff51'
+  name: 'ES-036 : 0x01edff51'
+  expected: No pasa nada, Campeón.<0xFB>Si alguna vez quieres participar,\navísame.
+- offset: '0x01edff92'
+  name: 'ES-036 : 0x01edff92'
+  expected: ¿Qué modalidad del Desafío\nde Líderes te explico?
+- offset: '0x01edffbb'
+  name: 'ES-036 : 0x01edffbb'
+  expected: '<0xFC><0x01><0x06>Desafío Clásico de Líderes<0xFC><0x01><0x08>:\nreta a los líderes de Gimnasio<0xFA>uno tras otro.<0xFB>Entre combates seguidos\npuedes guardar la partida<0xFA>y ajustar tu equipo<0xFA>entre combates.<0xFB>Los líderes usan Pokémon\nmás fuertes que<0xFA>cuando luchaste<0xFA>en sus Gimnasios.<0xFB>Ojo: se repiten\nlos efectos<0xFA>de esos combates.<0xFB>Si vences a un líder\ny ya te dio<0xFA>su cristal Z,<0xFA>te dará su gema<0xFA>tras el combate si aún no<0xFA>te la ha dado hoy.<0xFB>¡Véncelos a todos\ny gana premios<0xFA>fantásticos!<0xFB>A mayor\n<0xFC><0x01><0x06>dificultad de combate<0xFC><0x01><0x08>,<0xFA>mejores premios.'
+- offset: '0x01ee02b5'
+  name: 'ES-036 : 0x01ee02b5'
+  expected: En el <0xFC><0x01><0x06>Desafío Frente de Líderes<0xFC><0x01><0x08>,\nte enfrentarás a cada líder de<0xFA>Gimnasio, uno tras otro.<0xFB>Combates de 6 contra 6, como\nen el Frente Batalla.<0xFB>Tus Pokémon subirán o bajarán\nal <0x34> 100 para los combates<0xFA>y no podrás ajustar tu equipo<0xFA>entre ellos.<0xFB>Verás el equipo rival\nantes de cada combate y podrás<0xFA>elegir a los Pokémon que<0xFA>enviarás primero.<0xFB>Si superas el desafío sin hacer\nninguna pausa, ganarás una<0xFA>buena cantidad de PB.<0xFB>Este desafío no se ve afectado\npor la <0xFC><0x01><0x06>dificultad de combate<0xFC><0x01><0x08>.
+- offset: '0x01ee04f0'
+  name: 'ES-036 : 0x01ee04f0'
+  expected: ¿Iniciar el Desafío Clásico de\nLíderes en dificultad <0xFC><0x01><0x06><0xFD><0x02><0xFC><0x01><0x08>?
+- offset: '0x01ee0539'
+  name: 'ES-036 : 0x01ee0539'
+  expected: Ve al lado izquierdo del campo de\nbatalla para comenzar.
+- offset: '0x01ee0578'
+  name: 'ES-036 : 0x01ee0578'
+  expected: ¡Atención, líderes de Gimnasio!<0xFB>¡Atención, líderes de Gimnasio!<0xFB>¡Acudid al Battleground!
+- offset: '0x01ee05cd'
+  name: 'ES-036 : 0x01ee05cd'
+  expected: Tu primer combate será contra\nel líder de Gimnasio <0xFC><0x01><0x06>Mirskle<0xFC><0x01><0x08>.<0xFB>Será un <0xFC><0x01><0x06>Combate Doble<0xFC><0x01><0x08>.<0xFB>Tómate tu tiempo para preparar\nal equipo para el combate.<0xFB>Cuando estés a punto, da un paso\nen cualquier dirección.
+- offset: '0x01ee06ab'
+  name: 'ES-036 : 0x01ee06ab'
+  expected: Tu próximo combate será contra\nel líder de Gimnasio <0xFC><0x01><0x06><0xFD><0x02><0xFC><0x01><0x08>.<0xFB>Tómate tu tiempo para preparar\nal equipo para el combate.<0xFB>Cuando estés a punto, da un paso\nen cualquier dirección.
+- offset: '0x01ee0761'
+  name: 'ES-036 : 0x01ee0761'
+  expected: Tu próximo combate será contra\nel líder de Gimnasio <0xFC><0x01><0x06><0xFD><0x02><0xFC><0x01><0x08>.<0xFB>Será un <0xFC><0x01><0x06>Combate Doble<0xFC><0x01><0x08>.<0xFB>Tómate tu tiempo para preparar\nal equipo para el combate.<0xFB>Cuando estés a punto, da un paso\nen cualquier dirección.
+- offset: '0x01ee0839'
+  name: 'ES-036 : 0x01ee0839'
+  expected: Tómate tu tiempo para preparar\nal equipo para el combate.<0xFB>Cuando estés a punto, da un paso\nen cualquier dirección.
+- offset: '0x01ee08b4'
+  name: 'ES-036 : 0x01ee08b4'
+  expected: ¿Quieres comenzar el combate\ncontra el líder <0xFC><0x01><0x06><0xFD><0x02><0xFC><0x01><0x08>?
+- offset: '0x01ee08f8'
+  name: 'ES-036 : 0x01ee08f8'
+  expected: ¿Quieres retirarte?<0xFB>No te llevarás ningún premio\nsi te retiras ahora, Campeón.
+- offset: '0x01ee0941'
+  name: 'ES-036 : 0x01ee0941'
+  expected: Lo entiendo, Campeón.<0xFB>Cuando te veas con fuerzas para\nintentar el desafío, avísame.
+- offset: '0x01ee09a8'
+  name: 'ES-036 : 0x01ee09a8'
+  expected: ¡ENHORABUENA!<0xFB>Tras varios combates reñidos,\n¡has superado el Desafío<0xFA>Clásico de Líderes!<0xFB>¡Bien hecho, Campeón! ¡Bravo!<0xFC><0x17><0xFC><0x0B><0x0C><0x01><0xFC><0x0A><0xFC><0x18><0xFB>Por tu extraordinaria hazaña,\nme gustaría entregarte estos<0xFA>premios especiales.
+- offset: '0x01ee0a84'
+  name: 'ES-036 : 0x01ee0a84'
+  expected: <0xFC><0x01><0x02>Desafío Clásico de Líderes:\n<0xFC><0x01><0x06>¡nivel Extremo<0xFC><0x01><0x02> desbloqueado!
+- offset: '0x01ee0ad1'
+  name: 'ES-036 : 0x01ee0ad1'
+  expected: Anímate a probar suerte otra vez\nen el Desafío de Líderes.<0xFB>¿De acuerdo, Campeón?<0xFB>¡Aún queda un montón de\npremios por ganar!
+- offset: '0x01ee0b4e'
+  name: 'ES-036 : 0x01ee0b4e'
+  expected: Clásico
+- offset: '0x01ee0b56'
+  name: 'ES-036 : 0x01ee0b56'
+  expected: Frente
+- offset: '0x01ee0b5f'
+  name: 'ES-036 : 0x01ee0b5f'
+  expected: Continuar
+- offset: '0x01ee0b68'
+  name: 'ES-036 : 0x01ee0b68'
+  expected: Ahora no
