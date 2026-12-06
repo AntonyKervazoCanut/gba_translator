@@ -7,6 +7,8 @@ import pytest
 import yaml
 
 from scripts.apply_combined_fr import _load_combined
+from src.core.engine_text_layout import EngineTextLayout
+from src.core.es_maint_ability_cells import NAME_BUDGET_PX, NAME_MAX_BYTES
 from src.core.item_description_routes import SystemTextRoutes
 from src.core.text_codec import SPANISH_GLYPH_CHARS, TextDecoder, TextEncoder
 
@@ -61,6 +63,12 @@ def test_translations_only_feed_qualified_battle_routes():
 
     assert len(routes) == 117 and len(excluded) == 276
     assert translated == set(routes) - BLOCKED
+    ability_bounds = [buffer for entry in routes.values()
+                      for key, buffer in entry['layout']['fd_buffers'].items()
+                      if 0x17 <= int(key) <= 0x1B]
+    assert len(ability_bounds) == 37
+    assert all(bound == {'max_bytes': NAME_MAX_BYTES, 'max_width': NAME_BUDGET_PX}
+               for bound in ability_bounds)
     assert {key for key, e in entries.items() if e['decision'] == 'conservé_bloqué_budget'} == BLOCKED
     assert excluded == set(entries) - set(routes)
 
@@ -82,12 +90,14 @@ def test_each_value_passes_the_builder_contract_with_identical_commands(routes):
         assert normalized['translation'] == text
         raw = TextEncoder.encode_pokemon(text, skip_aliases=SPANISH_GLYPH_CHARS)
         assert raw[-1] == 0xFF and len(raw) <= 300
+        assert max(EngineTextLayout.widths(raw, route['layout'])) <= 222
         assert builder._extract_control_sequences_from_raw(raw) == (
             builder._extract_control_sequences_from_raw(bytes.fromhex(route['source_hex'])))
         assert route['source_hex'] == entry['source_hex']
 
 
 @pytest.mark.parametrize('key, faithful', [
+    (0x90EAA0, '¡<0xFD><0x10> recibió <0xFD><0x16> de\n<0xFD><0x0F>!'),
     (0x90D120, 'Percibes la presencia de muchos.<0xFA>¡<0xFD><0x10> activó <0xFD><0x19>!'),
     (0x90D3F0, 'Percibes la presencia de muchos.<0xFA>¡<0xFD><0x0F> activó <0xFD><0x18>!'),
     (0x90F530, '¡<0xFD><0x0F> no puede usar\n<0xFD><0x14> por la gravedad!'),

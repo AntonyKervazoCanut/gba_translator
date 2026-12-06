@@ -1,74 +1,90 @@
 """Écrit les noms d'habilidades es-maint dans leurs cellules fixes de 17 octets.
 
-La table des noms commence à 0xA36398 (ID 0 = « ------- ») avec un pas de 17
-octets ; son seul lecteur prouvé est le littéral 0x9A9CDC (= 0x08A36398) du
-lecteur Thumb 0x9A9CA8, qui multiplie l'ID par 17. Aucun pointeur ne vise une
-cellule : le builder générique ne les atteint donc jamais (constat ES-024 :
-même un nom plus court que l'EN n'est pas écrit). Ce patch lit les seules
-entrées du combined es-maint alignées sur la table, valide tout avant
-d'écrire (lecteur, préimage EN de la ROM propre, encodage strict, aucun
-contrôle) et refuse atomiquement en cas d'anomalie. Il est idempotent.
-
-Les noms servent aussi de buffers FD18–FD1B dans les messages de combat :
-ES-022 borne ces expansions à 15 octets hors FF et 86 px (maximum EN), et
-ses budgets de fenêtres en dépendent. Chaque nom écrit respecte cette borne.
+Le lecteur indexé 0x9A9CA8 et le résolveur d'alias par espèce partagent la
+table. Le patch conserve ces lecteurs, leurs littéraux et toute cellule
+absente du combined. Il valide l'intégralité du plan avant la première écriture.
 """
 from __future__ import annotations
 
 import argparse
+import shutil
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT))
 
-from scripts.audit_translation_coverage import parse_combined
-from src.core.dialogue_linewrap import line_width
+from scripts.apply_combined_fr import _load_combined
+from src.core.es_maint_ability_cells import (
+    END,
+    FONT_WIDTHS,
+    NAME_BUDGET_PX,
+    NAME_MAX_BYTES,
+    STRIDE,
+    TABLE,
+)
 from src.core.text_codec import SPANISH_GLYPH_CHARS, TextEncoder
 
-TABLE = 0xA36398
-LAST = 0xA376FC
-STRIDE = 17
-ACCESSOR_LITERAL = 0x9A9CDC
-NAME_MAX_BYTES = 15  # borne FD18-FD1B d'ES-022, hors terminateur
-NAME_BUDGET_PX = 86
+BASE_REFERENCES = (0x1C0, 0xD8004, 0xD8624, 0x1367A0, 0x8BF5F4, 0x9A9CDC)
+RESOLVER_START, RESOLVER_END = 0x9A9944, 0x9A9CE0
+
 COMBINED = ROOT / 'languages/es-maint/combined_es-maint.txt'
 SOURCE = ROOT / 'input/roms/englishrom.gba'
 
 
 def name_cells(combined: dict[int, str]) -> dict[int, str]:
-    """Entrées du combined qui visent exactement une cellule de la table."""
-    return {offset: text for offset, text in combined.items()
-            if TABLE < offset <= LAST and (offset - TABLE) % STRIDE == 0}
+    """Sélectionne les cellules et refuse les entrées internes ou la sentinelle."""
+    cells = {}
+    for offset, text in combined.items():
+        if TABLE <= offset < END:
+            if offset == TABLE or (offset - TABLE) % STRIDE:
+                raise ValueError(f'0x{offset:X}: clé hors cellule traduisible des habilidades')
+            cells[offset] = text
+    return cells
+
+
+def _check_payload(raw: bytes, widths: bytes, offset: int) -> None:
+    if len(raw) > NAME_MAX_BYTES or any(byte >= 0xF7 for byte in raw):
+        raise ValueError(f'0x{offset:X}: nom hors cellule ou avec contrôle')
+    width = sum(widths[byte] for byte in raw)
+    if width > NAME_BUDGET_PX:
+        raise ValueError(f'0x{offset:X}: nom trop large ({width} px > {NAME_BUDGET_PX} px)')
 
 
 def encode_cell(text: str) -> bytes:
-    """Nom encodé en profil ES, terminateur inclus, refusé hors budget."""
+    """Encode un nom sans contrôle et complète sa cellule avec des FF."""
     raw = TextEncoder.encode_pokemon(text, skip_aliases=SPANISH_GLYPH_CHARS, strict=True)
-    if len(raw) - 1 > NAME_MAX_BYTES or raw[-1] != 0xFF or any(byte >= 0xF7 for byte in raw[:-1]):
-        raise ValueError(f'Nom hors cellule ou avec contrôle : {text!r}')
-    if line_width(text) > NAME_BUDGET_PX:
-        raise ValueError(f'Nom trop large ({line_width(text)} px) : {text!r}')
-    return raw + b'\xff' * (STRIDE - len(raw))
+    if not raw[:-1] or len(raw) > STRIDE or any(byte >= 0xF7 for byte in raw[:-1]):
+        raise ValueError(f'Nom vide, hors cellule ou avec contrôle : {text!r}')
+    return raw.ljust(STRIDE, b'\xff')
 
 
 def plan_writes(rom: bytes, source: bytes, combined: dict[int, str]) -> dict[int, bytes]:
-    """Valide le lecteur et chaque cellule ; ne modifie rien."""
+    """Contrôle tous les lecteurs, les cellules intactes et le budget moteur."""
     literal = (TABLE + 0x08000000).to_bytes(4, 'little')
-    for image, label in ((source, 'source'), (rom, 'cible')):
-        if image[ACCESSOR_LITERAL:ACCESSOR_LITERAL + 4] != literal:
-            raise ValueError(f'Lecteur des noms d’habilidades inattendu ({label})')
+    for site in BASE_REFERENCES:
+        if source[site:site + 4] != literal or rom[site:site + 4] != literal:
+            raise ValueError(f'0x{site:X}: pointeur de base des habilidades inattendu')
+    if rom[RESOLVER_START:RESOLVER_END] != source[RESOLVER_START:RESOLVER_END]:
+        raise ValueError('Résolveur des habilidades ou pool de littéraux modifiés')
+
+    widths = source[FONT_WIDTHS:FONT_WIDTHS + 256]
+    if len(widths) != 256 or rom[FONT_WIDTHS:FONT_WIDTHS + 256] != widths:
+        raise ValueError('Métriques de police des habilidades modifiées')
+
+    cells = name_cells(combined)
     writes = {}
-    for offset, text in name_cells(combined).items():
-        cell = encode_cell(text)
+    for offset in range(TABLE, END, STRIDE):
         original = source[offset:offset + STRIDE]
-        if 0xFF not in original:
-            raise ValueError(f'Cellule source sans terminateur : {offset:#x}')
+        if len(original) != STRIDE or 0xFF not in original:
+            raise ValueError(f'0x{offset:X}: cellule source sans terminateur')
+        desired = encode_cell(cells[offset]) if offset in cells else original
+        _check_payload(desired.split(b'\xff', 1)[0], widths, offset)
         current = rom[offset:offset + STRIDE]
-        if current not in (original, cell):
-            raise ValueError(f'Cellule déjà modifiée par une autre étape : {offset:#x}')
-        if current != cell:
-            writes[offset] = cell
+        if current not in (original, desired):
+            raise ValueError(f'0x{offset:X}: cellule déjà modifiée par une autre étape')
+        if current != desired:
+            writes[offset] = desired
     return writes
 
 
@@ -83,10 +99,14 @@ def apply(rom: bytearray, source: bytes, combined: dict[int, str]) -> int:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--rom', type=Path, required=True)
+    parser.add_argument('--combined', type=Path, default=COMBINED)
     args = parser.parse_args()
     rom = bytearray(args.rom.read_bytes())
-    count = apply(rom, SOURCE.read_bytes(), parse_combined(COMBINED))
-    args.rom.write_bytes(rom)
+    combined, _ = _load_combined(args.combined)
+    count = apply(rom, SOURCE.read_bytes(), combined)
+    if count:
+        shutil.copy2(args.rom, args.rom.with_suffix(args.rom.suffix + '.bak'))
+        args.rom.write_bytes(rom)
     print(f'es-maint ability_names : {count} cellule(s) écrite(s)')
 
 

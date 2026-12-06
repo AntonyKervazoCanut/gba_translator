@@ -21,6 +21,9 @@ def test_dedicated_exclusions_do_not_leak_between_languages(module, french_scope
     expected = DEDICATED_OFFSETS if language == 'de' else (
         french_scope if language == 'fr' else frozenset())
 
+    if language == 'es-maint':
+        expected = frozenset(range(0xA36398, 0xA3770D))
+
     actual = module._dedicated_offsets_for_combined(path)
 
     assert actual == expected

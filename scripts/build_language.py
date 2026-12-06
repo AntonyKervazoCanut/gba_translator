@@ -420,7 +420,10 @@ def apply_patches(config, out_rom: Path, translation_json: Path | None = None,
         # are dispatched — see languages/it/patches/*.py + src/i18n/fr_patch_delegate.
         lang_script = _lang_patch_script(step, config.code)
         if lang_script is not None:
-            run([PYTHON, lang_script, "--rom", out_rom])
+            cmd = [PYTHON, lang_script, "--rom", out_rom]
+            if config.code == "es-maint" and step == "ability_names":
+                cmd += ["--combined", combined]
+            run(cmd)
             continue
 
         if step == "font":

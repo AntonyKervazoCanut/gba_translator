@@ -97,36 +97,74 @@ def test_es024_descriptions_survive_builder_normalisation():
         assert normalized['translation'] == entry['texte'], entry['offset']
 
 
-def _image(cells):
-    rom = bytearray(b'\x00' * 0xA37800)
-    rom[ability_names.ACCESSOR_LITERAL:ability_names.ACCESSOR_LITERAL + 4] = \
-        (ability_names.TABLE + 0x08000000).to_bytes(4, 'little')
-    for offset, raw in cells.items():
-        rom[offset:offset + 17] = raw + b'\xff' * (17 - len(raw))
-    return rom
+@pytest.fixture(scope='module')
+def ability_rom_slice():
+    fixture = json.loads((ROOT / 'tests/unit/fixtures/es022_rom.json').read_text())
+    rom = bytearray(0xA37800)
+    for part in fixture['slices']:
+        offset = part['offset']
+        raw = bytes.fromhex(part['hex'])
+        if offset + len(raw) <= len(rom):
+            rom[offset:offset + len(raw)] = raw
+    return bytes(rom)
 
 
-def test_es024_name_patch_is_atomic_strict_and_idempotent():
-    drizzle = ability_names.TABLE + 2 * 17
-    stench = ability_names.TABLE + 17
-    source = bytes(_image({drizzle: bytes.fromhex('bee6ddeeeee0d9ff'), stench: b'\xcd\xff'}))
+def test_es025_native_and_candidate_expansion_bounds(ability_rom_slice):
+    widths = ability_rom_slice[0x207300:0x207400]
+
+    def measure(raw):
+        payload = raw.split(b'\xff', 1)[0]
+        return len(payload), sum(widths[byte] for byte in payload)
+
+    native = [measure(ability_rom_slice[offset:offset + 17])
+              for offset in range(0xA36398, 0xA3770D, 17)]
+    candidates = [measure(ability_names.encode_cell(text))
+                  for text in ('Prestidigitador', 'Reacción Química', 'Esclusa de Aire')]
+
+    assert tuple(map(max, zip(*native))) == (15, 86)
+    assert candidates == [(15, 79), (16, 91), (15, 84)]
+    assert tuple(map(max, zip(*candidates))) == (ability_names.NAME_MAX_BYTES,
+                                                 ability_names.NAME_BUDGET_PX)
+
+
+def test_es025_name_patch_writes_direct_and_aliased_cells_only(ability_rom_slice):
+    source = ability_rom_slice
     rom = bytearray(source)
-    assert ability_names.apply(rom, source, {drizzle: 'Llovizna', 0x123: 'hors table'}) == 1
-    assert rom[drizzle:drizzle + 17] == ability_names.encode_cell('Llovizna')
-    assert bytes(rom[:drizzle]) == source[:drizzle] and rom[drizzle + 17:] == source[drizzle + 17:]
-    assert ability_names.apply(rom, source, {drizzle: 'Llovizna'}) == 0
+    direct, alias = 0xA3718A, 0xA37498
+    pool_reference = 0x9A9C08
+    assert source[pool_reference:pool_reference + 4] == bytes.fromhex('9874a308')
+    assert source[direct:direct + 9] == bytes.fromhex('c7d5dbddd7ddd5e2ff')
+
+    combined = {direct: 'Reacción Química', alias: 'Prueba'}
+    assert ability_names.apply(rom, source, combined) == 2
+
+    expected = bytearray(source)
+    expected[direct:direct + 17] = bytes.fromhex('ccd9d5d7d7dd23e200cbe96fe1ddd7d5ff')
+    expected[alias:alias + 17] = bytes.fromhex('cae6e9d9d6d5') + b'\xff' * 11
+    assert rom == expected
+    assert ability_names.apply(rom, source, combined) == 0
+
+
+@pytest.mark.parametrize('offset', [0xA3718A, 0xA37498, 0x9A9C08, 0x9A9CDC, 0xD8624, 0x207300])
+def test_es025_name_patch_refuses_foreign_writes_atomically(ability_rom_slice, offset):
+    rom = bytearray(ability_rom_slice)
+    rom[offset] ^= 1
+    before = bytes(rom)
 
     with pytest.raises(ValueError):
-        ability_names.apply(bytearray(source), source, {drizzle: 'Mandíbula Dragón'})
-    tampered = bytearray(source)
-    tampered[stench] = 0xBB
+        ability_names.apply(rom, ability_rom_slice, {0xA376FC: 'Prueba'})
+
+    assert rom == before
+
+
+@pytest.mark.parametrize('invalid', ['Mandíbula Dragón', 'i' * 17, '{FD17}'])
+def test_es025_name_patch_refuses_overflow_and_controls(ability_rom_slice, invalid):
+    rom = bytearray(ability_rom_slice)
+
     with pytest.raises(ValueError):
-        ability_names.apply(tampered, source, {drizzle: 'Llovizna', stench: 'Hedor'})
-    assert tampered[drizzle:drizzle + 17] == source[drizzle:drizzle + 17]
-    broken = bytearray(source)
-    broken[ability_names.ACCESSOR_LITERAL] ^= 1
-    with pytest.raises(ValueError):
-        ability_names.apply(broken, source, {drizzle: 'Llovizna'})
+        ability_names.apply(rom, ability_rom_slice, {0xA3718A: 'Prueba', 0xA37498: invalid})
+
+    assert rom == ability_rom_slice
 
 
 @pytest.mark.rom
