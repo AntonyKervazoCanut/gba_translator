@@ -844,6 +844,8 @@ def main() -> int:
     if config.code == "es-maint":
         from src.core.es032_routes import finalize
         finalize(out_rom, ENGLISH_ROM, config.combined_path(REPO_ROOT))
+        from src.core.es045_gender import finalize as finalize_es045_gender
+        finalize_es045_gender(out_rom, ENGLISH_ROM, config.combined_path(REPO_ROOT))
 
     if getattr(config, "text_aliases", None):
         from src.core.text_aliases import TextAliases

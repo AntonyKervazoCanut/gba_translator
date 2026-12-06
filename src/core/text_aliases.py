@@ -15,25 +15,6 @@ class TextAliases:
         self.excluded = excluded or set()
         self.preservation = None
 
-    @staticmethod
-    def _pcm_sites(record: dict, key: int, english_rom: bytes, guards: list[dict]) -> set[int]:
-        from src.core.item_description_routes import ItemDescriptionRoutes
-        sites = set()
-        for match in record.get('pcm_matches', []):
-            site, wave, instrument = (int(match[field], 16) for field in
-                                           ('site', 'wave', 'instrument_pointer'))
-            size = int.from_bytes(english_rom[wave + 12:wave + 16], 'little')
-            if (english_rom[instrument:instrument + 4] != (0x08000000 + wave).to_bytes(4, 'little')
-                    or english_rom[wave:wave + 2] != bytes(2)
-                    or not wave + 16 <= site <= wave + 16 + size - 4
-                    or wave + 16 + size > len(english_rom)):
-                raise ValueError(f'0x{site:08X}: invalid PCM range')
-            guard = {'offset': match['site'], 'hex': (0x08000000 + key).to_bytes(4, 'little').hex()}
-            ItemDescriptionRoutes.verify_guards(english_rom, [guard])
-            guards.append(guard)
-            sites.add(site)
-        return sites
-
     @classmethod
     def load(cls, path: Path, english_rom: bytes) -> TextAliases:
         """Charge le contrat et refuse toute dérive de texte ou de pointeur EN."""
@@ -84,7 +65,7 @@ class TextAliases:
             if english_rom[key:live + len(raw)] != prefix + raw:
                 raise ValueError(f'0x{key:08X}: alias preimage mismatch')
             false_pointer = (0x08000000 + key).to_bytes(4, 'little')
-            allowed = cls._pcm_sites(record, key, english_rom, guards)
+            allowed = ItemDescriptionRoutes.pcm_sites(record, key, english_rom, guards)
             entry['prefixed_csv'] = bool(allowed)
             pos = english_rom.find(false_pointer)
             while pos in allowed:
@@ -123,7 +104,7 @@ class TextAliases:
             raise ValueError('Overlapping text aliases')
         result = cls({key: entry for key, entry in entries.items() if key not in excluded}, guards, excluded)
         for record in data.get('preserved_sources', []):
-            cls._pcm_sites(record, int(record['offset'], 16), english_rom, result.guards)
+            ItemDescriptionRoutes.pcm_sites(record, int(record['offset'], 16), english_rom, result.guards)
         if data.get('preserved_sources'):
             from src.core.text_source_preservation import TextSourcePreservation
             result.preservation = TextSourcePreservation(data['preserved_sources'], result.entries, english_rom)

@@ -192,6 +192,21 @@ class PlausiblePointerSiteTests(unittest.TestCase):
         rom, site = self._rom_with_site(b'\x85\x01')
         self.assertEqual(self._kept(rom, site), [site])
 
+    def test_trainerbattle_0a_only_accepts_its_two_text_fields(self):
+        command = 0x102
+        first, second = command + 12, command + 16
+        rom = bytearray(0x400)
+        rom[command:command + 2] = bytes.fromhex('5c0a')
+        sites = [first, second, 0x140]
+        for site in sites:
+            struct.pack_into('<I', rom, site, 0x08000000 + self.STRING_OFFSET)
+        for opcode, expected in ((0x0A, [first, second]), (0x09, [])):
+            with self.subTest(opcode=opcode):
+                rom[command + 1] = opcode
+                reinserter = SmartReinserter(rom, allow_relocate=True)
+                self.assertEqual(reinserter._plausible_pointer_sites(
+                    self.STRING_OFFSET, sites, trainerbattle_0a=command), expected)
+
     def test_battle_script_setword_to_ewram_accepted(self):
         # CFRU battle strings: setword gBattleStringLoader(0x0203C020), <text>
         rom, site = self._rom_with_site(struct.pack('<I', 0x0203C020))

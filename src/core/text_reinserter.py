@@ -345,7 +345,9 @@ class SmartReinserter:
         self.rom_data[pointer_offset:pointer_offset + 4] = struct.pack('<I', pointer_value)
         return True
 
-    def _plausible_pointer_sites(self, offset: int, sites: List[int]) -> List[int]:
+    def _plausible_pointer_sites(
+        self, offset: int, sites: List[int], trainerbattle_0a: Optional[int] = None,
+    ) -> List[int]:
         """Keep only pointer sites that can really reference this string.
 
         The extraction's ``pointer_offsets`` are raw 4-byte scans and contain
@@ -364,6 +366,7 @@ class SmartReinserter:
           byte *immediately* (a ``67 00 <ptr>`` shape does not exist and
           used to wrongly reject every preparemsg dialogue)
         - ``5C ...``           trainerbattle (text pointers at +6 and +10)
+        - audited ``5C 0A``    trainerbattle (text pointers at +12 and +16)
         - ``<EWRAM u32> <ptr>``  battle-script ``setword``: CFRU prints
           custom battle strings via ``setword gBattleStringLoader, <text>``
           followed by ``printstring 0x184``, so the four bytes before the
@@ -384,6 +387,15 @@ class SmartReinserter:
             if site < 0 or site + 4 > len(rom):
                 continue
             if bytes(rom[site:site + 4]) != expected:
+                continue
+            if trainerbattle_0a is not None:
+                # The audited type 0A variant has a 12-byte header followed by
+                # two text fields. Do not fall back to alignment or ROM hints.
+                if (trainerbattle_0a >= 0 and rom[trainerbattle_0a:trainerbattle_0a + 2] == b'\x5c\x0a'
+                        and site - trainerbattle_0a in (12, 16)):
+                    kept.append(site)
+                else:
+                    self.stats['pointer_sites_rejected'] += 1
                 continue
             plausible = (
                 site % 4 == 0
@@ -566,7 +578,7 @@ class SmartReinserter:
                 source = self._load_raw_bytes(translation.get('english_raw_bytes'))
                 if not source or self._source_snapshot[offset:offset + len(source)] != source:
                     raise ValueError('Préimage requise pour la relocalisation obligatoire')
-                safe_sites = self._plausible_pointer_sites(offset, pointer_offsets)
+                safe_sites = self._plausible_pointer_sites(offset, pointer_offsets, translation.get('trainerbattle_0a'))
                 if not self.allow_relocate or not safe_sites or safe_sites != pointer_offsets:
                     raise ValueError('Relocalisation obligatoire sans consommateurs sûrs')
                 return self._queue_relocation(encoded, safe_sites, offset)

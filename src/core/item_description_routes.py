@@ -35,12 +35,33 @@ class ItemDescriptionRoutes:
         self.excluded = excluded or set()
         self.guards = guards or []
 
+    @staticmethod
+    def pcm_sites(record: dict, key: int, english_rom: bytes, guards: list[dict]) -> set[int]:
+        """Vérifie chaque motif PCM par la référence instrument et les bornes WaveData."""
+        sites = set()
+        for match in record.get('pcm_matches', []):
+            site = int(match['site'], 16)
+            wave = int(match['wave'], 16)
+            instrument = int(match['instrument_pointer'], 16)
+            size = int.from_bytes(english_rom[wave + 12:wave + 16], 'little')
+            if (english_rom[instrument:instrument + 4] != (0x08000000 + wave).to_bytes(4, 'little')
+                    or english_rom[wave:wave + 2] != bytes(2)
+                    or not wave + 16 <= site <= wave + 16 + size - 4
+                    or wave + 16 + size > len(english_rom)):
+                raise ValueError(f'0x{site:08X}: invalid PCM range')
+            guard = {'offset': match['site'], 'hex': (0x08000000 + key).to_bytes(4, 'little').hex()}
+            ItemDescriptionRoutes.verify_guards(english_rom, [guard])
+            guards.append(guard)
+            sites.add(site)
+        return sites
+
     @classmethod
     def load(cls, path: Path, source: bytes) -> ItemDescriptionRoutes:
         """Valide préimages, exhaustivité des pointeurs et consommateurs gItems."""
         data = json.loads(path.read_text(encoding='utf-8'))
         if data.get('version') != 1 or not isinstance(data.get('entries'), list):
             raise ValueError('Invalid item description routes')
+        pcm_guards = []
         entries = {}
         spans = []
         used = set()
@@ -56,7 +77,8 @@ class ItemDescriptionRoutes:
             while pos >= 0:
                 actual.append(pos)
                 pos = source.find(needle, pos + 1)
-            if not refs or sorted(refs) != actual or used.intersection(refs):
+            pcm = cls.pcm_sites(entry, offset, source, pcm_guards)
+            if not refs or sorted([*refs, *pcm]) != actual or used.intersection(refs):
                 raise ValueError(f'0x{offset:X}: consommateurs ambigus ou différents')
             cls.validate_consumers(entry, source)
             entries[offset] = entry
@@ -65,7 +87,7 @@ class ItemDescriptionRoutes:
         spans.sort()
         if any(end > start for (_, end), (start, _) in zip(spans, spans[1:])):  # noqa: RUF007 (Python 3.9)
             raise ValueError('Préimages de descriptions chevauchantes')
-        guards = data.get('guards', [])
+        guards = data.get('guards', []) + pcm_guards
         cls.verify_guards(source, guards)
         excluded = {int(entry['offset'], 16) for entry in data.get('excluded', [])}
         if excluded & entries.keys():
@@ -93,6 +115,14 @@ class ItemDescriptionRoutes:
                             raise ValueError(f'0x{site:X}: littéral hors contrat')
                         expected[pos:pos+4] = rom[site:site+4]
                 raw = expected
+            reader = guard.get('es045_gender_reader')
+            if reader is not None and routed and reader in routed:
+                from src.core.es045_gender import verified_hook
+                pos = reader + 4 - offset
+                if pos < 0 or pos + 5 > len(raw):
+                    raise ValueError(f'0x{reader:X}: commande hors garde')
+                hook = verified_hook(rom, routed[reader], reader, raw[pos:pos + 5])
+                raw = raw[:pos] + hook + raw[pos + 5:]
             if rom[offset:offset + len(raw)] != raw:
                 raise ValueError(f'0x{offset:X}: racine ou métadonnées modifiées')
 
@@ -165,6 +195,8 @@ class ItemDescriptionRoutes:
     def verify(self, rom: bytes, path: Path, combined: dict[int, str] | None = None) -> None:
         """Refuse tout fallback, pointeur perdu ou allocation chevauchante en sortie."""
         routed = {}
+        gender_readers = {guard['es045_gender_reader'] for guard in self.guards
+                          if 'es045_gender_reader' in guard}
         payload = json.loads(path.read_text(encoding='utf-8'))
         required = set(payload.get('required_routes', {}).get(type(self).__name__, []))
         if combined is not None:
@@ -197,7 +229,7 @@ class ItemDescriptionRoutes:
                     raise ValueError(f'0x{offset:X}: relocalisation obligatoire absente')
                 if target < 0 or rom[target:target+len(encoded)] != encoded:
                     raise ValueError(f'0x{offset:X}: description non injectée au consommateur {ref:X}')
-                if entry.get('force_relocation'):
+                if entry.get('force_relocation') or (ref in gender_readers and combined and combined.get(offset)):
                     routed[ref] = offset
                 spans.add((target, target+len(encoded)))
         self.verify_guards(rom, self.guards, routed)
@@ -246,6 +278,8 @@ class SystemTextRoutes(ItemDescriptionRoutes):
         metadata = {'category': 'dialogue', 'preserve_control_flow': True}
         if entry and 'layout' in entry:
             metadata = {'category': 'description', 'strict_encoded_layout': True, 'layout': entry['layout']}
+        if entry and 'trainerbattle_0a' in entry:
+            metadata['trainerbattle_0a'] = entry['trainerbattle_0a']
         for field in ('force_relocation', 'preserve_control_flow', 'es029_deferred'):
             if entry and field in entry:
                 if not isinstance(entry[field], bool):
