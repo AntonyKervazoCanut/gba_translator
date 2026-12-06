@@ -440,7 +440,7 @@ def _apply_patches(config, out_rom: Path, translation_json: Path | None, build_n
         lang_script = _lang_patch_script(step, config.code)
         if lang_script is not None:
             cmd = [PYTHON, lang_script, "--rom", out_rom]
-            if config.code == "es-maint" and step == "ability_names":
+            if config.code == "es-maint" and step in {"ability_names", "es028_move_names"}:
                 cmd += ["--combined", combined]
             run(cmd)
             continue

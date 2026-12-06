@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT))
 from languages.fr.patches.move_names import LEGACY_TABLE_OFFSET, MOVE_NAME_PTR_SITE, MOVE_STRIDE
 from scripts.audit_translation_coverage import parse_combined
 from src.core.font_glyphs import LATIN_FONTS
-from src.core.text_codec import SPANISH_GLYPH_CHARS, TextEncoder
+from src.core.es_maint_move_names import encode_cell
 
 POINTER = MOVE_NAME_PTR_SITE
 REPORT = ROOT / 'docs/analysis/es/027_TRAITEMENT.csv'
@@ -25,13 +25,6 @@ def load_rows() -> list[dict[str, str]]:
 
 def load_combined() -> dict[int, str]:
     return parse_combined(ROOT / 'languages/es-maint/combined_es-maint.txt')
-
-
-def encode_cell(text: str) -> bytes:
-    raw = TextEncoder.encode_pokemon(text, strict=True, skip_aliases=SPANISH_GLYPH_CHARS)
-    if not 1 < len(raw) <= MOVE_STRIDE or raw[-1] != 0xff or any(b >= 0xf7 for b in raw[:-1]):
-        raise ValueError(f'Nom hors cellule ou avec contrôle : {text!r}')
-    return raw.ljust(MOVE_STRIDE, b'\x00')
 
 
 def apply(rom: bytearray, rows: list[dict[str, str]], combined: dict[int, str]) -> int:

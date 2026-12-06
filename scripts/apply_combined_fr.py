@@ -194,7 +194,8 @@ def _dedicated_offsets_for_combined(path: Path) -> frozenset[int]:
     if path.parent.name.lower() == "es-maint":
         from src.core.es_maint_ability_cells import DEDICATED_OFFSETS
         from src.core.es032_routes import RESERVED_KEYS
-        return DEDICATED_OFFSETS | RESERVED_KEYS
+        from src.core.es_maint_move_names import RESERVED
+        return DEDICATED_OFFSETS | RESERVED_KEYS | RESERVED
     return frozenset()
 
 

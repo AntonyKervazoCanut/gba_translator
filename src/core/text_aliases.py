@@ -30,6 +30,11 @@ class TextAliases:
         entries = {}
         targets = set()
         excluded = {int(key, 16) for key in data.get('reserved_keys', [])}
+        for span in guards:
+            if not span.get('unreferenced'):
+                continue
+            start = int(span['offset'], 16)
+            excluded.update(range(start, start + len(bytes.fromhex(span['hex']))))
         if any(int(r['contract_offset'], 16) in excluded or int(r['live_offset'], 16) in excluded
                for r in data['aliases']):
             raise ValueError('Reserved key overlaps an injection alias')

@@ -25,8 +25,10 @@ ES029 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es029.json').
 ES042 = json.loads((ROOT / 'docs/analysis/es/042_TRAITEMENT.json').read_text())['traitement']
 GURUN = next(row for row in ES042 if row['offset'] == '0x01F138D3')
 ENGLISH_ONLY_ALIASES = {0x416104, int(GURUN['offset_vivant'], 16)}
+ES028 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es028.json').read_text())
 for language in ('english', 'spanish'):
     FIXTURE[language].extend(ES029[language])
+    FIXTURE[language].append(ES028['set_flag'])
     FIXTURE[language].extend(ES018[language])
     FIXTURE[language].extend(ES021[language])
     FIXTURE[language].extend(ES020[language])
@@ -57,7 +59,7 @@ def rom_fixture():
         raw = bytes.fromhex(entry['raw_bytes'])
         prefix = {0x24F210: b'\x00\x00\x00', 0x24F3C4: b'\x05\x00\x00',
                   0x2779D5: b'\x00', 0x2779F2: b'\xfe',
-                  0xA43FBC: bytes(1), 0x415D48: bytes(3), 0x415D50: bytes(1), 0x415D60: bytes(2),
+                  0xA438F0: bytes(1), 0xA43FBC: bytes(1), 0x415D48: bytes(3), 0x415D50: bytes(1), 0x415D60: bytes(2),
                   0x415D78: bytes(1), 0x415D8C: bytes(2), 0x1F138D4: bytes(1), 0x4160FC: bytes(3), 0x416104: bytes(3)}.get(offset, ES013_PREFIXES.get(offset, ES011_PREFIXES.get(offset, b'\xaa')))
         rom[offset - len(prefix):offset + len(raw)] = prefix + raw
         for pointer in entry['pointer_offsets']:
@@ -67,7 +69,7 @@ def rom_fixture():
         offset = int(guard['offset'], 16)
         raw = bytes.fromhex(guard['hex'])
         rom[offset:offset + len(raw)] = raw
-    for part in ES015["slices"] + ES017["slices"] + ES016["slices"] + ES019["slices"] + ES018["slices"] + ES021["slices"] + ES020["slices"] + ES023["slices"] + ES029["slices"]:
+    for part in ES015["slices"] + ES017["slices"] + ES016["slices"] + ES019["slices"] + ES018["slices"] + ES021["slices"] + ES020["slices"] + ES023["slices"] + ES028["slices"] + ES029["slices"]:
         start = part["offset"]
         raw = bytes.fromhex(part["hex"])
         rom[start:start+len(raw)] = raw
@@ -84,7 +86,9 @@ def rom_fixture():
 
 def test_real_preimages_resolve_all_contract_keys():
     aliases = TextAliases.load(CONTRACT, rom_fixture())
-    assert len(aliases.entries) == 134
+    assert len(aliases.entries) == 135
+    assert aliases.entries[0xA438EF]['live_offset'] == 0xA438F0
+    assert aliases.entries[0xA43FBB]['live_offset'] == 0xA43FBC
     assert aliases.entries[0x24F3C1]['live_offset'] == 0x24F3C4
     assert aliases.entries[0x24F20D]['live_offset'] == 0x24F210
     assert 0x18D43D not in aliases.entries

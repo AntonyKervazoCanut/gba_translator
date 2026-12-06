@@ -2292,7 +2292,8 @@
         "preserve_line_count": true,
         "font": "normal"
       }
-    }
+    },
+    {"contract_offset": "0x00A438EF", "live_offset": "0x00A438F0", "prefix_hex": "00", "english_raw_hex": "cdd9e800c0e0d5dbff", "pointer_offsets": ["0x009A51C8"], "spanish_offset": "0x00A438F0", "spanish_raw_hex": "cdd9e800c0e0d5dbff"}
   ],
   "fonts": {
     "small": {
@@ -2997,7 +2998,11 @@
     {
       "offset": "0x00030940",
       "hex": "0048004705809f08"
-    }
+    },
+    {"offset": "0x00A0605C", "hex": "c0519a08"},
+    {"offset": "0x009A51C0", "hex": "6916068000000f00"},
+    {"offset": "0x009A51CC", "hex": "252500"},
+    {"unreferenced": true, "offset": "0x00A43BC5", "hex": "cdd9d5e6d7dc00dae3e600ebdde0d800cae3df1be1e3e200dde200e8dcd900d5e6d9d5feebdde8dc00e4e3e8d9e2e8ddd5e000e7e4d9d7ddd5e000e5e9d5e0dde8ddd9e7abff"}
   ],
   "excluded": [
     {
