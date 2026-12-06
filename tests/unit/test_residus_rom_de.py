@@ -16,6 +16,17 @@ ROOT = Path(__file__).resolve().parents[2]
 ROWS = json.loads((ROOT / 'docs/analysis/687_RESIDUS_ROM_DE.json').read_text())
 
 
+def test_visual_ocr_region_contains_native_dialogue_window():
+    """La zone Vision (origine basse) couvre la fenêtre GBA y=114..160."""
+    spec = (ROOT / 'tests/e2e-playwright/specs/de-residus-rom.spec.ts').read_text()
+    match = re.search(r'CGRect\(x: ([\d.]+), y: ([\d.]+), width: ([\d.]+), height: ([\d.]+)\)', spec)
+    assert match is not None
+    x, y, width, height = map(float, match.groups())
+    assert x == y == 0
+    assert width == 1
+    assert (160 - 114) / 160 <= height < 0.5
+
+
 def encode(text):
     return TextEncoder.encode_pokemon(text.replace(r'\n', '\n').replace(r'\l', '<0xFA>').replace(r'\p', '<0xFB>'), skip_aliases=GERMAN_UMLAUT_CHARS)
 

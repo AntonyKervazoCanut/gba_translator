@@ -100,6 +100,9 @@ import Foundation
 import Vision
 let request = VNRecognizeTextRequest()
 request.recognitionLevel = .accurate
+if CommandLine.arguments[2] == "dialogue" {
+  request.regionOfInterest = CGRect(x: 0, y: 0, width: 1, height: 0.3)
+}
 request.recognitionLanguages = ["de-DE", "en-US"]
 request.usesLanguageCorrection = false
 try VNImageRequestHandler(url: URL(fileURLWithPath: CommandLine.arguments[1])).perform([request])
@@ -116,7 +119,7 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
   for (let n = 0; n < 5; n++) {
     const enlarged = path.join(temp, `readable${n}.png`);
     await page.getByRole('img').nth(n).screenshot({ path: enlarged });
-    texts.push(execFileSync(ocr, [enlarged], { encoding: 'utf8', timeout: 60_000 }));
+    texts.push(execFileSync(ocr, [enlarged, n === 1 ? 'dialogue' : 'full'], { encoding: 'utf8', timeout: 60_000 }));
   }
   console.log(texts);
   expect(texts[0]).toContain('Kampfschwierigkeit');
