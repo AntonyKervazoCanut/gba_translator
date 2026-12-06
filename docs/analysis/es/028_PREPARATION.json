@@ -1,0 +1,6646 @@
+{
+  "lot": "ES-028",
+  "statut": "Préparation ROM. Les références brutes et indices candidats nécessitent une qualification des lecteurs avant import.",
+  "sha256": {
+    "input/roms/englishrom.gba": "7aa25bbf568f7cfcf6ee1cf2e9e6ff637350b3d0705c2375cabb6baa7d9739f7",
+    "input/roms/spanishrom.gba": "a98a14adc231327db22baa7d7762b95abc0fe5bfe6fcc64e38a2c6b525429ff6",
+    "output/differences/pointer_offset_map.json": "f3ba65ef99ab800f4fbc42969d4ab9ca7fd42b74b9e3099de12b596c015c94ea"
+  },
+  "table_candidate": {
+    "base": "0x00A40A10",
+    "pas": 13,
+    "literal_moteur": "0x000308A4",
+    "references_brutes_base": [
+      "0x00000148",
+      "0x000308A4",
+      "0x0004EF84",
+      "0x0006BE8C",
+      "0x0009B524",
+      "0x000BD830",
+      "0x000BFAA4",
+      "0x000CC914",
+      "0x000D764C",
+      "0x000D7EE0",
+      "0x000D8500",
+      "0x000E4E58",
+      "0x000E51F0",
+      "0x0010D9C0",
+      "0x001140F0",
+      "0x0011C5A8",
+      "0x0011C6E4",
+      "0x001256BC",
+      "0x00125948",
+      "0x00125A2C",
+      "0x00125BE4",
+      "0x00125CE0",
+      "0x00125FF8",
+      "0x0012606C",
+      "0x00126128",
+      "0x001261FC",
+      "0x0012627C",
+      "0x001267F0",
+      "0x00126880",
+      "0x00126E64",
+      "0x00131E14",
+      "0x0013695C",
+      "0x009BD04C",
+      "0x009D8D40",
+      "0x009F39EC",
+      "0x009F3B00",
+      "0x009F3CFC",
+      "0x009F73C4",
+      "0x009F7F90",
+      "0x009F9F64",
+      "0x009FA360"
+    ]
+  },
+  "entries": [
+    {
+      "offset": "0x00A427DF",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Fire Lash",
+        "hex": "c0dde6d900c6d5e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 587,
+      "es_meme_adresse_candidat": {
+        "texte": "Látigo Ígneo",
+        "hex": "c617e8dddbe3005adbe2d9e3ff"
+      }
+    },
+    {
+      "offset": "0x00A427EC",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "First Press",
+        "hex": "c0dde6e7e800cae6d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 588,
+      "es_meme_adresse_candidat": {
+        "texte": "Escaramuza",
+        "hex": "bfe7d7d5e6d5e1e9eed5ff"
+      }
+    },
+    {
+      "offset": "0x00A427F9",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Fleur Cannon",
+        "hex": "c0e0d9e9e600bdd5e2e2e3e2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 589,
+      "es_meme_adresse_candidat": {
+        "texte": "Cañón Floral",
+        "hex": "bdd52923e200c0e0e3e6d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A42806",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Floral Heal",
+        "hex": "c0e0e3e6d5e000c2d9d5e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 590,
+      "es_meme_adresse_candidat": {
+        "texte": "Cura Floral",
+        "hex": "bde9e6d500c0e0e3e6d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A42813",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Gear Up",
+        "hex": "c1d9d5e600cfe4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 591,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Auxiliar",
+        "hex": "caad00bbe9ecdde0ddd5e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42820",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "HiHorsepower",
+        "hex": "c2ddc2e3e6e7d9e4e3ebd9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 592,
+      "es_meme_adresse_candidat": {
+        "texte": "F. Esquina",
+        "hex": "c0ad00bfe7e5e9dde2d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4282D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Ice Hammer",
+        "hex": "c3d7d900c2d5e1e1d9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 593,
+      "es_meme_adresse_candidat": {
+        "texte": "Mart. Hielo",
+        "hex": "c7d5e6e8ad00c2ddd9e0e3ff"
+      }
+    },
+    {
+      "offset": "0x00A4283A",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Laser Focus",
+        "hex": "c6d5e7d9e600c0e3d7e9e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 594,
+      "es_meme_adresse_candidat": {
+        "texte": "Aguzar",
+        "hex": "bbdbe9eed5e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42847",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Leafage",
+        "hex": "c6d9d5dad5dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 595,
+      "es_meme_adresse_candidat": {
+        "texte": "Follaje",
+        "hex": "c0e3e0e0d5ded9ff"
+      }
+    },
+    {
+      "offset": "0x00A42854",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Liquidation",
+        "hex": "c6dde5e9ddd8d5e8dde3e2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 596,
+      "es_meme_adresse_candidat": {
+        "texte": "Hidroariete",
+        "hex": "c2ddd8e6e3d5e6ddd9e8d9ff"
+      }
+    },
+    {
+      "offset": "0x00A42861",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Lunge",
+        "hex": "c6e9e2dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 597,
+      "es_meme_adresse_candidat": {
+        "texte": "Plancha",
+        "hex": "cae0d5e2d7dcd5ff"
+      }
+    },
+    {
+      "offset": "0x00A4286E",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Geist Beam",
+        "hex": "c1d9dde7e800bcd9d5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 598,
+      "es_meme_adresse_candidat": {
+        "texte": "Rayo Umbrío",
+        "hex": "ccd5ede300cfe1d6e66fe3ff"
+      }
+    },
+    {
+      "offset": "0x00A4287B",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Multi-Attack",
+        "hex": "c7e9e0e8ddaebbe8e8d5d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 599,
+      "es_meme_adresse_candidat": {
+        "texte": "Multiataque",
+        "hex": "c7e9e0e8ddd5e8d5e5e9d9ff"
+      }
+    },
+    {
+      "offset": "0x00A42888",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Nature's Mad",
+        "hex": "c8d5e8e9e6d9b4e700c7d5d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 600,
+      "es_meme_adresse_candidat": {
+        "texte": "F. Natural",
+        "hex": "c0ad00c8d5e8e9e6d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A42895",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Pollen Puff",
+        "hex": "cae3e0e0d9e200cae9dadaff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 601,
+      "es_meme_adresse_candidat": {
+        "texte": "Bola Polen",
+        "hex": "bce3e0d500cae3e0d9e2ff"
+      }
+    },
+    {
+      "offset": "0x00A428A2",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Power Trip",
+        "hex": "cae3ebd9e600cee6dde4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 602,
+      "es_meme_adresse_candidat": {
+        "texte": "Chulería",
+        "hex": "bddce9e0d9e66fd5ff"
+      }
+    },
+    {
+      "offset": "0x00A428AF",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Prism Laser",
+        "hex": "cae6dde7e100c6d5e7d9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 603,
+      "es_meme_adresse_candidat": {
+        "texte": "Láser Prisma",
+        "hex": "c617e7d9e600cae6dde7e1d5ff"
+      }
+    },
+    {
+      "offset": "0x00A428BC",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Psychic Fang",
+        "hex": "cae7edd7dcddd700c0d5e2dbff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 604,
+      "es_meme_adresse_candidat": {
+        "texte": "Psicocolmill",
+        "hex": "cae7ddd7e3d7e3e0e1dde0e0ff"
+      }
+    },
+    {
+      "offset": "0x00A428C9",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Purify",
+        "hex": "cae9e6dddaedff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 605,
+      "es_meme_adresse_candidat": {
+        "texte": "Purificación",
+        "hex": "cae9e6dddaddd7d5d7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A428D6",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Revel Dance",
+        "hex": "ccd9ead9e000bed5e2d7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 606,
+      "es_meme_adresse_candidat": {
+        "texte": "D. Despertar",
+        "hex": "bead00bed9e7e4d9e6e8d5e6ff"
+      }
+    },
+    {
+      "offset": "0x00A428E3",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Shadow Bone",
+        "hex": "cddcd5d8e3eb00bce3e2d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 607,
+      "es_meme_adresse_candidat": {
+        "texte": "H. Sombrío",
+        "hex": "c2ad00cde3e1d6e66fe3ff"
+      }
+    },
+    {
+      "offset": "0x00A428F0",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Shell Trap",
+        "hex": "cddcd9e0e000cee6d5e4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 608,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Trampa",
+        "hex": "bdad00cee6d5e1e4d5ff"
+      }
+    },
+    {
+      "offset": "0x00A428FD",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Shore Up",
+        "hex": "cddce3e6d900cfe4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 609,
+      "es_meme_adresse_candidat": {
+        "texte": "Recogearena",
+        "hex": "ccd9d7e3dbd9d5e6d9e2d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4290A",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Smart Strike",
+        "hex": "cde1d5e6e800cde8e6dddfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 610,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Certero",
+        "hex": "bdad00bdd9e6e8d9e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42917",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Solar Blade",
+        "hex": "cde3e0d5e600bce0d5d8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 611,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Solar",
+        "hex": "bdad00cde3e0d5e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42924",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Sparkle Aria",
+        "hex": "cde4d5e6dfe0d900bbe6ddd5ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 612,
+      "es_meme_adresse_candidat": {
+        "texte": "Aria Burbuja",
+        "hex": "bbe6ddd500bce9e6d6e9ded5ff"
+      }
+    },
+    {
+      "offset": "0x00A42931",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Spect Thief",
+        "hex": "cde4d9d7e800cedcddd9daff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 613,
+      "es_meme_adresse_candidat": {
+        "texte": "Robasombra",
+        "hex": "cce3d6d5e7e3e1d6e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4293E",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Speed Swap",
+        "hex": "cde4d9d9d800cdebd5e4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 614,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Velocidad",
+        "hex": "bdad00d0d9e0e3d7ddd8d5d8ff"
+      }
+    },
+    {
+      "offset": "0x00A4294B",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Spirit Lock",
+        "hex": "cde4dde6dde800c6e3d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 615,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Sombría",
+        "hex": "caad00cde3e1d6e66fd5ff"
+      }
+    },
+    {
+      "offset": "0x00A42958",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Spotlight",
+        "hex": "cde4e3e8e0dddbdce8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 616,
+      "es_meme_adresse_candidat": {
+        "texte": "Foco",
+        "hex": "c0e3d7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42965",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Bad Tantrum",
+        "hex": "bcd5d800ced5e2e8e6e9e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 617,
+      "es_meme_adresse_candidat": {
+        "texte": "Pataleta",
+        "hex": "cad5e8d5e0d9e8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42972",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Strength Sap",
+        "hex": "cde8e6d9e2dbe8dc00cdd5e4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 618,
+      "es_meme_adresse_candidat": {
+        "texte": "Absorbefuerz",
+        "hex": "bbd6e7e3e6d6d9dae9d9e6eeff"
+      }
+    },
+    {
+      "offset": "0x00A4297F",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Sunsteel Ram",
+        "hex": "cde9e2e7e8d9d9e000ccd5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 619,
+      "es_meme_adresse_candidat": {
+        "texte": "Meteoimpacto",
+        "hex": "c7d9e8d9e3dde1e4d5d7e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A4298C",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Teary Look",
+        "hex": "ced9d5e6ed00c6e3e3dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 620,
+      "es_meme_adresse_candidat": {
+        "texte": "O. Llorosos",
+        "hex": "c9ad00c6e0e3e6e3e7e3e7ff"
+      }
+    },
+    {
+      "offset": "0x00A42999",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Throat Chop",
+        "hex": "cedce6e3d5e800bddce3e4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 621,
+      "es_meme_adresse_candidat": {
+        "texte": "G. Mordaza",
+        "hex": "c1ad00c7e3e6d8d5eed5ff"
+      }
+    },
+    {
+      "offset": "0x00A429A6",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Toxic Thread",
+        "hex": "cee3ecddd700cedce6d9d5d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 622,
+      "es_meme_adresse_candidat": {
+        "texte": "H. Venenoso",
+        "hex": "c2ad00d0d9e2d9e2e3e7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A429B3",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Trop Kick",
+        "hex": "cee6e3e400c5ddd7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 623,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Tropical",
+        "hex": "caad00cee6e3e4ddd7d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A429C0",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Zing Zap",
+        "hex": "d4dde2db00d4d5e4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 624,
+      "es_meme_adresse_candidat": {
+        "texte": "Electropunza",
+        "hex": "bfe0d9d7e8e6e3e4e9e2eed5ff"
+      }
+    },
+    {
+      "offset": "0x00A429CD",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Elec Terrain",
+        "hex": "bfe0d9d700ced9e6e6d5dde2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 625,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Eléctrico",
+        "hex": "bdad00bfe01bd7e8e6ddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A429DA",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "GrassTerrain",
+        "hex": "c1e6d5e7e7ced9e6e6d5dde2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 626,
+      "es_meme_adresse_candidat": {
+        "texte": "C. de Hierba",
+        "hex": "bdad00d8d900c2ddd9e6d6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A429E7",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Mist Terrain",
+        "hex": "c7dde7e800ced9e6e6d5dde2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 627,
+      "es_meme_adresse_candidat": {
+        "texte": "C. de Niebla",
+        "hex": "bdad00d8d900c8ddd9d6e0d5ff"
+      }
+    },
+    {
+      "offset": "0x00A429F4",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Psyc Terrain",
+        "hex": "cae7edd700ced9e6e6d5dde2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 628,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Psíquico",
+        "hex": "bdad00cae76fe5e9ddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42A01",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Grass Pledge",
+        "hex": "c1e6d5e7e700cae0d9d8dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 629,
+      "es_meme_adresse_candidat": {
+        "texte": "Voto Planta",
+        "hex": "d0e3e8e300cae0d5e2e8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42A0E",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Fire Pledge",
+        "hex": "c0dde6d900cae0d9d8dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 630,
+      "es_meme_adresse_candidat": {
+        "texte": "Voto Fuego",
+        "hex": "d0e3e8e300c0e9d9dbe3ff"
+      }
+    },
+    {
+      "offset": "0x00A42A1B",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Water Pledge",
+        "hex": "d1d5e8d9e600cae0d9d8dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 631,
+      "es_meme_adresse_candidat": {
+        "texte": "Voto Agua",
+        "hex": "d0e3e8e300bbdbe9d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42A28",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Trick Room",
+        "hex": "cee6ddd7df00cce3e3e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 632,
+      "es_meme_adresse_candidat": {
+        "texte": "Espacio Raro",
+        "hex": "bfe7e4d5d7dde300ccd5e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42A35",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Magic Room",
+        "hex": "c7d5dbddd700cce3e3e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 633,
+      "es_meme_adresse_candidat": {
+        "texte": "Zona Mágica",
+        "hex": "d4e3e2d500c717dbddd7d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42A42",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Wonder Room",
+        "hex": "d1e3e2d8d9e600cce3e3e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 634,
+      "es_meme_adresse_candidat": {
+        "texte": "Zona Extraña",
+        "hex": "d4e3e2d500bfece8e6d529d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42A4F",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Crafty Guard",
+        "hex": "bde6d5dae8ed00c1e9d5e6d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 635,
+      "es_meme_adresse_candidat": {
+        "texte": "T. Defensa",
+        "hex": "cead00bed9dad9e2e7d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42A5C",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Mat Block",
+        "hex": "c7d5e800bce0e3d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 636,
+      "es_meme_adresse_candidat": {
+        "texte": "E. Tatami",
+        "hex": "bfad00ced5e8d5e1ddff"
+      }
+    },
+    {
+      "offset": "0x00A42A69",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Quick Guard",
+        "hex": "cbe9ddd7df00c1e9d5e6d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 637,
+      "es_meme_adresse_candidat": {
+        "texte": "Anticipo",
+        "hex": "bbe2e8ddd7dde4e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42A76",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Wide Guard",
+        "hex": "d1ddd8d900c1e9d5e6d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 638,
+      "es_meme_adresse_candidat": {
+        "texte": "V. Guardia",
+        "hex": "d0ad00c1e9d5e6d8ddd5ff"
+      }
+    },
+    {
+      "offset": "0x00A42A83",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Aqua Ring",
+        "hex": "bbe5e9d500ccdde2dbff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 639,
+      "es_meme_adresse_candidat": {
+        "texte": "Acua Aro",
+        "hex": "bbd7e9d500bbe6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42A90",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Aroma Mist",
+        "hex": "bbe6e3e1d500c7dde7e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 640,
+      "es_meme_adresse_candidat": {
+        "texte": "N. Aromática",
+        "hex": "c8ad00bbe6e3e117e8ddd7d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42A9D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Belch",
+        "hex": "bcd9e0d7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 641,
+      "es_meme_adresse_candidat": {
+        "texte": "Eructo",
+        "hex": "bfe6e9d7e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42AAA",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Bestow",
+        "hex": "bcd9e7e8e3ebff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 642,
+      "es_meme_adresse_candidat": {
+        "texte": "Ofrenda",
+        "hex": "c9dae6d9e2d8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42AB7",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Fling",
+        "hex": "c0e0dde2dbff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 643,
+      "es_meme_adresse_candidat": {
+        "texte": "Lanzamiento",
+        "hex": "c6d5e2eed5e1ddd9e2e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42AC4",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Flying Press",
+        "hex": "c0e0eddde2db00cae6d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 644,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Voladora",
+        "hex": "caad00d0e3e0d5d8e3e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42AD1",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Gravity",
+        "hex": "c1e6d5eadde8edff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 645,
+      "es_meme_adresse_candidat": {
+        "texte": "Gravedad",
+        "hex": "c1e6d5ead9d8d5d8ff"
+      }
+    },
+    {
+      "offset": "0x00A42ADE",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Guard Split",
+        "hex": "c1e9d5e6d800cde4e0dde8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 646,
+      "es_meme_adresse_candidat": {
+        "texte": "Isoguardia",
+        "hex": "c3e7e3dbe9d5e6d8ddd5ff"
+      }
+    },
+    {
+      "offset": "0x00A42AEB",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Heal Block",
+        "hex": "c2d9d5e000bce0e3d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 647,
+      "es_meme_adresse_candidat": {
+        "texte": "Anticura",
+        "hex": "bbe2e8ddd7e9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42AF8",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Ion Deluge",
+        "hex": "c3e3e200bed9e0e9dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 648,
+      "es_meme_adresse_candidat": {
+        "texte": "Cort. Plasma",
+        "hex": "bde3e6e8ad00cae0d5e7e1d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42B05",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Lucky Chant",
+        "hex": "c6e9d7dfed00bddcd5e2e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 649,
+      "es_meme_adresse_candidat": {
+        "texte": "Conjuro",
+        "hex": "bde3e2dee9e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42B12",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Magnet Rise",
+        "hex": "c7d5dbe2d9e800ccdde7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 650,
+      "es_meme_adresse_candidat": {
+        "texte": "Levitón",
+        "hex": "c6d9eadde823e2ff"
+      }
+    },
+    {
+      "offset": "0x00A42B1F",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Magnet Flux",
+        "hex": "c7d5dbe2d9e800c0e0e9ecff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 651,
+      "es_meme_adresse_candidat": {
+        "texte": "A. Magnética",
+        "hex": "bbad00c7d5dbe21be8ddd7d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42B2C",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Powder",
+        "hex": "cae3ebd8d9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 652,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Explosivo",
+        "hex": "caad00bfece4e0e3e7ddeae3ff"
+      }
+    },
+    {
+      "offset": "0x00A42B39",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Power Split",
+        "hex": "cae3ebd9e600cde4e0dde8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 653,
+      "es_meme_adresse_candidat": {
+        "texte": "Isofuerza",
+        "hex": "c3e7e3dae9d9e6eed5ff"
+      }
+    },
+    {
+      "offset": "0x00A42B46",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Reflect Type",
+        "hex": "ccd9dae0d9d7e800ceede4d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 654,
+      "es_meme_adresse_candidat": {
+        "texte": "Clonatipo",
+        "hex": "bde0e3e2d5e8dde4e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42B53",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Simple Beam",
+        "hex": "cddde1e4e0d900bcd9d5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 655,
+      "es_meme_adresse_candidat": {
+        "texte": "Onda Simple",
+        "hex": "c9e2d8d500cddde1e4e0d9ff"
+      }
+    },
+    {
+      "offset": "0x00A42B60",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Soak",
+        "hex": "cde3d5dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 656,
+      "es_meme_adresse_candidat": {
+        "texte": "Empapar",
+        "hex": "bfe1e4d5e4d5e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42B6D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Telekinesis",
+        "hex": "ced9e0d9dfdde2d9e7dde7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 657,
+      "es_meme_adresse_candidat": {
+        "texte": "Telequinesis",
+        "hex": "ced9e0d9e5e9dde2d9e7dde7ff"
+      }
+    },
+    {
+      "offset": "0x00A42B7A",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "TrickoTreat",
+        "hex": "cee6ddd7dfe3cee6d9d5e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 658,
+      "es_meme_adresse_candidat": {
+        "texte": "Truco/Trato",
+        "hex": "cee6e9d7e3bacee6d5e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42B87",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Venom Drench",
+        "hex": "d0d9e2e3e100bee6d9e2d7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 659,
+      "es_meme_adresse_candidat": {
+        "texte": "Tr. Venenosa",
+        "hex": "cee6ad00d0d9e2d9e2e3e7d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42B94",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Woods Curse",
+        "hex": "d1e3e3d8e700bde9e6e7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 660,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Silvana",
+        "hex": "bdad00cddde0ead5e2d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42BA1",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Mind Blown",
+        "hex": "c7dde2d800bce0e3ebe2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 661,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Sorpresa",
+        "hex": "bdad00cde3e6e4e6d9e7d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42BAE",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "PhotonGeyser",
+        "hex": "cadce3e8e3e2c1d9ede7d9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 662,
+      "es_meme_adresse_candidat": {
+        "texte": "G. Fotónico",
+        "hex": "c1ad00c0e3e823e2ddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42BBB",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Plasma Fists",
+        "hex": "cae0d5e7e1d500c0dde7e8e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 663,
+      "es_meme_adresse_candidat": {
+        "texte": "Puños Plasma",
+        "hex": "cae929e3e700cae0d5e7e1d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42BC8",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Electrify",
+        "hex": "bfe0d9d7e8e6dddaedff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 664,
+      "es_meme_adresse_candidat": {
+        "texte": "Electrif",
+        "hex": "bfe0d9d7e8e6dddaff"
+      }
+    },
+    {
+      "offset": "0x00A42BD5",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Embargo",
+        "hex": "bfe1d6d5e6dbe3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 665,
+      "es_meme_adresse_candidat": {
+        "texte": "Embargo",
+        "hex": "bfe1d6d5e6dbe3ff"
+      }
+    },
+    {
+      "offset": "0x00A42BE2",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Fairy Lock",
+        "hex": "c0d5dde6ed00c6e3d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 666,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Feérico",
+        "hex": "bdad00c0d91be6ddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42BEF",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Light o Ruin",
+        "hex": "c6dddbdce800e300cce9dde2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 667,
+      "es_meme_adresse_candidat": {
+        "texte": "L. Aniquilad",
+        "hex": "c6ad00bbe2dde5e9dde0d5d8ff"
+      }
+    },
+    {
+      "offset": "0x00A42BFC",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Trump Card",
+        "hex": "cee6e9e1e400bdd5e6d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 668,
+      "es_meme_adresse_candidat": {
+        "texte": "As Oculto",
+        "hex": "bbe700c9d7e9e0e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42C09",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "After You",
+        "hex": "bbdae8d9e600d3e3e9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 669,
+      "es_meme_adresse_candidat": {
+        "texte": "Cede Paso",
+        "hex": "bdd9d8d900cad5e7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42C16",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Instruct",
+        "hex": "c3e2e7e8e6e9d7e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 670,
+      "es_meme_adresse_candidat": {
+        "texte": "Mandato",
+        "hex": "c7d5e2d8d5e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42C23",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Quash",
+        "hex": "cbe9d5e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 671,
+      "es_meme_adresse_candidat": {
+        "texte": "Último Lugar",
+        "hex": "12e0e8dde1e300c6e9dbd5e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42C30",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Happy Hour",
+        "hex": "c2d5e4e4ed00c2e3e9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 672,
+      "es_meme_adresse_candidat": {
+        "texte": "Paga Extra",
+        "hex": "cad5dbd500bfece8e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42C3D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Double Iron",
+        "hex": "bee3e9d6e0d900c3e6e3e2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 673,
+      "es_meme_adresse_candidat": {
+        "texte": "F. Doble",
+        "hex": "c0ad00bee3d6e0d9ff"
+      }
+    },
+    {
+      "offset": "0x00A42C4A",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Last Resort",
+        "hex": "c6d5e7e800ccd9e7e3e6e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 674,
+      "es_meme_adresse_candidat": {
+        "texte": "Última Baza",
+        "hex": "12e0e8dde1d500bcd5eed5ff"
+      }
+    },
+    {
+      "offset": "0x00A42C57",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Sky Drop",
+        "hex": "cddfed00bee6e3e4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 675,
+      "es_meme_adresse_candidat": {
+        "texte": "Caída Libre",
+        "hex": "bdd56fd8d500c6ddd6e6d9ff"
+      }
+    },
+    {
+      "offset": "0x00A42C64",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Celebrate",
+        "hex": "bdd9e0d9d6e6d5e8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 676,
+      "es_meme_adresse_candidat": {
+        "texte": "Celebración",
+        "hex": "bdd9e0d9d6e6d5d7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A42C71",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Hold Hands",
+        "hex": "c2e3e0d800c2d5e2d8e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 677,
+      "es_meme_adresse_candidat": {
+        "texte": "Manos Juntas",
+        "hex": "c7d5e2e3e700c4e9e2e8d5e7ff"
+      }
+    },
+    {
+      "offset": "0x00A42C7E",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "DMax Cannon",
+        "hex": "bec7d5ec00bdd5e2e2e3e2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 678,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Dinamax",
+        "hex": "bdad00bedde2d5e1d5ecff"
+      }
+    },
+    {
+      "offset": "0x00A42C8B",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Snipe Shot",
+        "hex": "cde2dde4d900cddce3e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 679,
+      "es_meme_adresse_candidat": {
+        "texte": "D. Certero",
+        "hex": "bead00bdd9e6e8d9e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42C98",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Jaw Lock",
+        "hex": "c4d5eb00c6e3d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 680,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Maxilar",
+        "hex": "caad00c7d5ecdde0d5e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42CA5",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Stuff Cheeks",
+        "hex": "cde8e9dada00bddcd9d9dfe7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 681,
+      "es_meme_adresse_candidat": {
+        "texte": "Atiborramien",
+        "hex": "bbe8ddd6e3e6e6d5e1ddd9e2ff"
+      }
+    },
+    {
+      "offset": "0x00A42CB2",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "No Retreat",
+        "hex": "c8e300ccd9e8e6d9d5e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 682,
+      "es_meme_adresse_candidat": {
+        "texte": "B. Final",
+        "hex": "bcad00c0dde2d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A42CBF",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Tar Shot",
+        "hex": "ced5e600cddce3e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 683,
+      "es_meme_adresse_candidat": {
+        "texte": "Alquitranazo",
+        "hex": "bbe0e5e9dde8e6d5e2d5eee3ff"
+      }
+    },
+    {
+      "offset": "0x00A42CCC",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Magic Powder",
+        "hex": "c7d5dbddd700cae3ebd8d9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 684,
+      "es_meme_adresse_candidat": {
+        "texte": "Polvo Mágico",
+        "hex": "cae3e0eae300c717dbddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42CD9",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Dragon Darts",
+        "hex": "bee6d5dbe3e200bed5e6e8e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 685,
+      "es_meme_adresse_candidat": {
+        "texte": "Dracoflechas",
+        "hex": "bee6d5d7e3dae0d9d7dcd5e7ff"
+      }
+    },
+    {
+      "offset": "0x00A42CE6",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Teatime",
+        "hex": "ced9d5e8dde1d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 686,
+      "es_meme_adresse_candidat": {
+        "texte": "Hora del Té",
+        "hex": "c2e3e6d500d8d9e000ce1bff"
+      }
+    },
+    {
+      "offset": "0x00A42CF3",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Octolock",
+        "hex": "c9d7e8e3e0e3d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 687,
+      "es_meme_adresse_candidat": {
+        "texte": "Octopresa",
+        "hex": "c9d7e8e3e4e6d9e7d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42D00",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Bolt Beak",
+        "hex": "bce3e0e800bcd9d5dfff"
+      },
+      "references_brutes_en": [
+        "0x019E7923"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A42D00",
+          "statut": "matched",
+          "rom": {
+            "texte": "Electrotipo",
+            "hex": "bfe0d9d7e8e6e3e8dde4e3ff"
+          }
+        }
+      ],
+      "indice_cellule_candidat": 688
+    },
+    {
+      "offset": "0x00A42D0D",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "FishiousRend",
+        "hex": "c0dde7dcdde3e9e7ccd9e2d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 689,
+      "es_meme_adresse_candidat": {
+        "texte": "Branquibocad",
+        "hex": "bce6d5e2e5e9ddd6e3d7d5d8ff"
+      }
+    },
+    {
+      "offset": "0x00A42D1A",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Court Change",
+        "hex": "bde3e9e6e800bddcd5e2dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 690,
+      "es_meme_adresse_candidat": {
+        "texte": "C. de Cancha",
+        "hex": "bdad00d8d900bdd5e2d7dcd5ff"
+      }
+    },
+    {
+      "offset": "0x00A42D27",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Clang Soul",
+        "hex": "bde0d5e2db00cde3e9e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 691,
+      "es_meme_adresse_candidat": {
+        "texte": "E. Escama",
+        "hex": "bfad00bfe7d7d5e1d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42D34",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Body Press",
+        "hex": "bce3d8ed00cae6d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 692,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Corporal",
+        "hex": "caad00bde3e6e4e3e6d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A42D41",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Decorate",
+        "hex": "bed9d7e3e6d5e8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 693,
+      "es_meme_adresse_candidat": {
+        "texte": "Decoración",
+        "hex": "bed9d7e3e6d5d7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A42D4E",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Drum Beating",
+        "hex": "bee6e9e100bcd9d5e8dde2dbff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 694,
+      "es_meme_adresse_candidat": {
+        "texte": "B. Asalto",
+        "hex": "bcad00bbe7d5e0e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42D5B",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Snap Trap",
+        "hex": "cde2d5e400cee6d5e4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 695,
+      "es_meme_adresse_candidat": {
+        "texte": "Cepo",
+        "hex": "bdd9e4e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42D68",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Pyro Ball",
+        "hex": "caede6e300bcd5e0e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 696,
+      "es_meme_adresse_candidat": {
+        "texte": "Balón Ígneo",
+        "hex": "bcd5e023e2005adbe2d9e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42D75",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Giant Blade",
+        "hex": "c1ddd5e2e800bce0d5d8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 697,
+      "es_meme_adresse_candidat": {
+        "texte": "Tajo Supremo",
+        "hex": "ced5dee300cde9e4e6d9e1e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42D82",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Giant Bash",
+        "hex": "c1ddd5e2e800bcd5e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 698,
+      "es_meme_adresse_candidat": {
+        "texte": "E. Supremo",
+        "hex": "bfad00cde9e4e6d9e1e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42D8F",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Aura Wheel",
+        "hex": "bbe9e6d500d1dcd9d9e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 699,
+      "es_meme_adresse_candidat": {
+        "texte": "Rueda Aural",
+        "hex": "cce9d9d8d500bbe9e6d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A42D9C",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Break Swipe",
+        "hex": "bce6d9d5df00cdebdde4d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 700,
+      "es_meme_adresse_candidat": {
+        "texte": "V. Impacto",
+        "hex": "d0ad00c3e1e4d5d7e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42DA9",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Branch Poke",
+        "hex": "bce6d5e2d7dc00cae3dfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 701,
+      "es_meme_adresse_candidat": {
+        "texte": "Punzada Rama",
+        "hex": "cae9e2eed5d8d500ccd5e1d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42DB6",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Overdrive",
+        "hex": "c9ead9e6d8e6ddead9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 702,
+      "es_meme_adresse_candidat": {
+        "texte": "Amplificador",
+        "hex": "bbe1e4e0dddaddd7d5d8e3e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42DC3",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Apple Acid",
+        "hex": "bbe4e4e0d900bbd7ddd8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 703,
+      "es_meme_adresse_candidat": {
+        "texte": "Ácido Málico",
+        "hex": "02d7ddd8e300c717e0ddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42DD0",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Grav Apple",
+        "hex": "c1e6d5ea00bbe4e4e0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 704,
+      "es_meme_adresse_candidat": {
+        "texte": "Fuerza G",
+        "hex": "c0e9d9e6eed500c1ff"
+      }
+    },
+    {
+      "offset": "0x00A42DDD",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Spirit Break",
+        "hex": "cde4dde6dde800bce6d9d5dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 705,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Anímico",
+        "hex": "bdad00bbe26fe1ddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42DEA",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Weird Steam",
+        "hex": "d1d9dde6d800cde8d9d5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 706,
+      "es_meme_adresse_candidat": {
+        "texte": "Cautivador",
+        "hex": "bdd5e9e8ddead5d8e3e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42DF7",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Life Dew",
+        "hex": "c6dddad900bed9ebff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 707,
+      "es_meme_adresse_candidat": {
+        "texte": "Gota Vital",
+        "hex": "c1e3e8d500d0dde8d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A42E04",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Obstruct",
+        "hex": "c9d6e7e8e6e9d7e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 708,
+      "es_meme_adresse_candidat": {
+        "texte": "Obstrucción",
+        "hex": "c9d6e7e8e6e9d7d7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A42E11",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "False Yield",
+        "hex": "c0d5e0e7d900d3ddd9e0d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 709,
+      "es_meme_adresse_candidat": {
+        "texte": "Irreverencia",
+        "hex": "c3e6e6d9ead9e6d9e2d7ddd5ff"
+      }
+    },
+    {
+      "offset": "0x00A42E1E",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Meteor Rush",
+        "hex": "c7d9e8d9e3e600cce9e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 710,
+      "es_meme_adresse_candidat": {
+        "texte": "A. Estelar",
+        "hex": "bbad00bfe7e8d9e0d5e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42E2B",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Eternabeam",
+        "hex": "bfe8d9e6e2d5d6d9d5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 711,
+      "es_meme_adresse_candidat": {
+        "texte": "R. Infinito",
+        "hex": "ccad00c3e2dadde2dde8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42E38",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Steel Beam",
+        "hex": "cde8d9d9e000bcd9d5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 712,
+      "es_meme_adresse_candidat": {
+        "texte": "Metaláser",
+        "hex": "c7d9e8d5e017e7d9e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42E45",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Expand Force",
+        "hex": "bfece4d5e2d800c0e3e6d7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 713,
+      "es_meme_adresse_candidat": {
+        "texte": "Vasta Fuerza",
+        "hex": "d0d5e7e8d500c0e9d9e6eed5ff"
+      }
+    },
+    {
+      "offset": "0x00A42E52",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Steel Roller",
+        "hex": "cde8d9d9e000cce3e0e0d9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 714,
+      "es_meme_adresse_candidat": {
+        "texte": "All. Férreo",
+        "hex": "bbe0e0ad00c01be6e6d9e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42E5F",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Scale Shot",
+        "hex": "cdd7d5e0d900cddce3e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 715,
+      "es_meme_adresse_candidat": {
+        "texte": "R. Escamas",
+        "hex": "ccad00bfe7d7d5e1d5e7ff"
+      }
+    },
+    {
+      "offset": "0x00A42E6C",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Meteor Beam",
+        "hex": "c7d9e8d9e3e600bcd9d5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 716,
+      "es_meme_adresse_candidat": {
+        "texte": "R. Meteórico",
+        "hex": "ccad00c7d9e8d923e6ddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42E79",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "ShellSideArm",
+        "hex": "cddcd9e0e0cdddd8d9bbe6e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 717,
+      "es_meme_adresse_candidat": {
+        "texte": "Moluscañón",
+        "hex": "c7e3e0e9e7d7d52923e2ff"
+      }
+    },
+    {
+      "offset": "0x00A42E86",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "MistyExplode",
+        "hex": "c7dde7e8edbfece4e0e3d8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 718,
+      "es_meme_adresse_candidat": {
+        "texte": "B. Explosiva",
+        "hex": "bcad00bfece4e0e3e7ddead5ff"
+      }
+    },
+    {
+      "offset": "0x00A42E93",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Grassy Glide",
+        "hex": "c1e6d5e7e7ed00c1e0ddd8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 719,
+      "es_meme_adresse_candidat": {
+        "texte": "Fotoimpulso",
+        "hex": "c0e3e8e3dde1e4e9e0e7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42EA0",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Rising Volt",
+        "hex": "ccdde7dde2db00d0e3e0e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 720,
+      "es_meme_adresse_candidat": {
+        "texte": "Alto Voltaje",
+        "hex": "bbe0e8e300d0e3e0e8d5ded9ff"
+      }
+    },
+    {
+      "offset": "0x00A42EAD",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "TerrainPulse",
+        "hex": "ced9e6e6d5dde2cae9e0e7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 721,
+      "es_meme_adresse_candidat": {
+        "texte": "P. de Campo",
+        "hex": "caad00d8d900bdd5e1e4e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42EBA",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "SkitterSmack",
+        "hex": "cddfdde8e8d9e6cde1d5d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 722,
+      "es_meme_adresse_candidat": {
+        "texte": "G. Rastrero",
+        "hex": "c1ad00ccd5e7e8e6d9e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42EC7",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Jealous Burn",
+        "hex": "c4d9d5e0e3e9e700bce9e6e2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 723,
+      "es_meme_adresse_candidat": {
+        "texte": "E. Ardiente",
+        "hex": "bfad00bbe6d8ddd9e2e8d9ff"
+      }
+    },
+    {
+      "offset": "0x00A42ED4",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Lash Out",
+        "hex": "c6d5e7dc00c9e9e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 724,
+      "es_meme_adresse_candidat": {
+        "texte": "Desahogo",
+        "hex": "bed9e7d5dce3dbe3ff"
+      }
+    },
+    {
+      "offset": "0x00A42EE1",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Poltergeist",
+        "hex": "cae3e0e8d9e6dbd9dde7e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 725,
+      "es_meme_adresse_candidat": {
+        "texte": "Poltergeist",
+        "hex": "cae3e0e8d9e6dbd9dde7e8ff"
+      }
+    },
+    {
+      "offset": "0x00A42EEE",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Corrode Gas",
+        "hex": "bde3e6e6e3d8d900c1d5e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 726,
+      "es_meme_adresse_candidat": {
+        "texte": "G. Corrosivo",
+        "hex": "c1ad00bde3e6e6e3e7ddeae3ff"
+      }
+    },
+    {
+      "offset": "0x00A42EFB",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Coaching",
+        "hex": "bde3d5d7dcdde2dbff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 727,
+      "es_meme_adresse_candidat": {
+        "texte": "Motivación",
+        "hex": "c7e3e8ddead5d7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A42F08",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Flip Turn",
+        "hex": "c0e0dde400cee9e6e2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 728,
+      "es_meme_adresse_candidat": {
+        "texte": "Viraje",
+        "hex": "d0dde6d5ded9ff"
+      }
+    },
+    {
+      "offset": "0x00A42F15",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Triple Axel",
+        "hex": "cee6dde4e0d900bbecd9e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 729,
+      "es_meme_adresse_candidat": {
+        "texte": "Triple Axel",
+        "hex": "cee6dde4e0d900bbecd9e0ff"
+      }
+    },
+    {
+      "offset": "0x00A42F22",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "DualWingbeat",
+        "hex": "bee9d5e0d1dde2dbd6d9d5e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 730,
+      "es_meme_adresse_candidat": {
+        "texte": "Ala Bis",
+        "hex": "bbe0d500bcdde7ff"
+      }
+    },
+    {
+      "offset": "0x00A42F2F",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Scorch Sands",
+        "hex": "cdd7e3e6d7dc00cdd5e2d8e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 731,
+      "es_meme_adresse_candidat": {
+        "texte": "A. Ardiente",
+        "hex": "bbad00bbe6d8ddd9e2e8d9ff"
+      }
+    },
+    {
+      "offset": "0x00A42F3C",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Jungle Heal",
+        "hex": "c4e9e2dbe0d900c2d9d5e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 732,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Selvática",
+        "hex": "bdad00cdd9e0ea17e8ddd7d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42F49",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Wicked Blow",
+        "hex": "d1ddd7dfd9d800bce0e3ebff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 733,
+      "es_meme_adresse_candidat": {
+        "texte": "Golpe Oscuro",
+        "hex": "c1e3e0e4d900c9e7d7e9e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42F56",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "SurgeStrikes",
+        "hex": "cde9e6dbd9cde8e6dddfd9e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 734,
+      "es_meme_adresse_candidat": {
+        "texte": "A. Torrencia",
+        "hex": "bbad00cee3e6e6d9e2d7ddd5ff"
+      }
+    },
+    {
+      "offset": "0x00A42F63",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Freeze Glare",
+        "hex": "c0e6d9d9eed900c1e0d5e6d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 735,
+      "es_meme_adresse_candidat": {
+        "texte": "M. Heladora",
+        "hex": "c7ad00c2d9e0d5d8e3e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42F70",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Thunder Kick",
+        "hex": "cedce9e2d8d9e600c5ddd7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 736,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Relámpago",
+        "hex": "caad00ccd9e017e1e4d5dbe3ff"
+      }
+    },
+    {
+      "offset": "0x00A42F7D",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Fiery Wrath",
+        "hex": "c0ddd9e6ed00d1e6d5e8dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 737,
+      "es_meme_adresse_candidat": {
+        "texte": "F. Candente",
+        "hex": "c0ad00bdd5e2d8d9e2e8d9ff"
+      }
+    },
+    {
+      "offset": "0x00A42F8A",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Eerie Spell",
+        "hex": "bfd9e6ddd900cde4d9e0e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 738,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Funesto",
+        "hex": "bdad00c0e9e2d9e7e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42F97",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Thunder Cage",
+        "hex": "cedce9e2d8d9e600bdd5dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 739,
+      "es_meme_adresse_candidat": {
+        "texte": "Electrojaula",
+        "hex": "bfe0d9d7e8e6e3ded5e9e0d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42FA4",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "DragonEnergy",
+        "hex": "bee6d5dbe3e2bfe2d9e6dbedff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 740,
+      "es_meme_adresse_candidat": {
+        "texte": "Dracoenergía",
+        "hex": "bee6d5d7e3d9e2d9e6db6fd5ff"
+      }
+    },
+    {
+      "offset": "0x00A42FB1",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Astral Storm",
+        "hex": "bbe7e8e6d5e000cde8e3e6e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 741,
+      "es_meme_adresse_candidat": {
+        "texte": "Teraclúster",
+        "hex": "ced9e6d5d7e027e7e8d9e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42FBE",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "GlacialLance",
+        "hex": "c1e0d5d7ddd5e0c6d5e2d7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 742,
+      "es_meme_adresse_candidat": {
+        "texte": "L. Glacial",
+        "hex": "c6ad00c1e0d5d7ddd5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A42FCB",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Dire Claw",
+        "hex": "bedde6d900bde0d5ebff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 743,
+      "es_meme_adresse_candidat": {
+        "texte": "G. Nociva",
+        "hex": "c1ad00c8e3d7ddead5ff"
+      }
+    },
+    {
+      "offset": "0x00A42FD8",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "PsyshieldRam",
+        "hex": "cae7ede7dcddd9e0d8ccd5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 744,
+      "es_meme_adresse_candidat": {
+        "texte": "A. Barrera",
+        "hex": "bbad00bcd5e6e6d9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A42FE5",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Power Shift",
+        "hex": "cae3ebd9e600cddcdddae8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 745,
+      "es_meme_adresse_candidat": {
+        "texte": "Cambiapoder",
+        "hex": "bdd5e1d6ddd5e4e3d8d9e6ff"
+      }
+    },
+    {
+      "offset": "0x00A42FF2",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Stone Axe",
+        "hex": "cde8e3e2d900bbecd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 746,
+      "es_meme_adresse_candidat": {
+        "texte": "Hac. Pétreo",
+        "hex": "c2d5d7ad00ca1be8e6d9e3ff"
+      }
+    },
+    {
+      "offset": "0x00A42FFF",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Mystic Power",
+        "hex": "c7ede7e8ddd700cae3ebd9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 747,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Místico",
+        "hex": "caad00c76fe7e8ddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A4300C",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Raging Fury",
+        "hex": "ccd5dbdde2db00c0e9e6edff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 748,
+      "es_meme_adresse_candidat": {
+        "texte": "Erupción Ira",
+        "hex": "bfe6e9e4d7dd23e200c3e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43019",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Wave Crash",
+        "hex": "d1d5ead900bde6d5e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 749,
+      "es_meme_adresse_candidat": {
+        "texte": "E. Acuático",
+        "hex": "bfad00bbd7e917e8ddd7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43026",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Chloroblast",
+        "hex": "bddce0e3e6e3d6e0d5e7e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 750,
+      "es_meme_adresse_candidat": {
+        "texte": "Clorofiláser",
+        "hex": "bde0e3e6e3dadde017e7d9e6ff"
+      }
+    },
+    {
+      "offset": "0x00A43033",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "MountainGale",
+        "hex": "c7e3e9e2e8d5dde2c1d5e0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 751,
+      "es_meme_adresse_candidat": {
+        "texte": "V. Carámbano",
+        "hex": "d0ad00bdd5e617e1d6d5e2e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43040",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "VictoryDance",
+        "hex": "d0ddd7e8e3e6edbed5e2d7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 752,
+      "es_meme_adresse_candidat": {
+        "texte": "D. Triunfal",
+        "hex": "bead00cee6dde9e2dad5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A4304D",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "HeadlongRush",
+        "hex": "c2d9d5d8e0e3e2dbcce9e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 753,
+      "es_meme_adresse_candidat": {
+        "texte": "Arremetida",
+        "hex": "bbe6e6d9e1d9e8ddd8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4305A",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Barb Barrage",
+        "hex": "bcd5e6d600bcd5e6e6d5dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 754,
+      "es_meme_adresse_candidat": {
+        "texte": "M. P. Tóxica",
+        "hex": "c7ad00caad00ce23ecddd7d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43067",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Esper Wing",
+        "hex": "bfe7e4d9e600d1dde2dbff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 755,
+      "es_meme_adresse_candidat": {
+        "texte": "Ala Aural",
+        "hex": "bbe0d500bbe9e6d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A43074",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "BitterMalice",
+        "hex": "bcdde8e8d9e6c7d5e0ddd7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 756,
+      "es_meme_adresse_candidat": {
+        "texte": "R. Reprimido",
+        "hex": "ccad00ccd9e4e6dde1ddd8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43081",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Shelter",
+        "hex": "cddcd9e0e8d9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 757,
+      "es_meme_adresse_candidat": {
+        "texte": "Refugio",
+        "hex": "ccd9dae9dbdde3ff"
+      }
+    },
+    {
+      "offset": "0x00A4308E",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "TripleArrows",
+        "hex": "cee6dde4e0d9bbe6e6e3ebe7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 758,
+      "es_meme_adresse_candidat": {
+        "texte": "Tr. Flecha",
+        "hex": "cee6ad00c0e0d9d7dcd5ff"
+      }
+    },
+    {
+      "offset": "0x00A4309B",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "InfernalRage",
+        "hex": "c3e2dad9e6e2d5e0ccd5dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 759,
+      "es_meme_adresse_candidat": {
+        "texte": "Infierno",
+        "hex": "c3e2daddd9e6e2e3ff"
+      }
+    },
+    {
+      "offset": "0x00A430A8",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Endless Edge",
+        "hex": "bfe2d8e0d9e7e700bfd8dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 760,
+      "es_meme_adresse_candidat": {
+        "texte": "T. Metralla",
+        "hex": "cead00c7d9e8e6d5e0e0d5ff"
+      }
+    },
+    {
+      "offset": "0x00A430B5",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "BleakiceWind",
+        "hex": "bce0d9d5dfddd7d9d1dde2d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 761,
+      "es_meme_adresse_candidat": {
+        "texte": "V. Gélido",
+        "hex": "d0ad00c11be0ddd8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A430C2",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "WildboltWind",
+        "hex": "d1dde0d8d6e3e0e8d1dde2d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 762,
+      "es_meme_adresse_candidat": {
+        "texte": "Electormenta",
+        "hex": "bfe0d9d7e8e3e6e1d9e2e8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A430CF",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "SandsearWind",
+        "hex": "cdd5e2d8e7d9d5e6d1dde2d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 763,
+      "es_meme_adresse_candidat": {
+        "texte": "Simún Arena",
+        "hex": "cddde127e200bbe6d9e2d5ff"
+      }
+    },
+    {
+      "offset": "0x00A430DC",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Spring Wind",
+        "hex": "cde4e6dde2db00d1dde2d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 764,
+      "es_meme_adresse_candidat": {
+        "texte": "C. Primavera",
+        "hex": "bdad00cae6dde1d5ead9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A430E9",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Lunar Bless",
+        "hex": "c6e9e2d5e600bce0d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 765,
+      "es_meme_adresse_candidat": {
+        "texte": "P. Lunar",
+        "hex": "caad00c6e9e2d5e6ff"
+      }
+    },
+    {
+      "offset": "0x00A430F6",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Take Heart",
+        "hex": "ced5dfd900c2d9d5e6e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 766,
+      "es_meme_adresse_candidat": {
+        "texte": "B. Osado",
+        "hex": "bcad00c9e7d5d8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43103",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 1",
+        "hex": "d4aec7e3ead900a2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 767,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 1",
+        "hex": "c7e3eaaed400a2ff"
+      }
+    },
+    {
+      "offset": "0x00A43110",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 2",
+        "hex": "d4aec7e3ead900a3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 768,
+      "es_meme_adresse_candidat": {
+        "texte": "Z-Mov-Z 2",
+        "hex": "d4aec7e3eaaed400a3ff"
+      }
+    },
+    {
+      "offset": "0x00A4311D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 3",
+        "hex": "d4aec7e3ead900a4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 769,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 3",
+        "hex": "c7e3eaaed400a4ff"
+      }
+    },
+    {
+      "offset": "0x00A4312A",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 4",
+        "hex": "d4aec7e3ead900a5ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 770,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 4",
+        "hex": "c7e3eaaed400a5ff"
+      }
+    },
+    {
+      "offset": "0x00A43137",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 5",
+        "hex": "d4aec7e3ead900a6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 771,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 5",
+        "hex": "c7e3eaaed400a6ff"
+      }
+    },
+    {
+      "offset": "0x00A43144",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 6",
+        "hex": "d4aec7e3ead900a7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 772,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 6",
+        "hex": "c7e3eaaed400a7ff"
+      }
+    },
+    {
+      "offset": "0x00A43151",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 7",
+        "hex": "d4aec7e3ead900a8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 773,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 7",
+        "hex": "c7e3eaaed400a8ff"
+      }
+    },
+    {
+      "offset": "0x00A4315E",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 8",
+        "hex": "d4aec7e3ead900a9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 774,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 8",
+        "hex": "c7e3eaaed400a9ff"
+      }
+    },
+    {
+      "offset": "0x00A4316B",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 9",
+        "hex": "d4aec7e3ead900aaff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 775,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 9",
+        "hex": "c7e3eaaed400aaff"
+      }
+    },
+    {
+      "offset": "0x00A43178",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 10",
+        "hex": "d4aec7e3ead900a2a1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 776,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 10",
+        "hex": "c7e3eaaed400a2a1ff"
+      }
+    },
+    {
+      "offset": "0x00A43185",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 11",
+        "hex": "d4aec7e3ead900a2a2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 777,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 11",
+        "hex": "c7e3eaaed400a2a2ff"
+      }
+    },
+    {
+      "offset": "0x00A43192",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 12",
+        "hex": "d4aec7e3ead900a2a3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 778,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 12",
+        "hex": "c7e3eaaed400a2a3ff"
+      }
+    },
+    {
+      "offset": "0x00A4319F",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 13",
+        "hex": "d4aec7e3ead900a2a4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 779,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 13",
+        "hex": "c7e3eaaed400a2a4ff"
+      }
+    },
+    {
+      "offset": "0x00A431AC",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 14",
+        "hex": "d4aec7e3ead900a2a5ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 780,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 14",
+        "hex": "c7e3eaaed400a2a5ff"
+      }
+    },
+    {
+      "offset": "0x00A431B9",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 15",
+        "hex": "d4aec7e3ead900a2a6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 781,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 15",
+        "hex": "c7e3eaaed400a2a6ff"
+      }
+    },
+    {
+      "offset": "0x00A431C6",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 16",
+        "hex": "d4aec7e3ead900a2a7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 782,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 16",
+        "hex": "c7e3eaaed400a2a7ff"
+      }
+    },
+    {
+      "offset": "0x00A431D3",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 17",
+        "hex": "d4aec7e3ead900a2a8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 783,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 17",
+        "hex": "c7e3eaaed400a2a8ff"
+      }
+    },
+    {
+      "offset": "0x00A431E0",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 18",
+        "hex": "d4aec7e3ead900a2a9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 784,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 18",
+        "hex": "c7e3eaaed400a2a9ff"
+      }
+    },
+    {
+      "offset": "0x00A431ED",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 19",
+        "hex": "d4aec7e3ead900a2aaff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 785,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 19",
+        "hex": "c7e3eaaed400a2aaff"
+      }
+    },
+    {
+      "offset": "0x00A431FA",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 20",
+        "hex": "d4aec7e3ead900a3a1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 786,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 20",
+        "hex": "c7e3eaaed400a3a1ff"
+      }
+    },
+    {
+      "offset": "0x00A43207",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 21",
+        "hex": "d4aec7e3ead900a3a2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 787,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 21",
+        "hex": "c7e3eaaed400a3a2ff"
+      }
+    },
+    {
+      "offset": "0x00A43214",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 22",
+        "hex": "d4aec7e3ead900a3a3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 788,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 22",
+        "hex": "c7e3eaaed400a3a3ff"
+      }
+    },
+    {
+      "offset": "0x00A43221",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 23",
+        "hex": "d4aec7e3ead900a3a4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 789,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 23",
+        "hex": "c7e3eaaed400a3a4ff"
+      }
+    },
+    {
+      "offset": "0x00A4322E",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 24",
+        "hex": "d4aec7e3ead900a3a5ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 790,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 24",
+        "hex": "c7e3eaaed400a3a5ff"
+      }
+    },
+    {
+      "offset": "0x00A4323B",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 25",
+        "hex": "d4aec7e3ead900a3a6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 791,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 25",
+        "hex": "c7e3eaaed400a3a6ff"
+      }
+    },
+    {
+      "offset": "0x00A43248",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 26",
+        "hex": "d4aec7e3ead900a3a7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 792,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 26",
+        "hex": "c7e3eaaed400a3a7ff"
+      }
+    },
+    {
+      "offset": "0x00A43255",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 27",
+        "hex": "d4aec7e3ead900a3a8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 793,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 27",
+        "hex": "c7e3eaaed400a3a8ff"
+      }
+    },
+    {
+      "offset": "0x00A43262",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 28",
+        "hex": "d4aec7e3ead900a3a9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 794,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 28",
+        "hex": "c7e3eaaed400a3a9ff"
+      }
+    },
+    {
+      "offset": "0x00A4326F",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 29",
+        "hex": "d4aec7e3ead900a3aaff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 795,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 29",
+        "hex": "c7e3eaaed400a3aaff"
+      }
+    },
+    {
+      "offset": "0x00A4327C",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 30",
+        "hex": "d4aec7e3ead900a4a1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 796,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 30",
+        "hex": "c7e3eaaed400a4a1ff"
+      }
+    },
+    {
+      "offset": "0x00A43289",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 31",
+        "hex": "d4aec7e3ead900a4a2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 797,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 31",
+        "hex": "c7e3eaaed400a4a2ff"
+      }
+    },
+    {
+      "offset": "0x00A43296",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 32",
+        "hex": "d4aec7e3ead900a4a3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 798,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 32",
+        "hex": "c7e3eaaed400a4a3ff"
+      }
+    },
+    {
+      "offset": "0x00A432A3",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 33",
+        "hex": "d4aec7e3ead900a4a4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 799,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 33",
+        "hex": "c7e3eaaed400a4a4ff"
+      }
+    },
+    {
+      "offset": "0x00A432B0",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 34",
+        "hex": "d4aec7e3ead900a4a5ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 800,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 34",
+        "hex": "c7e3eaaed400a4a5ff"
+      }
+    },
+    {
+      "offset": "0x00A432BD",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 35",
+        "hex": "d4aec7e3ead900a4a6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 801,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 35",
+        "hex": "c7e3eaaed400a4a6ff"
+      }
+    },
+    {
+      "offset": "0x00A432CA",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 36",
+        "hex": "d4aec7e3ead900a4a7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 802,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 36",
+        "hex": "c7e3eaaed400a4a7ff"
+      }
+    },
+    {
+      "offset": "0x00A432D7",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 37",
+        "hex": "d4aec7e3ead900a4a8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 803,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 37",
+        "hex": "c7e3eaaed400a4a8ff"
+      }
+    },
+    {
+      "offset": "0x00A432E4",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 38",
+        "hex": "d4aec7e3ead900a4a9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 804,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 38",
+        "hex": "c7e3eaaed400a4a9ff"
+      }
+    },
+    {
+      "offset": "0x00A432F1",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 39",
+        "hex": "d4aec7e3ead900a4aaff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 805,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 39",
+        "hex": "c7e3eaaed400a4aaff"
+      }
+    },
+    {
+      "offset": "0x00A432FE",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 40",
+        "hex": "d4aec7e3ead900a5a1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 806,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 40",
+        "hex": "c7e3eaaed400a5a1ff"
+      }
+    },
+    {
+      "offset": "0x00A4330B",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 41",
+        "hex": "d4aec7e3ead900a5a2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 807,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 41",
+        "hex": "c7e3eaaed400a5a2ff"
+      }
+    },
+    {
+      "offset": "0x00A43318",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 42",
+        "hex": "d4aec7e3ead900a5a3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 808,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 42",
+        "hex": "c7e3eaaed400a5a3ff"
+      }
+    },
+    {
+      "offset": "0x00A43325",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 43",
+        "hex": "d4aec7e3ead900a5a4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 809,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 43",
+        "hex": "c7e3eaaed400a5a4ff"
+      }
+    },
+    {
+      "offset": "0x00A43332",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 44",
+        "hex": "d4aec7e3ead900a5a5ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 810,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 44",
+        "hex": "c7e3eaaed400a5a5ff"
+      }
+    },
+    {
+      "offset": "0x00A4333F",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 45",
+        "hex": "d4aec7e3ead900a5a6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 811,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 45",
+        "hex": "c7e3eaaed400a5a6ff"
+      }
+    },
+    {
+      "offset": "0x00A4334C",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 46",
+        "hex": "d4aec7e3ead900a5a7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 812,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 46",
+        "hex": "c7e3eaaed400a5a7ff"
+      }
+    },
+    {
+      "offset": "0x00A43359",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Z-Move 47",
+        "hex": "d4aec7e3ead900a5a8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 813,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 47",
+        "hex": "c7e3eaaed400a5a8ff"
+      }
+    },
+    {
+      "offset": "0x00A43366",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 48",
+        "hex": "d4aec7e3ead900a5a9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 814,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 48",
+        "hex": "c7e3eaaed400a5a9ff"
+      }
+    },
+    {
+      "offset": "0x00A43373",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 49",
+        "hex": "d4aec7e3ead900a5aaff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 815,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 49",
+        "hex": "c7e3eaaed400a5aaff"
+      }
+    },
+    {
+      "offset": "0x00A43380",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 50",
+        "hex": "d4aec7e3ead900a6a1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 816,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 50",
+        "hex": "c7e3eaaed400a6a1ff"
+      }
+    },
+    {
+      "offset": "0x00A4338D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 51",
+        "hex": "d4aec7e3ead900a6a2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 817,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 51",
+        "hex": "c7e3eaaed400a6a2ff"
+      }
+    },
+    {
+      "offset": "0x00A4339A",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 52",
+        "hex": "d4aec7e3ead900a6a3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 818,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 52",
+        "hex": "c7e3eaaed400a6a3ff"
+      }
+    },
+    {
+      "offset": "0x00A433A7",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Z-Move 53",
+        "hex": "d4aec7e3ead900a6a4ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 819,
+      "es_meme_adresse_candidat": {
+        "texte": "Mov-Z 53",
+        "hex": "c7e3eaaed400a6a4ff"
+      }
+    },
+    {
+      "offset": "0x00A433B4",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Guard",
+        "hex": "c1e9d5e6d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 820,
+      "es_meme_adresse_candidat": {
+        "texte": "Guardia",
+        "hex": "c1e9d5e6d8ddd5ff"
+      }
+    },
+    {
+      "offset": "0x00A433C1",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Strike",
+        "hex": "cde8e6dddfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 821,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiataque",
+        "hex": "c7d5ecddd5e8d5e5e9d9ff"
+      }
+    },
+    {
+      "offset": "0x00A433CE",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Strike",
+        "hex": "cde8e6dddfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 822,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiataque",
+        "hex": "c7d5ecddd5e8d5e5e9d9ff"
+      }
+    },
+    {
+      "offset": "0x00A433DB",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Knuckle",
+        "hex": "c5e2e9d7dfe0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 823,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxipuño",
+        "hex": "c7d5ecdde4e929e3ff"
+      }
+    },
+    {
+      "offset": "0x00A433E8",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Knuckle",
+        "hex": "c5e2e9d7dfe0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 824,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxipuño",
+        "hex": "c7d5ecdde4e929e3ff"
+      }
+    },
+    {
+      "offset": "0x00A433F5",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Airstream",
+        "hex": "bbdde6e7e8e6d9d5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 825,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiciclon",
+        "hex": "c7d5ecddd7ddd7e0e3e2ff"
+      }
+    },
+    {
+      "offset": "0x00A43402",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Airstream",
+        "hex": "bbdde6e7e8e6d9d5e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 826,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiciclón",
+        "hex": "c7d5ecddd7ddd7e023e2ff"
+      }
+    },
+    {
+      "offset": "0x00A4340F",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Ooze",
+        "hex": "c9e3eed9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 827,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiácido",
+        "hex": "c7d5ecdd17d7ddd8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A4341C",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Ooze",
+        "hex": "c9e3eed9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 828,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiácido",
+        "hex": "c7d5ecdd17d7ddd8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43429",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Quake",
+        "hex": "cbe9d5dfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 829,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxitemblor",
+        "hex": "c7d5ecdde8d9e1d6e0e3e6ff"
+      }
+    },
+    {
+      "offset": "0x00A43436",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Quake",
+        "hex": "cbe9d5dfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 830,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxitemblor",
+        "hex": "c7d5ecdde8d9e1d6e0e3e6ff"
+      }
+    },
+    {
+      "offset": "0x00A43443",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Rockfall",
+        "hex": "cce3d7dfdad5e0e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 831,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxilito",
+        "hex": "c7d5ecdde0dde8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43450",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Rockfall",
+        "hex": "cce3d7dfdad5e0e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 832,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxilito",
+        "hex": "c7d5ecdde0dde8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A4345D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Flutterby",
+        "hex": "c0e0e9e8e8d9e6d6edff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 833,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxinsecto",
+        "hex": "c7d5ecdde2e7d9d7e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A4346A",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Flutterby",
+        "hex": "c0e0e9e8e8d9e6d6edff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 834,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxinsecto",
+        "hex": "c7d5ecdde2e7d9d7e8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43477",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Phantasm",
+        "hex": "cadcd5e2e8d5e7e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 835,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiespectro",
+        "hex": "c7d5ecddd9e7e4d9d7e8e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43484",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Phantasm",
+        "hex": "cadcd5e2e8d5e7e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 836,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiespectro",
+        "hex": "c7d5ecddd9e7e4d9d7e8e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43491",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Steelspike",
+        "hex": "cde8d9d9e0e7e4dddfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 837,
+      "es_meme_adresse_candidat": {
+        "texte": "Maximetal",
+        "hex": "c7d5ecdde1d9e8d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A4349E",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Steelspike",
+        "hex": "cde8d9d9e0e7e4dddfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 838,
+      "es_meme_adresse_candidat": {
+        "texte": "Maximetal",
+        "hex": "c7d5ecdde1d9e8d5e0ff"
+      }
+    },
+    {
+      "offset": "0x00A434AB",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Flare",
+        "hex": "c0e0d5e6d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 839,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxignición",
+        "hex": "c7d5ecdddbe2ddd7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A434B8",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Flare",
+        "hex": "c0e0d5e6d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 840,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxignición",
+        "hex": "c7d5ecdddbe2ddd7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A434C5",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Geyser",
+        "hex": "c1d9ede7d9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 841,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxichorro",
+        "hex": "c7d5ecddd7dce3e6e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A434D2",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Geyser",
+        "hex": "c1d9ede7d9e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 842,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxichorro",
+        "hex": "c7d5ecddd7dce3e6e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A434DF",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Overgrowth",
+        "hex": "c9ead9e6dbe6e3ebe8dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 843,
+      "es_meme_adresse_candidat": {
+        "texte": "Espesura",
+        "hex": "bfe7e4d9e7e9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A434EC",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Overgrowth",
+        "hex": "c9ead9e6dbe6e3ebe8dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 844,
+      "es_meme_adresse_candidat": {
+        "texte": "Espesura",
+        "hex": "bfe7e4d9e7e9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A434F9",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Lightning",
+        "hex": "c6dddbdce8e2dde2dbff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 845,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxitormenta",
+        "hex": "c7d5ecdde8e3e6e1d9e2e8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43506",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Lightning",
+        "hex": "c6dddbdce8e2dde2dbff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 846,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxitormenta",
+        "hex": "c7d5ecdde8e3e6e1d9e2e8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43513",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Mindstorm",
+        "hex": "c7dde2d8e7e8e3e6e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 847,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxionda",
+        "hex": "c7d5ecdde3e2d8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43520",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Mindstorm",
+        "hex": "c7dde2d8e7e8e3e6e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 848,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxionda",
+        "hex": "c7d5ecdde3e2d8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4352D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Hailstorm",
+        "hex": "c2d5dde0e7e8e3e6e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 849,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxihelada",
+        "hex": "c7d5ecdddcd9e0d5d8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4353A",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Hailstorm",
+        "hex": "c2d5dde0e7e8e3e6e1ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 850,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxihelada",
+        "hex": "c7d5ecdddcd9e0d5d8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43547",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Wyrmwind",
+        "hex": "d1ede6e1ebdde2d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 851,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxidraco",
+        "hex": "c7d5ecddd8e6d5d7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43554",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Wyrmwind",
+        "hex": "d1ede6e1ebdde2d8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 852,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxidraco",
+        "hex": "c7d5ecddd8e6d5d7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43561",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Darkness",
+        "hex": "bed5e6dfe2d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 853,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxisombra",
+        "hex": "c7d5ecdde7e3e1d6e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4356E",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Darkness",
+        "hex": "bed5e6dfe2d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 854,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxisombra",
+        "hex": "c7d5ecdde7e3e1d6e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4357B",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Starfall",
+        "hex": "cde8d5e6dad5e0e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 855,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiestela",
+        "hex": "c7d5ecddd9e7e8d9e0d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43588",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Starfall",
+        "hex": "cde8d5e6dad5e0e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 856,
+      "es_meme_adresse_candidat": {
+        "texte": "Maxiestela",
+        "hex": "c7d5ecddd9e7e8d9e0d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43595",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Vine Lash",
+        "hex": "d0dde2d900c6d5e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 857,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigalianas",
+        "hex": "c1dddbd5e0ddd5e2d5e7ff"
+      }
+    },
+    {
+      "offset": "0x00A435A2",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Vine Lash",
+        "hex": "d0dde2d900c6d5e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 858,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigalianas",
+        "hex": "c1dddbd5e0ddd5e2d5e7ff"
+      }
+    },
+    {
+      "offset": "0x00A435AF",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Wildfire",
+        "hex": "d1dde0d8dadde6d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 859,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigallamarad",
+        "hex": "c1dddbd5e0e0d5e1d5e6d5d8ff"
+      }
+    },
+    {
+      "offset": "0x00A435BC",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Wildfire",
+        "hex": "d1dde0d8dadde6d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 860,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigallamarad",
+        "hex": "c1dddbd5e0e0d5e1d5e6d5d8ff"
+      }
+    },
+    {
+      "offset": "0x00A435C9",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Cannonade",
+        "hex": "bdd5e2e2e3e2d5d8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 861,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigacañonazo",
+        "hex": "c1dddbd5d7d529e3e2d5eee3ff"
+      }
+    },
+    {
+      "offset": "0x00A435D6",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Cannonade",
+        "hex": "bdd5e2e2e3e2d5d8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 862,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigacañonazo",
+        "hex": "c1dddbd5d7d529e3e2d5eee3ff"
+      }
+    },
+    {
+      "offset": "0x00A435E3",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Befuddle",
+        "hex": "bcd9dae9d8d8e0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 863,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaestupor",
+        "hex": "c1dddbd5d9e7e8e9e4e3e6ff"
+      }
+    },
+    {
+      "offset": "0x00A435F0",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Befuddle",
+        "hex": "bcd9dae9d8d8e0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 864,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaestupor",
+        "hex": "c1dddbd5d9e7e8e9e4e3e6ff"
+      }
+    },
+    {
+      "offset": "0x00A435FD",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Voltcrash",
+        "hex": "d0e3e0e8d7e6d5e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 865,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigatronada",
+        "hex": "c1dddbd5e8e6e3e2d5d8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4360A",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Voltcrash",
+        "hex": "d0e3e0e8d7e6d5e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 866,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigatronada",
+        "hex": "c1dddbd5e8e6e3e2d5d8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43617",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Goldrush",
+        "hex": "c1e3e0d8e6e9e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 867,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigamonedas",
+        "hex": "c1dddbd5e1e3e2d9d8d5e7ff"
+      }
+    },
+    {
+      "offset": "0x00A43624",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Goldrush",
+        "hex": "c1e3e0d8e6e9e7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 868,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigamonedas",
+        "hex": "c1dddbd5e1e3e2d9d8d5e7ff"
+      }
+    },
+    {
+      "offset": "0x00A43631",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Chistrike",
+        "hex": "bddcdde7e8e6dddfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 869,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigapuñición",
+        "hex": "c1dddbd5e4e929ddd7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A4363E",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Chistrike",
+        "hex": "bddcdde7e8e6dddfd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 870,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigapuñición",
+        "hex": "c1dddbd5e4e929ddd7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A4364B",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Terror",
+        "hex": "ced9e6e6e3e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 871,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaterror",
+        "hex": "c1dddbd5e8d9e6e6e3e6ff"
+      }
+    },
+    {
+      "offset": "0x00A43658",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Terror",
+        "hex": "ced9e6e6e3e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 872,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaparición",
+        "hex": "c1dddbd5e4d5e6ddd7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A43665",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Foamburst",
+        "hex": "c0e3d5e1d6e9e6e7e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 873,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaparición",
+        "hex": "c1dddbd5e4d5e6ddd7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A43672",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Foamburst",
+        "hex": "c0e3d5e1d6e9e6e7e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 874,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaespuma",
+        "hex": "c1dddbd5d9e7e4e9e1d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4367F",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Resonance",
+        "hex": "ccd9e7e3e2d5e2d7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 875,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigamelodía",
+        "hex": "c1dddbd5e1d9e0e3d86fd5ff"
+      }
+    },
+    {
+      "offset": "0x00A4368C",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Resonance",
+        "hex": "ccd9e7e3e2d5e2d7d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 876,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigamelodía",
+        "hex": "c1dddbd5e1d9e0e3d86fd5ff"
+      }
+    },
+    {
+      "offset": "0x00A43699",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Cuddle",
+        "hex": "bde9d8d8e0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 877,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaternura",
+        "hex": "c1dddbd5e8d9e6e2e9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A436A6",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Cuddle",
+        "hex": "bde9d8d8e0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 878,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaternura",
+        "hex": "c1dddbd5e8d9e6e2e9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A436B3",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Replenish",
+        "hex": "ccd9e4e0d9e2dde7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 879,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigarrecicla",
+        "hex": "c1dddbd5e6e6d9d7ddd7e0d5ff"
+      }
+    },
+    {
+      "offset": "0x00A436C0",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Replenish",
+        "hex": "ccd9e4e0d9e2dde7dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 880,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigarrecicla",
+        "hex": "c1dddbd5e6e6d9d7ddd7e0d5ff"
+      }
+    },
+    {
+      "offset": "0x00A436CD",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Malodor",
+        "hex": "c7d5e0e3d8e3e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 881,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigapestilen",
+        "hex": "c1dddbd5e4d9e7e8dde0d9e2ff"
+      }
+    },
+    {
+      "offset": "0x00A436DA",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Malodor",
+        "hex": "c7d5e0e3d8e3e6ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 882,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigapestilen",
+        "hex": "c1dddbd5e4d9e7e8dde0d9e2ff"
+      }
+    },
+    {
+      "offset": "0x00A436E7",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Meltdown",
+        "hex": "c7d9e0e8d8e3ebe2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 883,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigafundido",
+        "hex": "c1dddbd5dae9e2d8ddd8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A436F4",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Meltdown",
+        "hex": "c7d9e0e8d8e3ebe2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 884,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigafundido",
+        "hex": "c1dddbd5dae9e2d8ddd8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43701",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Drum Solo",
+        "hex": "bee6e9e100cde3e0e3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 885,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigarredoble",
+        "hex": "c1dddbd5e6e6d9d8e3d6e0d9ff"
+      }
+    },
+    {
+      "offset": "0x00A4370E",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Drum Solo",
+        "hex": "bee6e9e100cde3e0e3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 886,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaderroble",
+        "hex": "c1dddbd5d8d9e6e6e3d6e0d9ff"
+      }
+    },
+    {
+      "offset": "0x00A4371B",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Fireball",
+        "hex": "c0dde6d9d6d5e0e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 887,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaesfera",
+        "hex": "c1dddbd5d9e7dad9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43728",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Fireball",
+        "hex": "c0dde6d9d6d5e0e0ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 888,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigaesfera",
+        "hex": "c1dddbd5d9e7dad9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43735",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Hydrosnipe",
+        "hex": "c2edd8e6e3e7e2dde4d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 889,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigadisparo",
+        "hex": "c1dddbd5d8dde7e4d5e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43742",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Hydrosnipe",
+        "hex": "c2edd8e6e3e7e2dde4d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 890,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigadisparo",
+        "hex": "c1dddbd5d8dde7e4d5e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A4374F",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Windrage",
+        "hex": "d1dde2d8e6d5dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 891,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigahuracán",
+        "hex": "c1dddbd5dce9e6d5d717e2ff"
+      }
+    },
+    {
+      "offset": "0x00A4375C",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Windrage",
+        "hex": "d1dde2d8e6d5dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 892,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigahuracán",
+        "hex": "c1dddbd5dce9e6d5d717e2ff"
+      }
+    },
+    {
+      "offset": "0x00A43769",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Gravitas",
+        "hex": "c1e6d5eadde8d5e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 893,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigabóveda",
+        "hex": "c1dddbd5d623ead9d8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43776",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Gravitas",
+        "hex": "c1e6d5eadde8d5e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 894,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigabóveda",
+        "hex": "c1dddbd5d623ead9d8d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43783",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Stonesurge",
+        "hex": "cde8e3e2d9e7e9e6dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 895,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigatrampa",
+        "hex": "c1dddbd5e8e6d5e1e4d5ff"
+      }
+    },
+    {
+      "offset": "0x00A43790",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Stonesurge",
+        "hex": "cde8e3e2d9e7e9e6dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 896,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigatrampa",
+        "hex": "c1dddbd5e8e6d5e1e4d5ff"
+      }
+    },
+    {
+      "offset": "0x00A4379D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Volcalith",
+        "hex": "d0e3e0d7d5e0dde8dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 897,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigar. Ígnea",
+        "hex": "c1dddbd5e6ad005adbe2d9d5ff"
+      }
+    },
+    {
+      "offset": "0x00A437AA",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Volcalith",
+        "hex": "d0e3e0d7d5e0dde8dcff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 898,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigar. Ígnea",
+        "hex": "c1dddbd5e6ad005adbe2d9d5ff"
+      }
+    },
+    {
+      "offset": "0x00A437B7",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Tartness",
+        "hex": "ced5e6e8e2d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 899,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigarrosión",
+        "hex": "c1dddbd5e6e6e3e7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A437C4",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Tartness",
+        "hex": "ced5e6e8e2d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 900,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigarrosión",
+        "hex": "c1dddbd5e6e6e3e7dd23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A437D1",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Sweetness",
+        "hex": "cdebd9d9e8e2d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 901,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigadulzura",
+        "hex": "c1dddbd5d8e9e0eee9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A437DE",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Sweetness",
+        "hex": "cdebd9d9e8e2d9e7e7ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 902,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigadulzura",
+        "hex": "c1dddbd5d8e9e0eee9e6d5ff"
+      }
+    },
+    {
+      "offset": "0x00A437EB",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Sandblast",
+        "hex": "cdd5e2d8d6e0d5e7e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 903,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigapolvo",
+        "hex": "c1dddbd5e4e3e0eae3ff"
+      }
+    },
+    {
+      "offset": "0x00A437F8",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Sandblast",
+        "hex": "cdd5e2d8d6e0d5e7e8ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 904,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigapolvo",
+        "hex": "c1dddbd5e4e3e0eae3ff"
+      }
+    },
+    {
+      "offset": "0x00A43805",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Stunshock",
+        "hex": "cde8e9e2e7dce3d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 905,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigadescarga",
+        "hex": "c1dddbd5d8d9e7d7d5e6dbd5ff"
+      }
+    },
+    {
+      "offset": "0x00A43812",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Stunshock",
+        "hex": "cde8e9e2e7dce3d7dfff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 906,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigadescarga",
+        "hex": "c1dddbd5d8d9e7d7d5e6dbd5ff"
+      }
+    },
+    {
+      "offset": "0x00A4381F",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Centiferno",
+        "hex": "bdd9e2e8dddad9e6e2e3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 907,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigafuego",
+        "hex": "c1dddbd5dae9d9dbe3ff"
+      }
+    },
+    {
+      "offset": "0x00A4382C",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Centiferno",
+        "hex": "bdd9e2e8dddad9e6e2e3ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 908,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigafuego",
+        "hex": "c1dddbd5dae9d9dbe3ff"
+      }
+    },
+    {
+      "offset": "0x00A43839",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Smite",
+        "hex": "cde1dde8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 909,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigacastigo",
+        "hex": "c1dddbd5d7d5e7e8dddbe3ff"
+      }
+    },
+    {
+      "offset": "0x00A43846",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Smite",
+        "hex": "cde1dde8d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 910,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigacastigo",
+        "hex": "c1dddbd5d7d5e7e8dddbe3ff"
+      }
+    },
+    {
+      "offset": "0x00A43853",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Snooze",
+        "hex": "cde2e3e3eed9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 911,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigasopor",
+        "hex": "c1dddbd5e7e3e4e3e6ff"
+      }
+    },
+    {
+      "offset": "0x00A43860",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Snooze",
+        "hex": "cde2e3e3eed9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 912,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigasopor",
+        "hex": "c1dddbd5e7e3e4e3e6ff"
+      }
+    },
+    {
+      "offset": "0x00A4386D",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Finale",
+        "hex": "c0dde2d5e0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 913,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigacolofón",
+        "hex": "c1dddbd5d7e3e0e3da23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A4387A",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Finale",
+        "hex": "c0dde2d5e0d9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 914,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigacolofón",
+        "hex": "c1dddbd5d7e3e0e3da23e2ff"
+      }
+    },
+    {
+      "offset": "0x00A43887",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Steelsurge",
+        "hex": "cde8d9d9e0e7e9e6dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 915,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigat. Acero",
+        "hex": "c1dddbd5e8ad00bbd7d9e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A43894",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Steelsurge",
+        "hex": "cde8d9d9e0e7e9e6dbd9ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 916,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigat. Acero",
+        "hex": "c1dddbd5e8ad00bbd7d9e6e3ff"
+      }
+    },
+    {
+      "offset": "0x00A438A1",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Depletion",
+        "hex": "bed9e4e0d9e8dde3e2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 917,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigadesgaste",
+        "hex": "c1dddbd5d8d9e7dbd5e7e8d9ff"
+      }
+    },
+    {
+      "offset": "0x00A438AE",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "Depletion",
+        "hex": "bed9e4e0d9e8dde3e2ff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 918,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigadesgaste",
+        "hex": "c1dddbd5d8d9e7dbd5e7e8d9ff"
+      }
+    },
+    {
+      "offset": "0x00A438BB",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "One Blow",
+        "hex": "c9e2d900bce0e3ebff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 919,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigabrusco",
+        "hex": "c1dddbd5d6e6e9e7d7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A438C8",
+      "etat_inventaire": "different_en",
+      "alertes": "plus_long_en_octets",
+      "en_rom": {
+        "texte": "One Blow",
+        "hex": "c9e2d900bce0e3ebff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 920,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigabrusco",
+        "hex": "c1dddbd5d6e6e9e7d7e3ff"
+      }
+    },
+    {
+      "offset": "0x00A438D5",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Rapid Flow",
+        "hex": "ccd5e4ddd800c0e0e3ebff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 921,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigafluido",
+        "hex": "c1dddbd5dae0e9ddd8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A438E2",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Rapid Flow",
+        "hex": "ccd5e4ddd800c0e0e3ebff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "indice_cellule_candidat": 922,
+      "es_meme_adresse_candidat": {
+        "texte": "Gigafluido",
+        "hex": "c1dddbd5dae0e9ddd8e3ff"
+      }
+    },
+    {
+      "offset": "0x00A438EF",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": " Set Flag",
+        "hex": "00cdd9e800c0e0d5dbff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "es_meme_adresse_candidat": {
+        "texte": " Set Flag",
+        "hex": "00cdd9e800c0e0d5dbff"
+      },
+      "references_interieures_brutes_en": {
+        "0x00A438F0": [
+          "0x009A51C8"
+        ]
+      }
+    },
+    {
+      "offset": "0x00A438F9",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Give Item",
+        "hex": "c1ddead900c3e8d9e1ff"
+      },
+      "references_brutes_en": [
+        "0x009A51D6"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A438F9",
+          "statut": "matched",
+          "rom": {
+            "texte": "Give Item",
+            "hex": "c1ddead900c3e8d9e1ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43903",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Level 100 Team",
+        "hex": "c6d9ead9e000a2a1a100ced9d5e1ff"
+      },
+      "references_brutes_en": [
+        "0x009A51E4"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43903",
+          "statut": "matched",
+          "rom": {
+            "texte": "Level 100 Team",
+            "hex": "c6d9ead9e000a2a1a100ced9d5e1ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43912",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Max Coinage",
+        "hex": "c7d5ec00bde3dde2d5dbd9ff"
+      },
+      "references_brutes_en": [
+        "0x009A51F2"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43912",
+          "statut": "matched",
+          "rom": {
+            "texte": "Max Coinage",
+            "hex": "c7d5ec00bde3dde2d5dbd9ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A4391E",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Shiny Team",
+        "hex": "cddcdde2ed00ced9d5e1ff"
+      },
+      "references_brutes_en": [
+        "0x009A5200"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A4391E",
+          "statut": "matched",
+          "rom": {
+            "texte": "Shiny Team",
+            "hex": "cddcdde2ed00ced9d5e1ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43929",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "All Badges",
+        "hex": "bbe0e000bcd5d8dbd9e7ff"
+      },
+      "references_brutes_en": [
+        "0x009A5251"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43929",
+          "statut": "matched",
+          "rom": {
+            "texte": "All Badges",
+            "hex": "bbe0e000bcd5d8dbd9e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43934",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Game Clear",
+        "hex": "c1d5e1d900bde0d9d5e6ff"
+      },
+      "references_brutes_en": [
+        "0x009A525F"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43934",
+          "statut": "matched",
+          "rom": {
+            "texte": "Game Clear",
+            "hex": "c1d5e1d900bde0d9d5e6ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A4393F",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Custom Flag",
+        "hex": "bde9e7e8e3e100c0e0d5dbff"
+      },
+      "references_brutes_en": [
+        "0x009A5289"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A4393F",
+          "statut": "matched",
+          "rom": {
+            "texte": "Custom Flag",
+            "hex": "bde9e7e8e3e100c0e0d5dbff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A4394B",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Pokedexes",
+        "hex": "cae3dfd9d8d9ecd9e7ff"
+      },
+      "references_brutes_en": [
+        "0x009A526D"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A4394B",
+          "statut": "matched",
+          "rom": {
+            "texte": "Pokedexes",
+            "hex": "cae3dfd9d8d9ecd9e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43955",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Fly Spots",
+        "hex": "c0e0ed00cde4e3e8e7ff"
+      },
+      "references_brutes_en": [
+        "0x009A527B"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43955",
+          "statut": "matched",
+          "rom": {
+            "texte": "Fly Spots",
+            "hex": "c0e0ed00cde4e3e8e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A4395F",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Useful Key Items",
+        "hex": "cfe7d9dae9e000c5d9ed00c3e8d9e1e7ff"
+      },
+      "references_brutes_en": [
+        "0x009A52B1"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A4395F",
+          "statut": "matched",
+          "rom": {
+            "texte": "Useful Key Items",
+            "hex": "cfe7d9dae9e000c5d9ed00c3e8d9e1e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43970",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "General Useful Items",
+        "hex": "c1d9e2d9e6d5e000cfe7d9dae9e000c3e8d9e1e7ff"
+      },
+      "references_brutes_en": [
+        "0x009A52BF"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43970",
+          "statut": "matched",
+          "rom": {
+            "texte": "General Useful Items",
+            "hex": "c1d9e2d9e6d5e000cfe7d9dae9e000c3e8d9e1e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43985",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Poké Balls",
+        "hex": "cae3df1b00bcd5e0e0e7ff"
+      },
+      "references_brutes_en": [
+        "0x009A52CD"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43985",
+          "statut": "matched",
+          "rom": {
+            "texte": "Poké Balls",
+            "hex": "cae3df1b00bcd5e0e0e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43990",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Berries",
+        "hex": "bcd9e6e6ddd9e7ff"
+      },
+      "references_brutes_en": [
+        "0x009A52DB"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43990",
+          "statut": "matched",
+          "rom": {
+            "texte": "Berries",
+            "hex": "bcd9e6e6ddd9e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43998",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "TMs and HMs",
+        "hex": "cec7e700d5e2d800c2c7e7ff"
+      },
+      "references_brutes_en": [
+        "0x009A52E9"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43998",
+          "statut": "matched",
+          "rom": {
+            "texte": "TMs and HMs",
+            "hex": "cec7e700d5e2d800c2c7e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A439A4",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "All Items",
+        "hex": "bbe0e000c3e8d9e1e7ff"
+      },
+      "references_brutes_en": [
+        "0x009A52F7"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A439A4",
+          "statut": "matched",
+          "rom": {
+            "texte": "All Items",
+            "hex": "bbe0e000c3e8d9e1e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A439B0",
+      "etat_inventaire": "absent_es",
+      "alertes": "absent_reference_en",
+      "en_rom": {
+        "texte": "Water",
+        "hex": "d1d5e8d9e6ff"
+      },
+      "references_brutes_en": [
+        "0x009D7320",
+        "0x009D7614"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A439B0",
+          "statut": "matched",
+          "rom": {
+            "texte": "Agua",
+            "hex": "bbdbe9d5ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A439B6",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Land",
+        "hex": "c6d5e2d8ff"
+      },
+      "references_brutes_en": [
+        "0x009D761C"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A439BB",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Pink Flowers",
+        "hex": "cadde2df00c0e0e3ebd9e6e7ff"
+      },
+      "references_brutes_en": [
+        "0x009D7600"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A439BB",
+          "statut": "matched",
+          "rom": {
+            "texte": "Pink Flowers",
+            "hex": "cadde2df00c0e0e3ebd9e6e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A439C8",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Yellow Flowers",
+        "hex": "d3d9e0e0e3eb00c0e0e3ebd9e6e7ff"
+      },
+      "references_brutes_en": [
+        "0x009D75FC"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A439C8",
+          "statut": "matched",
+          "rom": {
+            "texte": "Yellow Flowers",
+            "hex": "d3d9e0e0e3eb00c0e0e3ebd9e6e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A439D7",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Red Flowers",
+        "hex": "ccd9d800c0e0e3ebd9e6e7ff"
+      },
+      "references_brutes_en": [
+        "0x009D7608"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A439D7",
+          "statut": "matched",
+          "rom": {
+            "texte": "Red Flowers",
+            "hex": "ccd9d800c0e0e3ebd9e6e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A439E3",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Blue Flowers",
+        "hex": "bce0e9d900c0e0e3ebd9e6e7ff"
+      },
+      "references_brutes_en": [
+        "0x009D7604"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A439E3",
+          "statut": "matched",
+          "rom": {
+            "texte": "Blue Flowers",
+            "hex": "bce0e9d900c0e0e3ebd9e6e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A439F0",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Pink-Purple Flowers",
+        "hex": "cadde2dfaecae9e6e4e0d900c0e0e3ebd9e6e7ff"
+      },
+      "references_brutes_en": [
+        "0x009D7610"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A439F0",
+          "statut": "matched",
+          "rom": {
+            "texte": "Pink-Purple Flowers",
+            "hex": "cadde2dfaecae9e6e4e0d900c0e0e3ebd9e6e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A04",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Blue-Yellow Flowers",
+        "hex": "bce0e9d9aed3d9e0e0e3eb00c0e0e3ebd9e6e7ff"
+      },
+      "references_brutes_en": [
+        "0x009D760C"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A04",
+          "statut": "matched",
+          "rom": {
+            "texte": "Blue-Yellow Flowers",
+            "hex": "bce0e9d9aed3d9e0e0e3eb00c0e0e3ebd9e6e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A18",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Magma",
+        "hex": "c7d5dbe1d5ff"
+      },
+      "references_brutes_en": [
+        "0x009D7318"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A18",
+          "statut": "matched",
+          "rom": {
+            "texte": "Magma",
+            "hex": "c7d5dbe1d5ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A1E",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Sand",
+        "hex": "cdd5e2d8ff"
+      },
+      "references_brutes_en": [
+        "0x009D7618"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A1E",
+          "statut": "matched",
+          "rom": {
+            "texte": "Sand",
+            "hex": "cdd5e2d8ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A23",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Reeds",
+        "hex": "ccd9d9d8e7ff"
+      },
+      "references_brutes_en": [
+        "0x009D7328"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A23",
+          "statut": "matched",
+          "rom": {
+            "texte": "Reeds",
+            "hex": "ccd9d9d8e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A29",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Deep Water",
+        "hex": "bed9d9e400d1d5e8d9e6ff"
+      },
+      "references_brutes_en": [
+        "0x009D7324"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A29",
+          "statut": "matched",
+          "rom": {
+            "texte": "Deep Water",
+            "hex": "bed9d9e400d1d5e8d9e6ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A34",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Chain: ",
+        "hex": "bddcd5dde2f000ff"
+      },
+      "references_brutes_en": [
+        "0x009D72F0"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A34",
+          "statut": "matched",
+          "rom": {
+            "texte": "Caden: ",
+            "hex": "bdd5d8d9e2f000ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A3C",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Capture first!",
+        "hex": "bdd5e4e8e9e6d900dadde6e7e8abff"
+      },
+      "references_brutes_en": [
+        "0x009D63C0"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A3C",
+          "statut": "matched",
+          "rom": {
+            "texte": "Sin datos",
+            "hex": "cddde200d8d5e8e3e7ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A4B",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Walk",
+        "hex": "d1d5e0dfff"
+      },
+      "references_brutes_en": [
+        "0x009D638C"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A50",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Surf",
+        "hex": "cde9e6daff"
+      },
+      "references_brutes_en": [
+        "0x009D63A0"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A55",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Lava Surf",
+        "hex": "c6d5ead500cde9e6daff"
+      },
+      "references_brutes_en": [
+        "0x009D639C"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A55",
+          "statut": "matched",
+          "rom": {
+            "texte": "Lava Surf",
+            "hex": "c6d5ead500cde9e6daff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A5F",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Old Rod",
+        "hex": "c9e0d800cce3d8ff"
+      },
+      "references_brutes_en": [
+        "0x009D6394"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A67",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Good Rod",
+        "hex": "c1e3e3d800cce3d8ff"
+      },
+      "references_brutes_en": [
+        "0x009D63A4"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A70",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Super Rod",
+        "hex": "cde9e4d9e600cce3d8ff"
+      },
+      "references_brutes_en": [
+        "0x009D63A8"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A70",
+          "statut": "matched",
+          "rom": {
+            "texte": "Supercaña",
+            "hex": "cde9e4d9e6d7d529d5ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A7A",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Surf/Old Rod",
+        "hex": "cde9e6dabac9e0d800cce3d8ff"
+      },
+      "references_brutes_en": [
+        "0x009D63AC"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A7A",
+          "statut": "matched",
+          "rom": {
+            "texte": "Surf/Old Rod",
+            "hex": "cde9e6dabac9e0d800cce3d8ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A87",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Surf/Good Rod",
+        "hex": "cde9e6dabac1e3e3d800cce3d8ff"
+      },
+      "references_brutes_en": [
+        "0x009D63B0"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A87",
+          "statut": "matched",
+          "rom": {
+            "texte": "Surf/Good Rod",
+            "hex": "cde9e6dabac1e3e3d800cce3d8ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43A95",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Surf/Super Rod",
+        "hex": "cde9e6dabacde9e4d9e600cce3d8ff"
+      },
+      "references_brutes_en": [
+        "0x009D63B4"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43A95",
+          "statut": "matched",
+          "rom": {
+            "texte": "Surf/Supercaña",
+            "hex": "cde9e6dabacde9e4d9e6d7d529d5ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43AA4",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Swarm",
+        "hex": "cdebd5e6e1ff"
+      },
+      "references_brutes_en": [
+        "0x009D63B8"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43AA4",
+          "statut": "matched",
+          "rom": {
+            "texte": "Swarm",
+            "hex": "cdebd5e6e1ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43AB3",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Unavailable",
+        "hex": "cfe2d5ead5dde0d5d6e0d9ff"
+      },
+      "references_brutes_en": [
+        "0x009D63CC"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43AB3",
+          "statut": "matched",
+          "rom": {
+            "texte": "Desconocido",
+            "hex": "bed9e7d7e3e2e3d7ddd8e3ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43ABF",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Register",
+        "hex": "ccd9dbdde7e8d9e6ff"
+      },
+      "references_brutes_en": [
+        "0x00A69AC8"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43AC8",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Scan",
+        "hex": "cdd7d5e2ff"
+      },
+      "references_brutes_en": [
+        "0x00A69AD0"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43ACD",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Cancel",
+        "hex": "bdd5e2d7d9e0ff"
+      },
+      "references_brutes_en": [
+        "0x00A69AD8"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43ACD",
+          "statut": "matched",
+          "rom": {
+            "texte": "Salir",
+            "hex": "cdd5e0dde6ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43AD4",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "<0xFD>Á is selected.",
+        "hex": "fd0200dde700e7d9e0d9d7e8d9d8adff"
+      },
+      "references_brutes_en": [
+        "0x00A69808"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43AE4",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "The <0xFD>Â must be acquired\nbefore searching for <0xFD>Á.<0xFC>Ì",
+        "hex": "cedcd900fd0300e1e9e7e800d6d900d5d7e5e9dde6d9d8fed6d9dae3e6d900e7d9d5e6d7dcdde2db00dae3e600fd02adfc09ff"
+      },
+      "references_brutes_en": [
+        "0x00A69810"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43AE4",
+          "statut": "matched",
+          "rom": {
+            "texte": "The <0xFD>Â must be acquired\nbefore searching for <0xFD>Á.<0xFC>Ì",
+            "hex": "cedcd900fd0300e1e9e7e800d6d900d5d7e5e9dde6d9d8fed6d9dae3e6d900e7d9d5e6d7dcdde2db00dae3e600fd02adfc09ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43B17",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "That Pokémon can't be searched yet!<0xFC>Ì",
+        "hex": "cedcd5e800cae3df1be1e3e200d7d5e2b4e800d6d900e7d9d5e6d7dcd9d800edd9e8abfc09ff"
+      },
+      "references_brutes_en": [
+        "0x00A69814"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43B3D",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "There's no data for that Pokémon\"<0xFC>Ì",
+        "hex": "cedcd9e6d9b4e700e2e300d8d5e8d500dae3e600e8dcd5e800cae3df1be1e3e2b0fc09ff"
+      },
+      "references_brutes_en": [
+        "0x00A69818"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43B3D",
+          "statut": "matched",
+          "rom": {
+            "texte": "There's no data for that Pokémon\"<0xFC>Ì",
+            "hex": "cedcd9e6d9b4e700e2e300d8d5e8d500dae3e600e8dcd5e800cae3df1be1e3e2b0fc09ff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43B61",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "<0xFD>Á is searchable via <0xF8>Â!<0xFC>Ì",
+        "hex": "fd0200dde700e7d9d5e6d7dcd5d6e0d900eaddd500f803abfc09ff"
+      },
+      "references_brutes_en": [
+        "0x00A6980C"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43B7C",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "It's too dark to search for a Pokémon!<0xFC>Ì",
+        "hex": "c3e8b4e700e8e3e300d8d5e6df00e8e300e7d9d5e6d7dc00dae3e600d500cae3df1be1e3e2abfc09ff"
+      },
+      "references_brutes_en": [
+        "0x00A6981C"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43BA5",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "No Pokémon can be found here.<0xFC>Ì",
+        "hex": "c8e300cae3df1be1e3e200d7d5e200d6d900dae3e9e2d800dcd9e6d9adfc09ff"
+      },
+      "references_brutes_en": [
+        "0x00A69820"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43BC5",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "Search for wild Pokémon in the area\nwith potential special qualities!",
+        "hex": "cdd9d5e6d7dc00dae3e600ebdde0d800cae3df1be1e3e200dde200e8dcd900d5e6d9d5feebdde8dc00e4e3e8d9e2e8ddd5e000e7e4d9d7ddd5e000e5e9d5e0dde8ddd9e7abff"
+      },
+      "references_brutes_en": [],
+      "correspondances_es": [],
+      "es_meme_adresse_candidat": {
+        "texte": "Search for wild Pokémon in the area\nwith potential special qualities!",
+        "hex": "cdd9d5e6d7dc00dae3e600ebdde0d800cae3df1be1e3e200dde200e8dcd900d5e6d9d5feebdde8dc00e4e3e8d9e2e8ddd5e000e7e4d9d7ddd5e000e5e9d5e0dde8ddd9e7abff"
+      }
+    },
+    {
+      "offset": "0x00A43C0B",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "<0xFD>Á got away!",
+        "hex": "fd0200dbe3e800d5ebd5edabff"
+      },
+      "references_brutes_en": [
+        "0x009D594C"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43C18",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "<0xFD>Á got away!\nTry moving more slowly.",
+        "hex": "fd0200dbe3e800d5ebd5edabfecee6ed00e1e3eadde2db00e1e3e6d900e7e0e3ebe0edadff"
+      },
+      "references_brutes_en": [
+        "0x009D5958"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43C18",
+          "statut": "matched",
+          "rom": {
+            "texte": "<0xFD>Á got away¡\nTry moving more slowly.",
+            "hex": "fd0200dbe3e800d5ebd5edabfecee6ed00e1e3eadde2db00e1e3e6d900e7e0e3ebe0edadff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43C3D",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "The Pokémon got away!",
+        "hex": "cedcd900cae3df1be1e3e200dbe3e800d5ebd5edabff"
+      },
+      "references_brutes_en": [
+        "0x009D5950"
+      ],
+      "correspondances_es": [
+        {
+          "offset": null,
+          "statut": "only_in_english",
+          "rom": null
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43C53",
+      "etat_inventaire": "identique_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "The Pokémon got away!\nTry moving more slowly.",
+        "hex": "cedcd900cae3df1be1e3e200dbe3e800d5ebd5edabfecee6ed00e1e3eadde2db00e1e3e6d900e7e0e3ebe0edadff"
+      },
+      "references_brutes_en": [
+        "0x009D595C"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43C53",
+          "statut": "matched",
+          "rom": {
+            "texte": "The Pokémon got away¡\nTry moving more slowly.",
+            "hex": "cedcd900cae3df1be1e3e200dbe3e800d5ebd5edabfecee6ed00e1e3eadde2db00e1e3e6d900e7e0e3ebe0edadff"
+          }
+        }
+      ]
+    },
+    {
+      "offset": "0x00A43C81",
+      "etat_inventaire": "different_en",
+      "alertes": "",
+      "en_rom": {
+        "texte": "There is no reaction.\nThe signal was lost!",
+        "hex": "cedcd9e6d900dde700e2e300e6d9d5d7e8dde3e2adfecedcd900e7dddbe2d5e000ebd5e700e0e3e7e8abff"
+      },
+      "references_brutes_en": [
+        "0x009D5954"
+      ],
+      "correspondances_es": [
+        {
+          "offset": "0x00A43C81",
+          "statut": "matched",
+          "rom": {
+            "texte": "No hay reacción.\n<0x52>Se perdió la seña¡",
+            "hex": "c8e300dcd5ed00e6d9d5d7d7dd23e2adfe52cdd900e4d9e6d8dd2300e0d500e7d929d5abff"
+          }
+        }
+      ]
+    }
+  ]
+}
