@@ -39,3 +39,36 @@ aussi les champs de texte lorsque le dialogue reste en anglais.
   Pour chacune des 13 vues des Gemmes et des 16 vues des Missions, le test
   compare le tampon en RAM et les pixels du mot attendu aux glyphes de la
   police 2. Il enregistre la planche dans le dossier temporaire annoncé.
+
+## Textes espagnols
+
+| Offset | Texte | Taille avec FF |
+|---|---|---:|
+| 0x01F00D23 | Tutoriel sur les gemmes et Calcinación | 470 octets |
+| 0x01F06C7F | Tutoriel du Registro de Misiones | 504 octets |
+
+Ces deux textes conservent les commandes de couleur et leurs arguments,
+chaque défilement et chaque changement de page de la source EN complète.
+
+## Ensemble du lot
+
+Le [rapport de traitement](040_TRAITEMENT.json) suit exactement les 397 clés
+de [lots.json](lots.json). Les relevés PT-63 et PT-64 fournissent les 474
+lecteurs, confrontés aux préimages EN et aux correspondances ES par offset map.
+Le registre des conseils associe chaque texte à son champ de zone. Les scènes
+du marché, des combats, des échanges et des missions utilisent les groupes
+de scripts audités. Les pistes D/N ont une borne de 104 pixels dans les
+options audio. Huit anciens dialogues de Mirskle restent intacts, faute de
+lecteur statique identifié. Le script vivant de The Soil charge 0x01F02458.
+
+Les chaînes 0x01F00018 et 0x01F02008 tiennent dans leur cellule d'origine.
+Le contrat borne ces écritures sans transmettre de pointeur au réinséreur.
+Les gardes protègent les vrais lecteurs, le code Thumb à 0x0089CF20 et le bloc
+graphique LZ77 à 0x00B14D8C. Pour 0x01F00406, la route PCM différée repointe
+le seul lecteur audité et protège la totalité de l'échantillon et son
+instrument. Quatre nouveaux champs texte de la Sede de Misiones peuvent
+être relocalisés dans le script gardé. Les autres octets restent contrôlés.
+
+Le test de livraison vérifie les valeurs protégées, les commandes complètes
+et les 474 lecteurs de la ROM finale. Les mesures de largeur balayent les
+cinq polices et reprennent les hypothèses documentées pour les tampons.

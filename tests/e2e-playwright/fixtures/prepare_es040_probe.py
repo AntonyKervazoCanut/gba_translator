@@ -28,7 +28,7 @@ def prepare(directory):
     records = []
     with (language / 'combined_es-maint.txt').open('a') as combined:
         for entry in entries:
-            if entry.get('lot') != 'ES-040':
+            if entry['offset'] not in {'0x01F00D23', '0x01F06C7F'}:
                 continue
             pages = [words[0]]
             text = words[0]
