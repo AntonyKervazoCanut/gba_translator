@@ -1,4 +1,4 @@
-"""Expansion locale des tampons dans les messages genrés du lot ES-045."""
+"""Expansion locale des tampons dans les messages genrés des lots ES-044/045."""
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -33,9 +33,11 @@ class GenderUse:
 OBJECT = 0x1E6E06A
 POSSESSIVE = 0x1E8A141
 CHILD = 0x1E92DC2
+ARTHUR = 0x1E68354
 CHILD_ONLY = 0x1E83248
 PARENT = 0x1E709DB
 HELPERS = {
+    ARTHUR: ((0x762BEA, 0x762BF7), (0x7A89DA, 0x7A89DE)),
     OBJECT: ((0x7522AB, 0x7522BE), (0x789224, 0x78922E)),
     POSSESSIVE: ((0x7BD1A1, 0x7BD1AE), (0x7BD7C5, 0x78922E)),
     CHILD: ((0x1E92DDA, 0x1E92DE7), (0x1F5B56D, 0x1F5B571)),
@@ -63,7 +65,16 @@ USES = {
 OBJECT_SUBJECT = (1, (0x789228, 0x789232), ('he', 'she'), PRONOUN)
 PARENT_SUBJECT = (1, (0x1F8DD33, 0x1F8BEE7), ('he', 'she'), PRONOUN)
 PARENT_CHILD = (2, (0x1F41B0E, 0x1F41B12), ('son', 'daughter'), ('hijo', 'hija'))
+# PT-69 local_buffers : appels et slots confirmés sur la ROM anglaise.
+CHILD_KIN = (1, (0x1F41B0E, 0x1F41B12), ('son', 'daughter'), ('hijo', 'hija'))
+ES044_USES = {
+    0x1F2ECD5: GenderUse(0x1E6DA1D, 0x1E6DA0B, CHILD, CHILD_KIN[3], (CHILD_KIN,)),
+    0x1F2FCB5: GenderUse(0x1E67E3D, 0x1E67E2B, ARTHUR, NOUN),
+    0x1F303F6: GenderUse(0x1E6804D, 0x1E6803B, CHILD, ('mensajero', 'mensajera')),
+    0x1F30506: GenderUse(0x1E68072, 0x1E68060, ARTHUR, ('este chico', 'esta chica')),
+}
 PRODUCTION_USES = {
+    **ES044_USES,
     **USES,
     0x1F3A6F8: GenderUse(0x1E8C300, 0x1E8C2EE, OBJECT, PRONOUN, (OBJECT_SUBJECT,)),
     0x1F3B65A: GenderUse(0x1E8C8EB, 0x1E8C8D9, OBJECT, PRONOUN, (OBJECT_SUBJECT,)),
@@ -82,6 +93,8 @@ def encode(word):
 
 
 def original_words(use):
+    if use.helper == ARTHUR:
+        return ('man', 'lady')
     if use.helper == OBJECT:
         return ('him', 'her')
     if use.helper == POSSESSIVE:
@@ -99,11 +112,15 @@ def validate_reader(source, rom, key, use):
     check(source, use.reader, ptr(key))
     branches, _ = HELPERS[use.helper]
     transfer = b'\x06\x01' if use.helper in (CHILD, PARENT) else b'\x07\x01'
-    dispatch = b'\xa0' + b''.join(
+    # Le helper d’Arthur réutilise VAR_RESULT, préparé par le script appelant.
+    prefix = b'' if use.helper == ARTHUR else b'\xa0'
+    dispatch = prefix + b''.join(
         b'\x21\x0d\x80' + bytes([gender, 0]) + transfer + ptr(branch)
         for gender, branch in enumerate(branches)
     ) + b'\x03'
     msg = b'\x09\x04' if use.helper == CHILD_ONLY or key == 0x1F3253B else b'\x09\x06'
+    if key == 0x1F2FCB5:
+        msg = b'\x09\x05'  # callstd avec réponse oui/non dans VAR_RESULT
     if use.helper == CHILD_ONLY:
         # closemessage, applymovement 0x16, mouvement propre à cette scène
         movement = 0x1E793E9 if key == 0x1F33067 else 0x1E793EF
@@ -153,8 +170,9 @@ def make_script(start, use, msg, tail):
 
 def verified_hook(rom, key, reader, original):
     """Justifie les cinq octets dans le script gardé par le lot ES-022."""
-    use = USES[key]
-    if use.reader != reader or original != bytes.fromhex('0906c1010b'):
+    use = PRODUCTION_USES[key]
+    std = 5 if key == 0x1F2FCB5 else 6
+    if use.reader != reader or original != bytes([9, std, 0xc1, 1, 0x0b]):
         raise ValueError(f'0x{reader:X}: lecteur genré hors contrat')
     hook = rom[reader + 4:reader + 9]
     start = int.from_bytes(hook[1:], 'little') - BASE
@@ -183,9 +201,10 @@ def apply(rom, source, keys):
         rom[offset:offset + len(raw)] = raw
 
 
-def finalize(output: Path, english: Path, combined: Path):
+def finalize(output: Path, english: Path, combined: Path, *, es044: bool = False):
     texts, _ = load_last_wins(combined)
-    keys = {key for key in PRODUCTION_USES if texts.get(key)}
+    candidates = ES044_USES if es044 else PRODUCTION_USES.keys() - ES044_USES.keys()
+    keys = {key for key in candidates if texts.get(key)}
     if keys:
         rom = bytearray(output.read_bytes())
         apply(rom, english.read_bytes(), keys)

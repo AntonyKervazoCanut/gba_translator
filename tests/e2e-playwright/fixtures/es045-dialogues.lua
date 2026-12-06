@@ -10,6 +10,7 @@ local function start(c)
   emu:write8(save+8,c.gender)
   -- Cette amorce RAM exécute la commande call réelle, puis rejoint le lecteur
   -- réel directement, sans rejouer les mouvements et les dialogues intermédiaires.
+  if c.prepare then c.prepare(c) end
   local entry = c.script
   if c.selection ~= nil then
     -- Injecter le résultat de menu dans le même tick de script que le callasm.

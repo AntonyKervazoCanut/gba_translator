@@ -93,7 +93,7 @@ def test_es022_guard_verifies_routed_pointer_hook_and_every_other_byte(english):
     key = 0x1F3068C
     reader = USES[key].reader
     manifest = json.loads((ROOT / 'languages/es-maint/system_texts.json').read_text())
-    guard, = [g for g in manifest['guards'] if g.get('es045_gender_reader') == reader]
+    guard, = [g for g in manifest['guards'] if reader in g.get('gender_readers', [])]
     rom = bytearray(english)
     apply(rom, english, {key})
     # verify() contrôle le texte à ce pointeur avant de transmettre le lecteur.

@@ -156,6 +156,8 @@ class StructuredTextRoutes:
                     'allow_truncate': False,
                 }
 
+                if definition.get('es044_deferred'):
+                    self.routes[offset]['es044_deferred'] = True
                 if definition.get('es047_deferred'):
                     self.routes[offset]['es047_deferred'] = True
                 if 'suffix_offset' in definition:

@@ -23,7 +23,7 @@ def generic_inputs(config, path: Path | None, root: Path):
     generic_rows = []
     deferred = []
     for row in payload['translations']:
-        if any(row.get(flag) for flag in ('es029_deferred', 'es037_deferred', 'es047_deferred', 'es052_deferred')):
+        if any(row.get(flag) for flag in ('es029_deferred', 'es037_deferred', 'es044_deferred', 'es047_deferred', 'es052_deferred')):
             deferred.append(row)
         else:
             generic_rows.append(row)
@@ -46,7 +46,7 @@ def generic_inputs(config, path: Path | None, root: Path):
                     target.write(line)
         # ES-047 livre ses propres lecteurs après tous les finaliseurs de langue.
         yield replace(config, combined=str(combined)), generic, [
-            row for row in deferred if not row.get('es047_deferred') and not row.get('es037_deferred')
+            row for row in deferred if not row.get('es044_deferred') and not row.get('es047_deferred') and not row.get('es037_deferred')
         ]
 
 

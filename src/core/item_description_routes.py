@@ -133,8 +133,9 @@ class ItemDescriptionRoutes:
                             raise ValueError(f'0x{site:X}: littéral hors contrat')
                         expected[pos:pos+4] = rom[site:site+4]
                 raw = expected
-            reader = guard.get('es045_gender_reader')
-            if reader is not None and routed and reader in routed:
+            for reader in guard.get('gender_readers', []):
+                if not routed or reader not in routed:
+                    continue
                 from src.core.es045_gender import verified_hook
                 pos = reader + 4 - offset
                 if pos < 0 or pos + 5 > len(raw):
@@ -213,8 +214,7 @@ class ItemDescriptionRoutes:
     def verify(self, rom: bytes, path: Path, combined: dict[int, str] | None = None) -> None:
         """Refuse tout fallback, pointeur perdu ou allocation chevauchante en sortie."""
         routed = {}
-        gender_readers = {guard['es045_gender_reader'] for guard in self.guards
-                          if 'es045_gender_reader' in guard}
+        gender_readers = {reader for guard in self.guards for reader in guard.get('gender_readers', [])}
         payload = json.loads(path.read_text(encoding='utf-8'))
         required = set(payload.get('required_routes', {}).get(type(self).__name__, []))
         if combined is not None:
@@ -226,6 +226,21 @@ class ItemDescriptionRoutes:
         for item in payload['translations']:
             offset = item['offset']
             if offset not in self.entries:
+                # Un finaliseur structuré peut livrer un dialogue dans le script
+                # gardé par ce manifeste. Le combined et la définition du hook
+                # doivent justifier indépendamment son pointeur et son texte.
+                if item.get('structured_text') and combined and combined.get(offset):
+                    for ref in gender_readers.intersection(item.get('pointer_offsets', [])):
+                        from src.core.es045_gender import PRODUCTION_USES
+                        from src.core.spanish_text_layout import encode
+                        use = PRODUCTION_USES.get(offset)
+                        if use is None or ref != use.reader:
+                            raise ValueError(f'0x{ref:X}: lecteur structuré de genre inconnu')
+                        target = int.from_bytes(rom[ref:ref + 4], 'little') - ROM_BASE
+                        encoded = encode(combined[offset])
+                        if target < 0 or rom[target:target + len(encoded)] != encoded:
+                            raise ValueError(f'0x{ref:X}: texte structuré de genre différent')
+                        routed[ref] = offset
                 continue
             entry = self.entries[offset]
             # Le cache JSON n'est pas l'autorité du texte ni du budget final.

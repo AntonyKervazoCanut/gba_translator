@@ -300,7 +300,7 @@ def structured_text_routes(config: LanguageConfig) -> StructuredTextRoutes | Non
         if not re.fullmatch(r"[a-z][a-z0-9_]*", name):
             raise ValueError("Nom de finaliseur structuré invalide")
         module = _load_module(REPO_ROOT / f"languages/{config.code}/patches/{name}.py")
-        if name in {"batch_041", "batch_047"} and config.code == "es-maint":
+        if name in {"batch_041", "batch_044", "batch_047"} and config.code == "es-maint":
             patches.append(module.make_patch(source, config.combined_path(REPO_ROOT)))
         else:
             patches.append(module.make_patch(source))
@@ -443,7 +443,7 @@ def _apply_patches(config, out_rom: Path, translation_json: Path | None, build_n
         lang_script = _lang_patch_script(step, config.code)
         if lang_script is not None:
             cmd = [PYTHON, lang_script, "--rom", out_rom]
-            if config.code == "es-maint" and step == "batch_047":
+            if config.code == "es-maint" and step in {"batch_044", "batch_047"}:
                 # Sa livraison vient après les finaliseurs ES032 et ES045.
                 continue
             if config.code == "es-maint" and step in {"ability_names", "es028_move_names", "batch_041"}:
@@ -860,6 +860,10 @@ def main() -> int:
             working = bytearray(out_rom.read_bytes())
             DeferredES029Patch(rows, working).apply(working)
             out_rom.write_bytes(working)
+        if "batch_044" in config.structured_text_patches:
+            run([PYTHON, _lang_patch_script("batch_044", config.code),
+                 "--rom", out_rom, "--combined", config.combined_path(REPO_ROOT)])
+            finalize_es045_gender(out_rom, ENGLISH_ROM, config.combined_path(REPO_ROOT), es044=True)
         from src.core.es047_preservation import verify_preserved_regions
         verify_preserved_regions(ENGLISH_ROM.read_bytes(), out_rom.read_bytes())
 
