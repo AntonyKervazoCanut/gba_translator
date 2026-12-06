@@ -73,7 +73,7 @@ class ItemDescriptionRoutes:
         return cls(entries, excluded, guards, language=data.get('language', 'spanish'))
 
     @staticmethod
-    def verify_guards(rom: bytes, guards: list[dict]) -> None:
+    def verify_guards(rom: bytes, guards: list[dict], routed: dict[int, int] | None = None) -> None:
         """Refuse une modification des racines, routines ou métadonnées gelées."""
         for guard in guards:
             offset = int(guard['offset'], 16)
@@ -83,6 +83,16 @@ class ItemDescriptionRoutes:
                     raise ValueError('Patch de garde inconnu')
                 from src.core.species_display import guard_preimage
                 raw = guard_preimage(rom, offset, raw)
+            if routed and guard.get('routed_literals'):
+                expected = bytearray(raw)
+                for site in guard['routed_literals']:
+                    if site in routed:
+                        key = routed[site]
+                        pos = site - offset
+                        if pos < 0 or raw[pos:pos+4] != (ROM_BASE + key).to_bytes(4, 'little'):
+                            raise ValueError(f'0x{site:X}: littéral hors contrat')
+                        expected[pos:pos+4] = rom[site:site+4]
+                raw = expected
             if rom[offset:offset + len(raw)] != raw:
                 raise ValueError(f'0x{offset:X}: racine ou métadonnées modifiées')
 
@@ -154,7 +164,7 @@ class ItemDescriptionRoutes:
 
     def verify(self, rom: bytes, path: Path, combined: dict[int, str] | None = None) -> None:
         """Refuse tout fallback, pointeur perdu ou allocation chevauchante en sortie."""
-        self.verify_guards(rom, self.guards)
+        routed = {}
         payload = json.loads(path.read_text(encoding='utf-8'))
         required = set(payload.get('required_routes', {}).get(type(self).__name__, []))
         if combined is not None:
@@ -187,7 +197,10 @@ class ItemDescriptionRoutes:
                     raise ValueError(f'0x{offset:X}: relocalisation obligatoire absente')
                 if target < 0 or rom[target:target+len(encoded)] != encoded:
                     raise ValueError(f'0x{offset:X}: description non injectée au consommateur {ref:X}')
+                if entry.get('force_relocation'):
+                    routed[ref] = offset
                 spans.add((target, target+len(encoded)))
+        self.verify_guards(rom, self.guards, routed)
         spans = sorted(spans)
         if any(end > start for (_, end), (start, _) in zip(spans, spans[1:])):  # noqa: RUF007 (Python 3.9)
             raise ValueError('Allocations de descriptions chevauchantes')
@@ -250,6 +263,10 @@ class SystemTextRoutes(ItemDescriptionRoutes):
                 continue
             target = entry['spanish_offset']
             matches = by_offset.get(offset, [])
+            if target is None:
+                if len(matches) != 1 or matches[0].get('status') != 'only_in_english' or matches[0].get('spanish_offset') is not None:
+                    raise ValueError(f'0x{offset:X}: absence de correspondance ES non confirmée')
+                continue
             if len(matches) != 1 or matches[0].get('status') != 'matched' or matches[0].get('spanish_offset') != target:
                 raise ValueError(f'0x{offset:X}: correspondance ES différente ou ambiguë')
             raw = bytes.fromhex(entry['spanish_raw_hex'])

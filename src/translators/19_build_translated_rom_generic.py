@@ -782,6 +782,10 @@ class TranslatedROMBuilder:
             encoded = TextEncoder.encode_pokemon(
                 translation_text, skip_aliases=(SPANISH_GLYPH_CHARS if getattr(getattr(self, 'config', None), 'preserve_spanish_glyphs', False) else GERMAN_UMLAUT_CHARS)
             )
+            if layout.get('require_trailing_space') and (
+                len(encoded) < 3 or not encoded.endswith(b'\x00\xff') or encoded[-3] == 0
+            ):
+                raise ValueError(f"0x{offset:X}: espace terminal unique requis après le préfixe")
             if 'max_bytes' in layout and len(encoded) > layout['max_bytes']:
                 raise ValueError(f"0x{offset:X}: budget en octets dépassé")
             source = bytes.fromhex(english_raw_bytes)
