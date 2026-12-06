@@ -847,6 +847,8 @@ def main() -> int:
     if config.code == "es-maint":
         from src.core.es032_routes import finalize
         finalize(out_rom, ENGLISH_ROM, config.combined_path(REPO_ROOT))
+        from src.core.es038_routes import finalize as finalize_es038
+        finalize_es038(out_rom, ENGLISH_ROM, SPANISH_ROM, config.combined_path(REPO_ROOT))
         from src.core.es045_gender import finalize as finalize_es045_gender
         finalize_es045_gender(out_rom, ENGLISH_ROM, config.combined_path(REPO_ROOT))
         if "batch_047" in config.structured_text_patches:
