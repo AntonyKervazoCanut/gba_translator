@@ -528,6 +528,34 @@ def normalize_breaks(text: str) -> str:
     return ''.join(out)
 
 
+# Unbound's RTC check (routine at 0x08A07174) prints these two warnings at
+# boot, before the save file — and therefore its text-speed option — is
+# loaded. The text printer's scroll state advances by a distance looked up
+# from that option; while the option is still out of range the distance is
+# 0, so a ``<0xFA>`` never finishes scrolling and the game freezes on the
+# message (ticket B-1064). A ``<0xFB>`` page break does not depend on the
+# option, which is why the English source only uses pages there.
+BOOT_PAGED_OFFSETS = frozenset({0xA4D0BF, 0xA4D138})
+
+
+def paginate_scrolls(text: str) -> str:
+    """Turn every scroll into a page break (two lines per page at most).
+
+    Applied after ``rewrap``/``normalize_breaks``, whose output never holds
+    more than two lines between two structural codes, so each page keeps
+    the Gen III two-line layout. Both codes are one byte: the encoded
+    length is unchanged.
+    """
+    return _SCROLL_RE.sub(_PAGE, text)
+
+
+def enforce_boot_paging(offset: int, text: str) -> str:
+    """Forbid scrolls in texts displayed before the save is loaded."""
+    if offset in BOOT_PAGED_OFFSETS and isinstance(text, str):
+        return paginate_scrolls(text)
+    return text
+
+
 def is_multiline_layout(text: str) -> bool:
     """True when ``text`` lays out a multi-line window, not a dialogue box.
 

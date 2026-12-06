@@ -54,6 +54,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent.parent))
 
 from src.core.dialogue_linewrap import (
     collapse_empty_breaks,
+    enforce_boot_paging,
     has_empty_break_run,
     is_multiline_layout,
     line_width,
@@ -823,6 +824,9 @@ class TranslatedROMBuilder:
                         translation_text = rewrap_dialogue(translation_text)
             except Exception:
                 pass  # never let display polish break the build
+
+        # Boot-time RTC warnings freeze on a scroll code: pages only there.
+        translation_text = enforce_boot_paging(offset, translation_text)
 
         pointer_offsets = item.get('pointer_offsets')
         if pointer_offsets is None and self.english_texts:

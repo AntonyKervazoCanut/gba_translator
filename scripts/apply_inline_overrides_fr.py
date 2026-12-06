@@ -23,6 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.core.dialogue_linewrap import (
     collapse_empty_breaks,
+    enforce_boot_paging,
     has_empty_break_run,
     is_multiline_layout,
     rewrap as rewrap_dialogue,
@@ -640,6 +641,8 @@ def main() -> int:
                         translation = rewrap_dialogue(translation)
             except Exception:
                 pass
+        # Boot-time RTC warnings freeze on a scroll code: pages only there.
+        translation = enforce_boot_paging(offset, translation)
 
         applied, reason = _apply_translation_at_offset(
             rom_data,
