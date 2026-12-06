@@ -22,6 +22,7 @@ ES021 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es021.json').
 ES020 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es020.json').read_text())
 ES023 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es023.json').read_text())
 ES029 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es029.json').read_text())
+ES049 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es049.json').read_text())
 ES042 = json.loads((ROOT / 'docs/analysis/es/042_TRAITEMENT.json').read_text())['traitement']
 GURUN = next(row for row in ES042 if row['offset'] == '0x01F138D3')
 ENGLISH_ONLY_ALIASES = {0x416104, int(GURUN['offset_vivant'], 16)}
@@ -29,6 +30,7 @@ ES028 = json.loads((Path(__file__).parent / 'fixtures/text_aliases/es028.json').
 for language in ('english', 'spanish'):
     FIXTURE[language].extend(ES029[language])
     FIXTURE[language].append(ES028['set_flag'])
+    FIXTURE[language].extend(ES049[language])
     FIXTURE[language].extend(ES018[language])
     FIXTURE[language].extend(ES021[language])
     FIXTURE[language].extend(ES020[language])
@@ -61,6 +63,8 @@ def rom_fixture():
                   0x2779D5: b'\x00', 0x2779F2: b'\xfe',
                   0xA438F0: bytes(1), 0xA43FBC: bytes(1), 0x415D48: bytes(3), 0x415D50: bytes(1), 0x415D60: bytes(2),
                   0x415D78: bytes(1), 0x415D8C: bytes(2), 0x1F138D4: bytes(1), 0x4160FC: bytes(3), 0x416104: bytes(3)}.get(offset, ES013_PREFIXES.get(offset, ES011_PREFIXES.get(offset, b'\xaa')))
+        if 'prefix_hex' in entry:
+            prefix = bytes.fromhex(entry['prefix_hex'])
         rom[offset - len(prefix):offset + len(raw)] = prefix + raw
         for pointer in entry['pointer_offsets']:
             p = int(pointer, 16)
@@ -86,7 +90,7 @@ def rom_fixture():
 
 def test_real_preimages_resolve_all_contract_keys():
     aliases = TextAliases.load(CONTRACT, rom_fixture())
-    assert len(aliases.entries) == 135
+    assert len(aliases.entries) == 141
     assert aliases.entries[0xA438EF]['live_offset'] == 0xA438F0
     assert aliases.entries[0xA43FBB]['live_offset'] == 0xA43FBC
     assert aliases.entries[0x24F3C1]['live_offset'] == 0x24F3C4

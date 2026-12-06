@@ -2293,7 +2293,121 @@
         "font": "normal"
       }
     },
-    {"contract_offset": "0x00A438EF", "live_offset": "0x00A438F0", "prefix_hex": "00", "english_raw_hex": "cdd9e800c0e0d5dbff", "pointer_offsets": ["0x009A51C8"], "spanish_offset": "0x00A438F0", "spanish_raw_hex": "cdd9e800c0e0d5dbff"}
+    {"contract_offset": "0x00A438EF", "live_offset": "0x00A438F0", "prefix_hex": "00", "english_raw_hex": "cdd9e800c0e0d5dbff", "pointer_offsets": ["0x009A51C8"], "spanish_offset": "0x00A438F0", "spanish_raw_hex": "cdd9e800c0e0d5dbff"},
+    {
+      "contract_offset": "0x01F5DB0E",
+      "live_offset": "0x01F5DB10",
+      "prefix_hex": "c046",
+      "english_raw_hex": "cce3e9e8d900a2a5ff",
+      "pointer_offsets": [
+        "0x01E61460",
+        "0x01E93B4C",
+        "0x01EAFC34",
+        "0x01EAFC44"
+      ],
+      "spanish_offset": "0x01F5DB10",
+      "spanish_raw_hex": "cce9e8d500a2a5ff",
+      "layout": {
+        "font": "normal",
+        "max_width": 192,
+        "max_lines": 1
+      }
+    },
+    {
+      "contract_offset": "0x01F5E251",
+      "live_offset": "0x01F5E254",
+      "prefix_hex": "00c046",
+      "english_raw_hex": "cce3e9e8d900a2a6ff",
+      "pointer_offsets": [
+        "0x01E93B7C",
+        "0x01EAFCD4"
+      ],
+      "spanish_offset": "0x01F5E254",
+      "spanish_raw_hex": "cce9e8d500a2a6ff",
+      "layout": {
+        "font": "normal",
+        "max_width": 192,
+        "max_lines": 1
+      }
+    },
+    {
+      "contract_offset": "0x01F5E531",
+      "live_offset": "0x01F5E534",
+      "prefix_hex": "00c046",
+      "english_raw_hex": "cce3e9e8d900a2a7ff",
+      "pointer_offsets": [
+        "0x01E61490",
+        "0x01E93B8C",
+        "0x01E93B9C",
+        "0x01EAFCE4",
+        "0x01EAFCF4"
+      ],
+      "spanish_offset": "0x01F5E534",
+      "spanish_raw_hex": "cce9e8d500a2a7ff",
+      "layout": {
+        "font": "normal",
+        "max_width": 192,
+        "max_lines": 1
+      }
+    },
+    {
+      "contract_offset": "0x01F5F052",
+      "live_offset": "0x01F5F054",
+      "prefix_hex": "c046",
+      "english_raw_hex": "cce3e9e8d900a2a8ff",
+      "pointer_offsets": [
+        "0x01E614A0",
+        "0x01E93BAC",
+        "0x01EAFD54",
+        "0x01EAFD64"
+      ],
+      "spanish_offset": "0x01F5F054",
+      "spanish_raw_hex": "cce9e8d500a2a8ff",
+      "layout": {
+        "font": "normal",
+        "max_width": 180,
+        "max_lines": 1
+      }
+    },
+    {
+      "contract_offset": "0x01F5FE97",
+      "live_offset": "0x01F5FE98",
+      "prefix_hex": "00",
+      "english_raw_hex": "cce3e9e8d900a2a9ff",
+      "pointer_offsets": [
+        "0x01E614D0",
+        "0x01E93BBC",
+        "0x01EAFDC4",
+        "0x01EAFDD4",
+        "0x01EAFDE4"
+      ],
+      "spanish_offset": "0x01F5FE98",
+      "spanish_raw_hex": "cce9e8d500a2a9ff",
+      "layout": {
+        "font": "normal",
+        "max_width": 180,
+        "max_lines": 1
+      }
+    },
+    {
+      "contract_offset": "0x01F61ABA",
+      "live_offset": "0x01F61ABC",
+      "prefix_hex": "c046",
+      "english_raw_hex": "cce3e9e8d900a3ff",
+      "pointer_offsets": [
+        "0x01E939FC",
+        "0x01EAF924",
+        "0x01EAF934",
+        "0x01FB3FC4"
+      ],
+      "spanish_offset": "0x01F61ABC",
+      "spanish_raw_hex": "cce9e8d500a3ff",
+      "layout": {
+        "font": "normal",
+        "max_width": 104,
+        "max_lines": 1
+      }
+    }
   ],
   "fonts": {
     "small": {
