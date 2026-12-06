@@ -426,7 +426,7 @@ def apply_patches(config, out_rom: Path, translation_json: Path | None = None,
             if original != working:
                 Path(str(out_rom) + ".bak").write_bytes(original)
                 out_rom.write_bytes(working)
-            print(f"ES-029 : {stats}")
+            print(f"Routes ES différées : {stats}")
 
 
 def _apply_patches(config, out_rom: Path, translation_json: Path | None, build_number: int) -> None:

@@ -1,4 +1,4 @@
-"""Isole les routes ES-029 du placement des textes déjà livrés."""
+"""Isole les routes ES différées du placement des textes déjà livrés."""
 from __future__ import annotations
 
 import json
@@ -20,7 +20,13 @@ def generic_inputs(config, path: Path | None, root: Path):
         yield config, path, []
         return
     payload = json.loads(path.read_text(encoding='utf-8'))
-    deferred = [row for row in payload['translations'] if row.get('es029_deferred')]
+    generic_rows = []
+    deferred = []
+    for row in payload['translations']:
+        if row.get('es029_deferred') or row.get('es052_deferred'):
+            deferred.append(row)
+        else:
+            generic_rows.append(row)
     if not deferred:
         yield config, path, []
         return
@@ -29,7 +35,7 @@ def generic_inputs(config, path: Path | None, root: Path):
         generic = Path(tmp) / 'generic.json'
         combined = Path(tmp) / 'es-maint' / 'combined_es-maint.txt'
         combined.parent.mkdir()
-        payload['translations'] = [row for row in payload['translations'] if not row.get('es029_deferred')]
+        payload['translations'] = generic_rows
         payload['total_translations'] = len(payload['translations'])
         generic.write_text(json.dumps(payload, ensure_ascii=False), encoding='utf-8')
         with config.combined_path(root).open(encoding='utf-8') as source, combined.open('w', encoding='utf-8') as target:
@@ -49,7 +55,7 @@ class DeferredES029Patch(StructuredTextPatch):
             offset = row['offset']
             raw = bytes.fromhex(row['english_raw_bytes'])
             if rom[offset:offset + len(raw)] != raw:
-                raise ValueError(f'{offset:#x}: cellule ES-029 modifiée avant livraison')
+                raise ValueError(f'{offset:#x}: cellule différée modifiée avant livraison')
             normalized = ItemDescriptionRoutes.normalize(row)
             encoded = TextEncoder.encode_pokemon(
                 normalized['translation'], skip_aliases=SPANISH_GLYPH_CHARS, strict=True
@@ -57,7 +63,7 @@ class DeferredES029Patch(StructuredTextPatch):
             for ref in row['pointer_offsets']:
                 target = int.from_bytes(rom[ref:ref + 4], 'little') - ROM_BASE
                 if target != offset and (target < 0 or rom[target:target + len(encoded)] != encoded):
-                    raise ValueError(f'{ref:#x}: lecteur ES-029 modifié avant livraison')
+                    raise ValueError(f'{ref:#x}: lecteur différé modifié avant livraison')
             self._entries.append((offset, row['pointer_offsets'], encoded))
 
     def entries(self) -> list[tuple[int, list[int], bytes]]:

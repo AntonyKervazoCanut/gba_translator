@@ -49,6 +49,11 @@ class ItemDescriptionRoutes:
                     or not wave + 16 <= site <= wave + 16 + size - 4
                     or wave + 16 + size > len(english_rom)):
                 raise ValueError(f'0x{site:08X}: invalid PCM range')
+            if 'header_hex' in match:
+                if english_rom[wave:wave + 16].hex() != match['header_hex']:
+                    raise ValueError(f'0x{wave:08X}: en-tête PCM différent')
+                for start, end in ((wave, wave + 16 + size), (instrument, instrument + 4)):
+                    guards.append({'offset': hex(start), 'hex': english_rom[start:end].hex()})
             guard = {'offset': match['site'], 'hex': (0x08000000 + key).to_bytes(4, 'little').hex()}
             ItemDescriptionRoutes.verify_guards(english_rom, [guard])
             guards.append(guard)
@@ -59,6 +64,10 @@ class ItemDescriptionRoutes:
     def load(cls, path: Path, source: bytes) -> ItemDescriptionRoutes:
         """Valide préimages, exhaustivité des pointeurs et consommateurs gItems."""
         data = json.loads(path.read_text(encoding='utf-8'))
+        return cls._load(data, source)
+
+    @classmethod
+    def _load(cls, data: dict, source: bytes) -> ItemDescriptionRoutes:
         if data.get('version') != 1 or not isinstance(data.get('entries'), list):
             raise ValueError('Invalid item description routes')
         pcm_guards = []
@@ -247,7 +256,9 @@ class SystemTextRoutes(ItemDescriptionRoutes):
         data = json.loads(path.read_text(encoding='utf-8'))
         if data.get('source_sha256') and hashlib.sha256(source).hexdigest() != data['source_sha256']:
             raise ValueError('empreinte de la ROM source différente')
-        routes = super().load(path, source)
+        if data.get('es052_pcm_routes'):
+            cls._add_es052_routes(data)
+        routes = cls._load(data, source)
         fonts = data.get('engine_fonts', {})
         guards = list(fonts.values()) + data.get('engine_guards', [])
         cls.verify_guards(source, guards)
@@ -262,6 +273,29 @@ class SystemTextRoutes(ItemDescriptionRoutes):
                 # du moteur et l'interpréteur gère les changements de police.
                 layout['glyph_widths_hex'] = fonts[str(layout['initial_font'])]['hex']
         return routes
+
+    @staticmethod
+    def _add_es052_routes(data: dict) -> None:
+        """Réutilise les preuves PT-80 uniquement pour les collisions de F-902."""
+        audit = Path(__file__).resolve().parents[2] / 'languages/pt/data/pt80_audit.json'
+        wanted = {0x01F7DCC1, 0x01F7E9EC, 0x01F7EDE8, 0x01F7F400}
+        found = set()
+        for row in json.loads(audit.read_text(encoding='utf-8'))['entries']:
+            offset = int(row['offset'], 16)
+            if offset not in wanted:
+                continue
+            pcm, = row['pcm_matches']
+            found.add(offset)
+            data['entries'].append({
+                'offset': row['offset'], 'lot': 'ES-052', 'source_hex': row['source_hex'],
+                'pointer_offsets': row['references'], 'es052_deferred': True,
+                'pcm_matches': [{'site': hex(pcm['site']), 'wave': hex(pcm['wave_base']),
+                                 'instrument_pointer': hex(pcm['instrument_pointer']),
+                                 'header_hex': pcm['header_hex']}],
+                'force_relocation': True, 'preserve_control_flow': True,
+            })
+        if found != wanted:
+            raise ValueError('Preuves PCM ES-052 incomplètes')
 
     @staticmethod
     def validate_consumers(entry: dict, source: bytes) -> None:
@@ -280,7 +314,7 @@ class SystemTextRoutes(ItemDescriptionRoutes):
             metadata = {'category': 'description', 'strict_encoded_layout': True, 'layout': entry['layout']}
         if entry and 'trainerbattle_0a' in entry:
             metadata['trainerbattle_0a'] = entry['trainerbattle_0a']
-        for field in ('force_relocation', 'preserve_control_flow', 'es029_deferred'):
+        for field in ('force_relocation', 'preserve_control_flow', 'es029_deferred', 'es052_deferred'):
             if entry and field in entry:
                 if not isinstance(entry[field], bool):
                     raise ValueError(f'{field}: opt-in booléen requis')
