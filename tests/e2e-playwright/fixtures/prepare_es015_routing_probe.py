@@ -39,7 +39,7 @@ def prepare(destination: Path, report_path: Path, all_records: bool = False, lot
     for index, row in enumerate(records):
         for pointer in row['pointers']:
             observations.append(f'''do
- local target=read32({0x8000000+pointer})
+ local target=read32({0x8000000+pointer})+{row.get('displacement', 0)}
  local raw=''
  for j=0,{len(bytes.fromhex(row['expected_hex']))-1} do
   raw=raw..string.format('%02x',emu:read8(target+j))
@@ -48,9 +48,16 @@ def prepare(destination: Path, report_path: Path, all_records: bool = False, lot
 end''')
     cases = []
     for index, row in enumerate(aliases):
+        reference = 0x8000000 + row['pointers'][0]
+        # Le moteur d'impression attend un champ pointeur. Pour une cellule
+        # indexée, reproduire l'addition du lecteur dans un champ RAM temporaire.
+        set_reference = f'emu:write32(0x202f000,{reference})'
+        if row.get('displacement', 0):
+            set_reference = (f'emu:write32(0x202f010,read32({reference})+{row["displacement"]})\n'
+                             '  emu:write32(0x202f000,0x202f010)')
         cases.append(f'''
  if frames=={300+index*60} then
-  emu:write32(0x202f000,{0x8000000+row['pointers'][0]})
+  {set_reference}
   emu:write32(0x202f004,{row.get('font_id', 2)})
   emu:write32(0x202f008,{int(row.get('buffer_fixture', False))})
   emu:write32(0x202e000,0)

@@ -839,6 +839,10 @@ def main() -> int:
         routes.verify(out_rom.read_bytes(), translation_json,
                       _load_module(APPLY_COMBINED_SCRIPT)._load_combined(config.combined_path(REPO_ROOT))[0])
 
+    if config.code == "es-maint":
+        from src.core.es032_routes import finalize
+        finalize(out_rom, ENGLISH_ROM, config.combined_path(REPO_ROOT))
+
     print("\n" + "=" * 70)
     print(f"✓ {config.name} ROM built: {out_rom.relative_to(REPO_ROOT)}")
     print("=" * 70)

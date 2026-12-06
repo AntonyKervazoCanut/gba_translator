@@ -22,7 +22,8 @@ def test_dedicated_exclusions_do_not_leak_between_languages(module, french_scope
         french_scope if language == 'fr' else frozenset())
 
     if language == 'es-maint':
-        expected = frozenset(range(0xA36398, 0xA3770D))
+        from src.core.es032_routes import RESERVED_KEYS
+        expected = frozenset(range(0xA36398, 0xA3770D)) | RESERVED_KEYS
 
     actual = module._dedicated_offsets_for_combined(path)
 
