@@ -32,3 +32,30 @@ def test_releve_es028_reconstruit_la_reference_manquante():
     assert entry["offset"] == "0x00A439B0"
     assert entry["en_rom"] == {"texte": "Water", "hex": "d1d5e8d9e6ff"}
     assert entry["correspondances_es"][0]["rom"] == {"texte": "Agua", "hex": "bbdbe9d5ff"}
+
+
+def test_traitement_es028_couvre_le_lot_et_protege_les_textes():
+    import csv
+
+    import yaml
+
+    from scripts.audit_translation_coverage import parse_combined
+
+    languages = DOCS.parents[2] / "languages" / "es-maint"
+    combined = parse_combined(languages / "combined_es-maint.txt")
+    protection = yaml.safe_load((languages / "protected_entries.yaml").read_text())
+    protected = {int(entry["offset"], 16): entry["expected"] for entry in protection["entries"]}
+    lots = json.loads((DOCS / "lots.json").read_text())
+    lot = next(item for item in lots if item["id"] == "ES-028")
+
+    with (DOCS / "028_TRAITEMENT.csv").open(newline="") as handle:
+        rows = list(csv.DictReader(handle))
+
+    assert [row["offset"] for row in rows] == lot["offsets"]
+    for row in rows:
+        key = int(row["offset"], 16)
+        if key == 0xA43BC5:
+            assert row["decision"] == "exclu sans lecteur"
+            assert key not in combined and key not in protected
+        else:
+            assert row["es_maint"] == combined[key] == protected[key]
