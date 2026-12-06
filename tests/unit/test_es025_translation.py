@@ -11,6 +11,7 @@ from scripts.audit_es016_preparation import snapshot
 from scripts.audit_translation_coverage import parse_combined
 from src.core.dialogue_linewrap import line_width
 from src.core.engine_text_layout import EngineTextLayout
+from src.core.es_maint_ability_cells import FONT_WIDTHS, NAME_BUDGET_PX, STRIDE
 from src.core.text_codec import SPANISH_GLYPH_CHARS, TextEncoder
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -32,12 +33,11 @@ def test_es025_covers_the_exact_contract_once():
     lot = next(x for x in json.loads((ROOT / 'docs/analysis/es/lots.json').read_text()) if x['id'] == 'ES-025')
     assert [e['offset'] for e in report['entries']] == lot['offsets']
     assert len(set(lot['offsets'])) == 393
-    assert report['counts'] == {'traduit': 301, 'importe': 3, 'en_attente_prerequis': 87,
-                                'refuse_budget': 1, 'conserve_sans_consommateur': 1}
+    assert report['counts'] == {'traduit': 319, 'importe': 67, 'refuse_tampon': 4,
+                                'refuse_budget': 1, 'conserve_sans_consommateur': 1,
+                                'conserve_nom_officiel': 1}
     assert all(e['justification'] for e in report['entries'])
-    pending = [e for e in report['entries'] if e['decision'] == 'en_attente_prerequis']
-    assert all(e['prerequis'] == 'F-1057' for e in pending)
-    assert sum('ability_id' in e for e in pending) == 82
+    assert sum('ability_id' in e for e in report['entries']) == 82
 
 
 def test_es025_combined_protection_bytes_commands_and_budgets():
@@ -46,6 +46,8 @@ def test_es025_combined_protection_bytes_commands_and_budgets():
         (ROOT / 'languages/es-maint/protected_entries.yaml').read_text())['entries']}
     routes = _routes()
     fonts = json.loads(SYSTEM.read_text())['engine_fonts']
+    source_rom = (ROOT / 'input/roms/englishrom.gba').read_bytes()
+    glyph_widths = source_rom[FONT_WIDTHS:FONT_WIDTHS + 256]
     delivered = 0
     for entry in _report()['entries']:
         key = int(entry['offset'], 16)
@@ -66,6 +68,15 @@ def test_es025_combined_protection_bytes_commands_and_budgets():
         assert [command['hex'] for command in encoded['commands']] == [
             command['hex'] for command in snapshot(source, 0)['commands']
         ], entry['offset']
+        if 'ability_id' in entry:
+            assert key not in routes
+            assert len(raw) <= STRIDE
+            assert all(byte < 0xF7 for byte in raw[:-1])
+            width = sum(glyph_widths[byte] for byte in raw[:-1])
+            assert [width] == entry['largeurs_px'] and width <= NAME_BUDGET_PX
+            if entry['decision'] == 'importe':
+                assert entry['texte'] in entry['es_communautaire']
+            continue
         layout = routes[key]['layout']
         assert entry['budget'] == {'max_lines': layout['max_lines'], 'max_width': layout['max_width']}
         if layout.get('engine_layout'):
@@ -78,7 +89,7 @@ def test_es025_combined_protection_bytes_commands_and_budgets():
         assert max(widths) <= layout['max_width'], entry['offset']
         if entry['decision'] == 'importe':
             assert entry['texte'] in [c.replace('<0x52>', '¡').replace('\\n', '\n') for c in entry['es_communautaire']]
-    assert delivered == 304
+    assert delivered == 386
 
 
 def test_es025_routes_cover_every_consumer_and_supersede_their_guards():
@@ -109,8 +120,6 @@ def test_es025_routes_cover_every_consumer_and_supersede_their_guards():
     assert 0xA3A6D6 not in guarded and 0x99F964 not in guarded
     # Occurrence non alignée de 0xA3BABD : écriture en place imposée par une garde.
     assert any(g['offset'] == '0x01B48710' for g in data['guards'])
-    guard = next(g for g in data['guards'] if g['offset'] == '0x00A3718A')
-    assert len(bytes.fromhex(guard['hex'])) == 83 * 17
 
 
 @pytest.mark.rom
@@ -130,8 +139,12 @@ def test_es025_values_reach_live_consumers_and_others_stay_intact():
                 assert final[ref:ref + 4] == source[ref:ref + 4]
             continue
         expected = bytes.fromhex(entry['encoded_hex'])
+        if 'ability_id' in entry:
+            assert final[key:key + STRIDE] == expected.ljust(STRIDE, b'\xff'), entry['offset']
         for ref in entry['references']:
             ref = int(ref, 16)
             target = int.from_bytes(final[ref:ref + 4], 'little') - 0x08000000
+            if 'ability_id' in entry:
+                assert target == key, (entry['offset'], hex(ref))
             assert final[target:target + len(expected)] == expected, (entry['offset'], hex(ref))
     assert final[0x1B48710:0x1B48730] == source[0x1B48710:0x1B48730]

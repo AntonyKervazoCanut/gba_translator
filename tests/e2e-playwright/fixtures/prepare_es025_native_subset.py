@@ -15,7 +15,7 @@ def main() -> None:
     treatment = json.loads((ROOT / 'docs/analysis/es/025_TRAITEMENT.json').read_text())
     native = []
     for entry in treatment['entries']:
-        if 'texte' not in entry:
+        if 'texte' not in entry or 'ability_id' in entry:
             continue
         raw = bytes.fromhex(entry['encoded_hex'])
         if set(raw[:-1]) & CONTROL or entry['texte'].count('\n') > 2:

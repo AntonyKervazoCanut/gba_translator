@@ -13,7 +13,7 @@ process.env.ES_NATIVE_OCR_WORDS ??= 'turbulencias,congelación,proyectil,Pokémo
 
 export default defineConfig({
   testDir: './specs',
-  testMatch: ['es012-translation.spec.ts', 'es025-summary.spec.ts'],
+  testMatch: ['es012-translation.spec.ts', 'es025-summary.spec.ts', 'es025-combat.spec.ts'],
   outputDir: path.join(os.tmpdir(), 'f875-playwright-results'),
   workers: 1,
   timeout: 600_000,

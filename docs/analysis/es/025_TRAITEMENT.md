@@ -7,17 +7,18 @@ régénéré par `scripts/audit_es025_treatment.py` depuis la ROM EN épinglée
 
 | Décision | Nombre |
 |---|---:|
-| Traduit / corrigé depuis l’EN vivant | 301 |
-| Import communautaire exact (relu) | 3 |
-| En attente du prérequis F-1057 (talents, tampons FD00/FD17/FD37) | 87 |
-| Refus de budget (texte EN conservé) | 1 |
+| Traduit ou corrigé depuis l’EN vivant | 319 |
+| Import communautaire exact, relu | 67 |
+| Nom officiel identique à l’EN | 1 |
+| Messages conservés, tampon sans borne prouvée | 4 |
+| Message conservé, refus de budget | 1 |
 | Conservé sans consommateur | 1 |
 | **Total** | **393** |
 
-Les 304 valeurs livrées sont ajoutées une seule fois à `combined_es-maint.txt` et
-protégées à l’identique dans `protected_entries.yaml` (même commit). Aucune ligne
-ancienne modifiée ; aucune écriture dans les combined ES référence/FR, le glossaire,
-`lots.json` ou l’inventaire.
+Les 386 valeurs livrées sont ajoutées une seule fois à `combined_es-maint.txt`
+et protégées à l’identique dans `protected_entries.yaml`. Le second commit
+rétablit les 304 valeurs et protections du commit initial perdues au rebase.
+Les protections, les rapports et les routes couvrent exactement ES-025.
 
 ## Surfaces réelles (depuis les octets consommateurs)
 
@@ -30,19 +31,24 @@ ancienne modifiée ; aucune écriture dans les combined ES référence/FR, le gl
   rogne à droite une ligne à 122 px dans mGBA (0xA387D7). Le plafond est ramené
   à **118 px** pour les descriptions du lot, avec 96 remises en page. FE explicites,
   aucun FA/FB.
-- **36 messages de combat** : 13 champs `setword gBattleStringLoader` (0x0203E020)
+- **37 messages de combat** : 14 champs `setword gBattleStringLoader` (0x0203E020)
   de scripts CFRU, 21 littéraux Thumb chargés par LDR (adresses du LDR consignées par
   entrée), 2 cellules de la table des chaînes `0x3FDF78`. Fenêtre de combat ES-022 :
   police 2, **222 px, deux lignes**, tampon expansé 300 octets, FD bornés
   (0F/10/13 et 11 : 23 o/134 px ; 14 : 31 o/186 px ; 16 : 17 o/95 px).
   FD11 (EFF_NAME_WITH_PREFIX) suit la même construction préfixe + surnom que 0F/10/13.
-- **82 noms de talents** : cellules de 17 octets de la table CFRU `0xA36398`.
+- **82 noms de talents** : cellules de 17 octets de la table CFRU `0xA36398`,
+  lue par ID à `0x9A9CA8`. Le pool `0x9A9BD0–0x9A9CA4` contient 37
+  littéraux du résolveur par espèce. Le patch ES-024/F-1057 écrit les 81 noms
+  livrés avec leur terminateur et leur bourrage FF. Le plafond de 16 octets
+  utiles et 91 px permet notamment « Tierra del Ocaso » en entier (16 octets,
+  90 px). « Punk Rock » reste aux octets d’origine car le nom es-ES est identique.
 - Aucune carte géographique n’est déduite des adresses : ces textes ne sont pas des
   scripts de carte.
 
 ## Acheminement (données de lot, sans code partagé)
 
-`languages/es-maint/system_texts.json` reçoit 304 routes `lot: ES-025` au format
+`languages/es-maint/system_texts.json` reçoit 305 routes `lot: ES-025` au format
 existant (ES-014 pour les descriptions, ES-022 pour le combat ; `force_relocation`
 et `preserve_control_flow` pour ce dernier). Chaque route liste **toutes** les
 occurrences de son pointeur (contrôle d’exhaustivité du chargeur).
@@ -67,7 +73,7 @@ occurrences de son pointeur (contrôle d’exhaustivité du chargeur).
   habilidad, Baya, Gema, Tabla, ROM (Drive), disco (memory), Campo de Hierba, Más/Menos,
   Insomnio, Pantalla de Luz, Reflejo, Cara de Hielo, gas reactivo (Neutralizing Gas),
   tipos Planta/Fuego/Agua/Volador.
-- Les trois imports (`0xA37751`, `0xA37765`, `0xA377E4`) sont identiques au candidat
+- Les trois imports hors noms de talents (`0xA37751`, `0xA37765`, `0xA377E4`) sont identiques au candidat
   communautaire après relecture ; les autres candidats sont retraduits : anglais
   résiduel (`couldn't get going`, `drowsing`, `shuddered`, `bounced`, `Ice Face`,
   `stat changes`…), corruptions (`granizng`, `contiw on regardless`, `El galizing Gas`),
@@ -80,29 +86,33 @@ occurrences de son pointeur (contrôle d’exhaustivité du chargeur).
   lignes de 222 px avec les bornes ES-022 (la ligne EN dépasse déjà) ; refus explicite
   comme 90EAA0 (ES-022), texte EN conservé, sans pagination inventée.
 
-## En attente : F-1057
+## Talents et tampons de combat
 
-- **82 talents** : les 45 cellules sans pointeur individuel sont ignorées par le
-  builder générique (vérifié par build sentinelle). Depuis ES-024, le patch
-  `ability_names.py` sait écrire les cellules, mais la garde `0xA3718A` protège
-  toujours les IDs 210–292 (borne FD18–FD1B de 15 octets et 86 px). F-1057 doit
-  requalifier cette garde et les budgets avant l’injection des noms ES-025.
-- **5 messages** à tampons non qualifiés : `0xA377BD` (FD37), `0xA37864` (FD00),
-  `0xA37A75`/`0xA37A95` (FD00), `0xA37AF7` (FD17).
-
-Ces 87 clés restent aux octets EN, sans route ni ligne combined ; elles seront
-traitées dans ce ticket après intégration de F-1057.
+- Les noms es-ES sont recoupés avec la [liste des talents de WikiDex](https://www.wikidex.net/wiki/Lista_de_habilidades)
+  et les usages du corpus, notamment « Bucle Aire ». Les alias propres à Unbound
+  gardent leur sens distinct, par exemple « Armadura de Miel » pour Honey Armor
+  et « Piel de Hielo » pour Icy Skin.
+- `0xA37AF7` utilise le contrat FD17 de F-1057. Les séquences FD17, FD14 et FB
+  sont conservées dans cet ordre. Les deux lignes mesurent 163 et 191 px après
+  expansion aux bornes, dans la fenêtre de 222 px.
+- F-1057 documente quatre refus de tampon. `0xA377BD` (FD37) attend une borne
+  couvrant les deux libellés de camp d’ES-031. `0xA37864` (FD00) exige de
+  qualifier les producteurs d’Alerta. `0xA37A75` et `0xA37A95` (FD00)
+  exigent un inventaire et une borne des valeurs de statut. Ces quatre
+  préimages restent en place, avec une décision individuelle dans le rapport.
 
 ## Validation
 
-- `make build-es-maint BUILD_NUMBER=0` réussi, avec lecture des 304 textes aux
-  353 référents vivants. Le témoin sans ES-025, reconstruit depuis la même base,
-  diffère sur 18 181 octets de textes ou référents du lot, 63 741 octets dans
-  les plages de remplissage et 4 611 octets sur 1 808 pointeurs déplacés dont
-  la chaîne cible reste identique octet pour octet. Aucun écart inexpliqué.
-- Les deux builds FR avec `BUILD_NUMBER=0` ont le même SHA-256
-  `62b33f97b537b9a7fd3e77958db8b18f3d4a2786a7ad23574ad6c0d2479e41a5`.
-- `tests/unit/test_es025_translation.py` (dont le test `rom`).
+- `make build-es-maint BUILD_NUMBER=0`. Le test ROM
+  `tests/unit/test_es025_translation.py` vérifie les 386 charges utiles,
+  dont 81 cellules fixes et 391 références, ainsi que les préimages conservées.
+  Le témoin sans ES-025, reconstruit avec les mêmes sources, classe les écarts
+  dans les cellules, charges et référents du lot, les plages de remplissage
+  et 2 285 pointeurs dont la charge utile reste identique octet pour octet.
+  Aucun écart inexpliqué.
+- Les deux builds FR avec `BUILD_NUMBER=0` utilisent les mêmes sources et
+  produisent le SHA-256
+  `97dacb5e2bd6a185d4a35768a90c0b5bd0992501b244540621b878f9a2695eef`.
 - Playwright headless, mGBA `QT_QPA_PLATFORM=offscreen`, sans sauvegarde en jeu :
   `es012-translation.spec.ts` avec `es025.config.ts` vérifie 101 fenêtres sans
   commande, via GetStringWidth (police 2), et l'impression de trois exemples lus
@@ -118,4 +128,7 @@ traitées dans ce ticket après intégration de F-1057.
   d'une copie de la ROM, reliée au texte attendu après vérification de son
   pointeur de description CFRU.
 
-Non vérifié : expansion dans un combat naturel.
+- `es025-combat.spec.ts` vérifie l’expansion FD0F, les deux largeurs et
+  l’encre sur les deux lignes, dans une mire RAM utilisant le moteur CFRU.
+
+Un combat naturel reste à vérifier.

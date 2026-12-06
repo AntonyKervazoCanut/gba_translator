@@ -3,9 +3,10 @@
  "ticket": "F-875",
  "prerequis": "F-1057",
  "counts": {
-  "en_attente_prerequis": 87,
-  "traduit": 301,
-  "importe": 3,
+  "importe": 67,
+  "traduit": 319,
+  "conserve_nom_officiel": 1,
+  "refuse_tampon": 4,
   "refuse_budget": 1,
   "conserve_sans_consommateur": 1
  },
@@ -26,12 +27,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 210,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 210). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Prestidigitador",
+   "encoded_hex": "cae6d9e7e8ddd8dddbdde8d5d8e3e6ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    79
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A3719B",
@@ -43,12 +57,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 211,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 211). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Cambio Táctico",
+   "encoded_hex": "bdd5e1d6dde300ce17d7e8ddd7e3ff",
+   "octets": 15,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    79
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A371AC",
@@ -60,12 +87,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 212,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 212). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Mar del Albor",
+   "encoded_hex": "c7d5e600d8d9e000bbe0d6e3e6ff",
+   "octets": 14,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    74
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A371BD",
@@ -77,12 +117,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 213,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 213). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Tierra del Ocaso",
+   "encoded_hex": "ceddd9e6e6d500d8d9e000c9d7d5e7e3ff",
+   "octets": 17,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    90
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A371CE",
@@ -94,12 +147,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 214,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 214). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Ráfaga Delta",
+   "encoded_hex": "cc17dad5dbd500bed9e0e8d5ff",
+   "octets": 13,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    69
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A371DF",
@@ -111,12 +177,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 215,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 215). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Monotema",
+   "encoded_hex": "c7e3e2e3e8d9e1d5ff",
+   "octets": 9,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    46
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A371F0",
@@ -128,12 +207,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 216,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 216). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Cólera",
+   "encoded_hex": "bd23e0d9e6d5ff",
+   "octets": 7,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    34
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37201",
@@ -145,12 +237,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 217,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 217). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Remoto",
+   "encoded_hex": "ccd9e1e3e8e3ff",
+   "octets": 7,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    35
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37212",
@@ -162,12 +267,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 218,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 218). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Voz Fluida",
+   "encoded_hex": "d0e3ee00c0e0e9ddd8d5ff",
+   "octets": 11,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    57
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37223",
@@ -179,12 +297,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 219,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 219). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Mano Rápida",
+   "encoded_hex": "c7d5e2e300cc17e4ddd8d5ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    63
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37234",
@@ -196,12 +327,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 220,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 220). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Revés",
+   "encoded_hex": "ccd9ea1be7ff",
+   "octets": 6,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    29
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37245",
@@ -213,12 +357,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 221,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 221). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Cuerpo Vívido",
+   "encoded_hex": "bde9d9e6e4e300d06feaddd8e3ff",
+   "octets": 14,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    75
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37256",
@@ -230,12 +387,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 222,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 222). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Gula",
+   "encoded_hex": "c1e9e0d5ff",
+   "octets": 5,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    23
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37267",
@@ -247,12 +417,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 223,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 223). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Recogemiel",
+   "encoded_hex": "ccd9d7e3dbd9e1ddd9e0ff",
+   "octets": 11,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    57
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37278",
@@ -264,12 +447,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 224,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 224). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Compiescolta",
+   "encoded_hex": "bde3e1e4ddd9e7d7e3e0e8d5ff",
+   "octets": 13,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    67
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37289",
@@ -281,12 +477,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 225,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 225). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Cosecha",
+   "encoded_hex": "bde3e7d9d7dcd5ff",
+   "octets": 8,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    41
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A3729A",
@@ -298,12 +507,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 226,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 226). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Telepatía",
+   "encoded_hex": "ced9e0d9e4d5e86fd5ff",
+   "octets": 10,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    52
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A372AB",
@@ -315,12 +537,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 227,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 227). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Ilusión",
+   "encoded_hex": "c3e0e9e7dd23e2ff",
+   "octets": 8,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    37
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A372BC",
@@ -332,12 +567,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 228,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 228). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Carrillo",
+   "encoded_hex": "bdd5e6e6dde0e0e3ff",
+   "octets": 9,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    42
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A372CD",
@@ -349,12 +597,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 229,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 229). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Simbiosis",
+   "encoded_hex": "cddde1d6dde3e7dde7ff",
+   "octets": 10,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    46
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A372DE",
@@ -366,12 +627,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 230,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 230). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Vigilante",
+   "encoded_hex": "d0dddbdde0d5e2e8d9ff",
+   "octets": 10,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    47
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A372EF",
@@ -383,12 +657,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 231,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 231). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Letargo Perenne",
+   "encoded_hex": "c6d9e8d5e6dbe300cad9e6d9e2e2d9ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    85
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37300",
@@ -400,12 +687,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 232,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 232). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Pareja de Baile",
+   "encoded_hex": "cad5e6d9ded500d8d900bcd5dde0d9ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    86
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37311",
@@ -417,12 +717,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 233,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 233). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Batería",
+   "encoded_hex": "bcd5e8d9e66fd5ff",
+   "octets": 8,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    40
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37322",
@@ -434,12 +747,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 234,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 234). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Receptor",
+   "encoded_hex": "ccd9d7d9e4e8e3e6ff",
+   "octets": 9,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    46
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37333",
@@ -451,12 +777,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 235,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 235). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Medicina Extraña",
+   "encoded_hex": "c7d9d8ddd7dde2d500bfece8e6d529d5ff",
+   "octets": 17,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    89
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37344",
@@ -468,12 +807,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 236,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 236). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Fuerza Cerebral",
+   "encoded_hex": "c0e9d9e6eed500bdd9e6d9d6e6d5e0ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    86
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37355",
@@ -485,12 +837,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 237,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 237). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Piel Eléctrica",
+   "encoded_hex": "caddd9e000bfe01bd7e8e6ddd7d5ff",
+   "octets": 15,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    76
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37366",
@@ -502,12 +867,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 238,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 238). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Espada Indómita",
+   "encoded_hex": "bfe7e4d5d8d500c3e2d823e1dde8d5ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    85
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37377",
@@ -519,12 +897,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 239,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 239). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Escudo Recio",
+   "encoded_hex": "bfe7d7e9d8e300ccd9d7dde3ff",
+   "octets": 13,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    69
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37388",
@@ -536,12 +927,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 240,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 240). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Recogebolas",
+   "encoded_hex": "ccd9d7e3dbd9d6e3e0d5e7ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    64
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37399",
@@ -553,12 +957,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 241,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 241). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Pelusa",
+   "encoded_hex": "cad9e0e9e7d5ff",
+   "octets": 7,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    34
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A373AA",
@@ -570,12 +987,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 242,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 242). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Coraza Reflejo",
+   "encoded_hex": "bde3e6d5eed500ccd9dae0d9dee3ff",
+   "octets": 15,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    81
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A373BB",
@@ -587,12 +1017,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 243,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 243). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Tragamisil",
+   "encoded_hex": "cee6d5dbd5e1dde7dde0ff",
+   "octets": 11,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    53
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A373CC",
@@ -604,12 +1047,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 244,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 244). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Acérrimo",
+   "encoded_hex": "bbd71be6e6dde1e3ff",
+   "octets": 9,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    44
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A373DD",
@@ -621,12 +1077,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 245,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 245). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Combustible",
+   "encoded_hex": "bde3e1d6e9e7e8ddd6e0d9ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    61
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A373EE",
@@ -638,12 +1107,13 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 246,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 246). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "conserve_nom_officiel",
+   "justification": "Punk Rock est le nom es-ES officiel ; la cellule EN est conservée."
   },
   {
    "offset": "0x00A373FF",
@@ -655,12 +1125,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 247,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 247). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Expulsarena",
+   "encoded_hex": "bfece4e9e0e7d5e6d9e2d5ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    62
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37410",
@@ -672,12 +1155,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 248,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 248). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Escama de Hielo",
+   "encoded_hex": "bfe7d7d5e1d500d8d900c2ddd9e0e3ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    86
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37421",
@@ -689,12 +1185,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 249,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 249). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Maduración",
+   "encoded_hex": "c7d5d8e9e6d5d7dd23e2ff",
+   "octets": 11,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    56
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37432",
@@ -706,12 +1215,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 250,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 250). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Cara de Hielo",
+   "encoded_hex": "bdd5e6d500d8d900c2ddd9e0e3ff",
+   "octets": 14,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    74
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37443",
@@ -723,12 +1245,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 251,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 251). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Fuente Energía",
+   "encoded_hex": "c0e9d9e2e8d900bfe2d9e6db6fd5ff",
+   "octets": 15,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    80
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37454",
@@ -740,12 +1275,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 252,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 252). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Mimetismo",
+   "encoded_hex": "c7dde1d9e8dde7e1e3ff",
+   "octets": 10,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    48
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37465",
@@ -757,12 +1305,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 253,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 253). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Antibarrera",
+   "encoded_hex": "bbe2e8ddd6d5e6e6d9e6d5ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    59
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37476",
@@ -774,12 +1335,25 @@
    ],
    "offset_map": [],
    "references": [],
-   "surfaces": [],
+   "surfaces": [
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8"
+   ],
    "occurrences_interieures": [],
    "ability_id": 254,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 254). Aucun pointeur individuel : le builder générique ignore la clé. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Velo Pastel",
+   "encoded_hex": "d0d9e0e300cad5e7e8d9e0ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    62
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37498",
@@ -800,13 +1374,26 @@
     "0x009A9C08"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9A6A"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9A6A",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 256,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 256). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Bucle Aire",
+   "encoded_hex": "bce9d7e0d900bbdde6d9ff",
+   "octets": 11,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    56
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A374A9",
@@ -827,13 +1414,26 @@
     "0x009A9C0C"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9A7C"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9A7C",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 257,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 257). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Espíritu Vital",
+   "encoded_hex": "bfe7e46fe6dde8e900d0dde8d5e0ff",
+   "octets": 15,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    75
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A374BA",
@@ -854,13 +1454,26 @@
     "0x009A9BD0"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A998A"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A998A",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 258,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 258). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Humo Blanco",
+   "encoded_hex": "c2e9e1e300bce0d5e2d7e3ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    64
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A374CB",
@@ -881,13 +1494,26 @@
     "0x009A9C10"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9A8E"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9A8E",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 259,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 259). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Energía Pura",
+   "encoded_hex": "bfe2d9e6db6fd500cae9e6d5ff",
+   "octets": 13,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    69
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A374DC",
@@ -908,13 +1534,26 @@
     "0x009A9C14"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9A9C"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9A9C",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 260,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 260). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Punta Acero",
+   "encoded_hex": "cae9e2e8d500bbd7d9e6e3ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    63
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A374ED",
@@ -935,13 +1574,26 @@
     "0x009A9BD8"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A99BC"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A99BC",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 261,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 261). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Roca Sólida",
+   "encoded_hex": "cce3d7d500cd23e0ddd8d5ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    63
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A374FE",
@@ -962,13 +1614,26 @@
     "0x009A9C24"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9AC0"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9AC0",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 262,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 262). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Turbollama",
+   "encoded_hex": "cee9e6d6e3e0e0d5e1d5ff",
+   "octets": 11,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    57
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A3750F",
@@ -989,13 +1654,26 @@
     "0x009A9C28"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9ACC"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9ACC",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 263,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 263). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Terravoltaje",
+   "encoded_hex": "ced9e6e6d5eae3e0e8d5ded9ff",
+   "octets": 13,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    68
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37520",
@@ -1016,13 +1694,26 @@
     "0x009A9C38"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9AE4"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9AE4",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 264,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 264). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Relincho Blanco",
+   "encoded_hex": "ccd9e0dde2d7dce300bce0d5e2d7e3ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    84
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37531",
@@ -1043,13 +1734,26 @@
     "0x009A9C48"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B08"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B08",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 265,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 265). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Líbero",
+   "encoded_hex": "c66fd6d9e6e3ff",
+   "octets": 7,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    35
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37542",
@@ -1070,13 +1774,26 @@
     "0x009A9C4C"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B16"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B16",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 266,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 266). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Rizos Rebeldes",
+   "encoded_hex": "ccddeee3e700ccd9d6d9e0d8d9e7ff",
+   "octets": 15,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    79
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37553",
@@ -1097,13 +1814,26 @@
     "0x009A9BF4"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9A1C"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9A1C",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 267,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 267). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Huida",
+   "encoded_hex": "c2e9ddd8d5ff",
+   "octets": 6,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    28
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37564",
@@ -1124,13 +1854,26 @@
     "0x009A9C60"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B4C"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B4C",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 268,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 268). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Regia Presencia",
+   "encoded_hex": "ccd9dbddd500cae6d9e7d9e2d7ddd5ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    83
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37575",
@@ -1151,13 +1894,26 @@
     "0x009A9C64"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B58"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B58",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 269,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 269). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Reacción Química",
+   "encoded_hex": "ccd9d5d7d7dd23e200cbe96fe1ddd7d5ff",
+   "octets": 17,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    91
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37586",
@@ -1178,13 +1934,26 @@
     "0x009A9C04"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9A64"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9A64",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 270,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 270). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Hélice Caudal",
+   "encoded_hex": "c21be0ddd7d900bdd5e9d8d5e0ff",
+   "octets": 14,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    74
+   ],
+   "justification": "Nom es-ES officiel du talent correspondant ; politique D-849."
   },
   {
    "offset": "0x00A37597",
@@ -1205,13 +1974,26 @@
     "0x009A9C18"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9AA6"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9AA6",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 271,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 271). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Nueve Vidas",
+   "encoded_hex": "c8e9d9ead900d0ddd8d5e7ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    63
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A375A8",
@@ -1232,13 +2014,26 @@
     "0x009A9C1C"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9AAE"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9AAE",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 272,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 272). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Cinta de Enfoque",
+   "encoded_hex": "bddde2e8d500d8d900bfe2dae3e5e9d9ff",
+   "octets": 17,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    90
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A375B9",
@@ -1259,13 +2054,26 @@
     "0x009A9C2C"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9AD0"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9AD0",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 273,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 273). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Evaporar",
+   "encoded_hex": "bfead5e4e3e6d5e6ff",
+   "octets": 9,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    46
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A375CA",
@@ -1286,13 +2094,26 @@
     "0x009A9BE8"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A99E2"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A99E2",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 274,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 274). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Relincho Ígneo",
+   "encoded_hex": "ccd9e0dde2d7dce3005adbe2d9e3ff",
+   "octets": 15,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    79
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A375DB",
@@ -1313,13 +2134,26 @@
     "0x009A9C34"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9ADA"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9ADA",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 275,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 275). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Relincho Voltio",
+   "encoded_hex": "ccd9e0dde2d7dce300d0e3e0e8dde3ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    82
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A375EC",
@@ -1340,13 +2174,26 @@
     "0x009A9BE4"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A99DA"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A99DA",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 276,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 276). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Orgullo",
+   "encoded_hex": "c9e6dbe9e0e0e3ff",
+   "octets": 8,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    39
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A375FD",
@@ -1367,13 +2214,26 @@
     "0x009A9C3C"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9AF2"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9AF2",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 277,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 277). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Multiojo",
+   "encoded_hex": "c7e9e0e8dde3dee3ff",
+   "octets": 9,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    44
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A3760E",
@@ -1394,13 +2254,26 @@
     "0x009A9C40"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9AF8"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9AF8",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 278,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 278). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Subterfugio",
+   "encoded_hex": "cde9d6e8d9e6dae9dbdde3ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    61
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A3761F",
@@ -1421,13 +2294,26 @@
     "0x009A9BFC"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9A46"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9A46",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 279,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 279). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Armadura de Miel",
+   "encoded_hex": "bbe6e1d5d8e9e6d500d8d900c7ddd9e0ff",
+   "octets": 17,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    91
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A37630",
@@ -1448,13 +2334,26 @@
     "0x009A9C50"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B1E"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B1E",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 280,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 280). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Lana Enredada",
+   "encoded_hex": "c6d5e2d500bfe2e6d9d8d5d8d5ff",
+   "octets": 14,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    75
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A37641",
@@ -1475,13 +2374,26 @@
     "0x009A9BEC"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9A02"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9A02",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 281,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 281). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Vínculo Mental",
+   "encoded_hex": "d06fe2d7e9e0e300c7d9e2e8d5e0ff",
+   "octets": 15,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    79
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A37652",
@@ -1502,13 +2414,26 @@
     "0x009A9C54"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B26"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B26",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 282,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 282). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Embestida Verde",
+   "encoded_hex": "bfe1d6d9e7e8ddd8d500d0d9e6d8d9ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    85
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A37663",
@@ -1529,13 +2454,26 @@
     "0x009A9C58"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B30"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B30",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 283,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 283). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Cola Escurridiza",
+   "encoded_hex": "bde3e0d500bfe7d7e9e6e6ddd8ddeed5ff",
+   "octets": 17,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    88
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A37674",
@@ -1556,13 +2494,26 @@
     "0x009A9C68"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B5E"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B5E",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 284,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 284). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Pico Taladro",
+   "encoded_hex": "caddd7e300ced5e0d5d8e6e3ff",
+   "octets": 13,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    68
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A37685",
@@ -1583,13 +2534,26 @@
     "0x009A9C6C"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B74"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B74",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 285,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 285). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Nube de Algodón",
+   "encoded_hex": "c8e9d6d900d8d900bbe0dbe3d823e2ff",
+   "octets": 16,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    88
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A37696",
@@ -1610,13 +2574,26 @@
     "0x009A9C70"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9B8C"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9B8C",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 286,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 286). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Bramido",
+   "encoded_hex": "bce6d5e1ddd8e3ff",
+   "octets": 8,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    39
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A376A7",
@@ -1637,13 +2614,26 @@
     "0x009A9C78"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9BA0"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9BA0",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 287,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 287). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Ondas Sonoras",
+   "encoded_hex": "c9e2d8d5e700cde3e2e3e6d5e7ff",
+   "octets": 14,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    73
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A376B8",
@@ -1664,13 +2654,26 @@
     "0x009A9C7C"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9BB0"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9BB0",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 288,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 288). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Piel de Hielo",
+   "encoded_hex": "caddd9e000d8d900c2ddd9e0e3ff",
+   "octets": 14,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    72
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A376C9",
@@ -1691,13 +2694,26 @@
     "0x009A9C80"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9BB8"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9BB8",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 289,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 289). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Escamas Polvosas",
+   "encoded_hex": "bfe7d7d5e1d5e700cae3e0eae3e7d5e7ff",
+   "octets": 17,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    91
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A376DA",
@@ -1718,13 +2734,26 @@
     "0x009A9C9C"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9C86"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9C86",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 290,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 290). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "traduit",
+   "texte": "Táctica Pinza",
+   "encoded_hex": "ce17d7e8ddd7d500cadde2eed5ff",
+   "octets": 14,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    72
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A376EB",
@@ -1745,13 +2774,26 @@
     "0x009A9BF8"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9A3E"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9A3E",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 291,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 291). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Escudo Facial",
+   "encoded_hex": "bfe7d7e9d8e300c0d5d7ddd5e0ff",
+   "octets": 14,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    74
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A376FC",
@@ -1772,13 +2814,26 @@
     "0x009A9CA4"
    ],
    "surfaces": [
-    "littéral Thumb chargé par LDR à 0x9A9C98"
+    "Table indexée des talents, lecteur Thumb 0x9A9CA8",
+    "littéral Thumb chargé par LDR à 0x9A9C98",
+    "Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4"
    ],
    "occurrences_interieures": [],
    "ability_id": 292,
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Cellule 17 octets de la table CFRU des talents (ID 292). Aussi lue par le littéral du résolveur d’alias. Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 la fige. Garde et borne FD18–FD1B (86 px) à requalifier par F-1057."
+   "decision": "importe",
+   "texte": "Rugido Real",
+   "encoded_hex": "cce9dbddd8e300ccd9d5e0ff",
+   "octets": 12,
+   "commandes_en": [],
+   "budget": {
+    "max_lines": 1,
+    "max_width": 91,
+    "cell_bytes": 17
+   },
+   "largeurs_px": [
+    63
+   ],
+   "justification": "Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849."
   },
   {
    "offset": "0x00A37734",
@@ -1997,9 +3052,8 @@
     "littéral Thumb chargé par LDR à 0x9A5CC0"
    ],
    "occurrences_interieures": [],
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Message de combat avec tampon non qualifié par EngineTextLayout (FD37) : borne octets/pixels à prouver par F-1057 avant traduction."
+   "decision": "refuse_tampon",
+   "justification": "FD37 : les deux expansions de camp relèvent du lot ES-031 ; leur borne ES reste ouverte. Refus de F-1057 ; préimage EN conservée."
   },
   {
    "offset": "0x00A377E4",
@@ -2218,9 +3272,8 @@
     "littéral Thumb chargé par LDR à 0x9A6630"
    ],
    "occurrences_interieures": [],
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Message de combat avec tampon non qualifié par EngineTextLayout (FD00) : borne octets/pixels à prouver par F-1057 avant traduction."
+   "decision": "refuse_tampon",
+   "justification": "FD00 : provenance du nom injecté par Alerta à prouver sur tous ses chemins. Refus de F-1057 ; préimage EN conservée."
   },
   {
    "offset": "0x00A3787F",
@@ -2733,9 +3786,8 @@
     "table des chaînes de combat 0x3FDF78, index 329"
    ],
    "occurrences_interieures": [],
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Message de combat avec tampon non qualifié par EngineTextLayout (FD00) : borne octets/pixels à prouver par F-1057 avant traduction."
+   "decision": "refuse_tampon",
+   "justification": "FD00 : les producteurs du libellé de statut et leurs valeurs ES restent à borner. Refus de F-1057 ; préimage EN conservée."
   },
   {
    "offset": "0x00A37A95",
@@ -2759,9 +3811,8 @@
     "script de combat CFRU : setword gBattleStringLoader (0x0203E020)"
    ],
    "occurrences_interieures": [],
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Message de combat avec tampon non qualifié par EngineTextLayout (FD00) : borne octets/pixels à prouver par F-1057 avant traduction."
+   "decision": "refuse_tampon",
+   "justification": "FD00 : les producteurs du libellé de statut et leurs valeurs ES restent à borner. Refus de F-1057 ; préimage EN conservée."
   },
   {
    "offset": "0x00A37AB5",
@@ -2903,9 +3954,25 @@
     "script de combat CFRU : setword gBattleStringLoader (0x0203E020)"
    ],
    "occurrences_interieures": [],
-   "decision": "en_attente_prerequis",
-   "prerequis": "F-1057",
-   "justification": "Message de combat avec tampon non qualifié par EngineTextLayout (FD17) : borne octets/pixels à prouver par F-1057 avant traduction."
+   "decision": "traduit",
+   "texte": "<0xFD><0x17> solo permite\n<0xFD><0x14>.<0xFB>",
+   "encoded_hex": "fd1700e7e3e0e300e4d9e6e1dde8d9fefd14adfbff",
+   "budget": {
+    "max_lines": 2,
+    "max_width": 222
+   },
+   "largeurs_px": [
+    163,
+    191,
+    0
+   ],
+   "octets": 21,
+   "commandes_en": [
+    "fd17",
+    "fd14",
+    "fb"
+   ],
+   "justification": "Traduction es-ES depuis la préimage EN vivante (D-849) ; candidat communautaire relu, non retenu (anglais résiduel, sens EN perdu, budget ou terminologie)."
   },
   {
    "offset": "0x00A37B16",

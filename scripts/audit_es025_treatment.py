@@ -10,18 +10,35 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from scripts.audit_translation_coverage import parse_combined  # noqa: E402
-from scripts.audit_es016_preparation import prepare  # noqa: E402
-from src.core.dialogue_linewrap import line_width  # noqa: E402
-from src.core.engine_text_layout import EngineTextLayout  # noqa: E402
-from src.core.text_codec import SPANISH_GLYPH_CHARS, TextEncoder  # noqa: E402
+from scripts.audit_es016_preparation import prepare
+from scripts.audit_translation_coverage import parse_combined
+from src.core.dialogue_linewrap import line_width
+from src.core.engine_text_layout import EngineTextLayout
+from src.core.es_maint_ability_cells import (
+    END,
+    FONT_WIDTHS,
+    NAME_BUDGET_PX,
+    STRIDE,
+    TABLE,
+)
+from src.core.text_codec import SPANISH_GLYPH_CHARS, TextEncoder
 
 LOT = 'ES-025'
-ABILITY_TABLE = (0xA36398, 17, 293)
 MOVE_TABLE = 0x99F190
 ITEM_FIELD, ITEM_STRIDE = 0x876214, 44
 TM_TABLE = 0x1A42B2A
-PENDING_BUFFERS = {0x00: 'FD00', 0x17: 'FD17', 0x37: 'FD37'}
+UNQUALIFIED_BUFFERS = {
+    0xA377BD: 'FD37 : les deux expansions de camp relèvent du lot ES-031 ; leur borne ES reste ouverte.',
+    0xA37864: 'FD00 : provenance du nom injecté par Alerta à prouver sur tous ses chemins.',
+    0xA37A75: 'FD00 : les producteurs du libellé de statut et leurs valeurs ES restent à borner.',
+    0xA37A95: 'FD00 : les producteurs du libellé de statut et leurs valeurs ES restent à borner.',
+}
+CUSTOM_NAMES = {
+    'Nine Lives', 'Focus Belt', 'Evaporate', 'Fiery Neigh', 'Shocking Neigh', 'Pride', 'Multieye',
+    'Subterfuge', 'Honey Armor', 'Tangling Wool', 'Brain Bond', 'Grass Dash', 'Slippery Tail',
+    'Drill Beak', 'Cotton Cloud', 'Bellow', 'Sound Waves', 'Icy Skin', 'Dusty Scales',
+    'Crabby Tactics', 'Face Shield', 'Royal Roar',
+}
 PREREQUISITE = 'F-1057'
 BUDGET_REFUSED = 0xA37BF0
 
@@ -50,12 +67,11 @@ def build(root: Path = ROOT) -> dict:
     routes = {int(e['offset'], 16): e for e in system['entries'] if e.get('lot') == LOT}
     fonts = system['engine_fonts']
     tm_moves = {int.from_bytes(source[TM_TABLE + 2 * n:TM_TABLE + 2 * n + 2], 'little') for n in range(128)}
-    base, stride, count = ABILITY_TABLE
+    ability_widths = source[FONT_WIDTHS:FONT_WIDTHS + 256]
     entries = []
     for row in prep['entries']:
         offset = int(row['offset'], 16)
         image = row['english_snapshot']
-        raw = bytes.fromhex(image['raw_hex'])
         refs = [int(r['offset'], 16) for r in row['direct_references']]
         candidates = [m['spanish_snapshot']['decoded_control_aware'] for m in row['offset_map_matches']
                       if m.get('spanish_snapshot')] or ([row['inventory']['es']] if row['inventory']['es'] else [])
@@ -68,23 +84,32 @@ def build(root: Path = ROOT) -> dict:
             'surfaces': sorted({_surface(source, r) for r in refs}),
             'occurrences_interieures': [x['offset'] for x in row['interior_references']],
         }
-        buffers = {raw[i + 1] for i in range(len(raw) - 1) if raw[i] == 0xFD}
-        if base <= offset < base + stride * count and (offset - base) % stride == 0:
-            entry['ability_id'] = (offset - base) // stride
-            entry['decision'] = 'en_attente_prerequis'
-            entry['prerequis'] = PREREQUISITE
-            entry['justification'] = (
-                f'Cellule 17 octets de la table CFRU des talents (ID {entry["ability_id"]}). '
-                + ('Aucun pointeur individuel : le builder générique ignore la clé. ' if not refs else
-                   'Aussi lue par le littéral du résolveur d’alias. ')
-                + 'Le patch ES-024 sait écrire la cellule, mais la garde des IDs 210–292 '
-                  'la fige. Garde et borne FD18–FD1B (86 px) à requalifier par ' + PREREQUISITE + '.')
-        elif buffers & PENDING_BUFFERS.keys():
-            names = ', '.join(PENDING_BUFFERS[b] for b in sorted(buffers & PENDING_BUFFERS.keys()))
-            entry['decision'] = 'en_attente_prerequis'
-            entry['prerequis'] = PREREQUISITE
-            entry['justification'] = (f'Message de combat avec tampon non qualifié par EngineTextLayout ({names}) : '
-                                      f'borne octets/pixels à prouver par {PREREQUISITE} avant traduction.')
+        if TABLE < offset < END and (offset - TABLE) % STRIDE == 0:
+            entry['ability_id'] = (offset - TABLE) // STRIDE
+            entry['surfaces'].insert(0, 'Table indexée des talents, lecteur Thumb 0x9A9CA8')
+            if refs:
+                entry['surfaces'].append('Alias par espèce, pool du résolveur 0x9A9BD0–0x9A9CA4')
+            if offset not in combined:
+                assert entry['en_vivant'] == 'Punk Rock'
+                entry['decision'] = 'conserve_nom_officiel'
+                entry['justification'] = 'Punk Rock est le nom es-ES officiel ; la cellule EN est conservée.'
+            else:
+                name = combined[offset]
+                encoded = TextEncoder.encode_pokemon(name, strict=True, skip_aliases=SPANISH_GLYPH_CHARS)
+                entry.update(
+                    decision='importe' if name in candidates else 'traduit',
+                    texte=name, encoded_hex=encoded.hex(), octets=len(encoded), commandes_en=[],
+                    budget={'max_lines': 1, 'max_width': NAME_BUDGET_PX, 'cell_bytes': STRIDE},
+                    largeurs_px=[sum(ability_widths[byte] for byte in encoded[:-1])],
+                )
+                entry['justification'] = (
+                    'Nom propre à Unbound, relu depuis le libellé vivant ; politique D-849.'
+                    if entry['en_vivant'] in CUSTOM_NAMES else
+                    'Nom es-ES officiel du talent correspondant ; politique D-849.'
+                )
+        elif offset in UNQUALIFIED_BUFFERS:
+            entry['decision'] = 'refuse_tampon'
+            entry['justification'] = UNQUALIFIED_BUFFERS[offset] + ' Refus de F-1057 ; préimage EN conservée.'
         elif offset == BUDGET_REFUSED:
             entry['decision'] = 'refuse_budget'
             entry['justification'] = (

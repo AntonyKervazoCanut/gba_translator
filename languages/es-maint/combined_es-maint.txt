@@ -5575,3 +5575,393 @@
 0x01ee0b56: Frente
 0x01ee0b5f: Continuar
 0x01ee0b68: Ahora no
+
+# ES-025 : descriptions de capacités et messages de combat.
+0x00a37734: ¡<0xFD><0x13>\nejerce su presión!
+0x00a37751: ¡<0xFD><0x13> rompe\nel molde!
+0x00a37765: ¡<0xFD><0x13> irradia\nun aura explosiva!
+0x00a37786: ¡<0xFD><0x13> irradia\nun aura llameante!
+0x00a377a6: ¡<0xFD><0x13> no\nconsigue arrancar!
+0x00a377e4: ¡<0xFD><0x13> irradia\nun aura oscura!
+0x00a37801: ¡<0xFD><0x13> irradia\nun aura feérica!
+0x00a3781f: ¡<0xFD><0x13> invirtió\nlas auras de los demás Pokémon!
+0x00a37846: ¡<0xFD><0x13> está\nen letargo!
+0x00a37856: ¡<0xFD><0x13>\nse estremeció!
+0x00a3787f: ¡<0xFD><0x13> cacheó a\n<0xFD><0x11> y encontró<0xFA>su <0xFD><0x16>!
+0x00a3789f: Está granizando.
+0x00a378ae: La niebla es densa…
+0x00a378bf: ¡Ha empezado a llover\ncon fuerza!
+0x00a378db: ¡La luz solar se ha vuelto\nextremadamente intensa!
+0x00a37900: ¡Unas misteriosas turbulencias\nprotegen a los Pokémon Volador!
+0x00a3793c: ¡Las misteriosas turbulencias\nhan debilitado el ataque!
+0x00a3796d: ¡Pero la intensa luz solar no\nha disminuido en absoluto!
+0x00a379a7: ¡Pero el fuerte aguacero\nno da tregua!
+0x00a379d3: ¡Pero las misteriosas turbulencias\nsiguen soplando!
+0x00a37a07: ¡Pero la feroz tormenta de arena\nno amaina!
+0x00a37a34: ¡<0xFD><0x13> se ha\nrecompuesto!
+0x00a37a4d: ¡<0xFD><0x13> potencia sus\nmovimientos de tipo Fuego!
+0x00a37ab5: ¡<0xFD><0x13> devolvió\n<0xFD><0x14>!
+0x00a37acd: ¡<0xFD><0x13> formó\nun banco!
+0x00a37ae1: ¡<0xFD><0x13> deshizo\nel banco!
+0x00a37b16: ¡Cara de Hielo recibió el daño\nen lugar de <0xFD><0x10>!
+0x00a37b37: ¡La Cara de Hielo de\n<0xFD><0x10> se rompió!
+0x00a37b50: ¡Todas las barreras del campo\nhan desaparecido!
+0x00a37b78: ¡Un gas reactivo inunda\nla zona!
+0x00a37b99: ¡El efecto del gas reactivo\nse ha disipado!
+0x00a37bc3: ¡<0xFD><0x10> perdió sus\ncambios de características!
+0x00a37be3: ¡<0xFD><0x0F> sufrió\ndaño!
+0x00a37c0a: ¡Pero <0xFD><0x10> evaporó\nel ataque!
+0x00a37c28: ¡<0xFD><0x13> evaporó\nla lluvia!
+0x00a37c40: ¡Pero <0xFD><0x13> evapora\nla lluvia!
+0x00a37c6f: Golpea con un puño\nhelado. Puede causar\ncongelación al rival.
+0x00a37cb9: Lanza un rayo de\nhielo. Puede causar\ncongelación al rival.
+0x00a37d02: Ventisca que puede\ncausar congelación\na los rivales.
+0x00a37d4f: Fuerza su cuerpo a\ncrecer y sube su\nAtaque y At. Esp.
+0x00a37d98: Lanza tres\nrayos a la vez.\nPuede paralizar,\nquemar o causar\ncongelación al rival.
+0x00a37de4: Lanza nieve en polvo\na los rivales. Puede\ncausarles\ncongelación.
+0x00a37e33: Ataque que libera al\nusuario de trampas y\nobstáculos. También\nsube su Velocidad.
+0x00a37e7c: Aúlla para animar a\nsu equipo y subir el\nAtaque de todos.
+0x00a37ec4: Absorbe la mitad del\ndaño causado para\nrecuperar PS.
+0x00a37f07: Corta al rival con\nuna hoja de aire.\nPuede hacerlo\nretroceder.
+0x00a37f4d: Embestida tan rápida\nque es casi invisible.\nSiempre golpea\nprimero.
+0x00a37f8d: Ataca con la cola\ncomo si fuera una\nola feroz en una\ntormenta.
+0x00a37fd7: Libera una onda de\nenergía de aura\ncontra el rival.\nNunca falla.
+0x00a38019: Gana potencia si el\nrival ya ha dañado\nal usuario.
+0x00a38061: Pliega las alas y\nembiste al rival. El\nusuario también\nrecibe daño.
+0x00a380ab: Crea una onda sónica\ndañina. Puede bajar\nla Def. Esp. del\nrival.
+0x00a380f4: Lanza un fuerte\npuñetazo. Siempre\ngolpea primero.
+0x00a38139: Descarga eléctrica.\nPuede subir el At.\nEsp. del usuario.
+0x00a38183: Lucha cuerpo a\ncuerpo. Baja la\nDefensa y la Def.\nEsp. del usuario.
+0x00a381cf: Ataque con alta\nprobabilidad de\ncrítico. Puede\nenvenenar al rival.
+0x00a38215: Libera un aura\nterrible. Puede hacer\nretroceder al rival.
+0x00a3825a: Libera una descarga\neléctrica\nque alcanza\na todos. Puede\nparalizar.
+0x00a382ad: Un ataque intenso que\ntambién baja\nmucho el\nAt. Esp. del usuario.
+0x00a382f2: Abre mucho la boca y\nataca con una\nonda de choque.
+0x00a3833e: Puñetazo que absorbe\nla mitad del daño\npara curar PS.
+0x00a38385: La tierra bajo el\nrival entra en\nerupción. Puede\nbajar su Def. Esp.
+0x00a383d5: Energía natural.\nPuede bajar la Def.\nEsp. del rival.
+0x00a38422: Desata su poder.\nPuede bajar la Def.\nEsp. del rival.
+0x00a38465: Ataca con una onda\nde choque. Puede\nparalizar al rival.
+0x00a384ad: Ataque muy potente.\nEl usuario descansa\nel turno siguiente.
+0x00a384f3: Enreda y derriba al\nrival. Más daño\ncuanto más pesa.
+0x00a38538: Lanza basura inmunda\nal rival. Puede\nenvenenarlo.
+0x00a3857a: Golpea con su pesado\npuño. También baja\nla Velocidad del\nusuario.
+0x00a385bb: Placaje\ntemerario con\nriesgo de su vida. El\nusuario también\nrecibe mucho daño.
+0x00a385ff: Lanza trozos\nde hielo\nque siempre golpean\nprimero.
+0x00a3863e: Golpea al rival con\nsu dura cabeza.\nPuede hacerlo\nretroceder.
+0x00a38686: Llamas escarlatas\nenvuelven a todos\nlos Pokémon en\ncombate. Pueden\ncausar quemaduras.
+0x00a386d1: Pega una bomba de\nacero al rival. Nunca\nfalla.
+0x00a38706: Ataca con una\nbola de barro.\nPuede bajar la\nPrecisión del rival.
+0x00a3874a: Piensa en\ncosas malas.\nSube mucho el At.\nEsp. del usuario.
+0x00a3878c: Corta al rival en el\nmomento oportuno.\nAlta probabilidad de\ncrítico.
+0x00a387d7: Ataca con un viento\nrepulsivo. Puede\nsubir todas las\ncaracterísticas del\nusuario.
+0x00a38821: Ataca con un rayo de\nluz que brilla como\npiedras preciosas.
+0x00a38864: Agita violentamente\nsus lianas o\ntentáculos para\nazotar al rival.
+0x00a388a6: Desgarra al rival con\nhojas psíquicas. Alta\nprobabilidad de\ncrítico.
+0x00a388f4: Embestida que puede\nconfundir. Sirve para\nescalar paredes.
+0x00a38941: Pule su cuerpo para\nsubir mucho su\nVelocidad.
+0x00a38978: Golpea al rival con\nuna gran roca. El\nusuario no podrá\nmoverse el turno\nsiguiente.
+0x00a389c2: Recupera hasta la\nmitad de los PS\nmáximos.
+0x00a38a0f: Dispara una ráfaga\nde semillas duras al\nrival.
+0x00a38a43: Garras de sombra.\nAlta probabilidad de\ncrítico.
+0x00a38a89: Extiende su sombra\npara atacar. Golpea\nprimero.
+0x00a38acf: Lanza una onda de\nvacío contra el\nrival. Golpea\nprimero.
+0x00a38b1a: Cruza las garras\ncomo unas tijeras\npara cortar al rival.
+0x00a38b60: Se concentra y\nembiste al rival.\nPuede hacerlo\nretroceder.
+0x00a38ba4: Intercambia objetos\ncon el rival más\nrápido de lo que el\nojo puede seguir.
+0x00a38bec: Gira su cuerpo como\nun taladro. Alta\nprobabilidad de\ncrítico.
+0x00a38c36: Pisotea a todos y\nbaja su Velocidad.
+0x00a38c87: Atrapa al rival en\nuna red eléctrica.\nTambién baja su\nVelocidad.
+0x00a38cd2: Se envuelve en\nllamas y ataca.\nSube su Velocidad.
+0x00a38d21: Sopla aire frío al\nrival. Siempre asesta\nun golpe crítico.
+0x00a38d6a: Golpea tras un gesto\nadorable.\nPuede hacer\nretroceder al rival.
+0x00a38dac: Se afila las garras\npara subir su Ataque\ny su Precisión.
+0x00a38dea: Un duro ataque que\nabsorbe la mitad del\ndaño causado para\nrecuperar PS.
+0x00a38e32: Se enrosca y sube su\nAtaque, su Defensa y\nsu Precisión.
+0x00a38e70: Atrapa al rival en un\nviento feroz. Puede\nconfundirlo.
+0x00a38eb1: Deja caer carámbanos\nsobre el rival. Puede\nhacerlo retroceder.
+0x00a38ef2: Se motiva para subir\nsu Ataque y su At.\nEsp.
+0x00a38f30: Danza mística que\nsube su At. Esp., su\nDef. Esp. y su\nVelocidad.
+0x00a38f75: Hojas afiladas rodean\nal rival. Pueden\nbajar su Precisión.
+0x00a38fb8: Ataca las piernas del\nrival y baja su\nVelocidad.
+0x00a38ff2: Ladra amenazante.\nBaja el At. Esp. del\nrival.
+0x00a3902f: Resiste mientras\nataca. Baja el At.\nEsp. del rival.
+0x00a39075: Aplasta al rival con\nsu cuerpo. Puede\nhacerlo retroceder.
+0x00a390be: Golpea al rival con\nfiereza. Siempre\nasesta un golpe\ncrítico.
+0x00a39106: Ácido que dobla su\npotencia si el rival\nestá envenenado.
+0x00a39155: Placaje eléctrico.\nEl usuario sufre\nalgo de daño.
+0x00a39198: Pincha con un brazo\nvenenoso. Puede\nenvenenar al rival.
+0x00a391e4: Escupe un fluido que\nderrite al\nrival. Baja\nmucho su Def. Esp.
+0x00a39232: Baila envuelto en\nllamas. Puede subir\nel At. Esp. del\nusuario.
+0x00a3927c: Lanza un barro\nespecial que anula\ntodos los cambios de\ncaracterísticas.
+0x00a392c2: Un ataque intenso que\ntambién baja\nmucho el\nAt. Esp. del usuario.
+0x00a39307: Piedras afiladas.\nAlta probabilidad de\ncrítico.
+0x00a39351: Si el usuario actúa\ndespués del rival, la\npotencia se duplica.
+0x00a3939a: Muerde al rival.\nPuede hacerlo\nretroceder o\nquemarlo.
+0x00a393e1: Muerde al rival.\nPuede hacerlo\nretroceder o\ncausarle congelación.
+0x00a3942d: Muerde al rival.\nPuede hacerlo\nretroceder o\nparalizarlo.
+0x00a3947a: Placaje ígneo que\npuede quemar al\nrival. El usuario\ntambién recibe algo\nde daño.
+0x00a394c9: Envuelve al rival en\nun fuego intenso que\nsiempre causa\nquemaduras.
+0x00a3950e: Causa el doble de\ndaño a un rival con\nun problema de\nestado.
+0x00a39557: Golpea al rival con\ndos golpes brutales\nen un turno.
+0x00a39592: Golpea dos veces\nseguidas con\nuna cola\nlarga, lianas u otras\npartes.
+0x00a395d6: Se protege con\nalgodón y sube\nmuchísimo su Defensa.
+0x00a3961d: Daño doble si el\nusuario no lleva\nningún objeto.
+0x00a39663: Ataca al rival con\nuna llamarada que\nestalla.
+0x00a39693: Tras atacar, se\ncambia por otro\nPokémon del equipo.
+0x00a396d3: Tras atacar, se\ncambia por otro\nPokémon del equipo.
+0x00a39713: Fuerza un cambio del\nrival. Si es salvaje,\nacaba el combate.
+0x00a3975d: Obliga al rival a\ncambiarse por un\naliado. Si\nes salvaje,\nacaba el combate.
+0x00a397a7: Libera un destello de\nenergía que daña y\nbaja la Precisión.
+0x00a397e7: Golpea al rival con\nsu duro cuerpo. El\nusuario también\nrecibe algo de daño.
+0x00a39830: Emite una onda\ncurativa que restaura\nhasta la mitad de los\nPS del objetivo.
+0x00a3987a: Energía luminosa.\nPuede bajar la Def.\nEsp. del rival.
+0x00a398c0: Muerde al rival y se\ncome su Baya\nsi lleva una.
+0x00a398ff: Picotea al rival y le\nquita su Baya si\nlleva una.
+0x00a39940: Sube mucho el\nAtaque, At. Esp. y\nVelocidad, pero baja\nla Defensa y la Def.\nEsp.
+0x00a3998b: Esparce una nube de\npolvo que obliga a\nlos rivales a atacar\nsolo al usuario.
+0x00a399d2: Causa el doble de\ndaño a un rival\ndormido, pero también\nlo despierta.
+0x00a39a1b: Corta al rival con\nconchas afiladas.\nPuede bajar su\nDefensa.
+0x00a39a60: Imita el último\nmovimiento usado.\nFalla si aún no se ha\nusado ninguno.
+0x00a39aa8: Anula por completo\nlos esfuerzos del\nrival por aumentar su\nEvasión.
+0x00a39aef: Golpea primero si el\nrival se dispone a\natacar.
+0x00a39b3c: Lanza agua hirviendo.\nPuede quemar al\nrival.
+0x00a39b78: Si los PS del rival\nestán a la mitad, el\ndaño se duplica.
+0x00a39bb9: Desata un viento\nfeérico y golpea con\nél al rival.
+0x00a39bf5: Mirada adorable que\nbaja el Ataque del\nrival. Siempre actúa\nprimero.
+0x00a39c3d: Zarandea al rival.\nPuede bajar su\nAtaque.
+0x00a39c81: Ataca con\nel poder de\nla luna. Puede bajar\nel At. Esp.\ndel rival.
+0x00a39ccd: Beso que absorbe más\nde la mitad del daño\nen PS.
+0x00a39d15: Daña a los rivales\ncon un potente\ndestello.
+0x00a39d55: Lanza un grito\nencantador que no se\npuede esquivar.
+0x00a39d8d: Rocas flotantes que\ndañan a los rivales\nque entran.
+0x00a39dd9: Esparce púas\nvenenosas alrededor\ndel equipo rival que\ndañan a los que\nentran en combate.
+0x00a39e24: El usuario se\ndebilita, pero cura\npor completo al\nPokémon que ocupe su\nlugar.
+0x00a39e67: El usuario se\ndebilita, pero cura\npor completo al\nPokémon que ocupe su\nlugar.
+0x00a39eaa: Levanta un viento\nafín que sube la\nVelocidad de todo el\nequipo durante\ncuatro turnos.
+0x00a39ef6: Emite una terrible\nonda sonora que\nalcanza a todo\nlo que le rodea.
+0x00a39f3a: Quema por completo\nal rival. Su Gema o\nBaya queda inútil.
+0x00a39f84: Planta una semilla\ninquietante en el\nrival que cambia su\nhabilidad a Insomnio.
+0x00a39fc8: Arroja ácido gástrico\nal rival y anula su\nhabilidad.
+0x00a3a006: El At. Esp., la Def.\nEsp. y la Velocidad\ndel usuario suben\nmucho en el segundo\nturno.
+0x00a3a04e: Un extraño\npoder sube\nla Defensa de todos\nlos Pokémon de tipo\nPlanta.
+0x00a3a097: Sube el Ataque y el\nAt. Esp. de todos los\nPokémon de tipo\nPlanta.
+0x00a3a0da: Gira sus engranajes\npara subir su Ataque\ny subir mucho su\nVelocidad.
+0x00a3a127: Teje una red\npegajosa alrededor\ndel equipo rival que\nfrena a los que\nentran.
+0x00a3a16f: Ataca con un poder\nacumulado que crece\ncon cada\ncaracterística\naumentada.
+0x00a3a1b6: Presiona sus puntos\nclave para subir\nmucho una de sus\ncaracterísticas.
+0x00a3a1fe: Cuanto más haya\nsubido el rival sus\ncaracterísticas,\nmayor es la potencia.
+0x00a3a243: Causa el doble de\ndaño si el rival ya\nha recibido\ndaño este turno.
+0x00a3a285: Placaje de una\namenaza devastadora.\nPuede hacer\nretroceder al\nobjetivo.
+0x00a3a2d3: Sume a todos los\nrivales en un mundo\nde oscuridad total\nque los duerme.
+0x00a3a31c: Un ataque\nque alcanza\na un objetivo\nprotegido y anula su\nprotección.
+0x00a3a364: Desaparece\ny ataca en\nel turno siguiente,\nincluso a rivales\nprotegidos.
+0x00a3a3b3: Desata una violenta\ntormenta de pétalos\nque alcanza a todo\nlo que le rodea.
+0x00a3a3f4: El objetivo pierde\nlas ganas de luchar.\nBaja su Ataque.
+0x00a3a430: Un ataque que\ndistorsiona el tiempo.\nEl usuario descansa\nel turno siguiente.
+0x00a3a474: Desgarra el espacio\na su alrededor. Alta\nprobabilidad de\ngolpe crítico.
+0x00a3a4be: Una vorágine\nde fuego\natrapa al objetivo\ndurante cuatro o\ncinco turnos.
+0x00a3a506: Lo arriesga todo y\ncausa un daño igual\na sus PS. Después se\ndebilita por el\nagotamiento.
+0x00a3a55c: Desaparece\ny ataca en\nel turno siguiente,\nincluso a rivales\nprotegidos.
+0x00a3a5ab: Ataca con sus\nmofletes\nelectrificados, que\nparalizan al\nobjetivo.
+0x00a3a5f3: Si un aliado se\ndebilitó en el turno\nanterior, este ataque\ncausa más daño.
+0x00a3a63c: Un ataque físico en\nel que el usuario\ncarga con todo el\ncuerpo contra el\nrival.
+0x00a3a682: Un ataque cuyo tipo\ndepende de la Tabla\nque lleve el usuario.
+0x00a3a6d6: Un ataque que puede\ncausar congelación al\nrival. Además, es muy\neficaz contra el tipo\nAgua.
+0x00a3a733: Extraña onda\npsíquica que\ncausa daño físico.
+0x00a3a77d: Ataca con una\ncanción. Otros pueden\nunirse a ella.
+0x00a3a7c2: Golpea al objetivo\ncon su dura cola de\ndos a cinco veces\nseguidas.
+0x00a3a821: Lanza dos engranajes\nde acero al\nobjetivo.\nGolpea dos veces\nseguidas.
+0x00a3a87d: El tipo y la potencia\ndependen de la Baya\ndel usuario.
+0x00a3a8c5: Un ataque que no se\nve afectado por los\ncambios de\ncaracterísticas del\nobjetivo.
+0x00a3a903: Lanza un proyectil.\nDerriba a los Pokémon\nque estén volando.
+0x00a3a955: Ataca desde un\nagujero\nhiperespacial,\nincluso a objetivos\nprotegidos.
+0x00a3a99e: Giro veloz. Más daño\ncuanto más lento es\nel usuario.
+0x00a3a9ee: Golpea al objetivo\ncon muchos brazos.\nAlcanza a rivales\nprotegidos y baja la\nDefensa del usuario.
+0x00a3aa49: Llama a sus\nsubordinados para\nque golpeen al rival.\nAlta probabilidad de\ncrítico.
+0x00a3aaa0: Llama a sus\nsubordinados para\nque lo protejan\ny sube su Defensa\ny su Def. Esp.
+0x00a3aafd: Pide ayuda a sus\nesbirros. Recupera\nhasta la mitad\nde sus PS máximos.
+0x00a3ab56: Si el rival es del\ngénero opuesto\nal del\nusuario, su At. Esp.\nbaja mucho.
+0x00a3abb2: Viento que barre\nobstáculos del rival\ny baja su Evasión.
+0x00a3ac0c: Ataca a los rivales\ncon innumerables\nrayos\nde luz de un azul\nintenso.
+0x00a3ac63: Ataca a los rivales\nmanifestando el poder\nde la tierra en hojas\nde piedra.
+0x00a3acbe: Usa su poder\npsíquico para\nintercambiar con el\nrival los cambios en\nDefensa y Def. Esp.
+0x00a3ad19: Envuelve al objetivo\nen vapor\nsobrecalentado.\nPuede quemarlo.
+0x00a3ad6b: Contraataca\ncon mucha\nmás fuerza al último\nrival que le causó\ndaño.
+0x00a3adc8: Se adelanta para\nintentar robar el\nmovimiento del rival\ny usarlo con más\npotencia.
+0x00a3ae26: Usa su poder\npsíquico\npara intercambiar con\nel rival los cambios\nen Ataque y At. Esp.
+0x00a3ae83: Usa su poder\npsíquico\npara intercambiar su\nAtaque y su Defensa.
+0x00a3aed7: Con su poder\npsíquico de\nsugestión, transfiere\nsus problemas de\nestado al objetivo.
+0x00a3af34: Retuerce al objetivo\ncon fuerza. Cuantos\nmás PS tenga, mayor\nes la potencia.
+0x00a3af8e: Se protege del daño\ny baja mucho el\nAtaque del rival\nsi lo toca.
+0x00a3afed: Una extraña onda\npsíquica ataca al\nobjetivo. Causa daño\nfísico.
+0x00a3b037: Se desprende\nde parte\nde su cuerpo para\naligerarse y subir\nmucho su Velocidad.
+0x00a3b090: Desata una tormenta\nde diamantes que\ndaña a los rivales.\nPuede subir la\nDefensa del usuario.
+0x00a3b0f3: Ola de lodo gigante\na su alrededor.\nPuede envenenar.
+0x00a3b14d: Choca contra el\nobjetivo. Cuanto\nmayor sea la\ndiferencia de peso,\nmayor es el daño.
+0x00a3b1a8: Con una extraña onda\nde choque, daña a\nlos Pokémon de su\nmismo tipo que lo\nrodean.
+0x00a3b1fd: Lanza una esfera\neléctrica. Cuanto más\nrápido sea el usuario\nrespecto al rival,\nmás daño causa.
+0x00a3b25a: Vuelve el poder del\nrival contra él. Usa\nel Ataque del rival.
+0x00a3b2a6: Baila con un ritmo\nextraño y hace que\nla habilidad del\nobjetivo pase a ser\nla suya.
+0x00a3b306: Lanza una ráfaga\noscura como la noche\nal objetivo. Puede\nbajar su Precisión.
+0x00a3b35d: Eco estridente. Si se\nusa cada turno, su\npotencia aumenta.
+0x00a3b3b1: Reúne la energía de\nla tierra y daña a\nlos rivales con su\npoder.
+0x00a3b408: Absorbe los PS del\nobjetivo. Recupera\nmás de la mitad del\ndaño causado.
+0x00a3b45d: Con poder psíquico,\nintercambia con el\nobjetivo los cambios\nde características.
+0x00a3b4a8: Aplasta al rival con\ngran fuerza. Cuantos\nmás PS tenga, mayor\nes la potencia.
+0x00a3b4fd: Corta con un cuerno\nlargo. Ignora los\ncambios de\ncaracterísticas del\nobjetivo.
+0x00a3b552: Cae con fuego sobre\nel rival. Cuanto más\npese el usuario que\nel rival, mayor es el\ndaño.
+0x00a3b5ae: Embiste con\nla cabeza\nusando su pelaje\nprotector. El usuario\nrecibe algo de daño.
+0x00a3b60a: Dispara un rayo de\nluz al rival. Su tipo\ndepende del ROM que\nlleve.
+0x00a3b663: Entona una canción\nantigua que ataca el\ncorazón de\nquienes la\noyen. Puede dormir.
+0x00a3b6c0: Corta con su largo\ncuerno. Su extraño\npoder causa daño\nfísico al rival.
+0x00a3b71d: Sopla un aire gélido\na los rivales. Baja\nsu Velocidad.
+0x00a3b779: Se rodea de mucha\nelectricidad y\nembiste al objetivo.\nPuede paralizarlo.
+0x00a3b7d7: Envuelve al rival en\nuna llama azul feroz\ny bella. Puede\nquemarlo.
+0x00a3b836: Ataque en dos turnos\ncon hielo cargado de\nelectricidad. Puede\nparalizar al rival.
+0x00a3b892: Ataque en dos turnos\nque envuelve\nal rival\nen un viento gélido.\nPuede quemarlo.
+0x00a3b8ef: Lanza la llama de su\nfrente. Baja la\nDefensa, la Def. Esp.\ny la Velocidad del\nusuario.
+0x00a3b94b: Hace caer una enorme\nllama. Causa más\ndaño si actúa tras un\nenorme rayo.
+0x00a3b9a7: Hace caer un rayo\ngigante. Causa más\ndaño si actúa tras\nuna enorme llama.
+0x00a3ba04: Si el usuario\ndebilita a un\nobjetivo con este\nmovimiento, su Ataque\nsube muchísimo.
+0x00a3ba60: Lanza un\nnoble rugido\nque intimida al\nobjetivo y baja su\nAtaque y su At. Esp.
+0x00a3babd: Cae del cielo a gran\nvelocidad. Baja la\nDefensa y la Def.\nEsp. del usuario.
+0x00a3bb24: Con una amenaza de\ndespedida, baja el\nAtaque y el At. Esp.\ndel rival y se\ncambia.
+0x00a3bb81: Invierte todos los\ncambios de\ncaracterísticas del\nobjetivo.
+0x00a3bbd9: Si el objetivo ya ha\nusado su movimiento\neste turno, anula el\nefecto de su\nhabilidad.
+0x00a3bc34: Ataca con una\ncháchara\nensordecedora que\nconfunde al objetivo.
+0x00a3bc91: Cuenta un secreto al\nrival, que pierde la\nconcentración. Baja\nsu At. Esp.
+0x00a3bce2: Lanza estrellas al\nrival de dos a cinco\nveces seguidas.\nSiempre golpea\nprimero.
+0x00a3bd35: Ataca con un aliento\nde fuego especial.\nTambién baja el At.\nEsp. del objetivo.
+0x00a3bd94: Protege al\nusuario de\nlos ataques y daña a\nquienes lo toquen.
+0x00a3bdef: Su cuerpo genera un\nimpulso que baja\nmucho el At.\nEsp. del rival.
+0x00a3be4d: Se contiene al atacar\ny deja al objetivo\ncon al menos 1 PS.
+0x00a3be9d: Infesta al rival de\ncuatro a cinco turnos\ny le impide huir.
+0x00a3bef9: Endurece sus puños\na golpes. Si acierta,\nsube su Ataque.
+0x00a3bf4a: También\nalcanza a los\nrivales que están en\nel aire y los derriba\nal suelo.
+0x00a3bfa0: Ataca con una onda\nque se arrastra por\nel suelo. Los\nafectados no pueden\nhuir.
+0x00a3bffd: Ataca a todo lo que\nle rodea. Recupera\nPS iguales a la mitad\ndel daño causado.
+0x00a3c052: Quema todo lo que le\nrodea con un infierno\nde llamas escarlata.\nPuede causar\nquemaduras.
+0x00a3c0ad: Emite una onda de\nchoque desde su\ncuerpo. Puede bajar\nmucho la Def. Esp.\ndel objetivo.
+0x00a3c10a: Choca contra el\nobjetivo a gran\nvelocidad. Siempre\ngolpea primero.
+0x00a3c157: Ataca y enreda al\nobjetivo con su\ncadena de ancla. El\nobjetivo no puede\nhuir.
+0x00a3c1b4: Con granizo, reduce\nlos daños físicos y\nespeciales 5 turnos.
+0x00a3c210: Protege al usuario\nde los ataques y\nenvenena a quienes lo\ntoquen.
+0x00a3c26b: Calienta su pico y\nataca. Tocarlo\nmientras se calienta\ncausa quemaduras.
+0x00a3c2b9: Agita su cuerpo con\nviolencia y daña a\ntodo a su alrededor.
+0x00a3c314: Arde por completo.\nTras usar este\nmovimiento, deja de\nser de tipo Fuego.
+0x00a3c36c: Frota sus escamas y\nataca con un gran\nestruendo. Baja la\nDefensa del usuario.
+0x00a3c3c6: Golpea al objetivo\ncon ambos brazos.\nIgnora sus cambios\nde características.
+0x00a3c41c: Usa su cuerpo\ncomo un\nmartillo para atacar\ny causar daño al\nobjetivo.
+0x00a3c46a: Azota al\nobjetivo con\nun látigo ardiente.\nTambién baja su\nDefensa.
+0x00a3c4c7: Aunque es muy\npotente, solo\nfunciona el primer\nturno que el usuario\nestá en combate.
+0x00a3c51f: Lanza un potente\nrayo. El retroceso\nbaja mucho el At.\nEsp. del usuario.
+0x00a3c57d: Restaura hasta la\nmitad de los PS\nmáximos del objetivo.\nRestaura más en\nCampo de Hierba.
+0x00a3c5db: Engrana sus piezas\npara subir el Ataque\ny el At. Esp. de\naliados con Más o\nMenos.
+0x00a3c640: Ataca con fiereza al\nobjetivo usando todo\nsu cuerpo.
+0x00a3c67c: Golpea con su pesado\npuño. También baja\nla Velocidad del\nusuario.
+0x00a3c6bd: Se concentra\nintensamente. El\nataque del turno\nsiguiente siempre es\nun golpe crítico.
+0x00a3c71c: Ataca al objetivo\nlanzándole hojas.
+0x00a3c750: Embiste al rival con\nun chorro de agua a\ntoda potencia. Puede\nbajar su Defensa.
+0x00a3c7ae: Se abalanza contra\nel rival y ataca con\ntoda su fuerza. Baja\nel Ataque del rival.
+0x00a3c80a: Emite un rayo\nsiniestro. Afecta al\nobjetivo sea cual\nsea su habilidad.
+0x00a3c863: Se envuelve en una\ngran energía y\nembiste al rival. Su\ntipo depende del\ndisco.
+0x00a3c8c0: Golpea al objetivo\ncon la fuerza de la\nnaturaleza. Reduce\nsus PS a la mitad.
+0x00a3c90e: Ataca al rival con\nuna bola de\npolen que\nexplota. Si es un\naliado, lo cura.
+0x00a3c96b: Presume de fuerza.\nCuanto más haya\nsubido sus\ncaracterísticas,\nmayor es la potencia.
+0x00a3c9c6: Dispara potentes\nláseres con el poder\nde un prisma. No\npodrá moverse el\nturno siguiente.
+0x00a3ca1f: Muerde al objetivo\ncon poder psíquico.\nDestruye Pantalla de\nLuz y Reflejo.
+0x00a3ca7c: Cura el problema de\nestado del objetivo.\nSi lo logra, también\nrecupera PS.
+0x00a3cad9: Ataca al objetivo\ncon un baile\nfrenético. El tipo\ndel usuario determina\nel del movimiento.
+0x00a3cb38: Ataca al rival con un\nhueso espiritual.\nPuede bajar su\nDefensa.
+0x00a3cb88: Prepara una coraza\ntrampa. Si recibe un\nataque físico, la\ntrampa explota.
+0x00a3cbe2: Recupera hasta la\nmitad de sus PS\nmáximos. Recupera\nmás durante una\ntormenta de arena.
+0x00a3cc31: Clava un cuerno\nafilado al objetivo.\nNunca falla.
+0x00a3cc78: Movimiento en dos\nturnos. Reúne luz y\ncarga una espada de\nenergía para atacar.
+0x00a3ccd7: Canta y emite\nburbujas. Cura a los\nPokémon con\nquemaduras.
+0x00a3cd26: Se oculta en la\nsombra del objetivo,\nle roba sus mejoras\nde características y\nataca.
+0x00a3cd80: Intercambia su\nVelocidad con la del\nobjetivo.
+
+# ES-025 : noms de talents et message FD17.
+0x00a3718a: Prestidigitador
+0x00a3719b: Cambio Táctico
+0x00a371ac: Mar del Albor
+0x00a371bd: Tierra del Ocaso
+0x00a371ce: Ráfaga Delta
+0x00a371df: Monotema
+0x00a371f0: Cólera
+0x00a37201: Remoto
+0x00a37212: Voz Fluida
+0x00a37223: Mano Rápida
+0x00a37234: Revés
+0x00a37245: Cuerpo Vívido
+0x00a37256: Gula
+0x00a37267: Recogemiel
+0x00a37278: Compiescolta
+0x00a37289: Cosecha
+0x00a3729a: Telepatía
+0x00a372ab: Ilusión
+0x00a372bc: Carrillo
+0x00a372cd: Simbiosis
+0x00a372de: Vigilante
+0x00a372ef: Letargo Perenne
+0x00a37300: Pareja de Baile
+0x00a37311: Batería
+0x00a37322: Receptor
+0x00a37333: Medicina Extraña
+0x00a37344: Fuerza Cerebral
+0x00a37355: Piel Eléctrica
+0x00a37366: Espada Indómita
+0x00a37377: Escudo Recio
+0x00a37388: Recogebolas
+0x00a37399: Pelusa
+0x00a373aa: Coraza Reflejo
+0x00a373bb: Tragamisil
+0x00a373cc: Acérrimo
+0x00a373dd: Combustible
+0x00a373ff: Expulsarena
+0x00a37410: Escama de Hielo
+0x00a37421: Maduración
+0x00a37432: Cara de Hielo
+0x00a37443: Fuente Energía
+0x00a37454: Mimetismo
+0x00a37465: Antibarrera
+0x00a37476: Velo Pastel
+0x00a37498: Bucle Aire
+0x00a374a9: Espíritu Vital
+0x00a374ba: Humo Blanco
+0x00a374cb: Energía Pura
+0x00a374dc: Punta Acero
+0x00a374ed: Roca Sólida
+0x00a374fe: Turbollama
+0x00a3750f: Terravoltaje
+0x00a37520: Relincho Blanco
+0x00a37531: Líbero
+0x00a37542: Rizos Rebeldes
+0x00a37553: Huida
+0x00a37564: Regia Presencia
+0x00a37575: Reacción Química
+0x00a37586: Hélice Caudal
+0x00a37597: Nueve Vidas
+0x00a375a8: Cinta de Enfoque
+0x00a375b9: Evaporar
+0x00a375ca: Relincho Ígneo
+0x00a375db: Relincho Voltio
+0x00a375ec: Orgullo
+0x00a375fd: Multiojo
+0x00a3760e: Subterfugio
+0x00a3761f: Armadura de Miel
+0x00a37630: Lana Enredada
+0x00a37641: Vínculo Mental
+0x00a37652: Embestida Verde
+0x00a37663: Cola Escurridiza
+0x00a37674: Pico Taladro
+0x00a37685: Nube de Algodón
+0x00a37696: Bramido
+0x00a376a7: Ondas Sonoras
+0x00a376b8: Piel de Hielo
+0x00a376c9: Escamas Polvosas
+0x00a376da: Táctica Pinza
+0x00a376eb: Escudo Facial
+0x00a376fc: Rugido Real
+0x00a37af7: <0xFD><0x17> solo permite\n<0xFD><0x14>.<0xFB>

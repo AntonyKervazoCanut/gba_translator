@@ -16713,3 +16713,1165 @@ entries:
 - offset: '0x01ee0b68'
   name: 'ES-036 : 0x01ee0b68'
   expected: Ahora no
+
+# ES-025 : valeurs exactes.
+- offset: '0x00a37734'
+  name: 'ES-025 : 0x00a37734'
+  expected: ¡<0xFD><0x13>\nejerce su presión!
+- offset: '0x00a37751'
+  name: 'ES-025 : 0x00a37751'
+  expected: ¡<0xFD><0x13> rompe\nel molde!
+- offset: '0x00a37765'
+  name: 'ES-025 : 0x00a37765'
+  expected: ¡<0xFD><0x13> irradia\nun aura explosiva!
+- offset: '0x00a37786'
+  name: 'ES-025 : 0x00a37786'
+  expected: ¡<0xFD><0x13> irradia\nun aura llameante!
+- offset: '0x00a377a6'
+  name: 'ES-025 : 0x00a377a6'
+  expected: ¡<0xFD><0x13> no\nconsigue arrancar!
+- offset: '0x00a377e4'
+  name: 'ES-025 : 0x00a377e4'
+  expected: ¡<0xFD><0x13> irradia\nun aura oscura!
+- offset: '0x00a37801'
+  name: 'ES-025 : 0x00a37801'
+  expected: ¡<0xFD><0x13> irradia\nun aura feérica!
+- offset: '0x00a3781f'
+  name: 'ES-025 : 0x00a3781f'
+  expected: ¡<0xFD><0x13> invirtió\nlas auras de los demás Pokémon!
+- offset: '0x00a37846'
+  name: 'ES-025 : 0x00a37846'
+  expected: ¡<0xFD><0x13> está\nen letargo!
+- offset: '0x00a37856'
+  name: 'ES-025 : 0x00a37856'
+  expected: ¡<0xFD><0x13>\nse estremeció!
+- offset: '0x00a3787f'
+  name: 'ES-025 : 0x00a3787f'
+  expected: ¡<0xFD><0x13> cacheó a\n<0xFD><0x11> y encontró<0xFA>su <0xFD><0x16>!
+- offset: '0x00a3789f'
+  name: 'ES-025 : 0x00a3789f'
+  expected: Está granizando.
+- offset: '0x00a378ae'
+  name: 'ES-025 : 0x00a378ae'
+  expected: La niebla es densa…
+- offset: '0x00a378bf'
+  name: 'ES-025 : 0x00a378bf'
+  expected: ¡Ha empezado a llover\ncon fuerza!
+- offset: '0x00a378db'
+  name: 'ES-025 : 0x00a378db'
+  expected: ¡La luz solar se ha vuelto\nextremadamente intensa!
+- offset: '0x00a37900'
+  name: 'ES-025 : 0x00a37900'
+  expected: ¡Unas misteriosas turbulencias\nprotegen a los Pokémon Volador!
+- offset: '0x00a3793c'
+  name: 'ES-025 : 0x00a3793c'
+  expected: ¡Las misteriosas turbulencias\nhan debilitado el ataque!
+- offset: '0x00a3796d'
+  name: 'ES-025 : 0x00a3796d'
+  expected: ¡Pero la intensa luz solar no\nha disminuido en absoluto!
+- offset: '0x00a379a7'
+  name: 'ES-025 : 0x00a379a7'
+  expected: ¡Pero el fuerte aguacero\nno da tregua!
+- offset: '0x00a379d3'
+  name: 'ES-025 : 0x00a379d3'
+  expected: ¡Pero las misteriosas turbulencias\nsiguen soplando!
+- offset: '0x00a37a07'
+  name: 'ES-025 : 0x00a37a07'
+  expected: ¡Pero la feroz tormenta de arena\nno amaina!
+- offset: '0x00a37a34'
+  name: 'ES-025 : 0x00a37a34'
+  expected: ¡<0xFD><0x13> se ha\nrecompuesto!
+- offset: '0x00a37a4d'
+  name: 'ES-025 : 0x00a37a4d'
+  expected: ¡<0xFD><0x13> potencia sus\nmovimientos de tipo Fuego!
+- offset: '0x00a37ab5'
+  name: 'ES-025 : 0x00a37ab5'
+  expected: ¡<0xFD><0x13> devolvió\n<0xFD><0x14>!
+- offset: '0x00a37acd'
+  name: 'ES-025 : 0x00a37acd'
+  expected: ¡<0xFD><0x13> formó\nun banco!
+- offset: '0x00a37ae1'
+  name: 'ES-025 : 0x00a37ae1'
+  expected: ¡<0xFD><0x13> deshizo\nel banco!
+- offset: '0x00a37b16'
+  name: 'ES-025 : 0x00a37b16'
+  expected: ¡Cara de Hielo recibió el daño\nen lugar de <0xFD><0x10>!
+- offset: '0x00a37b37'
+  name: 'ES-025 : 0x00a37b37'
+  expected: ¡La Cara de Hielo de\n<0xFD><0x10> se rompió!
+- offset: '0x00a37b50'
+  name: 'ES-025 : 0x00a37b50'
+  expected: ¡Todas las barreras del campo\nhan desaparecido!
+- offset: '0x00a37b78'
+  name: 'ES-025 : 0x00a37b78'
+  expected: ¡Un gas reactivo inunda\nla zona!
+- offset: '0x00a37b99'
+  name: 'ES-025 : 0x00a37b99'
+  expected: ¡El efecto del gas reactivo\nse ha disipado!
+- offset: '0x00a37bc3'
+  name: 'ES-025 : 0x00a37bc3'
+  expected: ¡<0xFD><0x10> perdió sus\ncambios de características!
+- offset: '0x00a37be3'
+  name: 'ES-025 : 0x00a37be3'
+  expected: ¡<0xFD><0x0F> sufrió\ndaño!
+- offset: '0x00a37c0a'
+  name: 'ES-025 : 0x00a37c0a'
+  expected: ¡Pero <0xFD><0x10> evaporó\nel ataque!
+- offset: '0x00a37c28'
+  name: 'ES-025 : 0x00a37c28'
+  expected: ¡<0xFD><0x13> evaporó\nla lluvia!
+- offset: '0x00a37c40'
+  name: 'ES-025 : 0x00a37c40'
+  expected: ¡Pero <0xFD><0x13> evapora\nla lluvia!
+- offset: '0x00a37c6f'
+  name: 'ES-025 : 0x00a37c6f'
+  expected: Golpea con un puño\nhelado. Puede causar\ncongelación al rival.
+- offset: '0x00a37cb9'
+  name: 'ES-025 : 0x00a37cb9'
+  expected: Lanza un rayo de\nhielo. Puede causar\ncongelación al rival.
+- offset: '0x00a37d02'
+  name: 'ES-025 : 0x00a37d02'
+  expected: Ventisca que puede\ncausar congelación\na los rivales.
+- offset: '0x00a37d4f'
+  name: 'ES-025 : 0x00a37d4f'
+  expected: Fuerza su cuerpo a\ncrecer y sube su\nAtaque y At. Esp.
+- offset: '0x00a37d98'
+  name: 'ES-025 : 0x00a37d98'
+  expected: Lanza tres\nrayos a la vez.\nPuede paralizar,\nquemar o causar\ncongelación al rival.
+- offset: '0x00a37de4'
+  name: 'ES-025 : 0x00a37de4'
+  expected: Lanza nieve en polvo\na los rivales. Puede\ncausarles\ncongelación.
+- offset: '0x00a37e33'
+  name: 'ES-025 : 0x00a37e33'
+  expected: Ataque que libera al\nusuario de trampas y\nobstáculos. También\nsube su Velocidad.
+- offset: '0x00a37e7c'
+  name: 'ES-025 : 0x00a37e7c'
+  expected: Aúlla para animar a\nsu equipo y subir el\nAtaque de todos.
+- offset: '0x00a37ec4'
+  name: 'ES-025 : 0x00a37ec4'
+  expected: Absorbe la mitad del\ndaño causado para\nrecuperar PS.
+- offset: '0x00a37f07'
+  name: 'ES-025 : 0x00a37f07'
+  expected: Corta al rival con\nuna hoja de aire.\nPuede hacerlo\nretroceder.
+- offset: '0x00a37f4d'
+  name: 'ES-025 : 0x00a37f4d'
+  expected: Embestida tan rápida\nque es casi invisible.\nSiempre golpea\nprimero.
+- offset: '0x00a37f8d'
+  name: 'ES-025 : 0x00a37f8d'
+  expected: Ataca con la cola\ncomo si fuera una\nola feroz en una\ntormenta.
+- offset: '0x00a37fd7'
+  name: 'ES-025 : 0x00a37fd7'
+  expected: Libera una onda de\nenergía de aura\ncontra el rival.\nNunca falla.
+- offset: '0x00a38019'
+  name: 'ES-025 : 0x00a38019'
+  expected: Gana potencia si el\nrival ya ha dañado\nal usuario.
+- offset: '0x00a38061'
+  name: 'ES-025 : 0x00a38061'
+  expected: Pliega las alas y\nembiste al rival. El\nusuario también\nrecibe daño.
+- offset: '0x00a380ab'
+  name: 'ES-025 : 0x00a380ab'
+  expected: Crea una onda sónica\ndañina. Puede bajar\nla Def. Esp. del\nrival.
+- offset: '0x00a380f4'
+  name: 'ES-025 : 0x00a380f4'
+  expected: Lanza un fuerte\npuñetazo. Siempre\ngolpea primero.
+- offset: '0x00a38139'
+  name: 'ES-025 : 0x00a38139'
+  expected: Descarga eléctrica.\nPuede subir el At.\nEsp. del usuario.
+- offset: '0x00a38183'
+  name: 'ES-025 : 0x00a38183'
+  expected: Lucha cuerpo a\ncuerpo. Baja la\nDefensa y la Def.\nEsp. del usuario.
+- offset: '0x00a381cf'
+  name: 'ES-025 : 0x00a381cf'
+  expected: Ataque con alta\nprobabilidad de\ncrítico. Puede\nenvenenar al rival.
+- offset: '0x00a38215'
+  name: 'ES-025 : 0x00a38215'
+  expected: Libera un aura\nterrible. Puede hacer\nretroceder al rival.
+- offset: '0x00a3825a'
+  name: 'ES-025 : 0x00a3825a'
+  expected: Libera una descarga\neléctrica\nque alcanza\na todos. Puede\nparalizar.
+- offset: '0x00a382ad'
+  name: 'ES-025 : 0x00a382ad'
+  expected: Un ataque intenso que\ntambién baja\nmucho el\nAt. Esp. del usuario.
+- offset: '0x00a382f2'
+  name: 'ES-025 : 0x00a382f2'
+  expected: Abre mucho la boca y\nataca con una\nonda de choque.
+- offset: '0x00a3833e'
+  name: 'ES-025 : 0x00a3833e'
+  expected: Puñetazo que absorbe\nla mitad del daño\npara curar PS.
+- offset: '0x00a38385'
+  name: 'ES-025 : 0x00a38385'
+  expected: La tierra bajo el\nrival entra en\nerupción. Puede\nbajar su Def. Esp.
+- offset: '0x00a383d5'
+  name: 'ES-025 : 0x00a383d5'
+  expected: Energía natural.\nPuede bajar la Def.\nEsp. del rival.
+- offset: '0x00a38422'
+  name: 'ES-025 : 0x00a38422'
+  expected: Desata su poder.\nPuede bajar la Def.\nEsp. del rival.
+- offset: '0x00a38465'
+  name: 'ES-025 : 0x00a38465'
+  expected: Ataca con una onda\nde choque. Puede\nparalizar al rival.
+- offset: '0x00a384ad'
+  name: 'ES-025 : 0x00a384ad'
+  expected: Ataque muy potente.\nEl usuario descansa\nel turno siguiente.
+- offset: '0x00a384f3'
+  name: 'ES-025 : 0x00a384f3'
+  expected: Enreda y derriba al\nrival. Más daño\ncuanto más pesa.
+- offset: '0x00a38538'
+  name: 'ES-025 : 0x00a38538'
+  expected: Lanza basura inmunda\nal rival. Puede\nenvenenarlo.
+- offset: '0x00a3857a'
+  name: 'ES-025 : 0x00a3857a'
+  expected: Golpea con su pesado\npuño. También baja\nla Velocidad del\nusuario.
+- offset: '0x00a385bb'
+  name: 'ES-025 : 0x00a385bb'
+  expected: Placaje\ntemerario con\nriesgo de su vida. El\nusuario también\nrecibe mucho daño.
+- offset: '0x00a385ff'
+  name: 'ES-025 : 0x00a385ff'
+  expected: Lanza trozos\nde hielo\nque siempre golpean\nprimero.
+- offset: '0x00a3863e'
+  name: 'ES-025 : 0x00a3863e'
+  expected: Golpea al rival con\nsu dura cabeza.\nPuede hacerlo\nretroceder.
+- offset: '0x00a38686'
+  name: 'ES-025 : 0x00a38686'
+  expected: Llamas escarlatas\nenvuelven a todos\nlos Pokémon en\ncombate. Pueden\ncausar quemaduras.
+- offset: '0x00a386d1'
+  name: 'ES-025 : 0x00a386d1'
+  expected: Pega una bomba de\nacero al rival. Nunca\nfalla.
+- offset: '0x00a38706'
+  name: 'ES-025 : 0x00a38706'
+  expected: Ataca con una\nbola de barro.\nPuede bajar la\nPrecisión del rival.
+- offset: '0x00a3874a'
+  name: 'ES-025 : 0x00a3874a'
+  expected: Piensa en\ncosas malas.\nSube mucho el At.\nEsp. del usuario.
+- offset: '0x00a3878c'
+  name: 'ES-025 : 0x00a3878c'
+  expected: Corta al rival en el\nmomento oportuno.\nAlta probabilidad de\ncrítico.
+- offset: '0x00a387d7'
+  name: 'ES-025 : 0x00a387d7'
+  expected: Ataca con un viento\nrepulsivo. Puede\nsubir todas las\ncaracterísticas del\nusuario.
+- offset: '0x00a38821'
+  name: 'ES-025 : 0x00a38821'
+  expected: Ataca con un rayo de\nluz que brilla como\npiedras preciosas.
+- offset: '0x00a38864'
+  name: 'ES-025 : 0x00a38864'
+  expected: Agita violentamente\nsus lianas o\ntentáculos para\nazotar al rival.
+- offset: '0x00a388a6'
+  name: 'ES-025 : 0x00a388a6'
+  expected: Desgarra al rival con\nhojas psíquicas. Alta\nprobabilidad de\ncrítico.
+- offset: '0x00a388f4'
+  name: 'ES-025 : 0x00a388f4'
+  expected: Embestida que puede\nconfundir. Sirve para\nescalar paredes.
+- offset: '0x00a38941'
+  name: 'ES-025 : 0x00a38941'
+  expected: Pule su cuerpo para\nsubir mucho su\nVelocidad.
+- offset: '0x00a38978'
+  name: 'ES-025 : 0x00a38978'
+  expected: Golpea al rival con\nuna gran roca. El\nusuario no podrá\nmoverse el turno\nsiguiente.
+- offset: '0x00a389c2'
+  name: 'ES-025 : 0x00a389c2'
+  expected: Recupera hasta la\nmitad de los PS\nmáximos.
+- offset: '0x00a38a0f'
+  name: 'ES-025 : 0x00a38a0f'
+  expected: Dispara una ráfaga\nde semillas duras al\nrival.
+- offset: '0x00a38a43'
+  name: 'ES-025 : 0x00a38a43'
+  expected: Garras de sombra.\nAlta probabilidad de\ncrítico.
+- offset: '0x00a38a89'
+  name: 'ES-025 : 0x00a38a89'
+  expected: Extiende su sombra\npara atacar. Golpea\nprimero.
+- offset: '0x00a38acf'
+  name: 'ES-025 : 0x00a38acf'
+  expected: Lanza una onda de\nvacío contra el\nrival. Golpea\nprimero.
+- offset: '0x00a38b1a'
+  name: 'ES-025 : 0x00a38b1a'
+  expected: Cruza las garras\ncomo unas tijeras\npara cortar al rival.
+- offset: '0x00a38b60'
+  name: 'ES-025 : 0x00a38b60'
+  expected: Se concentra y\nembiste al rival.\nPuede hacerlo\nretroceder.
+- offset: '0x00a38ba4'
+  name: 'ES-025 : 0x00a38ba4'
+  expected: Intercambia objetos\ncon el rival más\nrápido de lo que el\nojo puede seguir.
+- offset: '0x00a38bec'
+  name: 'ES-025 : 0x00a38bec'
+  expected: Gira su cuerpo como\nun taladro. Alta\nprobabilidad de\ncrítico.
+- offset: '0x00a38c36'
+  name: 'ES-025 : 0x00a38c36'
+  expected: Pisotea a todos y\nbaja su Velocidad.
+- offset: '0x00a38c87'
+  name: 'ES-025 : 0x00a38c87'
+  expected: Atrapa al rival en\nuna red eléctrica.\nTambién baja su\nVelocidad.
+- offset: '0x00a38cd2'
+  name: 'ES-025 : 0x00a38cd2'
+  expected: Se envuelve en\nllamas y ataca.\nSube su Velocidad.
+- offset: '0x00a38d21'
+  name: 'ES-025 : 0x00a38d21'
+  expected: Sopla aire frío al\nrival. Siempre asesta\nun golpe crítico.
+- offset: '0x00a38d6a'
+  name: 'ES-025 : 0x00a38d6a'
+  expected: Golpea tras un gesto\nadorable.\nPuede hacer\nretroceder al rival.
+- offset: '0x00a38dac'
+  name: 'ES-025 : 0x00a38dac'
+  expected: Se afila las garras\npara subir su Ataque\ny su Precisión.
+- offset: '0x00a38dea'
+  name: 'ES-025 : 0x00a38dea'
+  expected: Un duro ataque que\nabsorbe la mitad del\ndaño causado para\nrecuperar PS.
+- offset: '0x00a38e32'
+  name: 'ES-025 : 0x00a38e32'
+  expected: Se enrosca y sube su\nAtaque, su Defensa y\nsu Precisión.
+- offset: '0x00a38e70'
+  name: 'ES-025 : 0x00a38e70'
+  expected: Atrapa al rival en un\nviento feroz. Puede\nconfundirlo.
+- offset: '0x00a38eb1'
+  name: 'ES-025 : 0x00a38eb1'
+  expected: Deja caer carámbanos\nsobre el rival. Puede\nhacerlo retroceder.
+- offset: '0x00a38ef2'
+  name: 'ES-025 : 0x00a38ef2'
+  expected: Se motiva para subir\nsu Ataque y su At.\nEsp.
+- offset: '0x00a38f30'
+  name: 'ES-025 : 0x00a38f30'
+  expected: Danza mística que\nsube su At. Esp., su\nDef. Esp. y su\nVelocidad.
+- offset: '0x00a38f75'
+  name: 'ES-025 : 0x00a38f75'
+  expected: Hojas afiladas rodean\nal rival. Pueden\nbajar su Precisión.
+- offset: '0x00a38fb8'
+  name: 'ES-025 : 0x00a38fb8'
+  expected: Ataca las piernas del\nrival y baja su\nVelocidad.
+- offset: '0x00a38ff2'
+  name: 'ES-025 : 0x00a38ff2'
+  expected: Ladra amenazante.\nBaja el At. Esp. del\nrival.
+- offset: '0x00a3902f'
+  name: 'ES-025 : 0x00a3902f'
+  expected: Resiste mientras\nataca. Baja el At.\nEsp. del rival.
+- offset: '0x00a39075'
+  name: 'ES-025 : 0x00a39075'
+  expected: Aplasta al rival con\nsu cuerpo. Puede\nhacerlo retroceder.
+- offset: '0x00a390be'
+  name: 'ES-025 : 0x00a390be'
+  expected: Golpea al rival con\nfiereza. Siempre\nasesta un golpe\ncrítico.
+- offset: '0x00a39106'
+  name: 'ES-025 : 0x00a39106'
+  expected: Ácido que dobla su\npotencia si el rival\nestá envenenado.
+- offset: '0x00a39155'
+  name: 'ES-025 : 0x00a39155'
+  expected: Placaje eléctrico.\nEl usuario sufre\nalgo de daño.
+- offset: '0x00a39198'
+  name: 'ES-025 : 0x00a39198'
+  expected: Pincha con un brazo\nvenenoso. Puede\nenvenenar al rival.
+- offset: '0x00a391e4'
+  name: 'ES-025 : 0x00a391e4'
+  expected: Escupe un fluido que\nderrite al\nrival. Baja\nmucho su Def. Esp.
+- offset: '0x00a39232'
+  name: 'ES-025 : 0x00a39232'
+  expected: Baila envuelto en\nllamas. Puede subir\nel At. Esp. del\nusuario.
+- offset: '0x00a3927c'
+  name: 'ES-025 : 0x00a3927c'
+  expected: Lanza un barro\nespecial que anula\ntodos los cambios de\ncaracterísticas.
+- offset: '0x00a392c2'
+  name: 'ES-025 : 0x00a392c2'
+  expected: Un ataque intenso que\ntambién baja\nmucho el\nAt. Esp. del usuario.
+- offset: '0x00a39307'
+  name: 'ES-025 : 0x00a39307'
+  expected: Piedras afiladas.\nAlta probabilidad de\ncrítico.
+- offset: '0x00a39351'
+  name: 'ES-025 : 0x00a39351'
+  expected: Si el usuario actúa\ndespués del rival, la\npotencia se duplica.
+- offset: '0x00a3939a'
+  name: 'ES-025 : 0x00a3939a'
+  expected: Muerde al rival.\nPuede hacerlo\nretroceder o\nquemarlo.
+- offset: '0x00a393e1'
+  name: 'ES-025 : 0x00a393e1'
+  expected: Muerde al rival.\nPuede hacerlo\nretroceder o\ncausarle congelación.
+- offset: '0x00a3942d'
+  name: 'ES-025 : 0x00a3942d'
+  expected: Muerde al rival.\nPuede hacerlo\nretroceder o\nparalizarlo.
+- offset: '0x00a3947a'
+  name: 'ES-025 : 0x00a3947a'
+  expected: Placaje ígneo que\npuede quemar al\nrival. El usuario\ntambién recibe algo\nde daño.
+- offset: '0x00a394c9'
+  name: 'ES-025 : 0x00a394c9'
+  expected: Envuelve al rival en\nun fuego intenso que\nsiempre causa\nquemaduras.
+- offset: '0x00a3950e'
+  name: 'ES-025 : 0x00a3950e'
+  expected: Causa el doble de\ndaño a un rival con\nun problema de\nestado.
+- offset: '0x00a39557'
+  name: 'ES-025 : 0x00a39557'
+  expected: Golpea al rival con\ndos golpes brutales\nen un turno.
+- offset: '0x00a39592'
+  name: 'ES-025 : 0x00a39592'
+  expected: Golpea dos veces\nseguidas con\nuna cola\nlarga, lianas u otras\npartes.
+- offset: '0x00a395d6'
+  name: 'ES-025 : 0x00a395d6'
+  expected: Se protege con\nalgodón y sube\nmuchísimo su Defensa.
+- offset: '0x00a3961d'
+  name: 'ES-025 : 0x00a3961d'
+  expected: Daño doble si el\nusuario no lleva\nningún objeto.
+- offset: '0x00a39663'
+  name: 'ES-025 : 0x00a39663'
+  expected: Ataca al rival con\nuna llamarada que\nestalla.
+- offset: '0x00a39693'
+  name: 'ES-025 : 0x00a39693'
+  expected: Tras atacar, se\ncambia por otro\nPokémon del equipo.
+- offset: '0x00a396d3'
+  name: 'ES-025 : 0x00a396d3'
+  expected: Tras atacar, se\ncambia por otro\nPokémon del equipo.
+- offset: '0x00a39713'
+  name: 'ES-025 : 0x00a39713'
+  expected: Fuerza un cambio del\nrival. Si es salvaje,\nacaba el combate.
+- offset: '0x00a3975d'
+  name: 'ES-025 : 0x00a3975d'
+  expected: Obliga al rival a\ncambiarse por un\naliado. Si\nes salvaje,\nacaba el combate.
+- offset: '0x00a397a7'
+  name: 'ES-025 : 0x00a397a7'
+  expected: Libera un destello de\nenergía que daña y\nbaja la Precisión.
+- offset: '0x00a397e7'
+  name: 'ES-025 : 0x00a397e7'
+  expected: Golpea al rival con\nsu duro cuerpo. El\nusuario también\nrecibe algo de daño.
+- offset: '0x00a39830'
+  name: 'ES-025 : 0x00a39830'
+  expected: Emite una onda\ncurativa que restaura\nhasta la mitad de los\nPS del objetivo.
+- offset: '0x00a3987a'
+  name: 'ES-025 : 0x00a3987a'
+  expected: Energía luminosa.\nPuede bajar la Def.\nEsp. del rival.
+- offset: '0x00a398c0'
+  name: 'ES-025 : 0x00a398c0'
+  expected: Muerde al rival y se\ncome su Baya\nsi lleva una.
+- offset: '0x00a398ff'
+  name: 'ES-025 : 0x00a398ff'
+  expected: Picotea al rival y le\nquita su Baya si\nlleva una.
+- offset: '0x00a39940'
+  name: 'ES-025 : 0x00a39940'
+  expected: Sube mucho el\nAtaque, At. Esp. y\nVelocidad, pero baja\nla Defensa y la Def.\nEsp.
+- offset: '0x00a3998b'
+  name: 'ES-025 : 0x00a3998b'
+  expected: Esparce una nube de\npolvo que obliga a\nlos rivales a atacar\nsolo al usuario.
+- offset: '0x00a399d2'
+  name: 'ES-025 : 0x00a399d2'
+  expected: Causa el doble de\ndaño a un rival\ndormido, pero también\nlo despierta.
+- offset: '0x00a39a1b'
+  name: 'ES-025 : 0x00a39a1b'
+  expected: Corta al rival con\nconchas afiladas.\nPuede bajar su\nDefensa.
+- offset: '0x00a39a60'
+  name: 'ES-025 : 0x00a39a60'
+  expected: Imita el último\nmovimiento usado.\nFalla si aún no se ha\nusado ninguno.
+- offset: '0x00a39aa8'
+  name: 'ES-025 : 0x00a39aa8'
+  expected: Anula por completo\nlos esfuerzos del\nrival por aumentar su\nEvasión.
+- offset: '0x00a39aef'
+  name: 'ES-025 : 0x00a39aef'
+  expected: Golpea primero si el\nrival se dispone a\natacar.
+- offset: '0x00a39b3c'
+  name: 'ES-025 : 0x00a39b3c'
+  expected: Lanza agua hirviendo.\nPuede quemar al\nrival.
+- offset: '0x00a39b78'
+  name: 'ES-025 : 0x00a39b78'
+  expected: Si los PS del rival\nestán a la mitad, el\ndaño se duplica.
+- offset: '0x00a39bb9'
+  name: 'ES-025 : 0x00a39bb9'
+  expected: Desata un viento\nfeérico y golpea con\nél al rival.
+- offset: '0x00a39bf5'
+  name: 'ES-025 : 0x00a39bf5'
+  expected: Mirada adorable que\nbaja el Ataque del\nrival. Siempre actúa\nprimero.
+- offset: '0x00a39c3d'
+  name: 'ES-025 : 0x00a39c3d'
+  expected: Zarandea al rival.\nPuede bajar su\nAtaque.
+- offset: '0x00a39c81'
+  name: 'ES-025 : 0x00a39c81'
+  expected: Ataca con\nel poder de\nla luna. Puede bajar\nel At. Esp.\ndel rival.
+- offset: '0x00a39ccd'
+  name: 'ES-025 : 0x00a39ccd'
+  expected: Beso que absorbe más\nde la mitad del daño\nen PS.
+- offset: '0x00a39d15'
+  name: 'ES-025 : 0x00a39d15'
+  expected: Daña a los rivales\ncon un potente\ndestello.
+- offset: '0x00a39d55'
+  name: 'ES-025 : 0x00a39d55'
+  expected: Lanza un grito\nencantador que no se\npuede esquivar.
+- offset: '0x00a39d8d'
+  name: 'ES-025 : 0x00a39d8d'
+  expected: Rocas flotantes que\ndañan a los rivales\nque entran.
+- offset: '0x00a39dd9'
+  name: 'ES-025 : 0x00a39dd9'
+  expected: Esparce púas\nvenenosas alrededor\ndel equipo rival que\ndañan a los que\nentran en combate.
+- offset: '0x00a39e24'
+  name: 'ES-025 : 0x00a39e24'
+  expected: El usuario se\ndebilita, pero cura\npor completo al\nPokémon que ocupe su\nlugar.
+- offset: '0x00a39e67'
+  name: 'ES-025 : 0x00a39e67'
+  expected: El usuario se\ndebilita, pero cura\npor completo al\nPokémon que ocupe su\nlugar.
+- offset: '0x00a39eaa'
+  name: 'ES-025 : 0x00a39eaa'
+  expected: Levanta un viento\nafín que sube la\nVelocidad de todo el\nequipo durante\ncuatro turnos.
+- offset: '0x00a39ef6'
+  name: 'ES-025 : 0x00a39ef6'
+  expected: Emite una terrible\nonda sonora que\nalcanza a todo\nlo que le rodea.
+- offset: '0x00a39f3a'
+  name: 'ES-025 : 0x00a39f3a'
+  expected: Quema por completo\nal rival. Su Gema o\nBaya queda inútil.
+- offset: '0x00a39f84'
+  name: 'ES-025 : 0x00a39f84'
+  expected: Planta una semilla\ninquietante en el\nrival que cambia su\nhabilidad a Insomnio.
+- offset: '0x00a39fc8'
+  name: 'ES-025 : 0x00a39fc8'
+  expected: Arroja ácido gástrico\nal rival y anula su\nhabilidad.
+- offset: '0x00a3a006'
+  name: 'ES-025 : 0x00a3a006'
+  expected: El At. Esp., la Def.\nEsp. y la Velocidad\ndel usuario suben\nmucho en el segundo\nturno.
+- offset: '0x00a3a04e'
+  name: 'ES-025 : 0x00a3a04e'
+  expected: Un extraño\npoder sube\nla Defensa de todos\nlos Pokémon de tipo\nPlanta.
+- offset: '0x00a3a097'
+  name: 'ES-025 : 0x00a3a097'
+  expected: Sube el Ataque y el\nAt. Esp. de todos los\nPokémon de tipo\nPlanta.
+- offset: '0x00a3a0da'
+  name: 'ES-025 : 0x00a3a0da'
+  expected: Gira sus engranajes\npara subir su Ataque\ny subir mucho su\nVelocidad.
+- offset: '0x00a3a127'
+  name: 'ES-025 : 0x00a3a127'
+  expected: Teje una red\npegajosa alrededor\ndel equipo rival que\nfrena a los que\nentran.
+- offset: '0x00a3a16f'
+  name: 'ES-025 : 0x00a3a16f'
+  expected: Ataca con un poder\nacumulado que crece\ncon cada\ncaracterística\naumentada.
+- offset: '0x00a3a1b6'
+  name: 'ES-025 : 0x00a3a1b6'
+  expected: Presiona sus puntos\nclave para subir\nmucho una de sus\ncaracterísticas.
+- offset: '0x00a3a1fe'
+  name: 'ES-025 : 0x00a3a1fe'
+  expected: Cuanto más haya\nsubido el rival sus\ncaracterísticas,\nmayor es la potencia.
+- offset: '0x00a3a243'
+  name: 'ES-025 : 0x00a3a243'
+  expected: Causa el doble de\ndaño si el rival ya\nha recibido\ndaño este turno.
+- offset: '0x00a3a285'
+  name: 'ES-025 : 0x00a3a285'
+  expected: Placaje de una\namenaza devastadora.\nPuede hacer\nretroceder al\nobjetivo.
+- offset: '0x00a3a2d3'
+  name: 'ES-025 : 0x00a3a2d3'
+  expected: Sume a todos los\nrivales en un mundo\nde oscuridad total\nque los duerme.
+- offset: '0x00a3a31c'
+  name: 'ES-025 : 0x00a3a31c'
+  expected: Un ataque\nque alcanza\na un objetivo\nprotegido y anula su\nprotección.
+- offset: '0x00a3a364'
+  name: 'ES-025 : 0x00a3a364'
+  expected: Desaparece\ny ataca en\nel turno siguiente,\nincluso a rivales\nprotegidos.
+- offset: '0x00a3a3b3'
+  name: 'ES-025 : 0x00a3a3b3'
+  expected: Desata una violenta\ntormenta de pétalos\nque alcanza a todo\nlo que le rodea.
+- offset: '0x00a3a3f4'
+  name: 'ES-025 : 0x00a3a3f4'
+  expected: El objetivo pierde\nlas ganas de luchar.\nBaja su Ataque.
+- offset: '0x00a3a430'
+  name: 'ES-025 : 0x00a3a430'
+  expected: Un ataque que\ndistorsiona el tiempo.\nEl usuario descansa\nel turno siguiente.
+- offset: '0x00a3a474'
+  name: 'ES-025 : 0x00a3a474'
+  expected: Desgarra el espacio\na su alrededor. Alta\nprobabilidad de\ngolpe crítico.
+- offset: '0x00a3a4be'
+  name: 'ES-025 : 0x00a3a4be'
+  expected: Una vorágine\nde fuego\natrapa al objetivo\ndurante cuatro o\ncinco turnos.
+- offset: '0x00a3a506'
+  name: 'ES-025 : 0x00a3a506'
+  expected: Lo arriesga todo y\ncausa un daño igual\na sus PS. Después se\ndebilita por el\nagotamiento.
+- offset: '0x00a3a55c'
+  name: 'ES-025 : 0x00a3a55c'
+  expected: Desaparece\ny ataca en\nel turno siguiente,\nincluso a rivales\nprotegidos.
+- offset: '0x00a3a5ab'
+  name: 'ES-025 : 0x00a3a5ab'
+  expected: Ataca con sus\nmofletes\nelectrificados, que\nparalizan al\nobjetivo.
+- offset: '0x00a3a5f3'
+  name: 'ES-025 : 0x00a3a5f3'
+  expected: Si un aliado se\ndebilitó en el turno\nanterior, este ataque\ncausa más daño.
+- offset: '0x00a3a63c'
+  name: 'ES-025 : 0x00a3a63c'
+  expected: Un ataque físico en\nel que el usuario\ncarga con todo el\ncuerpo contra el\nrival.
+- offset: '0x00a3a682'
+  name: 'ES-025 : 0x00a3a682'
+  expected: Un ataque cuyo tipo\ndepende de la Tabla\nque lleve el usuario.
+- offset: '0x00a3a6d6'
+  name: 'ES-025 : 0x00a3a6d6'
+  expected: Un ataque que puede\ncausar congelación al\nrival. Además, es muy\neficaz contra el tipo\nAgua.
+- offset: '0x00a3a733'
+  name: 'ES-025 : 0x00a3a733'
+  expected: Extraña onda\npsíquica que\ncausa daño físico.
+- offset: '0x00a3a77d'
+  name: 'ES-025 : 0x00a3a77d'
+  expected: Ataca con una\ncanción. Otros pueden\nunirse a ella.
+- offset: '0x00a3a7c2'
+  name: 'ES-025 : 0x00a3a7c2'
+  expected: Golpea al objetivo\ncon su dura cola de\ndos a cinco veces\nseguidas.
+- offset: '0x00a3a821'
+  name: 'ES-025 : 0x00a3a821'
+  expected: Lanza dos engranajes\nde acero al\nobjetivo.\nGolpea dos veces\nseguidas.
+- offset: '0x00a3a87d'
+  name: 'ES-025 : 0x00a3a87d'
+  expected: El tipo y la potencia\ndependen de la Baya\ndel usuario.
+- offset: '0x00a3a8c5'
+  name: 'ES-025 : 0x00a3a8c5'
+  expected: Un ataque que no se\nve afectado por los\ncambios de\ncaracterísticas del\nobjetivo.
+- offset: '0x00a3a903'
+  name: 'ES-025 : 0x00a3a903'
+  expected: Lanza un proyectil.\nDerriba a los Pokémon\nque estén volando.
+- offset: '0x00a3a955'
+  name: 'ES-025 : 0x00a3a955'
+  expected: Ataca desde un\nagujero\nhiperespacial,\nincluso a objetivos\nprotegidos.
+- offset: '0x00a3a99e'
+  name: 'ES-025 : 0x00a3a99e'
+  expected: Giro veloz. Más daño\ncuanto más lento es\nel usuario.
+- offset: '0x00a3a9ee'
+  name: 'ES-025 : 0x00a3a9ee'
+  expected: Golpea al objetivo\ncon muchos brazos.\nAlcanza a rivales\nprotegidos y baja la\nDefensa del usuario.
+- offset: '0x00a3aa49'
+  name: 'ES-025 : 0x00a3aa49'
+  expected: Llama a sus\nsubordinados para\nque golpeen al rival.\nAlta probabilidad de\ncrítico.
+- offset: '0x00a3aaa0'
+  name: 'ES-025 : 0x00a3aaa0'
+  expected: Llama a sus\nsubordinados para\nque lo protejan\ny sube su Defensa\ny su Def. Esp.
+- offset: '0x00a3aafd'
+  name: 'ES-025 : 0x00a3aafd'
+  expected: Pide ayuda a sus\nesbirros. Recupera\nhasta la mitad\nde sus PS máximos.
+- offset: '0x00a3ab56'
+  name: 'ES-025 : 0x00a3ab56'
+  expected: Si el rival es del\ngénero opuesto\nal del\nusuario, su At. Esp.\nbaja mucho.
+- offset: '0x00a3abb2'
+  name: 'ES-025 : 0x00a3abb2'
+  expected: Viento que barre\nobstáculos del rival\ny baja su Evasión.
+- offset: '0x00a3ac0c'
+  name: 'ES-025 : 0x00a3ac0c'
+  expected: Ataca a los rivales\ncon innumerables\nrayos\nde luz de un azul\nintenso.
+- offset: '0x00a3ac63'
+  name: 'ES-025 : 0x00a3ac63'
+  expected: Ataca a los rivales\nmanifestando el poder\nde la tierra en hojas\nde piedra.
+- offset: '0x00a3acbe'
+  name: 'ES-025 : 0x00a3acbe'
+  expected: Usa su poder\npsíquico para\nintercambiar con el\nrival los cambios en\nDefensa y Def. Esp.
+- offset: '0x00a3ad19'
+  name: 'ES-025 : 0x00a3ad19'
+  expected: Envuelve al objetivo\nen vapor\nsobrecalentado.\nPuede quemarlo.
+- offset: '0x00a3ad6b'
+  name: 'ES-025 : 0x00a3ad6b'
+  expected: Contraataca\ncon mucha\nmás fuerza al último\nrival que le causó\ndaño.
+- offset: '0x00a3adc8'
+  name: 'ES-025 : 0x00a3adc8'
+  expected: Se adelanta para\nintentar robar el\nmovimiento del rival\ny usarlo con más\npotencia.
+- offset: '0x00a3ae26'
+  name: 'ES-025 : 0x00a3ae26'
+  expected: Usa su poder\npsíquico\npara intercambiar con\nel rival los cambios\nen Ataque y At. Esp.
+- offset: '0x00a3ae83'
+  name: 'ES-025 : 0x00a3ae83'
+  expected: Usa su poder\npsíquico\npara intercambiar su\nAtaque y su Defensa.
+- offset: '0x00a3aed7'
+  name: 'ES-025 : 0x00a3aed7'
+  expected: Con su poder\npsíquico de\nsugestión, transfiere\nsus problemas de\nestado al objetivo.
+- offset: '0x00a3af34'
+  name: 'ES-025 : 0x00a3af34'
+  expected: Retuerce al objetivo\ncon fuerza. Cuantos\nmás PS tenga, mayor\nes la potencia.
+- offset: '0x00a3af8e'
+  name: 'ES-025 : 0x00a3af8e'
+  expected: Se protege del daño\ny baja mucho el\nAtaque del rival\nsi lo toca.
+- offset: '0x00a3afed'
+  name: 'ES-025 : 0x00a3afed'
+  expected: Una extraña onda\npsíquica ataca al\nobjetivo. Causa daño\nfísico.
+- offset: '0x00a3b037'
+  name: 'ES-025 : 0x00a3b037'
+  expected: Se desprende\nde parte\nde su cuerpo para\naligerarse y subir\nmucho su Velocidad.
+- offset: '0x00a3b090'
+  name: 'ES-025 : 0x00a3b090'
+  expected: Desata una tormenta\nde diamantes que\ndaña a los rivales.\nPuede subir la\nDefensa del usuario.
+- offset: '0x00a3b0f3'
+  name: 'ES-025 : 0x00a3b0f3'
+  expected: Ola de lodo gigante\na su alrededor.\nPuede envenenar.
+- offset: '0x00a3b14d'
+  name: 'ES-025 : 0x00a3b14d'
+  expected: Choca contra el\nobjetivo. Cuanto\nmayor sea la\ndiferencia de peso,\nmayor es el daño.
+- offset: '0x00a3b1a8'
+  name: 'ES-025 : 0x00a3b1a8'
+  expected: Con una extraña onda\nde choque, daña a\nlos Pokémon de su\nmismo tipo que lo\nrodean.
+- offset: '0x00a3b1fd'
+  name: 'ES-025 : 0x00a3b1fd'
+  expected: Lanza una esfera\neléctrica. Cuanto más\nrápido sea el usuario\nrespecto al rival,\nmás daño causa.
+- offset: '0x00a3b25a'
+  name: 'ES-025 : 0x00a3b25a'
+  expected: Vuelve el poder del\nrival contra él. Usa\nel Ataque del rival.
+- offset: '0x00a3b2a6'
+  name: 'ES-025 : 0x00a3b2a6'
+  expected: Baila con un ritmo\nextraño y hace que\nla habilidad del\nobjetivo pase a ser\nla suya.
+- offset: '0x00a3b306'
+  name: 'ES-025 : 0x00a3b306'
+  expected: Lanza una ráfaga\noscura como la noche\nal objetivo. Puede\nbajar su Precisión.
+- offset: '0x00a3b35d'
+  name: 'ES-025 : 0x00a3b35d'
+  expected: Eco estridente. Si se\nusa cada turno, su\npotencia aumenta.
+- offset: '0x00a3b3b1'
+  name: 'ES-025 : 0x00a3b3b1'
+  expected: Reúne la energía de\nla tierra y daña a\nlos rivales con su\npoder.
+- offset: '0x00a3b408'
+  name: 'ES-025 : 0x00a3b408'
+  expected: Absorbe los PS del\nobjetivo. Recupera\nmás de la mitad del\ndaño causado.
+- offset: '0x00a3b45d'
+  name: 'ES-025 : 0x00a3b45d'
+  expected: Con poder psíquico,\nintercambia con el\nobjetivo los cambios\nde características.
+- offset: '0x00a3b4a8'
+  name: 'ES-025 : 0x00a3b4a8'
+  expected: Aplasta al rival con\ngran fuerza. Cuantos\nmás PS tenga, mayor\nes la potencia.
+- offset: '0x00a3b4fd'
+  name: 'ES-025 : 0x00a3b4fd'
+  expected: Corta con un cuerno\nlargo. Ignora los\ncambios de\ncaracterísticas del\nobjetivo.
+- offset: '0x00a3b552'
+  name: 'ES-025 : 0x00a3b552'
+  expected: Cae con fuego sobre\nel rival. Cuanto más\npese el usuario que\nel rival, mayor es el\ndaño.
+- offset: '0x00a3b5ae'
+  name: 'ES-025 : 0x00a3b5ae'
+  expected: Embiste con\nla cabeza\nusando su pelaje\nprotector. El usuario\nrecibe algo de daño.
+- offset: '0x00a3b60a'
+  name: 'ES-025 : 0x00a3b60a'
+  expected: Dispara un rayo de\nluz al rival. Su tipo\ndepende del ROM que\nlleve.
+- offset: '0x00a3b663'
+  name: 'ES-025 : 0x00a3b663'
+  expected: Entona una canción\nantigua que ataca el\ncorazón de\nquienes la\noyen. Puede dormir.
+- offset: '0x00a3b6c0'
+  name: 'ES-025 : 0x00a3b6c0'
+  expected: Corta con su largo\ncuerno. Su extraño\npoder causa daño\nfísico al rival.
+- offset: '0x00a3b71d'
+  name: 'ES-025 : 0x00a3b71d'
+  expected: Sopla un aire gélido\na los rivales. Baja\nsu Velocidad.
+- offset: '0x00a3b779'
+  name: 'ES-025 : 0x00a3b779'
+  expected: Se rodea de mucha\nelectricidad y\nembiste al objetivo.\nPuede paralizarlo.
+- offset: '0x00a3b7d7'
+  name: 'ES-025 : 0x00a3b7d7'
+  expected: Envuelve al rival en\nuna llama azul feroz\ny bella. Puede\nquemarlo.
+- offset: '0x00a3b836'
+  name: 'ES-025 : 0x00a3b836'
+  expected: Ataque en dos turnos\ncon hielo cargado de\nelectricidad. Puede\nparalizar al rival.
+- offset: '0x00a3b892'
+  name: 'ES-025 : 0x00a3b892'
+  expected: Ataque en dos turnos\nque envuelve\nal rival\nen un viento gélido.\nPuede quemarlo.
+- offset: '0x00a3b8ef'
+  name: 'ES-025 : 0x00a3b8ef'
+  expected: Lanza la llama de su\nfrente. Baja la\nDefensa, la Def. Esp.\ny la Velocidad del\nusuario.
+- offset: '0x00a3b94b'
+  name: 'ES-025 : 0x00a3b94b'
+  expected: Hace caer una enorme\nllama. Causa más\ndaño si actúa tras un\nenorme rayo.
+- offset: '0x00a3b9a7'
+  name: 'ES-025 : 0x00a3b9a7'
+  expected: Hace caer un rayo\ngigante. Causa más\ndaño si actúa tras\nuna enorme llama.
+- offset: '0x00a3ba04'
+  name: 'ES-025 : 0x00a3ba04'
+  expected: Si el usuario\ndebilita a un\nobjetivo con este\nmovimiento, su Ataque\nsube muchísimo.
+- offset: '0x00a3ba60'
+  name: 'ES-025 : 0x00a3ba60'
+  expected: Lanza un\nnoble rugido\nque intimida al\nobjetivo y baja su\nAtaque y su At. Esp.
+- offset: '0x00a3babd'
+  name: 'ES-025 : 0x00a3babd'
+  expected: Cae del cielo a gran\nvelocidad. Baja la\nDefensa y la Def.\nEsp. del usuario.
+- offset: '0x00a3bb24'
+  name: 'ES-025 : 0x00a3bb24'
+  expected: Con una amenaza de\ndespedida, baja el\nAtaque y el At. Esp.\ndel rival y se\ncambia.
+- offset: '0x00a3bb81'
+  name: 'ES-025 : 0x00a3bb81'
+  expected: Invierte todos los\ncambios de\ncaracterísticas del\nobjetivo.
+- offset: '0x00a3bbd9'
+  name: 'ES-025 : 0x00a3bbd9'
+  expected: Si el objetivo ya ha\nusado su movimiento\neste turno, anula el\nefecto de su\nhabilidad.
+- offset: '0x00a3bc34'
+  name: 'ES-025 : 0x00a3bc34'
+  expected: Ataca con una\ncháchara\nensordecedora que\nconfunde al objetivo.
+- offset: '0x00a3bc91'
+  name: 'ES-025 : 0x00a3bc91'
+  expected: Cuenta un secreto al\nrival, que pierde la\nconcentración. Baja\nsu At. Esp.
+- offset: '0x00a3bce2'
+  name: 'ES-025 : 0x00a3bce2'
+  expected: Lanza estrellas al\nrival de dos a cinco\nveces seguidas.\nSiempre golpea\nprimero.
+- offset: '0x00a3bd35'
+  name: 'ES-025 : 0x00a3bd35'
+  expected: Ataca con un aliento\nde fuego especial.\nTambién baja el At.\nEsp. del objetivo.
+- offset: '0x00a3bd94'
+  name: 'ES-025 : 0x00a3bd94'
+  expected: Protege al\nusuario de\nlos ataques y daña a\nquienes lo toquen.
+- offset: '0x00a3bdef'
+  name: 'ES-025 : 0x00a3bdef'
+  expected: Su cuerpo genera un\nimpulso que baja\nmucho el At.\nEsp. del rival.
+- offset: '0x00a3be4d'
+  name: 'ES-025 : 0x00a3be4d'
+  expected: Se contiene al atacar\ny deja al objetivo\ncon al menos 1 PS.
+- offset: '0x00a3be9d'
+  name: 'ES-025 : 0x00a3be9d'
+  expected: Infesta al rival de\ncuatro a cinco turnos\ny le impide huir.
+- offset: '0x00a3bef9'
+  name: 'ES-025 : 0x00a3bef9'
+  expected: Endurece sus puños\na golpes. Si acierta,\nsube su Ataque.
+- offset: '0x00a3bf4a'
+  name: 'ES-025 : 0x00a3bf4a'
+  expected: También\nalcanza a los\nrivales que están en\nel aire y los derriba\nal suelo.
+- offset: '0x00a3bfa0'
+  name: 'ES-025 : 0x00a3bfa0'
+  expected: Ataca con una onda\nque se arrastra por\nel suelo. Los\nafectados no pueden\nhuir.
+- offset: '0x00a3bffd'
+  name: 'ES-025 : 0x00a3bffd'
+  expected: Ataca a todo lo que\nle rodea. Recupera\nPS iguales a la mitad\ndel daño causado.
+- offset: '0x00a3c052'
+  name: 'ES-025 : 0x00a3c052'
+  expected: Quema todo lo que le\nrodea con un infierno\nde llamas escarlata.\nPuede causar\nquemaduras.
+- offset: '0x00a3c0ad'
+  name: 'ES-025 : 0x00a3c0ad'
+  expected: Emite una onda de\nchoque desde su\ncuerpo. Puede bajar\nmucho la Def. Esp.\ndel objetivo.
+- offset: '0x00a3c10a'
+  name: 'ES-025 : 0x00a3c10a'
+  expected: Choca contra el\nobjetivo a gran\nvelocidad. Siempre\ngolpea primero.
+- offset: '0x00a3c157'
+  name: 'ES-025 : 0x00a3c157'
+  expected: Ataca y enreda al\nobjetivo con su\ncadena de ancla. El\nobjetivo no puede\nhuir.
+- offset: '0x00a3c1b4'
+  name: 'ES-025 : 0x00a3c1b4'
+  expected: Con granizo, reduce\nlos daños físicos y\nespeciales 5 turnos.
+- offset: '0x00a3c210'
+  name: 'ES-025 : 0x00a3c210'
+  expected: Protege al usuario\nde los ataques y\nenvenena a quienes lo\ntoquen.
+- offset: '0x00a3c26b'
+  name: 'ES-025 : 0x00a3c26b'
+  expected: Calienta su pico y\nataca. Tocarlo\nmientras se calienta\ncausa quemaduras.
+- offset: '0x00a3c2b9'
+  name: 'ES-025 : 0x00a3c2b9'
+  expected: Agita su cuerpo con\nviolencia y daña a\ntodo a su alrededor.
+- offset: '0x00a3c314'
+  name: 'ES-025 : 0x00a3c314'
+  expected: Arde por completo.\nTras usar este\nmovimiento, deja de\nser de tipo Fuego.
+- offset: '0x00a3c36c'
+  name: 'ES-025 : 0x00a3c36c'
+  expected: Frota sus escamas y\nataca con un gran\nestruendo. Baja la\nDefensa del usuario.
+- offset: '0x00a3c3c6'
+  name: 'ES-025 : 0x00a3c3c6'
+  expected: Golpea al objetivo\ncon ambos brazos.\nIgnora sus cambios\nde características.
+- offset: '0x00a3c41c'
+  name: 'ES-025 : 0x00a3c41c'
+  expected: Usa su cuerpo\ncomo un\nmartillo para atacar\ny causar daño al\nobjetivo.
+- offset: '0x00a3c46a'
+  name: 'ES-025 : 0x00a3c46a'
+  expected: Azota al\nobjetivo con\nun látigo ardiente.\nTambién baja su\nDefensa.
+- offset: '0x00a3c4c7'
+  name: 'ES-025 : 0x00a3c4c7'
+  expected: Aunque es muy\npotente, solo\nfunciona el primer\nturno que el usuario\nestá en combate.
+- offset: '0x00a3c51f'
+  name: 'ES-025 : 0x00a3c51f'
+  expected: Lanza un potente\nrayo. El retroceso\nbaja mucho el At.\nEsp. del usuario.
+- offset: '0x00a3c57d'
+  name: 'ES-025 : 0x00a3c57d'
+  expected: Restaura hasta la\nmitad de los PS\nmáximos del objetivo.\nRestaura más en\nCampo de Hierba.
+- offset: '0x00a3c5db'
+  name: 'ES-025 : 0x00a3c5db'
+  expected: Engrana sus piezas\npara subir el Ataque\ny el At. Esp. de\naliados con Más o\nMenos.
+- offset: '0x00a3c640'
+  name: 'ES-025 : 0x00a3c640'
+  expected: Ataca con fiereza al\nobjetivo usando todo\nsu cuerpo.
+- offset: '0x00a3c67c'
+  name: 'ES-025 : 0x00a3c67c'
+  expected: Golpea con su pesado\npuño. También baja\nla Velocidad del\nusuario.
+- offset: '0x00a3c6bd'
+  name: 'ES-025 : 0x00a3c6bd'
+  expected: Se concentra\nintensamente. El\nataque del turno\nsiguiente siempre es\nun golpe crítico.
+- offset: '0x00a3c71c'
+  name: 'ES-025 : 0x00a3c71c'
+  expected: Ataca al objetivo\nlanzándole hojas.
+- offset: '0x00a3c750'
+  name: 'ES-025 : 0x00a3c750'
+  expected: Embiste al rival con\nun chorro de agua a\ntoda potencia. Puede\nbajar su Defensa.
+- offset: '0x00a3c7ae'
+  name: 'ES-025 : 0x00a3c7ae'
+  expected: Se abalanza contra\nel rival y ataca con\ntoda su fuerza. Baja\nel Ataque del rival.
+- offset: '0x00a3c80a'
+  name: 'ES-025 : 0x00a3c80a'
+  expected: Emite un rayo\nsiniestro. Afecta al\nobjetivo sea cual\nsea su habilidad.
+- offset: '0x00a3c863'
+  name: 'ES-025 : 0x00a3c863'
+  expected: Se envuelve en una\ngran energía y\nembiste al rival. Su\ntipo depende del\ndisco.
+- offset: '0x00a3c8c0'
+  name: 'ES-025 : 0x00a3c8c0'
+  expected: Golpea al objetivo\ncon la fuerza de la\nnaturaleza. Reduce\nsus PS a la mitad.
+- offset: '0x00a3c90e'
+  name: 'ES-025 : 0x00a3c90e'
+  expected: Ataca al rival con\nuna bola de\npolen que\nexplota. Si es un\naliado, lo cura.
+- offset: '0x00a3c96b'
+  name: 'ES-025 : 0x00a3c96b'
+  expected: Presume de fuerza.\nCuanto más haya\nsubido sus\ncaracterísticas,\nmayor es la potencia.
+- offset: '0x00a3c9c6'
+  name: 'ES-025 : 0x00a3c9c6'
+  expected: Dispara potentes\nláseres con el poder\nde un prisma. No\npodrá moverse el\nturno siguiente.
+- offset: '0x00a3ca1f'
+  name: 'ES-025 : 0x00a3ca1f'
+  expected: Muerde al objetivo\ncon poder psíquico.\nDestruye Pantalla de\nLuz y Reflejo.
+- offset: '0x00a3ca7c'
+  name: 'ES-025 : 0x00a3ca7c'
+  expected: Cura el problema de\nestado del objetivo.\nSi lo logra, también\nrecupera PS.
+- offset: '0x00a3cad9'
+  name: 'ES-025 : 0x00a3cad9'
+  expected: Ataca al objetivo\ncon un baile\nfrenético. El tipo\ndel usuario determina\nel del movimiento.
+- offset: '0x00a3cb38'
+  name: 'ES-025 : 0x00a3cb38'
+  expected: Ataca al rival con un\nhueso espiritual.\nPuede bajar su\nDefensa.
+- offset: '0x00a3cb88'
+  name: 'ES-025 : 0x00a3cb88'
+  expected: Prepara una coraza\ntrampa. Si recibe un\nataque físico, la\ntrampa explota.
+- offset: '0x00a3cbe2'
+  name: 'ES-025 : 0x00a3cbe2'
+  expected: Recupera hasta la\nmitad de sus PS\nmáximos. Recupera\nmás durante una\ntormenta de arena.
+- offset: '0x00a3cc31'
+  name: 'ES-025 : 0x00a3cc31'
+  expected: Clava un cuerno\nafilado al objetivo.\nNunca falla.
+- offset: '0x00a3cc78'
+  name: 'ES-025 : 0x00a3cc78'
+  expected: Movimiento en dos\nturnos. Reúne luz y\ncarga una espada de\nenergía para atacar.
+- offset: '0x00a3ccd7'
+  name: 'ES-025 : 0x00a3ccd7'
+  expected: Canta y emite\nburbujas. Cura a los\nPokémon con\nquemaduras.
+- offset: '0x00a3cd26'
+  name: 'ES-025 : 0x00a3cd26'
+  expected: Se oculta en la\nsombra del objetivo,\nle roba sus mejoras\nde características y\nataca.
+- offset: '0x00a3cd80'
+  name: 'ES-025 : 0x00a3cd80'
+  expected: Intercambia su\nVelocidad con la del\nobjetivo.
+
+# ES-025 : noms de talents et message FD17.
+- offset: '0x00a3718a'
+  name: 'ES-025 : 0x00a3718a'
+  expected: Prestidigitador
+- offset: '0x00a3719b'
+  name: 'ES-025 : 0x00a3719b'
+  expected: Cambio Táctico
+- offset: '0x00a371ac'
+  name: 'ES-025 : 0x00a371ac'
+  expected: Mar del Albor
+- offset: '0x00a371bd'
+  name: 'ES-025 : 0x00a371bd'
+  expected: Tierra del Ocaso
+- offset: '0x00a371ce'
+  name: 'ES-025 : 0x00a371ce'
+  expected: Ráfaga Delta
+- offset: '0x00a371df'
+  name: 'ES-025 : 0x00a371df'
+  expected: Monotema
+- offset: '0x00a371f0'
+  name: 'ES-025 : 0x00a371f0'
+  expected: Cólera
+- offset: '0x00a37201'
+  name: 'ES-025 : 0x00a37201'
+  expected: Remoto
+- offset: '0x00a37212'
+  name: 'ES-025 : 0x00a37212'
+  expected: Voz Fluida
+- offset: '0x00a37223'
+  name: 'ES-025 : 0x00a37223'
+  expected: Mano Rápida
+- offset: '0x00a37234'
+  name: 'ES-025 : 0x00a37234'
+  expected: Revés
+- offset: '0x00a37245'
+  name: 'ES-025 : 0x00a37245'
+  expected: Cuerpo Vívido
+- offset: '0x00a37256'
+  name: 'ES-025 : 0x00a37256'
+  expected: Gula
+- offset: '0x00a37267'
+  name: 'ES-025 : 0x00a37267'
+  expected: Recogemiel
+- offset: '0x00a37278'
+  name: 'ES-025 : 0x00a37278'
+  expected: Compiescolta
+- offset: '0x00a37289'
+  name: 'ES-025 : 0x00a37289'
+  expected: Cosecha
+- offset: '0x00a3729a'
+  name: 'ES-025 : 0x00a3729a'
+  expected: Telepatía
+- offset: '0x00a372ab'
+  name: 'ES-025 : 0x00a372ab'
+  expected: Ilusión
+- offset: '0x00a372bc'
+  name: 'ES-025 : 0x00a372bc'
+  expected: Carrillo
+- offset: '0x00a372cd'
+  name: 'ES-025 : 0x00a372cd'
+  expected: Simbiosis
+- offset: '0x00a372de'
+  name: 'ES-025 : 0x00a372de'
+  expected: Vigilante
+- offset: '0x00a372ef'
+  name: 'ES-025 : 0x00a372ef'
+  expected: Letargo Perenne
+- offset: '0x00a37300'
+  name: 'ES-025 : 0x00a37300'
+  expected: Pareja de Baile
+- offset: '0x00a37311'
+  name: 'ES-025 : 0x00a37311'
+  expected: Batería
+- offset: '0x00a37322'
+  name: 'ES-025 : 0x00a37322'
+  expected: Receptor
+- offset: '0x00a37333'
+  name: 'ES-025 : 0x00a37333'
+  expected: Medicina Extraña
+- offset: '0x00a37344'
+  name: 'ES-025 : 0x00a37344'
+  expected: Fuerza Cerebral
+- offset: '0x00a37355'
+  name: 'ES-025 : 0x00a37355'
+  expected: Piel Eléctrica
+- offset: '0x00a37366'
+  name: 'ES-025 : 0x00a37366'
+  expected: Espada Indómita
+- offset: '0x00a37377'
+  name: 'ES-025 : 0x00a37377'
+  expected: Escudo Recio
+- offset: '0x00a37388'
+  name: 'ES-025 : 0x00a37388'
+  expected: Recogebolas
+- offset: '0x00a37399'
+  name: 'ES-025 : 0x00a37399'
+  expected: Pelusa
+- offset: '0x00a373aa'
+  name: 'ES-025 : 0x00a373aa'
+  expected: Coraza Reflejo
+- offset: '0x00a373bb'
+  name: 'ES-025 : 0x00a373bb'
+  expected: Tragamisil
+- offset: '0x00a373cc'
+  name: 'ES-025 : 0x00a373cc'
+  expected: Acérrimo
+- offset: '0x00a373dd'
+  name: 'ES-025 : 0x00a373dd'
+  expected: Combustible
+- offset: '0x00a373ff'
+  name: 'ES-025 : 0x00a373ff'
+  expected: Expulsarena
+- offset: '0x00a37410'
+  name: 'ES-025 : 0x00a37410'
+  expected: Escama de Hielo
+- offset: '0x00a37421'
+  name: 'ES-025 : 0x00a37421'
+  expected: Maduración
+- offset: '0x00a37432'
+  name: 'ES-025 : 0x00a37432'
+  expected: Cara de Hielo
+- offset: '0x00a37443'
+  name: 'ES-025 : 0x00a37443'
+  expected: Fuente Energía
+- offset: '0x00a37454'
+  name: 'ES-025 : 0x00a37454'
+  expected: Mimetismo
+- offset: '0x00a37465'
+  name: 'ES-025 : 0x00a37465'
+  expected: Antibarrera
+- offset: '0x00a37476'
+  name: 'ES-025 : 0x00a37476'
+  expected: Velo Pastel
+- offset: '0x00a37498'
+  name: 'ES-025 : 0x00a37498'
+  expected: Bucle Aire
+- offset: '0x00a374a9'
+  name: 'ES-025 : 0x00a374a9'
+  expected: Espíritu Vital
+- offset: '0x00a374ba'
+  name: 'ES-025 : 0x00a374ba'
+  expected: Humo Blanco
+- offset: '0x00a374cb'
+  name: 'ES-025 : 0x00a374cb'
+  expected: Energía Pura
+- offset: '0x00a374dc'
+  name: 'ES-025 : 0x00a374dc'
+  expected: Punta Acero
+- offset: '0x00a374ed'
+  name: 'ES-025 : 0x00a374ed'
+  expected: Roca Sólida
+- offset: '0x00a374fe'
+  name: 'ES-025 : 0x00a374fe'
+  expected: Turbollama
+- offset: '0x00a3750f'
+  name: 'ES-025 : 0x00a3750f'
+  expected: Terravoltaje
+- offset: '0x00a37520'
+  name: 'ES-025 : 0x00a37520'
+  expected: Relincho Blanco
+- offset: '0x00a37531'
+  name: 'ES-025 : 0x00a37531'
+  expected: Líbero
+- offset: '0x00a37542'
+  name: 'ES-025 : 0x00a37542'
+  expected: Rizos Rebeldes
+- offset: '0x00a37553'
+  name: 'ES-025 : 0x00a37553'
+  expected: Huida
+- offset: '0x00a37564'
+  name: 'ES-025 : 0x00a37564'
+  expected: Regia Presencia
+- offset: '0x00a37575'
+  name: 'ES-025 : 0x00a37575'
+  expected: Reacción Química
+- offset: '0x00a37586'
+  name: 'ES-025 : 0x00a37586'
+  expected: Hélice Caudal
+- offset: '0x00a37597'
+  name: 'ES-025 : 0x00a37597'
+  expected: Nueve Vidas
+- offset: '0x00a375a8'
+  name: 'ES-025 : 0x00a375a8'
+  expected: Cinta de Enfoque
+- offset: '0x00a375b9'
+  name: 'ES-025 : 0x00a375b9'
+  expected: Evaporar
+- offset: '0x00a375ca'
+  name: 'ES-025 : 0x00a375ca'
+  expected: Relincho Ígneo
+- offset: '0x00a375db'
+  name: 'ES-025 : 0x00a375db'
+  expected: Relincho Voltio
+- offset: '0x00a375ec'
+  name: 'ES-025 : 0x00a375ec'
+  expected: Orgullo
+- offset: '0x00a375fd'
+  name: 'ES-025 : 0x00a375fd'
+  expected: Multiojo
+- offset: '0x00a3760e'
+  name: 'ES-025 : 0x00a3760e'
+  expected: Subterfugio
+- offset: '0x00a3761f'
+  name: 'ES-025 : 0x00a3761f'
+  expected: Armadura de Miel
+- offset: '0x00a37630'
+  name: 'ES-025 : 0x00a37630'
+  expected: Lana Enredada
+- offset: '0x00a37641'
+  name: 'ES-025 : 0x00a37641'
+  expected: Vínculo Mental
+- offset: '0x00a37652'
+  name: 'ES-025 : 0x00a37652'
+  expected: Embestida Verde
+- offset: '0x00a37663'
+  name: 'ES-025 : 0x00a37663'
+  expected: Cola Escurridiza
+- offset: '0x00a37674'
+  name: 'ES-025 : 0x00a37674'
+  expected: Pico Taladro
+- offset: '0x00a37685'
+  name: 'ES-025 : 0x00a37685'
+  expected: Nube de Algodón
+- offset: '0x00a37696'
+  name: 'ES-025 : 0x00a37696'
+  expected: Bramido
+- offset: '0x00a376a7'
+  name: 'ES-025 : 0x00a376a7'
+  expected: Ondas Sonoras
+- offset: '0x00a376b8'
+  name: 'ES-025 : 0x00a376b8'
+  expected: Piel de Hielo
+- offset: '0x00a376c9'
+  name: 'ES-025 : 0x00a376c9'
+  expected: Escamas Polvosas
+- offset: '0x00a376da'
+  name: 'ES-025 : 0x00a376da'
+  expected: Táctica Pinza
+- offset: '0x00a376eb'
+  name: 'ES-025 : 0x00a376eb'
+  expected: Escudo Facial
+- offset: '0x00a376fc'
+  name: 'ES-025 : 0x00a376fc'
+  expected: Rugido Real
+- offset: '0x00a37af7'
+  name: 'ES-025 : 0x00a37af7'
+  expected: <0xFD><0x17> solo permite\n<0xFD><0x14>.<0xFB>

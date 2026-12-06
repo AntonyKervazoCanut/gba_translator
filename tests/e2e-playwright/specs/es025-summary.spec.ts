@@ -24,14 +24,28 @@ test('ES-025 : cinq lignes complètes dans le résumé natif', async ({ page }) 
 
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'es025-summary-'));
   const game = path.join(temp, 'game.gba');
-  fs.copyFileSync(romPath, game);
+  const ability = report.entries.find((row: { offset: string }) => row.offset === '0x00A3718A');
+  const cellSize = 17;
+  const name = Buffer.from(ability.encoded_hex, 'hex');
+  const cell = Buffer.alloc(cellSize, 0xff);
+  name.copy(cell);
+  expect(rom.subarray(Number(ability.offset), Number(ability.offset) + cellSize)).toEqual(cell);
+  const descriptionTable = 0x96de04;
+  const description = rom.readUInt32LE(descriptionTable + ability.ability_id * 4);
+  // Le banc de rendu sélectionne le même talent quelle que soit l'équipe du fichier de test.
+  // Seule la copie privée porte ces cellules et descripteurs de sélection.
+  for (let id = 0; id < 293; id++) {
+    cell.copy(rom, 0xa36398 + id * cellSize);
+    rom.writeUInt32LE(description, descriptionTable + id * 4);
+  }
+  fs.writeFileSync(game, rom);
   fs.copyFileSync(path.join(root, 'tests/fixtures/saves/party_hp_bar_fr.sav'), path.join(temp, 'game.sav'));
   const lua = path.join(temp, 'probe.lua');
   fs.writeFileSync(lua, `
 local f=0
 local k={[1970]=1,[2020]=3,[2070]=7,[2130]=0,[2250]=0,[2340]=0,
  [2490]=4,[2610]=4,[2730]=0,[2870]=1,[2960]=5,[3080]=4,[3200]=0}
-local frames={[2820]='first',[3040]='other',[3340]='return'}
+local frames={[2550]='ability',[2820]='first',[3040]='other',[3340]='return'}
 callbacks:add('frame',function ()
  f=f+1
  if f>=300 and f<=1800 and f%120==0 then emu:addKey(0) end
@@ -60,7 +74,7 @@ let request = VNRecognizeTextRequest()
 request.recognitionLevel = .accurate
 request.recognitionLanguages = ["es-ES", "en-US"]
 request.usesLanguageCorrection = true
-request.customWords = ["repulsivo", "características"]
+request.customWords = ["repulsivo", "características", "Prestidigitador"]
 try VNImageRequestHandler(url: URL(fileURLWithPath: CommandLine.arguments[1])).perform([request])
 print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.joined(separator: "\\n"))
 `);
@@ -81,13 +95,17 @@ print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.j
       if (child.exitCode !== null) throw new Error(fs.readFileSync(path.join(temp, 'mgba.log'), 'utf8'));
       return fs.existsSync(path.join(temp, 'return.png'));
     }, { timeout: 90_000 }).toBe(true);
-    for (const scene of ['first', 'other', 'return']) {
+    for (const scene of ['ability', 'first', 'other', 'return']) {
       const png = fs.readFileSync(path.join(temp, `${scene}.png`)).toString('base64');
       await page.setContent(`<style>body{margin:0}img{width:960px;height:640px;image-rendering:pixelated}</style><img alt="ES-025 · Résumé des capacités" src="data:image/png;base64,${png}">`);
       const scaled = path.join(temp, `${scene}-scaled.png`);
       await page.getByRole('img').screenshot({ path: scaled });
       const rendered = normalize(execFileSync(ocr, [scaled], { encoding: 'utf8', timeout: 60_000 }));
-      if (scene === 'other') expect(rendered).not.toContain(normalize(entry.texte));
+      if (scene === 'ability') {
+        expect(rendered).toContain(normalize(ability.texte));
+        expect(rendered).toContain('puede robar un objeto al atacar');
+        await page.getByRole('img').screenshot({ path: path.join(os.tmpdir(), 'f875-es025-ability-proof.png') });
+      } else if (scene === 'other') expect(rendered).not.toContain(normalize(entry.texte));
       else expect(rendered).toContain(normalize(entry.texte));
     }
     const proof = path.join(os.tmpdir(), 'f875-es025-summary-proof.png');
