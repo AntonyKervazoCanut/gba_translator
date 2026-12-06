@@ -111,7 +111,10 @@ def test_system_routes_are_opt_in_and_trainer_pass_is_reused():
     registry = load_registry()
     assert registry.get('es-maint').system_texts == 'languages/es-maint/system_texts.json'
     assert registry.get('es-maint').patches.count('trainer_class_names_it') == 1
-    assert all(not c.system_texts for c in registry if c.code != 'es-maint')
+    assert {c.code: c.system_texts for c in registry if c.system_texts} == {
+        'es-maint': 'languages/es-maint/system_texts.json',
+        'indie': 'languages/indie/system_texts.json',
+    }
 
 
 def test_five_prepared_classes_fit_and_preserve_all_other_bytes():

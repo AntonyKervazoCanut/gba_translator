@@ -97,3 +97,10 @@ n'est livré par ce checkpoint ; aucune preuve visuelle n'est revendiquée.
 Les tests ignorés ne sont pas comptés comme réussis. Build Indie avec injection
 et preuve Playwright restent à exécuter après qualification ; ce checkpoint
 ne change aucun rendu.
+
+## Reprise après F-1057
+
+Le checkpoint ci-dessus décrit l'état préparatoire historique. Voir désormais
+[la livraison bornée HI-07](07_HINDI_HI07_LIVRAISON.md) et
+`languages/indie/data/hi07_delivery.json` pour les décisions finales ; les
+propositions de ce fichier de préparation ne deviennent pas toutes injectables.

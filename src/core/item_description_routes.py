@@ -23,10 +23,14 @@ class ItemDescriptionRoutes:
     """Enrichit le JSON existant ; l'insertion reste celle du builder commun."""
 
     def __init__(self, entries: dict[int, dict], excluded: set[int] | None = None, guards: list[dict] | None = None, language: str = 'spanish') -> None:
-        if language not in {'spanish', 'german'}:
+        if language not in {'spanish', 'german', 'indie'}:
             raise ValueError('Politique de glyphes des descriptions inconnue')
         self.language = language
-        self.skip_encode_aliases = GERMAN_UMLAUT_CHARS if language == 'german' else SPANISH_GLYPH_CHARS
+        self.skip_encode_aliases = {
+            'german': GERMAN_UMLAUT_CHARS,
+            'spanish': SPANISH_GLYPH_CHARS,
+            'indie': frozenset(),
+        }[language]
         self.entries = entries
         self.excluded = excluded or set()
         self.guards = guards or []

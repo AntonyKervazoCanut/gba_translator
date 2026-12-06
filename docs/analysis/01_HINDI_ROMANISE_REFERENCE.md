@@ -1,6 +1,6 @@
 # Hindi romanisé — référence HI-LATIN-1
 
-Version **1.6.0**, 12 novembre 2026, extensions HI-01 à HI-06 de D-692, suite de [A-665](audit_langue_indie.md).
+Version **1.7.0**, 6 décembre 2026, extensions HI-01 à HI-07 de D-692, suite de [A-665](audit_langue_indie.md).
 La version 1.2.0 réunit les neuf termes de HI-01 et les 41 termes de HI-02
 sans changer les graphies 1.0.0.
 Les noms de modes de liaison, classes Agent/Idol/ACE TRAINER/Nurse/Skier et
@@ -9,7 +9,7 @@ formes électroménagères de Rotom sont conservés comme libellés EN éditoria
 Applicable à **HI-01 à HI-64**, code technique `indie`. Cette convention éditoriale
 unique prime sur les anciennes seeds ; elle ne revendique aucune homologation.
 Le [glossaire machine versionné](../../languages/indie/data/glossary_v1.json)
-contient 1003 entrées EN → HI, leur domaine, forme courte et provenance. Il n'est
+contient 1027 entrées EN → HI, leur domaine, forme courte et provenance. Il n'est
 pas injecté automatiquement dans le jeu. Le livrable initial D-692 ne
 modifiait aucun `combined_*`, manifeste, patch, police ou rendu ; les lots
 d'application sont documentés séparément.
@@ -246,3 +246,10 @@ personnage. Voir [le bilan HI-05](05_HINDI_HI05.md).
 Extension HI-04 : version cumulative 1.5.0, 38 termes supplémentaires
 (lexique Easy Chat, vikaas, aankdaa, Mail), sans modifier les termes HI-05
 ni les formes précédentes. Voir [le bilan HI-04](04_HINDI_HI04.md).
+
+Extension F-699 / HI-07 : 24 termes de combat et météo (pluie, grêle,
+tempête de sable, énergie, santé, concentration, somnolence et fragments
+associés). Les accords portent sur des noms explicites, sans supposer le genre
+du Pokemon dynamique. Les attaques, objets et talents restent EN. `Hail`
+désignant la météo devient `Ole` (grêle), sans renommer la capacité Hail.
+Voir [la livraison HI-07](07_HINDI_HI07_LIVRAISON.md).
