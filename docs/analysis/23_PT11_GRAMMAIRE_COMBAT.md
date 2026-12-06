@@ -103,13 +103,10 @@ La mire vérifie le moteur et le rendu natif, pas un combat parcouru depuis une
 sauvegarde. Z et le repli sont contrôlés en mémoire ; seuls les cinq groupes
 ordinaires figurent sur la mire. Aucune certification globale du combat.
 
-**F-770 reste responsable du repli par type.** Le cas 1000 donne actuellement
-`ABCDEFGHIJ usou\na NORMAL move!` : la chaîne `0x3fe892`, dans PT-11, est encore
-anglaise sur la base intégrée. Ce n'est pas un défaut des suffixes ; sa traduction
-et celles des autres types restent dans le périmètre du parent déjà existant.
-Le test fixe explicitement cet état observé : F-770 devra mettre à jour son
-attente après livraison réelle, sans neutraliser le contrôle de phrase complète.
-T-848 doit vérifier ce repli avant toute promotion à `complete`.
-Les trois exclusions ci-dessus sont prouvées ; le reste de PT-11 n'est pas livré
-ni certifié par ce sous-ticket. Si un futur moteur consomme FD 00 ou introduit
+Sur la ROM de B-1033, le cas 1000 donnait `ABCDEFGHIJ usou\na NORMAL move!`.
+F-770 traduit la chaîne `0x3fe892`, lue via le pointeur `0x3fea28`. Les
+régressions de phrase complète attendent désormais
+`ABCDEFGHIJ usou\nMov. Normal!` et vérifient le terminateur et les
+sentinelles. T-848 doit rejouer le cas sur sa ROM de certification finale.
+Si un futur moteur consomme FD 00 ou introduit
 une racine dans `0x0e6648`, les exclusions doivent être réévaluées.

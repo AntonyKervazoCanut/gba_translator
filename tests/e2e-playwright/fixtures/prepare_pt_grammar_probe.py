@@ -25,10 +25,8 @@ def prepare(destination: Path) -> None:
     assert len(code) < 0x800
     params = bytearray(60)
     struct.pack_into('<I', rom, 0xB22C20, 0x0203A000)
-    # Le repli par type reste explicitement non certifié linguistiquement (F-770).
-    cases = CASES
     expected = []
-    for n, (move, name, z) in enumerate(cases):
+    for n, (move, name, z) in enumerate(CASES):
         struct.pack_into('<II', params, n * 8, move, z)
         expected.append(TextEncoder.encode_pokemon(
             'ABCDEFGHIJ usou\n' + ('Z-' if z else '') + name + '!').hex())

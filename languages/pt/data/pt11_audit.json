@@ -2826,7 +2826,7 @@
       "pointer_sites": [],
       "source_target": "0x3fe865",
       "status": "exception",
-      "reason": "Alias intérieur de 0x3fe864 (espace + is), lu via 0x0e674c. Aucun pointeur vers 0x3fe865 ; constructeur grammatical runtime à qualifier avec B-1033."
+      "reason": "Alias intérieur de 0x3fe864. Le littéral 0x0e674c est consommé par la routine d’éligibilité 0x0e6648 sans racine exécutable (B-1033)."
     },
     {
       "offset": "0x3fe868",
@@ -3007,7 +3007,7 @@
       "pointer_sites": [],
       "source_target": "0x3fe88c",
       "status": "exception",
-      "reason": "Alias intérieur de 0x3fe88b (espace + is), lu via 0x0d8704. La sélection grammaticale avec 0x3fe88f est documentée dans B-1033."
+      "reason": "Alias intérieur de 0x3fe88b, lu via 0x0d8704. StringCopy écrit is dans le buffer 0, que le moteur ne lit pas pendant l’expansion (B-1033)."
     },
     {
       "offset": "0x3fe88f",
@@ -3020,7 +3020,7 @@
       ],
       "source_target": "0x3fe88f",
       "status": "exception",
-      "reason": "Suffixe grammatical anglais vivant, non traduisible isolément : le code Thumb 0x0d86c8 sélectionne ' is' (littéral 0x0d8704 -> 0x3fe88b) ou apostrophe-s (0x0d871c -> 0x3fe88f), puis les copie dans le buffer via StringCopy (0x008d84). Remplacer par 'de' inverserait la syntaxe PT-BR ; adaptation du constructeur runtime nécessaire, sans prétendre ce suffixe traduit."
+      "reason": "Le littéral 0x0d871c pointe vers le suffixe copié par StringCopy dans le buffer 0. Le moteur ne lit pas ce tampon pendant l’expansion (B-1033)."
     },
     {
       "offset": "0x3fe892",
@@ -3033,10 +3033,10 @@
       ],
       "source_target": "0x3fe892",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento NORMAL",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c8c9ccc7bbc6ff",
-      "bytes": 20,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Normal",
+      "encoded_hex": "c7e3eaad00c8e3e6e1d5e0ff",
+      "bytes": 12,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x80ed58"
       ],
@@ -3045,19 +3045,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          94
+          55
         ],
         [
-          110
+          63
         ],
         [
-          110
+          63
         ],
         [
-          110
+          63
         ],
         [
-          110
+          63
         ]
       ]
     },
@@ -3072,10 +3072,10 @@
       ],
       "source_target": "0x3fe8a0",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento LUTADOR",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c6cfcebbbec9ccff",
-      "bytes": 21,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Lutador",
+      "encoded_hex": "c7e3eaad00c6e9e8d5d8e3e6ff",
+      "bytes": 13,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x16b72b"
       ],
@@ -3084,19 +3084,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          98
+          60
         ],
         [
-          116
+          69
         ],
         [
-          116
+          69
         ],
         [
-          116
+          69
         ],
         [
-          116
+          69
         ]
       ]
     },
@@ -3111,10 +3111,10 @@
       ],
       "source_target": "0x3fe8b0",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento VOADOR",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300d0c9bbbec9ccff",
-      "bytes": 20,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Voador",
+      "encoded_hex": "c7e3eaad00d0e3d5d8e3e6ff",
+      "bytes": 12,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x80ed80"
       ],
@@ -3123,19 +3123,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          94
+          55
         ],
         [
-          110
+          64
         ],
         [
-          110
+          64
         ],
         [
-          110
+          64
         ],
         [
-          110
+          64
         ]
       ]
     },
@@ -3150,10 +3150,10 @@
       ],
       "source_target": "0x3fe8be",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento VENENOSO",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300d0bfc8bfc8c9cdc9ff",
-      "bytes": 22,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Venenoso",
+      "encoded_hex": "c7e3eaad00d0d9e2d9e2e3e7e3ff",
+      "bytes": 14,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x16b988"
       ],
@@ -3162,19 +3162,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          104
+          65
         ],
         [
-          122
+          74
         ],
         [
-          122
+          74
         ],
         [
-          122
+          74
         ],
         [
-          122
+          74
         ]
       ]
     },
@@ -3189,10 +3189,10 @@
       ],
       "source_target": "0x3fe8cc",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento TERRESTRE",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cebfccccbfcdceccbfff",
-      "bytes": 23,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Terrestre",
+      "encoded_hex": "c7e3eaad00ced9e6e6d9e7e8e6d9ff",
+      "bytes": 15,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0xbcbc3a"
       ],
@@ -3201,19 +3201,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          107
+          69
         ],
         [
-          128
+          78
         ],
         [
-          128
+          78
         ],
         [
-          128
+          78
         ],
         [
-          128
+          78
         ]
       ]
     },
@@ -3228,10 +3228,10 @@
       ],
       "source_target": "0x3fe8da",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento PEDRA",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cabfbeccbbff",
-      "bytes": 19,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Pedra",
+      "encoded_hex": "c7e3eaad00cad9d8e6d5ff",
+      "bytes": 11,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0xc2777d"
       ],
@@ -3240,19 +3240,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          89
+          50
         ],
         [
-          104
+          58
         ],
         [
-          104
+          58
         ],
         [
-          104
+          58
         ],
         [
-          104
+          58
         ]
       ]
     },
@@ -3267,10 +3267,10 @@
       ],
       "source_target": "0x3fe8e6",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento INSETO",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c3c8cdbfcec9ff",
-      "bytes": 20,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Inseto",
+      "encoded_hex": "c7e3eaad00c3e2e7d9e8e3ff",
+      "bytes": 12,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x80ed44"
       ],
@@ -3279,19 +3279,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          92
+          54
         ],
         [
-          110
+          62
         ],
         [
-          110
+          62
         ],
         [
-          110
+          62
         ],
         [
-          110
+          62
         ]
       ]
     },
@@ -3306,10 +3306,10 @@
       ],
       "source_target": "0x3fe8f1",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento FANTASMA",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c0bbc8cebbcdc7bbff",
-      "bytes": 22,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Fantasma",
+      "encoded_hex": "c7e3eaad00c0d5e2e8d5e7e1d5ff",
+      "bytes": 14,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x16b95c"
       ],
@@ -3318,19 +3318,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          103
+          65
         ],
         [
-          122
+          74
         ],
         [
-          122
+          74
         ],
         [
-          122
+          74
         ],
         [
-          122
+          74
         ]
       ]
     },
@@ -3345,10 +3345,10 @@
       ],
       "source_target": "0x3fe8fe",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento AÇO",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300bb04c9ff",
-      "bytes": 17,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Aço",
+      "encoded_hex": "c7e3eaad00bb19e3ff",
+      "bytes": 9,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0xc274bf"
       ],
@@ -3357,19 +3357,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          79
+          40
         ],
         [
-          92
+          47
         ],
         [
-          92
+          47
         ],
         [
-          92
+          47
         ],
         [
-          92
+          47
         ]
       ]
     },
@@ -3384,10 +3384,10 @@
       ],
       "source_target": "0x3fe90b",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento ???",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300acacacff",
-      "bytes": 17,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. ???",
+      "encoded_hex": "c7e3eaad00acacacff",
+      "bytes": 9,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0xc274ae"
       ],
@@ -3396,19 +3396,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          79
+          40
         ],
         [
-          92
+          47
         ],
         [
-          92
+          47
         ],
         [
-          92
+          47
         ],
         [
-          92
+          47
         ]
       ]
     },
@@ -3423,10 +3423,10 @@
       ],
       "source_target": "0x3fe916",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento FOGO",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c0c9c1c9ff",
-      "bytes": 18,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Fogo",
+      "encoded_hex": "c7e3eaad00c0e3dbe3ff",
+      "bytes": 10,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0xc27640"
       ],
@@ -3435,19 +3435,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          84
+          45
         ],
         [
-          98
+          53
         ],
         [
-          98
+          53
         ],
         [
-          98
+          53
         ],
         [
-          98
+          53
         ]
       ]
     },
@@ -3462,10 +3462,10 @@
       ],
       "source_target": "0x3fe922",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento ÁGUA",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e30002c1cfbbff",
-      "bytes": 18,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Água",
+      "encoded_hex": "c7e3eaad0002dbe9d5ff",
+      "bytes": 10,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0xc2762e"
       ],
@@ -3474,19 +3474,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          84
+          45
         ],
         [
-          98
+          53
         ],
         [
-          98
+          53
         ],
         [
-          98
+          53
         ],
         [
-          98
+          53
         ]
       ]
     },
@@ -3501,10 +3501,10 @@
       ],
       "source_target": "0x3fe92f",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento PLANTA",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cac6bbc8cebbff",
-      "bytes": 20,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Planta",
+      "encoded_hex": "c7e3eaad00cae0d5e2e8d5ff",
+      "bytes": 12,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x80ed6c"
       ],
@@ -3513,19 +3513,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          93
+          55
         ],
         [
-          110
+          62
         ],
         [
-          110
+          62
         ],
         [
-          110
+          62
         ],
         [
-          110
+          62
         ]
       ]
     },
@@ -3540,10 +3540,10 @@
       ],
       "source_target": "0x3fe93c",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento ELÉTRICO",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300bfc606ceccc3bdc9ff",
-      "bytes": 22,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Elétrico",
+      "encoded_hex": "c7e3eaad00bfe01be8e6ddd7e3ff",
+      "bytes": 14,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x16b946"
       ],
@@ -3552,19 +3552,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          102
+          64
         ],
         [
-          122
+          72
         ],
         [
-          122
+          72
         ],
         [
-          122
+          72
         ],
         [
-          122
+          72
         ]
       ]
     },
@@ -3579,10 +3579,10 @@
       ],
       "source_target": "0x3fe94d",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento PSÍQUICO",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cacd5acbcfc3bdc9ff",
-      "bytes": 22,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Psíquico",
+      "encoded_hex": "c7e3eaad00cae76fe5e9ddd7e3ff",
+      "bytes": 14,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x16b972"
       ],
@@ -3591,19 +3591,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          102
+          63
         ],
         [
-          122
+          74
         ],
         [
-          122
+          74
         ],
         [
-          122
+          74
         ],
         [
-          122
+          74
         ]
       ]
     },
@@ -3618,10 +3618,10 @@
       ],
       "source_target": "0x3fe95c",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento GELO",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300c1bfc6c9ff",
-      "bytes": 18,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Gelo",
+      "encoded_hex": "c7e3eaad00c1d9e0e3ff",
+      "bytes": 10,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0xc27652"
       ],
@@ -3630,19 +3630,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          84
+          45
         ],
         [
-          98
+          52
         ],
         [
-          98
+          52
         ],
         [
-          98
+          52
         ],
         [
-          98
+          52
         ]
       ]
     },
@@ -3657,10 +3657,10 @@
       ],
       "source_target": "0x3fe968",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento DRAGÃO",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300beccbbc162c9ff",
-      "bytes": 20,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Dragão",
+      "encoded_hex": "c7e3eaad00bee6d5db60e3ff",
+      "bytes": 12,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x80ed30"
       ],
@@ -3669,19 +3669,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          94
+          55
         ],
         [
-          110
+          64
         ],
         [
-          110
+          64
         ],
         [
-          110
+          64
         ],
         [
-          110
+          64
         ]
       ]
     },
@@ -3696,10 +3696,10 @@
       ],
       "source_target": "0x3fe976",
       "status": "traduit/vérifié",
-      "portuguese": "um movimento SOMBRIO",
-      "encoded_hex": "e9e100e1e3eadde1d9e2e8e300cdc9c7bcccc3c9ff",
-      "bytes": 21,
-      "decision": "Traduction PT-BR ; commandes positionnelles et pages conservées.",
+      "portuguese": "Mov. Sombrio",
+      "encoded_hex": "c7e3eaad00cde3e1d6e6dde3ff",
+      "bytes": 13,
+      "decision": "Movimento abrégé en Mov. pour garder le type du glossaire, le point d’exclamation et FF dans le tampon de 16 octets.",
       "live_targets": [
         "0x16b740"
       ],
@@ -3708,19 +3708,19 @@
       "delivery": "repointé",
       "static_widths_pixels": [
         [
-          98
+          59
         ],
         [
-          116
+          68
         ],
         [
-          116
+          68
         ],
         [
-          116
+          68
         ],
         [
-          116
+          68
         ]
       ]
     },

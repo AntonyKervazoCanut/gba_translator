@@ -148,6 +148,6 @@ Les trois fragments `0x3fe865`, `0x3fe88c`, `0x3fe88f` sont qualifiés dans
 pour le premier, résultats calculés mais non affichés pour les deux autres.
 Les modèles `usou` ordinaires et Z sont vérifiés dans la ROM finale, avec tests
 Thumb et Playwright/mGBA. Aucun patch de suffixe n'est nécessaire.
-Le repli `a NORMAL move` à `0x3fe892` reste anglais et relève de F-770 ;
-**T-848 ne doit pas certifier ce repli avant sa livraison et sa vérification**.
-Ce résultat ne vaut pas clôture ni certification des 281 entrées du parent PT-11.
+F-770 livre le repli `Mov. Normal` à `0x3fe892`. La sonde vérifie la
+phrase complète en mémoire. T-848 doit rejouer le cas sur sa ROM finale et
+vérifier le parcours de combat depuis une sauvegarde.

@@ -13,7 +13,7 @@ Le manifeste PT-11 contient exactement 281 offsets. Les prérequis F-758 et F-75
 
 ## Limites
 
-Le suffixe grammatical vivant 0x3fe88f ne peut pas être certifié en traduisant un mot isolé. B-1033 doit qualifier les phrases construites par la routine Thumb 0x0d86c8 et adapter le runtime PT-BR. Ses alias voisins sont également signalés. Les anciennes copies d’étages 0x3fe9a9–0x3fe9be ne sont pas les libellés réellement affichés (table vivante à 0x41803a, hors lot).
+B-1033 a qualifié les trois exceptions grammaticales. Le moteur calcule `is` ou l’apostrophe suivie de `s` sans lire leur tampon pendant l’expansion, et l’ancienne routine d’équipe n’a pas de racine exécutable. Les 18 replis de combat abrègent « movimento » en « Mov. » pour conserver le type officiel, le point d’exclamation et le terminateur FF dans le tampon de 16 octets. Les anciennes copies d’étages 0x3fe9a9–0x3fe9be ne sont pas les libellés réellement affichés (table vivante à 0x41803a, hors lot).
 
 Les mesures statiques parcourent les octets encodés, espaces compris, en sautant les arguments des commandes ; elles ne représentent pas la taille des buffers FD à l’exécution. La preuve visuelle couvre des messages livrés et le menu réel du Cube ; elle ne certifie pas tous les parcours, combats, adaptateurs Link ni les écrans de panne de sauvegarde. Cette certification globale reste à T-848.
 
@@ -99,31 +99,31 @@ Les cibles exactes de la ROM finale et les budgets sont conservés dans le JSON 
 | `0x3fe846` | Traduit/vérifié | 0x2500f0 ; gelo |
 | `0x3fe84a` | Traduit/vérifié | 0x2500f8, 0xa5028c ; confusão |
 | `0x3fe854` | Traduit/vérifié | 0x250100, 0xa50294 ; amor |
-| `0x3fe865` | Exception | aucun pointeur direct ; Alias intérieur de 0x3fe864 (espace + is), lu via 0x0e674c. Aucun pointeur vers 0x3fe865 ; constructeur grammatical runtime à qualifier avec B-1033. |
+| `0x3fe865` | Exception | aucun pointeur direct ; Alias intérieur de 0x3fe864. Le littéral 0x0e674c est consommé par la routine d’éligibilité 0x0e6648 sans racine exécutable (B-1033). |
 | `0x3fe868` | Traduit/vérifié | 0x3ff68 ; Ovo ruim |
 | `0x3fe874` | Traduit/vérifié | 0xf69c, 0xf6d8, 0xf6f4 ; <0xFC><0x02><0x00> Vitória |
 | `0x3fe87b` | Traduit/vérifié | 0xf6a0, 0xf6dc, 0xf6f8 ; <0xFC><0x02><0x00> Derrota |
 | `0x3fe883` | Traduit/vérifié | 0xf5e4 ; <0xFC><0x02><0x00> Empate |
-| `0x3fe88c` | Exception | aucun pointeur direct ; Alias intérieur de 0x3fe88b (espace + is), lu via 0x0d8704. La sélection grammaticale avec 0x3fe88f est documentée dans B-1033. |
-| `0x3fe88f` | Exception | 0xd871c ; Suffixe grammatical anglais vivant, non traduisible isolément : le code Thumb 0x0d86c8 sélectionne ' is' (littéral 0x0d8704 -> 0x3fe88b) ou apostrophe-s (0x0d871c -> 0x3fe88f), puis les copie dans le buffer via StringCopy (0x008d84). Remplacer par 'de' inverserait la syntaxe PT-BR ; adaptation du constructeur runtime nécessaire, sans prétendre ce suffixe traduit. |
-| `0x3fe892` | Traduit/vérifié | 0x3fea28 ; um movimento NORMAL |
-| `0x3fe8a0` | Traduit/vérifié | 0x3fea2c ; um movimento LUTADOR |
-| `0x3fe8b0` | Traduit/vérifié | 0x3fea30 ; um movimento VOADOR |
-| `0x3fe8be` | Traduit/vérifié | 0x3fea34 ; um movimento VENENOSO |
-| `0x3fe8cc` | Traduit/vérifié | 0x3fea38 ; um movimento TERRESTRE |
-| `0x3fe8da` | Traduit/vérifié | 0x3fea3c ; um movimento PEDRA |
-| `0x3fe8e6` | Traduit/vérifié | 0x3fea40 ; um movimento INSETO |
-| `0x3fe8f1` | Traduit/vérifié | 0x3fea44 ; um movimento FANTASMA |
-| `0x3fe8fe` | Traduit/vérifié | 0x3fea48 ; um movimento AÇO |
-| `0x3fe90b` | Traduit/vérifié | 0x3fea4c ; um movimento ??? |
-| `0x3fe916` | Traduit/vérifié | 0x3fea50 ; um movimento FOGO |
-| `0x3fe922` | Traduit/vérifié | 0x3fea54 ; um movimento ÁGUA |
-| `0x3fe92f` | Traduit/vérifié | 0x3fea58 ; um movimento PLANTA |
-| `0x3fe93c` | Traduit/vérifié | 0x3fea5c ; um movimento ELÉTRICO |
-| `0x3fe94d` | Traduit/vérifié | 0x3fea60 ; um movimento PSÍQUICO |
-| `0x3fe95c` | Traduit/vérifié | 0x3fea64 ; um movimento GELO |
-| `0x3fe968` | Traduit/vérifié | 0x3fea68 ; um movimento DRAGÃO |
-| `0x3fe976` | Traduit/vérifié | 0x3fea6c ; um movimento SOMBRIO |
+| `0x3fe88c` | Exception | aucun pointeur direct ; Alias intérieur de 0x3fe88b, lu via 0x0d8704. StringCopy écrit is dans le buffer 0, que le moteur ne lit pas pendant l’expansion (B-1033). |
+| `0x3fe88f` | Exception | 0xd871c ; Le littéral 0x0d871c pointe vers le suffixe copié par StringCopy dans le buffer 0. Le moteur ne lit pas ce tampon pendant l’expansion (B-1033). |
+| `0x3fe892` | Traduit/vérifié | 0x3fea28 ; Mov. Normal |
+| `0x3fe8a0` | Traduit/vérifié | 0x3fea2c ; Mov. Lutador |
+| `0x3fe8b0` | Traduit/vérifié | 0x3fea30 ; Mov. Voador |
+| `0x3fe8be` | Traduit/vérifié | 0x3fea34 ; Mov. Venenoso |
+| `0x3fe8cc` | Traduit/vérifié | 0x3fea38 ; Mov. Terrestre |
+| `0x3fe8da` | Traduit/vérifié | 0x3fea3c ; Mov. Pedra |
+| `0x3fe8e6` | Traduit/vérifié | 0x3fea40 ; Mov. Inseto |
+| `0x3fe8f1` | Traduit/vérifié | 0x3fea44 ; Mov. Fantasma |
+| `0x3fe8fe` | Traduit/vérifié | 0x3fea48 ; Mov. Aço |
+| `0x3fe90b` | Traduit/vérifié | 0x3fea4c ; Mov. ??? |
+| `0x3fe916` | Traduit/vérifié | 0x3fea50 ; Mov. Fogo |
+| `0x3fe922` | Traduit/vérifié | 0x3fea54 ; Mov. Água |
+| `0x3fe92f` | Traduit/vérifié | 0x3fea58 ; Mov. Planta |
+| `0x3fe93c` | Traduit/vérifié | 0x3fea5c ; Mov. Elétrico |
+| `0x3fe94d` | Traduit/vérifié | 0x3fea60 ; Mov. Psíquico |
+| `0x3fe95c` | Traduit/vérifié | 0x3fea64 ; Mov. Gelo |
+| `0x3fe968` | Traduit/vérifié | 0x3fea68 ; Mov. Dragão |
+| `0x3fe976` | Traduit/vérifié | 0x3fea6c ; Mov. Sombrio |
 | `0x3fe982` | Traduit/vérifié | 0x15e860, 0x15edb8 ; TEMPOS |
 | `0x3fe98d` | Exception | aucun pointeur direct ; Copie historique sans pointeur absolu ; non injectée, non comptée comme traduction. |
 | `0x3fe998` | Traduit/vérifié | 0x15e880, 0x15edd4 ; <0xFD><0x02>MIN. <0xFD><0x03>.<0xFD><0x04>S. |

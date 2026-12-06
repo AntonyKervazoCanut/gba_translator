@@ -66813,3 +66813,741 @@ entries:
   - offset: "0x1fa9941"
     name: "PT-87 0x1fa9941"
     expected: 'Aquele Golem era durão!<0xFB>Será que ia se dar bem com meu\nGraveler...?'
+  - offset: "0x3fd876"
+    name: "PT-11 0x3fd876"
+    expected: 'A Box está cheia!\nNão pode capturar mais!\p'
+  - offset: "0x3fd8a2"
+    name: "PT-11 0x3fd8a2"
+    expected: 'Enigma Berry'
+  - offset: "0x3fd8af"
+    name: "PT-11 0x3fd8af"
+    expected: '<0x00>Berry'
+  - offset: "0x3fd8b9"
+    name: "PT-11 0x3fd8b9"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\ncurou a paralisia!'
+  - offset: "0x3fd8d2"
+    name: "PT-11 0x3fd8d2"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\ncurou o envenenamento!'
+  - offset: "0x3fd8e8"
+    name: "PT-11 0x3fd8e8"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\ncurou a queimadura!'
+  - offset: "0x3fd917"
+    name: "PT-11 0x3fd917"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\nacordou o Pokémon!'
+  - offset: "0x3fd937"
+    name: "PT-11 0x3fd937"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\ncurou a confusão!'
+  - offset: "0x3fd95c"
+    name: "PT-11 0x3fd95c"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\ncurou o problema de <0xFD><0x00>!'
+  - offset: "0x3fd97a"
+    name: "PT-11 0x3fd97a"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\nnormalizou seu estado!'
+  - offset: "0x3fd999"
+    name: "PT-11 0x3fd999"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\nrecuperou PS!'
+  - offset: "0x3fd9b2"
+    name: "PT-11 0x3fd9b2"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\nrestaurou os PP de <0xFD><0x00>!'
+  - offset: "0x3fd9cc"
+    name: "PT-11 0x3fd9cc"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\ncurou seu estado!'
+  - offset: "0x3fd9e9"
+    name: "PT-11 0x3fd9e9"
+    expected: '<0xFD><0x13>: <0xFD><0x16>\nrestaurou seus PS!'
+  - offset: "0x3fda0b"
+    name: "PT-11 0x3fda0b"
+    expected: 'O efeito de <0xFD><0x16> só permite\nusar <0xFD><0x14>!\p'
+  - offset: "0x3fda33"
+    name: "PT-11 0x3fda33"
+    expected: '<0xFD><0x10> resistiu\ncom seu <0xFD><0x16>!'
+  - offset: "0x3fda4d"
+    name: "PT-11 0x3fda4d"
+    expected: '<0xFD><0x23> tocou <0xFD><0x16>.\pQue melodia cativante!'
+  - offset: "0x3fda7a"
+    name: "PT-11 0x3fda7a"
+    expected: '<0xFD><0x23> tocou\n<0xFD><0x16>.'
+  - offset: "0x3fda8c"
+    name: "PT-11 0x3fda8c"
+    expected: 'Os Pokémon que ouviram a flauta\nacordaram!'
+  - offset: "0x3fdab1"
+    name: "PT-11 0x3fdab1"
+    expected: 'Vai lançar uma Ball agora, né?\nEu... farei o possível!'
+  - offset: "0x3fdae2"
+    name: "PT-11 0x3fdae2"
+    expected: 'Log: Ah, tenha paciência...\nSempre apressado.\p<0xFD><0x23>.\pNunca participou de uma batalha\nPokémon antes, não é?\pNuma batalha Pokémon, Treinadores\npõem seus Pokémon para lutar\lentre si.\p'
+  - offset: "0x3fdb92"
+    name: "PT-11 0x3fdb92"
+    expected: 'Vence o Treinador que nocauteia\nos Pokémon rivais reduzindo\lseus PS a 0.\p'
+  - offset: "0x3fdbef"
+    name: "PT-11 0x3fdbef"
+    expected: 'Em vez de só falar,\nvocê aprenderá na prática.\pTente batalhar e veja por si.\p'
+  - offset: "0x3fdc58"
+    name: "PT-11 0x3fdc58"
+    expected: 'Log: Causar dano ao adversário\né a chave de toda batalha.\p'
+  - offset: "0x3fdc95"
+    name: "PT-11 0x3fdc95"
+    expected: 'Log: Reduzir as estatísticas\ndo adversário dá vantagem.\p'
+  - offset: "0x3fdcd2"
+    name: "PT-11 0x3fdcd2"
+    expected: 'Log: Fique de olho nos PS\ndo seu Pokémon.\pEle será nocauteado se os PS\nchegarem a 0.\p'
+  - offset: "0x3fdd23"
+    name: "PT-11 0x3fdd23"
+    expected: 'Log: Não! Não pode fugir de uma\nbatalha contra um Treinador!\p'
+  - offset: "0x3fdd64"
+    name: "PT-11 0x3fdd64"
+    expected: 'Log: Hum! Excelente!\pVencer rende dinheiro\ne faz seu Pokémon crescer!\pEnfrente outros Treinadores\ne fortaleça seus Pokémon!\p'
+  - offset: "0x3fddeb"
+    name: "PT-11 0x3fddeb"
+    expected: 'Log: Hum...\nQue decepção...\pVencer rende dinheiro\ne faz seus Pokémon crescerem.\pMas, se perder, <0xFD><0x23>,\nvocê terá que pagar...\pComo não avisei desta vez,\neu pago por você.\pMas será diferente quando\nvocê sair por essas portas.\pPor isso, fortaleça seus Pokémon\nlutando com Pokémon selvagens.\p'
+  - offset: "0x3fe672"
+    name: "PT-11 0x3fe672"
+    expected: 'O quê?\n<0xFD><0x02> está evoluindo!'
+  - offset: "0x3fe688"
+    name: "PT-11 0x3fe688"
+    expected: 'Parabéns! Seu <0xFD><0x02>\nevoluiu para <0xFD><0x03>!<0xFC><0x0A>\p'
+  - offset: "0x3fe6b5"
+    name: "PT-11 0x3fe6b5"
+    expected: 'Hã? <0xFD><0x02>\nparou de evoluir!\p'
+  - offset: "0x3fe6d0"
+    name: "PT-11 0x3fe6d0"
+    expected: '...?\p'
+  - offset: "0x3fe6d5"
+    name: "PT-11 0x3fe6d5"
+    expected: 'O que\n<0xFD><0x12> fará?'
+  - offset: "0x3fe6e6"
+    name: "PT-11 0x3fe6e6"
+    expected: 'O que <0xFD><0x23>\nvai lançar?'
+  - offset: "0x3fe6fa"
+    name: "PT-11 0x3fe6fa"
+    expected: 'O que o\nvelhinho fará?'
+  - offset: "0x3fe714"
+    name: "PT-11 0x3fe714"
+    expected: '<0xFC><0x08><0x10>Aguardando conexão...'
+  - offset: "0x3fe725"
+    name: "PT-11 0x3fe725"
+    expected: '<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Lutar<0xFC><0x13><0x38>Bolsa\nPokémon<0xFC><0x13><0x38>Fugir'
+  - offset: "0x3fe747"
+    name: "PT-11 0x3fe747"
+    expected: '<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Ball<0xFC><0x13><0x38>Isca\nPedra<0xFC><0x13><0x38>Fugir'
+  - offset: "0x3fe766"
+    name: "PT-11 0x3fe766"
+    expected: 'PP<0x00>'
+  - offset: "0x3fe76a"
+    name: "PT-11 0x3fe76a"
+    expected: 'Tipo/'
+  - offset: "0x3fe770"
+    name: "PT-11 0x3fe770"
+    expected: '<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>'
+  - offset: "0x3fe791"
+    name: "PT-11 0x3fe791"
+    expected: '<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Sim\nNão'
+  - offset: "0x3fe7a0"
+    name: "PT-11 0x3fe7a0"
+    expected: '<0xFC><0x05><0x05><0xFC><0x04><0x0D><0x0E><0x0F>Trocar\nqual?'
+  - offset: "0x3fe7c7"
+    name: "PT-11 0x3fe7c7"
+    expected: '<0xFC><0x06><0x00>Máx.<0xFC><0x06><0x02> PS'
+  - offset: "0x3fe7d4"
+    name: "PT-11 0x3fe7d4"
+    expected: 'Ataque<0x00>'
+  - offset: "0x3fe7dc"
+    name: "PT-11 0x3fe7dc"
+    expected: 'Defesa'
+  - offset: "0x3fe7e4"
+    name: "PT-11 0x3fe7e4"
+    expected: 'Atq. Esp.'
+  - offset: "0x3fe7ec"
+    name: "PT-11 0x3fe7ec"
+    expected: 'Def. Esp.'
+  - offset: "0x3fe82a"
+    name: "PT-11 0x3fe82a"
+    expected: 'sono'
+  - offset: "0x3fe830"
+    name: "PT-11 0x3fe830"
+    expected: 'veneno'
+  - offset: "0x3fe837"
+    name: "PT-11 0x3fe837"
+    expected: 'queimadura'
+  - offset: "0x3fe83c"
+    name: "PT-11 0x3fe83c"
+    expected: 'paralisia'
+  - offset: "0x3fe846"
+    name: "PT-11 0x3fe846"
+    expected: 'gelo'
+  - offset: "0x3fe84a"
+    name: "PT-11 0x3fe84a"
+    expected: 'confusão'
+  - offset: "0x3fe854"
+    name: "PT-11 0x3fe854"
+    expected: 'amor'
+  - offset: "0x3fe868"
+    name: "PT-11 0x3fe868"
+    expected: 'Ovo ruim'
+  - offset: "0x3fe874"
+    name: "PT-11 0x3fe874"
+    expected: '<0xFC><0x02><0x00> Vitória'
+  - offset: "0x3fe87b"
+    name: "PT-11 0x3fe87b"
+    expected: '<0xFC><0x02><0x00> Derrota'
+  - offset: "0x3fe883"
+    name: "PT-11 0x3fe883"
+    expected: '<0xFC><0x02><0x00> Empate'
+  - offset: "0x3fe892"
+    name: "PT-11 0x3fe892"
+    expected: 'Mov. Normal'
+  - offset: "0x3fe8a0"
+    name: "PT-11 0x3fe8a0"
+    expected: 'Mov. Lutador'
+  - offset: "0x3fe8b0"
+    name: "PT-11 0x3fe8b0"
+    expected: 'Mov. Voador'
+  - offset: "0x3fe8be"
+    name: "PT-11 0x3fe8be"
+    expected: 'Mov. Venenoso'
+  - offset: "0x3fe8cc"
+    name: "PT-11 0x3fe8cc"
+    expected: 'Mov. Terrestre'
+  - offset: "0x3fe8da"
+    name: "PT-11 0x3fe8da"
+    expected: 'Mov. Pedra'
+  - offset: "0x3fe8e6"
+    name: "PT-11 0x3fe8e6"
+    expected: 'Mov. Inseto'
+  - offset: "0x3fe8f1"
+    name: "PT-11 0x3fe8f1"
+    expected: 'Mov. Fantasma'
+  - offset: "0x3fe8fe"
+    name: "PT-11 0x3fe8fe"
+    expected: 'Mov. Aço'
+  - offset: "0x3fe90b"
+    name: "PT-11 0x3fe90b"
+    expected: 'Mov. ???'
+  - offset: "0x3fe916"
+    name: "PT-11 0x3fe916"
+    expected: 'Mov. Fogo'
+  - offset: "0x3fe922"
+    name: "PT-11 0x3fe922"
+    expected: 'Mov. Água'
+  - offset: "0x3fe92f"
+    name: "PT-11 0x3fe92f"
+    expected: 'Mov. Planta'
+  - offset: "0x3fe93c"
+    name: "PT-11 0x3fe93c"
+    expected: 'Mov. Elétrico'
+  - offset: "0x3fe94d"
+    name: "PT-11 0x3fe94d"
+    expected: 'Mov. Psíquico'
+  - offset: "0x3fe95c"
+    name: "PT-11 0x3fe95c"
+    expected: 'Mov. Gelo'
+  - offset: "0x3fe968"
+    name: "PT-11 0x3fe968"
+    expected: 'Mov. Dragão'
+  - offset: "0x3fe976"
+    name: "PT-11 0x3fe976"
+    expected: 'Mov. Sombrio'
+  - offset: "0x3fe982"
+    name: "PT-11 0x3fe982"
+    expected: 'TEMPOS'
+  - offset: "0x3fe998"
+    name: "PT-11 0x3fe998"
+    expected: '<0xFD><0x02>MIN. <0xFD><0x03>.<0xFD><0x04>S.'
+  - offset: "0x3fe9e4"
+    name: "PT-11 0x3fe9e4"
+    expected: 'Jogador perdeu para\n<0xFD><0x1C> <0xFD><0x1D>!'
+  - offset: "0x3fe9ff"
+    name: "PT-11 0x3fe9ff"
+    expected: 'Jogador empatou com\n<0xFD><0x1C> <0xFD><0x1D>!'
+  - offset: "0x3ff990"
+    name: "PT-11 0x3ff990"
+    expected: 'PP/'
+  - offset: "0x415a2c"
+    name: "PT-11 0x415a2c"
+    expected: 'RUBY'
+  - offset: "0x415a31"
+    name: "PT-11 0x415a31"
+    expected: 'AQUA'
+  - offset: "0x415a36"
+    name: "PT-11 0x415a36"
+    expected: 'MAGMA'
+  - offset: "0x415a3c"
+    name: "PT-11 0x415a3c"
+    expected: 'ARCHIE'
+  - offset: "0x415a43"
+    name: "PT-11 0x415a43"
+    expected: 'MAXIE'
+  - offset: "0x415a49"
+    name: "PT-11 0x415a49"
+    expected: 'KYOGRE'
+  - offset: "0x415a50"
+    name: "PT-11 0x415a50"
+    expected: 'GROUDON'
+  - offset: "0x415a5c"
+    name: "PT-11 0x415a5c"
+    expected: 'GREEN'
+  - offset: "0x415a66"
+    name: "PT-11 0x415a66"
+    expected: 'Pokémon'
+  - offset: "0x415a6e"
+    name: "PT-11 0x415a6e"
+    expected: 'Novo Jogo'
+  - offset: "0x415a77"
+    name: "PT-11 0x415a77"
+    expected: 'Continuar'
+  - offset: "0x415a97"
+    name: "PT-11 0x415a97"
+    expected: 'PRESENTE MISTERIOSO'
+  - offset: "0x415aa4"
+    name: "PT-11 0x415aa4"
+    expected: 'O adaptador sem fio não\nestá conectado.'
+  - offset: "0x415acb"
+    name: "PT-11 0x415acb"
+    expected: 'PRESENTE MISTERIOSO indisponível\ncom o adaptador sem fio conectado.'
+  - offset: "0x415bff"
+    name: "PT-11 0x415bff"
+    expected: 'O arquivo salvo está corrompido.\pO arquivo salvo anterior será\ncarregado.'
+  - offset: "0x415c42"
+    name: "PT-11 0x415c42"
+    expected: 'O arquivo salvo\nfoi excluído...'
+  - offset: "0x415c64"
+    name: "PT-11 0x415c64"
+    expected: 'A placa de subcircuito 1M\nnão está instalada.'
+  - offset: "0x415ce8"
+    name: "PT-11 0x415ce8"
+    expected: 'TEMPO'
+  - offset: "0x415d2c"
+    name: "PT-11 0x415d2c"
+    expected: 'Controles'
+  - offset: "0x415d45"
+    name: "PT-11 0x415d45"
+    expected: '<0x00><0x00><0x00><0xF8><0x00> Avançar'
+  - offset: "0x415d4f"
+    name: "PT-11 0x415d4f"
+    expected: '<0x00><0xF8><0x00> Avançar <0xF8><0x01>Voltar'
+  - offset: "0x415d5e"
+    name: "PT-11 0x415d5e"
+    expected: '<0x00><0x00><0xF8><0x0A>Escolher <0xF8><0x00> Avançar <0xF8><0x01>Cancelar'
+  - offset: "0x415d77"
+    name: "PT-11 0x415d77"
+    expected: '<0x00><0xF8><0x0A>Escolher <0xF8><0x00> <0xF8><0x01>Cancelar'
+  - offset: "0x415d8a"
+    name: "PT-11 0x415d8a"
+    expected: '<0x00><0x00><0xF8><0x00> Sair'
+  - offset: "0x415d93"
+    name: "PT-11 0x415d93"
+    expected: 'Menino'
+  - offset: "0x415d97"
+    name: "PT-11 0x415d97"
+    expected: 'Menina'
+  - offset: "0x415d9c"
+    name: "PT-11 0x415d9c"
+    expected: 'Pokédex   Índice'
+  - offset: "0x415db8"
+    name: "PT-11 0x415db8"
+    expected: '<0xF8><0x0A>Escolher <0xF8><0x00> OK'
+  - offset: "0x415dc4"
+    name: "PT-11 0x415dc4"
+    expected: 'Vistos:'
+  - offset: "0x415dca"
+    name: "PT-11 0x415dca"
+    expected: 'Obtidos:'
+  - offset: "0x415dd7"
+    name: "PT-11 0x415dd7"
+    expected: 'Nacional'
+  - offset: "0x415de0"
+    name: "PT-11 0x415de0"
+    expected: '<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Habitats Pokémon'
+  - offset: "0x415df7"
+    name: "PT-11 0x415df7"
+    expected: 'Pokémon de campos'
+  - offset: "0x415e09"
+    name: "PT-11 0x415e09"
+    expected: 'Pokémon de florestas'
+  - offset: "0x415e18"
+    name: "PT-11 0x415e18"
+    expected: 'Pokémon de margens'
+  - offset: "0x415e2d"
+    name: "PT-11 0x415e2d"
+    expected: 'Pokémon do mar'
+  - offset: "0x415e39"
+    name: "PT-11 0x415e39"
+    expected: 'Pokémon de cavernas'
+  - offset: "0x415e46"
+    name: "PT-11 0x415e46"
+    expected: 'Pokémon de montanhas'
+  - offset: "0x415e57"
+    name: "PT-11 0x415e57"
+    expected: 'Pokémon de terreno acidentado'
+  - offset: "0x415e6d"
+    name: "PT-11 0x415e6d"
+    expected: 'Pokémon urbanos'
+  - offset: "0x415e7b"
+    name: "PT-11 0x415e7b"
+    expected: 'Pokémon raros'
+  - offset: "0x415e88"
+    name: "PT-11 0x415e88"
+    expected: '<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Busca'
+  - offset: "0x415e95"
+    name: "PT-11 0x415e95"
+    expected: 'Modo Numérico'
+  - offset: "0x415ea4"
+    name: "PT-11 0x415ea4"
+    expected: 'Modo A a Z'
+  - offset: "0x415eb0"
+    name: "PT-11 0x415eb0"
+    expected: '<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Outros'
+  - offset: "0x415ec7"
+    name: "PT-11 0x415ec7"
+    expected: 'Fechar Pokédex'
+  - offset: "0x415ed5"
+    name: "PT-11 0x415ed5"
+    expected: 'Modo Tipo'
+  - offset: "0x415edf"
+    name: "PT-11 0x415edf"
+    expected: 'Mais Leves'
+  - offset: "0x415eed"
+    name: "PT-11 0x415eed"
+    expected: 'Menores'
+  - offset: "0x415efb"
+    name: "PT-11 0x415efb"
+    expected: '<0xFC><0x01><0x0F><0xFC><0x03><0x0E>Lista Pokémon'
+  - offset: "0x415f24"
+    name: "PT-11 0x415f24"
+    expected: 'Modo Numérico: Nacional'
+  - offset: "0x415f3d"
+    name: "PT-11 0x415f3d"
+    expected: 'Lista Pokémon'
+  - offset: "0x415f4a"
+    name: "PT-11 0x415f4a"
+    expected: 'Buscar'
+  - offset: "0x415f51"
+    name: "PT-11 0x415f51"
+    expected: '<0xF8><0x0A>Escolher <0xF8><0x00> OK <0xF8><0x01>Cancelar'
+  - offset: "0x415f6c"
+    name: "PT-11 0x415f6c"
+    expected: '<0xF8><0x0B>Escolher<0xF9><0x04>Página <0xF8><0x00> Ver <0xF8><0x01>Cancelar'
+  - offset: "0x415f8f"
+    name: "PT-11 0x415f8f"
+    expected: '<0x00>Pokémon'
+  - offset: "0x415fad"
+    name: "PT-11 0x415fad"
+    expected: '<0xF8><0x04>Grito'
+  - offset: "0x415fb3"
+    name: "PT-11 0x415fb3"
+    expected: '<0xF8><0x00> Próx. dados <0xF8><0x01>Cancelar'
+  - offset: "0x415fc8"
+    name: "PT-11 0x415fc8"
+    expected: '<0xF8><0x00> Avançar'
+  - offset: "0x415fcf"
+    name: "PT-11 0x415fcf"
+    expected: '<0xF8><0x00> Cancelar <0xF8><0x01>Dados ant.'
+  - offset: "0x415fe8"
+    name: "PT-11 0x415fe8"
+    expected: 'Área'
+  - offset: "0x415fed"
+    name: "PT-11 0x415fed"
+    expected: 'Tamanho'
+  - offset: "0x415ff2"
+    name: "PT-11 0x415ff2"
+    expected: 'Área desconhecida'
+  - offset: "0x416002"
+    name: "PT-11 0x416002"
+    expected: 'Página'
+  - offset: "0x416008"
+    name: "PT-11 0x416008"
+    expected: 'Boas-vindas ao Hall da Fama!'
+  - offset: "0x416090"
+    name: "PT-11 0x416090"
+    expected: 'Os dados do Hall da Fama\nestão corrompidos.'
+  - offset: "0x4160b4"
+    name: "PT-11 0x4160b4"
+    expected: 'Hall da Fama Nº <0xFD><0x02>'
+  - offset: "0x4160c8"
+    name: "PT-11 0x4160c8"
+    expected: 'Campeão da Liga!\nPARABÉNS!'
+  - offset: "0x4160f9"
+    name: "PT-11 0x4160f9"
+    expected: '<0x00><0x00><0x00>Nome'
+  - offset: "0x416101"
+    name: "PT-11 0x416101"
+    expected: '<0x00><0x00><0x00>Nº ID'
+  - offset: "0x41614b"
+    name: "PT-11 0x41614b"
+    expected: 'Erro ao salvar.\pTroque a memória\nde backup.'
+  - offset: "0x41617a"
+    name: "PT-11 0x41617a"
+    expected: 'Jogador'
+  - offset: "0x416181"
+    name: "PT-11 0x416181"
+    expected: 'Insígnias'
+  - offset: "0x416188"
+    name: "PT-11 0x416188"
+    expected: 'Pokédex'
+  - offset: "0x416190"
+    name: "PT-11 0x416190"
+    expected: 'Tempo'
+  - offset: "0x4161a0"
+    name: "PT-11 0x4161a0"
+    expected: 'Usar'
+  - offset: "0x4161a4"
+    name: "PT-11 0x4161a4"
+    expected: 'Descartar'
+  - offset: "0x4161a9"
+    name: "PT-11 0x4161a9"
+    expected: 'Registrar'
+  - offset: "0x4161b2"
+    name: "PT-11 0x4161b2"
+    expected: 'Dar'
+  - offset: "0x4161bc"
+    name: "PT-11 0x4161bc"
+    expected: 'Andar'
+  - offset: "0x4161c1"
+    name: "PT-11 0x4161c1"
+    expected: 'Cancelar'
+  - offset: "0x4161c8"
+    name: "PT-11 0x4161c8"
+    expected: 'Sair'
+  - offset: "0x4161d4"
+    name: "PT-11 0x4161d4"
+    expected: 'Item'
+  - offset: "0x4161d9"
+    name: "PT-11 0x4161d9"
+    expected: 'Mail'
+  - offset: "0x4161de"
+    name: "PT-11 0x4161de"
+    expected: 'Pegar'
+  - offset: "0x4161e3"
+    name: "PT-11 0x4161e3"
+    expected: 'Guardar'
+  - offset: "0x4161e9"
+    name: "PT-11 0x4161e9"
+    expected: 'Ver'
+  - offset: "0x4161ef"
+    name: "PT-11 0x4161ef"
+    expected: 'Nenhum'
+  - offset: "0x4161f4"
+    name: "PT-11 0x4161f4"
+    expected: 'Abrir'
+  - offset: "0x4161f9"
+    name: "PT-11 0x4161f9"
+    expected: 'Desmarcar'
+  - offset: "0x41623d"
+    name: "PT-11 0x41623d"
+    expected: 'Sim\nNão'
+  - offset: "0x416244"
+    name: "PT-11 0x416244"
+    expected: 'Voltar ao\nmenu anterior.'
+  - offset: "0x416262"
+    name: "PT-11 0x416262"
+    expected: 'O que deseja fazer?'
+  - offset: "0x41627d"
+    name: "PT-11 0x41627d"
+    expected: 'Pokédex'
+  - offset: "0x416285"
+    name: "PT-11 0x416285"
+    expected: 'Bolsa'
+  - offset: "0x41628e"
+    name: "PT-11 0x41628e"
+    expected: '<0xFD><0x01>'
+  - offset: "0x416291"
+    name: "PT-11 0x416291"
+    expected: 'Salvar'
+  - offset: "0x416296"
+    name: "PT-11 0x416296"
+    expected: 'Opções'
+  - offset: "0x41629d"
+    name: "PT-11 0x41629d"
+    expected: 'Sair'
+  - offset: "0x4162a2"
+    name: "PT-11 0x4162a2"
+    expected: 'Desistir'
+  - offset: "0x4162bd"
+    name: "PT-11 0x4162bd"
+    expected: '<0x00>Berry'
+  - offset: "0x4162cd"
+    name: "PT-11 0x4162cd"
+    expected: 'Itens'
+  - offset: "0x4162d3"
+    name: "PT-11 0x4162d3"
+    expected: 'Poké Balls'
+  - offset: "0x4162de"
+    name: "PT-11 0x4162de"
+    expected: 'Itens-chave'
+  - offset: "0x4162e8"
+    name: "PT-11 0x4162e8"
+    expected: 'Depositar item'
+  - offset: "0x4162f5"
+    name: "PT-11 0x4162f5"
+    expected: 'Fechar Cube'
+  - offset: "0x4162ff"
+    name: "PT-11 0x4162ff"
+    expected: '<0xFD><0x02> está\nselecionado.'
+  - offset: "0x41630f"
+    name: "PT-11 0x41630f"
+    expected: 'Não pode escrever\nMail aqui.'
+  - offset: "0x41632a"
+    name: "PT-11 0x41632a"
+    expected: 'Não há\nPokémon.'
+  - offset: "0x41633f"
+    name: "PT-11 0x41633f"
+    expected: 'Onde <0xFD><0x02> deve\nficar?'
+  - offset: "0x41635e"
+    name: "PT-11 0x41635e"
+    expected: 'Não pode segurar <0xFD><0x02>.'
+  - offset: "0x416374"
+    name: "PT-11 0x416374"
+    expected: 'Não pode segurar <0xFD><0x02>\naqui.'
+  - offset: "0x41638f"
+    name: "PT-11 0x41638f"
+    expected: 'Quantos\n<0xFD><0x02> depositar?'
+  - offset: "0x4163a7"
+    name: "PT-11 0x4163a7"
+    expected: 'Depositou <0xFD><0x03>\n<0xFD><0x02>.'
+  - offset: "0x4163bb"
+    name: "PT-11 0x4163bb"
+    expected: 'Não há espaço para\nguardar itens.'
+  - offset: "0x4163db"
+    name: "PT-11 0x4163db"
+    expected: 'Quantos\n<0xFD><0x02> jogar fora?'
+  - offset: "0x416409"
+    name: "PT-11 0x416409"
+    expected: 'Jogar fora <0xFD><0x03>\ndeste item?'
+  - offset: "0x416425"
+    name: "PT-11 0x416425"
+    expected: 'Log: <0xFD><0x01>!\nNão é hora de usar isso!<0xFC><0x09>'
+  - offset: "0x416451"
+    name: "PT-11 0x416451"
+    expected: 'Não pode descer da Bike aqui.<0xFC><0x09>'
+  - offset: "0x41647e"
+    name: "PT-11 0x41647e"
+    expected: 'Hã?\nO Dowser está reagindo!\pHá um item enterrado por aqui!<0xFC><0x09>'
+  - offset: "0x4164c2"
+    name: "PT-11 0x4164c2"
+    expected: 'Oh!\nO Dowser está tremendo muito!\pHá um item debaixo de você!\p... ... ... ... ... ...<0xFC><0x09>'
+  - offset: "0x416513"
+    name: "PT-11 0x416513"
+    expected: '... ... ... ...Nada!\nNão há reação.<0xFC><0x09>'
+  - offset: "0x416537"
+    name: "PT-11 0x416537"
+    expected: 'Suas fichas:\n<0xFD><0x02><0xFC><0x09>'
+  - offset: "0x41658c"
+    name: "PT-11 0x41658c"
+    expected: '<0xFD><0x01> usou\n<0xFD><0x03>.<0xFC><0x09>'
+  - offset: "0x41659e"
+    name: "PT-11 0x41659e"
+    expected: 'Mas o efeito de um Repel\nainda persiste.<0xFC><0x09>'
+  - offset: "0x416631"
+    name: "PT-11 0x416631"
+    expected: 'A Box está cheia.<0xFC><0x09>'
+  - offset: "0x416644"
+    name: "PT-11 0x416644"
+    expected: 'QTD. DE PÓ: <0xFD><0x02><0xFC><0x09>'
+  - offset: "0x416655"
+    name: "PT-11 0x416655"
+    expected: 'PÓ'
+  - offset: "0x41665c"
+    name: "PT-11 0x41665c"
+    expected: 'Tocou a POKé FLUTE.\pQue melodia cativante!<0xFC><0x09>'
+  - offset: "0x416690"
+    name: "PT-11 0x416690"
+    expected: 'Tocou a POKé FLUTE.'
+  - offset: "0x4166a7"
+    name: "PT-11 0x4166a7"
+    expected: 'A POKé FLUTE acordou os Pokémon\nadormecidos.<0xFC><0x09>'
+  - offset: "0x4166d3"
+    name: "PT-11 0x4166d3"
+    expected: 'Estojo TM'
+  - offset: "0x4166db"
+    name: "PT-11 0x4166db"
+    expected: 'Fechar'
+  - offset: "0x4166e1"
+    name: "PT-11 0x4166e1"
+    expected: 'O Estojo TM será\nguardado.'
+  - offset: "0x41670a"
+    name: "PT-11 0x41670a"
+    expected: 'Bolsa de Berries'
+  - offset: "0x416716"
+    name: "PT-11 0x416716"
+    expected: 'A Bolsa de Berries será\nguardada.'
+  - offset: "0x41673c"
+    name: "PT-11 0x41673c"
+    expected: 'Vender'
+  - offset: "0x416741"
+    name: "PT-11 0x416741"
+    expected: 'Até mais!'
+  - offset: "0x416757"
+    name: "PT-11 0x416757"
+    expected: 'Encerrar compras.'
+  - offset: "0x416766"
+    name: "PT-11 0x416766"
+    expected: '<0xFD><0x02>? Claro.\nQuantos deseja?'
+  - offset: "0x41678e"
+    name: "PT-11 0x41678e"
+    expected: '<0xFD><0x02>, e você quer <0xFD><0x03>.\nSão ¥<0xFD><0x04>. Tudo bem?'
+  - offset: "0x4167e7"
+    name: "PT-11 0x4167e7"
+    expected: 'Aqui está!\nObrigado!'
+  - offset: "0x416842"
+    name: "PT-11 0x416842"
+    expected: 'Você não tem dinheiro suficiente.<0xFC><0x09>'
+  - offset: "0x416861"
+    name: "PT-11 0x416861"
+    expected: 'Não há mais espaço\npara este item.<0xFC><0x09>'
+  - offset: "0x41689e"
+    name: "PT-11 0x41689e"
+    expected: 'Posso ajudar em algo mais?'
+  - offset: "0x4168f1"
+    name: "PT-11 0x4168f1"
+    expected: '<0xFD><0x02>? Ah, não.\nNão posso comprar isso.<0xFC><0x09>'
+  - offset: "0x416911"
+    name: "PT-11 0x416911"
+    expected: '<0xFD><0x02>?\nQuantos deseja vender?'
+  - offset: "0x416936"
+    name: "PT-11 0x416936"
+    expected: 'Posso pagar ¥<0xFD><0x04>.\nTudo bem?'
+  - offset: "0x416959"
+    name: "PT-11 0x416959"
+    expected: 'Entregou <0xFD><0x02>\npor ¥<0xFD><0x04>.'
+  - offset: "0x41697e"
+    name: "PT-11 0x41697e"
+    expected: 'Trocar'
+  - offset: "0x416984"
+    name: "PT-11 0x416984"
+    expected: 'Enviar'
+  - offset: "0x41698d"
+    name: "PT-11 0x41698d"
+    expected: 'Mover'
+  - offset: "0x416994"
+    name: "PT-11 0x416994"
+    expected: 'Resumo'
+  - offset: "0x4169a3"
+    name: "PT-11 0x4169a3"
+    expected: 'Entrar'
+  - offset: "0x4169a9"
+    name: "PT-11 0x4169a9"
+    expected: 'Não entrar'
+  - offset: "0x4169b2"
+    name: "PT-11 0x4169b2"
+    expected: 'Pegar'
+  - offset: "0x4169b7"
+    name: "PT-11 0x4169b7"
+    expected: 'Ler'
+  - offset: "0x4169bc"
+    name: "PT-11 0x4169bc"
+    expected: 'Trocar'
+  - offset: "0x4169c5"
+    name: "PT-11 0x4169c5"
+    expected: 'Atq. Esp.'
+  - offset: "0x4169cd"
+    name: "PT-11 0x4169cd"
+    expected: 'Def. Esp.'
+  - offset: "0x4169dc"
+    name: "PT-11 0x4169dc"
+    expected: 'Não terá efeito.<0xFC><0x09>'
+  - offset: "0x4169f8"
+    name: "PT-11 0x4169f8"
+    expected: 'Não pode usar\nnesse Pokémon.<0xFC><0x09>'
+  - offset: "0x416a1e"
+    name: "PT-11 0x416a1e"
+    expected: '<0xFD><0x02> não pode\nser trocado!<0xFC><0x09>'

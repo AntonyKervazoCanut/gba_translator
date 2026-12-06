@@ -12,7 +12,7 @@ from tests.unit import test_es008_grammar as grammar
 ROOT = Path(__file__).resolve().parents[3]
 CASES = [(14, 'Swords Dance', 0), (100, 'Teleport', 0), (96, 'Meditate', 0),
          (1, 'Pound', 0), (2, 'Karate Chop', 0), (14, 'Swords Dance', 1),
-         (1000, 'a NORMAL move', 0)]  # Repli PT-11 encore anglais, à livrer par F-770.
+         (1000, 'Mov. Normal', 0)]
 
 
 @pytest.fixture(scope='module')
@@ -108,5 +108,11 @@ def test_complete_delivered_sentence_never_reads_grammar_buffer(
     assert bytes(cpu.mem_read(0x0202298C, 256)) == expected + b'\xa5' * (256 - len(expected))
     assert bytes(cpu.mem_read(0x0202298B, 1)) == b'\xa5'
     assert bytes(cpu.mem_read(0x02022AB7, 1)) == b'\xa5'
+    assert bytes(cpu.mem_read(0x02022AE8, 1)) == b'\xa5'
+    # Le tampon voisin est initialisé une fois. Le nom et le « ! » ne peuvent
+    # pas y déborder, même si la phrase finale est correcte.
+    assert [(a, n) for a, n in writes if a < 0x02022AE8 and a + n > 0x02022AD8] == [
+        (address, 1) for address in range(0x02022AD8, 0x02022AE8)
+    ]
     assert all(0x0202298C <= a and a + n <= 0x0202298C + len(expected)
-               or 0x02022AB8 <= a and a + n <= 0x02022AE9 for a, n in writes)
+               or 0x02022AB8 <= a and a + n <= 0x02022AE8 for a, n in writes)

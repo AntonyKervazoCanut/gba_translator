@@ -36,6 +36,6 @@
     {"source": "0x3fd57b", "owner": "PT-10", "literal": "0x9be13c", "final_target": "0x7a3b00", "hex": "fd0f00e9e7e3e9fefd01ff"},
     {"source": "0xa4c42b", "owner": "PT-46", "literal": "0x9be0ec", "final_target": "0xa4c42b", "hex": "fd0f00e9e7e3e9fed4aefd01ff"}
   ],
-  "certification_limit": "T-848 doit attendre F-770 : le repli par type 0x3fe892 produit encore a NORMAL move. Ce bilan ne certifie ni ce texte ni les autres entrées PT-11.",
+  "certification_limit": "Sur le build historique B-1033, le repli 0x3fe892 était encore anglais. F-770 livre Mov. Normal et actualise les régressions de phrase complète. T-848 doit rejouer le cas sur sa ROM finale.",
   "rom_sha256": "0a0144c0260b874c26d88f01d90540630ff0d95ae02b62e44a53a6429ba72b73"
 }

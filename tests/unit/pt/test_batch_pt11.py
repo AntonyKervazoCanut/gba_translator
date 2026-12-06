@@ -33,6 +33,8 @@ def test_scope_protections_and_control_order():
     protected = {int(x['offset'], 16): x['expected'] for x in yaml.safe_load(
         (ROOT / 'languages/pt/protected_entries.yaml').read_text())['entries']}
     texts = translations()
+    config = yaml.safe_load((ROOT / 'languages/pt/lang.yaml').read_text())
+    assert config['patches'].count('batch_11') == 1
     assert len(rows) == 281
     assert {r['offset'] for r in rows} == set(batch['offsets'])
     assert sum(r['status'] == 'exception' for r in rows) == 35
@@ -45,6 +47,8 @@ def test_scope_protections_and_control_order():
         raw = bytes.fromhex(row['source_hex'])
         encoded = TextEncoder.encode_pokemon(_normalize_text(texts[offset]), strict=True)
         assert encoded.hex() == row['encoded_hex']
+        if 0x3FE892 <= offset <= 0x3FE976:
+            assert len(encoded) + 1 <= 16, row['portuguese']  # Point d'exclamation ajouté par CFRU.
         assert _extract_control_sequences_from_raw(encoded) == _extract_control_sequences_from_raw(raw)
         assert encoded.count(b'\xfe') == raw.count(b'\xfe')
         assert [_extract_control_sequences_from_raw(line) for line in encoded.split(b'\xfe')] == [
