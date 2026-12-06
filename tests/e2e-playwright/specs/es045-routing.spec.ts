@@ -13,9 +13,10 @@ interface Record { key: number; pointers: number[]; expected_hex: string }
 interface Observation { index: number; pointer: number; target: number; raw: string }
 interface Render { key: number; marker: number; target: number; expanded_hex: string; widths: number[] }
 
-test('les quatre champs trainerbattle relocalisés rendent leurs sentinelles dans mGBA', async ({ page }) => {
+test('les quatre champs trainerbattle relocalisés rendent leur texte dans mGBA', async ({ page }) => {
   const report = process.env.ES045_PROBE_REPORT || 'output/reports/es045-trainerbattle.json';
-  const { rom, records }: {rom: string; records: Record[]} = JSON.parse(fs.readFileSync(report, 'utf8'));
+  const { rom, records, production }: {rom: string; records: Record[]; production?: boolean} =
+    JSON.parse(fs.readFileSync(report, 'utf8'));
   const audit: {entries: {offset: string; references: number[]; max_width: number; source_hex: string}[]} =
     JSON.parse(fs.readFileSync('languages/pt/data/pt70_audit.json', 'utf8'));
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'es045-trainerbattle-'));
@@ -56,7 +57,7 @@ test('les quatre champs trainerbattle relocalisés rendent leurs sentinelles dan
       expect(obs.target).not.toBe(0x08000000 + row.key);
       expect(renders[i]).toMatchObject({key: row.key, marker: 0x1052, target: obs.target, expanded_hex: row.expected_hex});
       const raw = Buffer.from(row.expected_hex, 'hex');
-      expect(raw.length).toBeGreaterThan(Buffer.from(source.source_hex, 'hex').length);
+      if (!production) expect(raw.length).toBeGreaterThan(Buffer.from(source.source_hex, 'hex').length);
       expect(raw.length).toBeLessThanOrEqual(512);
       const lines = [...raw].filter(b => [0xfe, 0xfa, 0xfb, 0xff].includes(b)).length;
       expect(renders[i].widths).toHaveLength(lines);
@@ -77,7 +78,7 @@ test('les quatre champs trainerbattle relocalisés rendent leurs sentinelles dan
         image.toString('base64') + '"></figure>');
     }
     await page.setContent('<style>body{font:18px system-ui;color:#162433}main{display:grid;grid-template-columns:repeat(2,480px);gap:10px}figure{margin:0}img{width:480px;image-rendering:pixelated}figcaption{padding:4px}</style>' +
-      '<h1>ES-045 · champs trainerbattle 0A</h1><p>Sentinelles temporaires lues aux quatre champs et imprimées dans mGBA.</p><main>' + panels.join('') + '</main>');
+      '<h1>ES-045 · champs trainerbattle 0A</h1><main>' + panels.join('') + '</main>');
     await expect(page.getByRole('img')).toHaveCount(4);
     await page.locator('img').evaluateAll(imgs => Promise.all(imgs.map(img => (img as HTMLImageElement).decode())));
     const proof = path.join(temp, 'trainerbattle.png');

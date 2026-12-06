@@ -1,4 +1,4 @@
-"""Expansion locale de FD02 dans les messages genrés du lot ES-045."""
+"""Expansion locale des tampons dans les messages genrés du lot ES-045."""
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -7,7 +7,7 @@ from src.core.text_codec import SPANISH_GLYPH_CHARS, TextEncoder
 from src.core.text_reinserter import FreeSpaceAllocator
 
 BASE = 0x08000000
-STR_VAR_1 = 0x02021CD0
+STRING_VARS = (0x02021CD0, 0x02021CF0, 0x02021D04)
 
 
 @dataclass(frozen=True)
@@ -16,10 +16,17 @@ class GenderUse:
     producer: int
     helper: int
     spanish: tuple[str, str]
+    additional: tuple[tuple[int, tuple[int, int], tuple[str, str], tuple[str, str]], ...] = ()
 
     @property
     def original(self):
         return HELPERS[self.helper][1]
+
+    @property
+    def buffers(self):
+        if self.additional:
+            return self.additional
+        return ((0, self.original, original_words(self), self.spanish),)
 
 
 # Paires de branches du script checkplayergender, puis chaînes de bufferstring 0.
@@ -27,11 +34,13 @@ OBJECT = 0x1E6E06A
 POSSESSIVE = 0x1E8A141
 CHILD = 0x1E92DC2
 CHILD_ONLY = 0x1E83248
+PARENT = 0x1E709DB
 HELPERS = {
     OBJECT: ((0x7522AB, 0x7522BE), (0x789224, 0x78922E)),
     POSSESSIVE: ((0x7BD1A1, 0x7BD1AE), (0x7BD7C5, 0x78922E)),
     CHILD: ((0x1E92DDA, 0x1E92DE7), (0x1F5B56D, 0x1F5B571)),
     CHILD_ONLY: ((0x1E83260, 0x1E83267), (0x1F5B56D, 0x1F5B571)),
+    PARENT: ((0x1E709F3, 0x1E70A06), (0x1FA764E, 0x1FA7652)),
 }
 PRONOUN = ('él', 'ella')
 NOUN = ('chico', 'chica')
@@ -50,6 +59,17 @@ USES = {
     0x1F33351: GenderUse(0x1E793A5, 0x1E7939E, CHILD_ONLY, NOUN),
     0x1F3932D: GenderUse(0x1E8A92E, 0x1E8A91C, POSSESSIVE, PRONOUN),
     0x1F3ADE9: GenderUse(0x1E8C51F, 0x1E8C50D, OBJECT, PRONOUN),
+}
+OBJECT_SUBJECT = (1, (0x789228, 0x789232), ('he', 'she'), PRONOUN)
+PARENT_SUBJECT = (1, (0x1F8DD33, 0x1F8BEE7), ('he', 'she'), PRONOUN)
+PARENT_CHILD = (2, (0x1F41B0E, 0x1F41B12), ('son', 'daughter'), ('hijo', 'hija'))
+PRODUCTION_USES = {
+    **USES,
+    0x1F3A6F8: GenderUse(0x1E8C300, 0x1E8C2EE, OBJECT, PRONOUN, (OBJECT_SUBJECT,)),
+    0x1F3B65A: GenderUse(0x1E8C8EB, 0x1E8C8D9, OBJECT, PRONOUN, (OBJECT_SUBJECT,)),
+    0x1F3B86F: GenderUse(0x1E51566, 0x1E51554, PARENT, PARENT_CHILD[3], (PARENT_CHILD,)),
+    0x1F3B901: GenderUse(0x1E515B3, 0x1E515A1, PARENT, PARENT_CHILD[3], (PARENT_CHILD,)),
+    0x1F3B920: GenderUse(0x1E515DC, 0x1E515CA, PARENT, PARENT_CHILD[3], (PARENT_CHILD, PARENT_SUBJECT)),
 }
 
 
@@ -75,10 +95,10 @@ def check(data, offset, expected):
 
 
 def validate_reader(source, rom, key, use):
-    """Prouve la provenance de FD02 et les limites des instructions déplacées."""
+    """Vérifie les producteurs et les limites des instructions déplacées."""
     check(source, use.reader, ptr(key))
-    branches, strings = HELPERS[use.helper]
-    transfer = b'\x06\x01' if use.helper == CHILD else b'\x07\x01'
+    branches, _ = HELPERS[use.helper]
+    transfer = b'\x06\x01' if use.helper in (CHILD, PARENT) else b'\x07\x01'
     dispatch = b'\xa0' + b''.join(
         b'\x21\x0d\x80' + bytes([gender, 0]) + transfer + ptr(branch)
         for gender, branch in enumerate(branches)
@@ -94,9 +114,10 @@ def validate_reader(source, rom, key, use):
         check(data, use.reader - 2, b'\x0f\x00')
         check(data, use.producer, b'\x04' + ptr(use.helper))
         check(data, use.helper, dispatch)
-        for branch, string, word in zip(branches, strings, original_words(use)):
-            check(data, branch, b'\x85\x00' + ptr(string))
-            check(data, string, encode(word))
+        for buffer, addresses, words, _ in use.buffers:
+            for branch, string, word in zip(branches, addresses, words):
+                check(data, branch + 6 * buffer, bytes([0x85, buffer]) + ptr(string))
+                check(data, string, encode(word))
         check(data, use.reader + 4, msg + tail)
     return msg, tail
 
@@ -104,11 +125,12 @@ def validate_reader(source, rom, key, use):
 def make_script(start, use, msg, tail):
     # Comparer la première lettre distincte du tampon réellement préparé évite
     # de rappeler checkplayergender et d'écraser la variable moteur VAR_RESULT.
-    words = [encode(word) for word in original_words(use)]
+    buffer, _, original, _ = use.buffers[0]
+    words = [encode(word) for word in original]
     index = next(i for i, (m, f) in enumerate(zip(*words)) if m != f)
-    compare = b'\x1f' + (STR_VAR_1 + index).to_bytes(4, 'little') + words[0][index:index+1]
+    compare = b'\x1f' + (STRING_VARS[buffer] + index).to_bytes(4, 'little') + words[0][index:index+1]
     # goto_if 1 (equal), branche féminine, branche masculine, suite commune.
-    body_size = 6 + len(msg) + 6 + 5
+    body_size = 12 * len(use.buffers) + len(msg) + 5
     female = start + len(compare) + 6
     male = female + body_size
     resume = male + body_size
@@ -116,9 +138,13 @@ def make_script(start, use, msg, tail):
     script = bytearray(compare + b'\x06\x01' + ptr(male))
     translated = bytearray()
     for gender in (1, 0):
-        script += b'\x85\x00' + ptr(literals + len(translated))
-        translated += encode(use.spanish[gender])
-        script += msg + b'\x85\x00' + ptr(use.original[gender]) + b'\x05' + ptr(resume)
+        for buffer, _, _, spanish in use.buffers:
+            script += bytes([0x85, buffer]) + ptr(literals + len(translated))
+            translated += encode(spanish[gender])
+        script += msg
+        for buffer, addresses, _, _ in use.buffers:
+            script += bytes([0x85, buffer]) + ptr(addresses[gender])
+        script += b'\x05' + ptr(resume)
     # Le callstd original a rendu la main. Rejouer les instructions entières
     # recouvertes par goto, puis continuer le script à son adresse initiale.
     script += tail + b'\x05' + ptr(use.reader + 4 + len(msg) + len(tail))
@@ -139,13 +165,13 @@ def verified_hook(rom, key, reader, original):
 
 
 def apply(rom, source, keys):
-    active = sorted(USES.keys() & keys)
+    active = sorted(PRODUCTION_USES.keys() & keys)
     if not active:
         return
     allocator = FreeSpaceAllocator(rom, reserved_rom=source)
     writes = []
     for key in active:
-        use = USES[key]
+        use = PRODUCTION_USES[key]
         msg, tail = validate_reader(source, rom, key, use)
         size = len(make_script(0, use, msg, tail))
         start = allocator.allocate(size)
@@ -159,7 +185,7 @@ def apply(rom, source, keys):
 
 def finalize(output: Path, english: Path, combined: Path):
     texts, _ = load_last_wins(combined)
-    keys = {key for key in USES if texts.get(key)}
+    keys = {key for key in PRODUCTION_USES if texts.get(key)}
     if keys:
         rom = bytearray(output.read_bytes())
         apply(rom, english.read_bytes(), keys)

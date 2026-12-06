@@ -12,6 +12,7 @@ interface Dialogue {
   expected_hex: string;
   spanish?: [string, string];
   spanish_hex?: [string, string];
+  buffers?: Record<string, { words: [string, string]; hex: [string, string] }>;
   commands: { relative_offset: number; hex: string }[];
 }
 
@@ -23,10 +24,12 @@ function scenario(row: Dialogue, gender: number) {
   for (const command of row.commands) {
     if (command.hex === 'fa' || command.hex === 'fb') page++;
     if (!command.hex.startsWith('fd')) continue;
-    expect(['fd01','fd02']).toContain(command.hex);
-    const isGender = command.hex === 'fd02';
+    const index = Number.parseInt(command.hex.slice(2), 16);
+    const buffer = row.buffers?.[index]?.hex ?? (index === 2 ? row.spanish_hex : undefined);
+    const isGender = buffer !== undefined;
+    expect(index === 1 || isGender).toBe(true);
     if (isGender) pages.add(page);
-    const value = isGender ? Buffer.from(row.spanish_hex![gender], 'hex').subarray(0,-1) : Buffer.from([0xc6,0xbf,0xc9]);
+    const value = buffer ? Buffer.from(buffer[gender], 'hex').subarray(0,-1) : Buffer.from([0xc6,0xbf,0xc9]);
     parts.push(raw.subarray(cursor, command.relative_offset), value);
     cursor = command.relative_offset + 2;
   }
@@ -38,7 +41,9 @@ function scenario(row: Dialogue, gender: number) {
 
 function readReport() {
   const report = process.env.ES045_PROBE_REPORT || 'output/reports/es045-trainerbattle.json';
-  return JSON.parse(fs.readFileSync(report, 'utf8')) as { rom: string; records: Dialogue[] };
+  return JSON.parse(fs.readFileSync(report, 'utf8')) as {
+    rom: string; records: Dialogue[]; production?: boolean
+  };
 }
 
 async function observe(rom: string, scenarios: ReturnType<typeof scenario>[]) {
@@ -107,9 +112,9 @@ async function capture(page: Page, title: string, panels: string[], proof: strin
 
 test('les dialogues genrés emploient leurs deux variantes espagnoles dans le msgbox natif', async ({page}) => {
   test.setTimeout(240_000);
-  const {rom, records} = readReport();
+  const {rom, records, production} = readReport();
   const rows = records.filter(row => row.producer !== undefined);
-  expect(rows).toHaveLength(14);
+  expect(rows).toHaveLength(production ? 19 : 14);
   const scenarios = rows.flatMap(row => [0, 1].map(gender => scenario(row, gender)));
   const temp = await observe(rom, scenarios);
   const panels = [];
@@ -120,7 +125,10 @@ test('les dialogues genrés emploient leurs deux variantes espagnoles dans le ms
       for (const gender of [0, 1]) {
         const screen = readScreen(path.join(temp, (i + gender + 1) + '-' + p), scenarios[i + gender].expanded);
         images.push(screen.png);
-        panels.push(panel('0x' + row.key.toString(16).toUpperCase() + ' · ' + row.spanish![gender] + ' · vue ' + (p + 1), screen.bytes));
+        const words = row.buffers
+          ? Object.values(row.buffers).map(buffer => buffer.words[gender]).join(', ')
+          : row.spanish![gender];
+        panels.push(panel('0x' + row.key.toString(16).toUpperCase() + ' · ' + words + ' · vue ' + (p + 1), screen.bytes));
       }
       let changed = 0;
       for (let y = 116; y < 152; y++) {
@@ -135,7 +143,7 @@ test('les dialogues genrés emploient leurs deux variantes espagnoles dans le ms
   await capture(page, 'ES-045 · accords en contexte', panels, path.join(temp, 'genre.png'));
 });
 
-test('les dix dialogues anglais dépassant 512 octets affichent leur sentinelle condensée', async ({page}) => {
+test('les dix dialogues anglais dépassant 512 octets affichent leur texte condensé', async ({page}) => {
   test.setTimeout(240_000);
   const {rom, records} = readReport();
   const contract = JSON.parse(fs.readFileSync('languages/es-maint/system_texts.json', 'utf8')) as {
@@ -166,4 +174,27 @@ test('les dix dialogues anglais dépassant 512 octets affichent leur sentinelle 
       (probe.row.expected_hex.length / 2) + ' octets', screen.bytes));
   }
   await capture(page, 'ES-045 · dix dialogues condensés', panels, path.join(temp, 'condenses.png'));
+});
+
+test('les scènes ordinaires du scénario affichent les textes livrés', async ({page}) => {
+  const {rom, records, production} = readReport();
+  if (!production) return;
+  const scenes = new Map([
+    [0x1f30627, 'Arthur'], [0x1f3102e, 'Volcán Cinder'], [0x1f341a9, 'Ciudad Blizzard'],
+    [0x1f34cd4, 'Ruta 9'], [0x1f36401, 'Monte Thundercap'], [0x1f3911d, 'Ruinas de Void'],
+    [0x1f3b819, 'Cubo'], [0x1f3d059, 'Regreso al Volcán Cinder'],
+  ]);
+  const scenarios = [...scenes.keys()].map(key => {
+    const row = records.find(record => record.key === key)!;
+    expect(row).toBeDefined();
+    return scenario(row, 0);
+  });
+  const temp = await observe(rom, scenarios);
+  const panels = scenarios.map((probe, i) => {
+    const screen = readScreen(path.join(temp, (i + 1) + '-0'), probe.expanded);
+    const crop = screen.png.data.subarray(116 * 240 * 4, 151 * 240 * 4);
+    expect(crop.some((value, index) => index % 4 === 0 && value < 64)).toBe(true);
+    return panel(scenes.get(probe.row.key)!, screen.bytes);
+  });
+  await capture(page, 'ES-045 · escenas del juego', panels, path.join(temp, 'escenas.png'));
 });
