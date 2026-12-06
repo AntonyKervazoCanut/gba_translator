@@ -15,8 +15,11 @@ Les tests ROM utilisent les extractions EN/ES du build. Le premier vérifie le t
 ```sh
 make build-es-maint
 ES029_PROBE_ROM=/tmp/es029-record.gba python3 -m pytest -m rom tests/e2e/es/test_es029_record.py
-ES029_PROBE_ROM=/tmp/es029-record.gba npx playwright test -c tests/e2e-playwright/playwright.es029.config.ts
+npx playwright test -c tests/e2e-playwright/playwright.es029.config.ts
 ```
+
+Le test Python construit une ROM isolée avec la valeur témoin « Resultados ».
+Le test Playwright lit la ROM de production et vérifie « Récord individual ».
 
 ## Comparaison sur la même base
 

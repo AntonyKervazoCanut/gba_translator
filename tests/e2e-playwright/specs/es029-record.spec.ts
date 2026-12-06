@@ -7,11 +7,11 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 
-test('ES-029 : le lecteur du record simple imprime Resultados dans sa fenêtre', async ({ page }) => {
+test('ES-029 : le lecteur du record simple imprime Récord individual dans sa fenêtre', async ({ page }) => {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'es029-record-'));
-  const source = process.env.ES029_PROBE_ROM ?? path.join(root, 'output/roms/es029-routing-probe.gba');
+  const source = process.env.ES029_PROBE_ROM ?? path.join(root, 'output/roms/GenedRom-es-maint.gba');
   const rom = fs.readFileSync(source);
-  const title = Buffer.from('ccd9e7e9e0e8d5d8e3e7ff', 'hex'); // Resultados + FF
+  const title = Buffer.from('cc1bd7e3e6d800dde2d8ddeaddd8e9d5e0ff', 'hex'); // Récord individual + FF
   const target = rom.readUInt32LE(0xa6b87c);
   expect(rom.subarray(target-0x08000000, target-0x08000000+title.length)).toEqual(title);
   expect(rom[0xa43fbb]).toBe(0);
@@ -59,8 +59,8 @@ try VNImageRequestHandler(url: URL(fileURLWithPath: CommandLine.arguments[1])).p
 print((request.results ?? []).compactMap { $0.topCandidates(1).first?.string }.joined(separator: " "))
 `);
     const observed = execFileSync('swift', [swift, region], {encoding:'utf8'}).trim();
-    expect(observed.toLowerCase()).toBe('resultados');
-    const proof = path.join(os.tmpdir(), 'f1070-es029-record.png');
+    expect(observed.toLowerCase()).toBe('récord individual');
+    const proof = path.join(os.tmpdir(), 'f879-es029-record.png');
     await page.screenshot({path:proof, clip:{x:384,y:0,width:576,height:96}});
     console.log(JSON.stringify({proof, ...result, observed}));
   } finally {

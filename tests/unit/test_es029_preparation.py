@@ -5,6 +5,7 @@ from collections import Counter
 from pathlib import Path
 
 from scripts.audit_es016_preparation import snapshot
+from scripts.check_translation_integrity import load_last_wins, load_manifest
 from src.core.text_codec import SPANISH_GLYPH_CHARS, TextEncoder
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -49,3 +50,21 @@ def test_cle_du_record_reste_distincte_de_la_cible_lue() -> None:
     assert record["cible_en"] == "0x00A43FBC"
     assert record["pointeurs"] == ["0x00A6B87C"]
     assert record["offset_map"][0]["offset"] == record["cible_en"]
+
+
+def test_livraison_couvre_le_lot_et_protege_les_valeurs_injectees() -> None:
+    preparation = json.loads((ANALYSIS / "029_PREPARATION.json").read_text(encoding="utf-8"))
+    delivery = json.loads((ANALYSIS / "029_TRAITEMENT.json").read_text(encoding="utf-8"))
+    language = ROOT / "languages" / "es-maint"
+    combined, _ = load_last_wins(language / "combined_es-maint.txt")
+    protected = {entry.offset: entry.expected for entry in load_manifest(language / "protected_entries.yaml")}
+    translated = [entry for entry in delivery["entrées"] if entry["décision"] in {"traduit", "importé"}]
+
+    assert [entry["offset"] for entry in delivery["entrées"]] == [
+        entry["offset"] for entry in preparation["entrées"]
+    ]
+    assert Counter(entry["décision"] for entry in delivery["entrées"]) == delivery["bilan"]
+    assert len(translated) == 156
+    for entry in translated:
+        key = int(entry["offset"], 16)
+        assert entry["texte"] == combined[key] == protected[key], entry["offset"]
