@@ -39,6 +39,31 @@ def test_exclusions_refused_before_injection(tmp_path):
                 patch.entries()
 
 
+def test_sky_battle_script_protects_every_byte_outside_its_two_text_readers():
+    scenario = json.loads((ROOT / 'docs/analysis/es/022_SCENARIO.json').read_text())
+    manifest = json.loads((ROOT / 'languages/es-maint/system_texts.json').read_text())
+    original, = [g for g in scenario['guards'] if g['offset'] == '0x01E85E69']
+    start = int(original['offset'], 16)
+    original_bytes = {
+        start + index: byte for index, byte in enumerate(bytes.fromhex(original['hex']))
+    }
+
+    readers = {site for row in ROWS for site in row['references'] if site in original_bytes}
+    protected = {}
+    for guard in manifest['guards']:
+        start = int(guard['offset'], 16)
+        if start in original_bytes:
+            protected.update({
+                start + index: byte for index, byte in enumerate(bytes.fromhex(guard['hex']))
+            })
+
+    assert readers == {0x01E85E8F, 0x01E85EC0}
+    assert protected == {
+        site: byte for site, byte in original_bytes.items()
+        if all(not reader <= site < reader + 4 for reader in readers)
+    }
+
+
 def test_surface_controls_and_pixel_limits():
     # Tables à six pixels pour isoler les bornes, sur les cinq lecteurs de police.
     rom = bytearray([6]) * 0x9000
@@ -46,8 +71,8 @@ def test_surface_controls_and_pixel_limits():
         for pointer in (font.glyph_pointer, font.width_pointer):
             rom[pointer:pointer + 4] = (0x08000000).to_bytes(4, 'little')
     text = 'X<0xFC><0x08><0x50><0xFB><0xFD><0x01>'
-    row = dict(offset='0x01F5D2D7', source_hex=PATCH.encode(text).hex(),
-               surface='dialogue', max_width=60)
+    row = {'offset': '0x01F5D2D7', 'source_hex': PATCH.encode(text).hex(),
+           'surface': 'dialogue', 'max_width': 60}
     PATCH.check_layout(row, PATCH.encode(text), rom)
     for invalid in (text.replace('<0x50>', '<0x51>'), text + 'X', text + r'\nX\nX'):
         with pytest.raises(ValueError):
